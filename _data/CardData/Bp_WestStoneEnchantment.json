@@ -7,7 +7,7 @@
   },
   "CardDescription" : {
     "zh" : "\u83B7\u5F97\u97E6\u77F3\u7CBE\u9B44\u7684\u795D\u798F\uFF0C\u63D0\u9AD8\u4F60\u7684\u8B66\u89C9\u6027\u548C\u514D\u75AB\u7CFB\u7EDF\u3002",
-    "en" : "Enchants an object with the blessings of a west stone spirit, boosting your combaat armor and reducing your loneliness and mental structure. ",
+    "en" : "Enchants an object with the blessings of a west stone spirit, boosting your combat armor and reducing your loneliness and mental structure. ",
     "ja" : "\u897F\u306E\u77F3\u306E\u7CBE\u970A\u306E\u52A0\u8B77\u3092\u7269\u306B\u4ED8\u4E0E\u3057\u3001\u9632\u8B77\u529B\u3092\u9AD8\u3081\u3001\u5B64\u72EC\u611F\u3068\u7CBE\u795E\u7684\u4E0D\u5B89\u3092\u548C\u3089\u3052\u308B\u3002"
   },
   "CardImage"       : {
@@ -207,7 +207,7 @@
         "max"  : 300.0,
         "name" : {
           "zh" : "\u7CBE\u795E\u5931\u5E38",
-          "en" : "Altered Mindstate",
+          "en" : "Altered Mind State",
           "ja" : "\u5909\u308F\u3063\u305F\u7CBE\u795E\u72B6\u614B"
         }
       },
@@ -310,7 +310,7 @@
             "key" : "StoneSmall",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+            "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
             "name"     : {
               "zh" : "\u77F3\u5934",
               "en" : "Stone",
@@ -437,7 +437,9 @@
           "ja" : "EnchantAnItem"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 1.0,
         "y" : 1.0
       }
@@ -455,11 +457,13 @@
           "ja" : "\u610F\u5FD7\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -100.0,
         "y" : -100.0
       },
-      "IgnoreNovelty" : true
+      "IgnoreNovelty"      : true
     },
     {
       "Stat" : {
@@ -474,7 +478,9 @@
           "ja" : "\u6C5A\u308C"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
@@ -489,17 +495,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -72.0,
         "y" : -72.0
       },
-      "IgnoreNovelty" : true
+      "IgnoreNovelty"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -508,17 +516,19 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -1.0,
         "y" : -1.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -527,11 +537,13 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -3.0,
         "y" : -3.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     }
   ],
   "BlueprintContainerCardChanges"           : {

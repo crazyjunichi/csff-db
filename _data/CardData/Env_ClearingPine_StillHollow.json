@@ -16,7 +16,7 @@
     {
       "key" : "NOT_USED_tag_FloodSafe",
       "type" : "CardTag",
-      "count" : 140,
+      "count" : 192,
       "name"  : {
         "zh" : "\u4E0D\u6015\u6D2A\u6C34",
         "en" : "Safe from Floods",
@@ -26,11 +26,41 @@
     {
       "key" : "tag_Env_GrazingArea",
       "type" : "CardTag",
-      "count" : 15,
+      "count" : 25,
       "name"  : {
         "zh" : "\u7267\u8349\u533A",
         "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
         "ja" : "Used for Agent Duties. Has to be on an Enviroment Card. "
+      }
+    },
+    {
+      "key" : "tag_Env_Altitude2",
+      "type" : "CardTag",
+      "count" : 42,
+      "name"  : {
+        "zh" : "Altitude2",
+        "en" : "Altitude2",
+        "ja" : "Altitude2"
+      }
+    },
+    {
+      "key" : "tag_Env_Outside",
+      "type" : "CardTag",
+      "count" : 149,
+      "name"  : {
+        "zh" : "\u5BA4\u5916",
+        "en" : "Outside",
+        "ja" : "Outside"
+      }
+    },
+    {
+      "key" : "tag_Env_HasCave",
+      "type" : "CardTag",
+      "count" : 17,
+      "name"  : {
+        "zh" : "Has Cave",
+        "en" : "Has Cave",
+        "ja" : "Has Cave"
       }
     }
   ],
@@ -191,7 +221,7 @@
         "key" : "ClearingPine_StillHollow",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name"     : {
           "zh" : "\u9759\u8C27\u7A7A\u6D1E",
           "en" : "Still Hollow",
@@ -277,7 +307,7 @@
         "key" : "TreeLargePine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLargePine__CardImage",
+        "icon"     : "GuideEntry__GE_PineTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811",
           "en" : "Pine Tree",
@@ -320,7 +350,7 @@
         "key" : "TreeLargeBirch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLargeBirch__CardImage",
+        "icon"     : "GuideEntry__GE_BirchTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u767D\u6866\u6811",
           "en" : "Birch Tree",
@@ -363,7 +393,7 @@
         "key" : "TreeSmallPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeSmallAlder__CardImage",
+        "icon"     : "GuideEntry__GE_SmallAlderTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u677E\u6811",
           "en" : "Small Pine Tree",
@@ -503,7 +533,7 @@
         "key" : "ClearingPine_StillHollow",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name"     : {
           "zh" : "\u9759\u8C27\u7A7A\u6D1E",
           "en" : "Still Hollow",
@@ -518,10 +548,28 @@
     },
     {
       "source" : {
+        "key" : "GrovePine_RiverCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingPine_BadgerHillQEE__CardImage",
+        "name"     : {
+          "zh" : "\u6CB3\u7554\u5CED\u58C1",
+          "en" : "River Cliffs",
+          "ja" : "River Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClimb South",
+        "en" : "Action: Climb South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClimb South"
+      }
+    },
+    {
+      "source" : {
         "key" : "Path_StillHollowFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",

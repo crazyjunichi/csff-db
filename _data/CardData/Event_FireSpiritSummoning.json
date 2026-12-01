@@ -235,6 +235,29 @@
                 "m_Y" : 1000
               },
               "WhenOutOfRange"    : 0
+            },
+            {
+              "Stat" : {
+                "key" : "EquippedBindglassCount",
+                "type" : "GameStat",
+                "icon" : "GameStat__Depth__DefaultStatusIcon",
+                "min"  : 0.0,
+                "max"  : 0.0,
+                "name" : {
+                  "zh" : "\u88C5\u5907\u7684\u7F1A\u6676\u73BB\u7483\u6570\u91CF",
+                  "en" : "EquippedBindglassCount",
+                  "ja" : "EquippedBindglassCount"
+                }
+              },
+              "StatRange" : {
+                "x" : 0.0,
+                "y" : 65536.0
+              },
+              "InterpWeightRange" : {
+                "m_X" : 0,
+                "m_Y" : 3276800
+              },
+              "WhenOutOfRange"    : 0
             }
           ],
           "DroppedCards"             : [
@@ -290,7 +313,9 @@
               "ja" : "FireSpiritEncountered"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -386,40 +411,6 @@
           "zh" : "\u706B\u7089",
           "en" : "Hearth",
           "ja" : "\u7089\u8FBA"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u51DD\u89C6\u706B\u7130",
-        "en" : "Action: Gaze into Fire",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u706B\u3092\u773A\u3081\u308B"
-      }
-    },
-    {
-      "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u53D6\u6696",
-        "en" : "Action: Warm Up",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6E29\u307E\u308B"
-      }
-    },
-    {
-      "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
         }
       },
       "description" : {

@@ -1,0 +1,80 @@
+
+{
+  "DutyName" : {
+    "zh" : "\u5BFB\u627E\u91CE\u5916\u98DF\u7269",
+    "en" : "Goat Herd Seek Food Nature Spring",
+    "ja" : "Goat Herd Seek Food Nature Spring"
+  },
+  "MaxPerformPerDay" : 0,
+  "DutyConditions"   : {
+    "PlayerUsesCard" : 0,
+    "RequiredNOTEnvironmentTags" : [
+      {
+        "key" : "tag_Env_GoatGrazingArea",
+        "type" : "CardTag",
+        "count" : 5,
+        "name"  : {
+          "zh" : "Goat grazing area. Used for natural feeding.",
+          "en" : "Goat grazing area. Used for natural feeding.",
+          "ja" : "Goat grazing area. Used for natural feeding."
+        }
+      }
+    ],
+    "RequiredNPCStatValues"      : [
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentSatiation",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u9971\u98DF",
+            "en" : "AgentSatiation",
+            "ja" : "AgentSatiation"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 0.0,
+          "y" : 75.0
+        }
+      },
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentExists",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u5B58\u5728",
+            "en" : "AgentExists",
+            "ja" : "AgentExists"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ]
+  },
+  "DutyExecutionOptions" : 0,
+  "ActionSequence"       : [
+    {
+      "key" : "GoatHerdSeekFoodNatureMove",
+      "type" : "MoveDutyAction",
+      "name" : {
+        "zh" : "GoatHerdSeekFoodNatureMove",
+        "en" : "GoatHerdSeekFoodNatureMove",
+        "ja" : "GoatHerdSeekFoodNatureMove"
+      }
+    }
+  ],
+  "GiveUpOptions"        : 0,
+  "GiveUpTicks"          : 0,
+  "type"                 : "NPCDuty",
+  "key"                  : "AgentDuty_GoatHerd_SeekFoodNature",
+  "name"                 : {
+    "zh" : "\u5BFB\u627E\u91CE\u5916\u98DF\u7269",
+    "en" : "Goat Herd Seek Food Nature Spring",
+    "ja" : "Goat Herd Seek Food Nature Spring"
+  },
+  "_uuid"                : "00f04ab75ac65e47ca9a1f3323135631"
+}

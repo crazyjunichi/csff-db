@@ -131,7 +131,7 @@
         "key" : "IronSlag",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__GreenstoneSlag__CardImage",
+        "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
         "name"     : {
           "zh" : "\u94C1\u6E23",
           "en" : "Iron Slag",
@@ -167,25 +167,6 @@
       },
       "TriggerRange" : {
         "x" : 10.0,
-        "y" : 1000000000.0
-      },
-      "NotifyWhenNotMet" : true
-    },
-    {
-      "Stat" : {
-        "key" : "Stamina",
-        "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
-        "min"  : 0.0,
-        "max"  : 32.0,
-        "name" : {
-          "zh" : "\u8010\u529B",
-          "en" : "Stamina",
-          "ja" : "\u30B9\u30BF\u30DF\u30CA"
-        }
-      },
-      "TriggerRange" : {
-        "x" : 12.0,
         "y" : 1000000000.0
       },
       "NotifyWhenNotMet" : true
@@ -265,14 +246,14 @@
       "RequiredElements" : [
         {
           "RequiredCard" : {
-            "key" : "IronSlag",
+            "key" : "IronSlagCrushed",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__GreenstoneSlag__CardImage",
+            "icon"     : "CardData__BogIronCrushed__CardImage",
             "name"     : {
-              "zh" : "\u94C1\u6E23",
-              "en" : "Iron Slag",
-              "ja" : "Iron Slag"
+              "zh" : "\u788E\u94C1\u6E23",
+              "en" : "Crushed Iron Slag",
+              "ja" : "Crushed Iron Slag"
             }
           },
           "RequiredQuantity" : 6,
@@ -295,29 +276,6 @@
           "AffectResultDurabilities" : {
             "MaskValue" : 64
           }
-        },
-        {
-          "RequiredTabGroup" : {
-            "key" : "GpTag_HammeringToolHard",
-            "type" : "CardTabGroup",
-            "name" : {
-              "zh" : "\u786C\u9524\u7C7B\u5DE5\u5177",
-              "en" : "Hard Hammering Tool",
-              "ja" : "\u786C\u8CEA\u6253\u6483\u5DE5\u5177"
-            }
-          },
-          "RequiredQuantity" : 1,
-          "DurabilityFeedback" : 0,
-          "DontSpend"          : true,
-          "EffectOnIngredient" : {
-            "ModType" : 1,
-            "TransformToLiquidQuantity" : 0.0,
-            "LiquidEffectScaling"       : 0,
-            "UsageChange"               : {
-              "x" : -1.0,
-              "y" : -1.0
-            }
-          }
         }
       ]
     }
@@ -335,28 +293,20 @@
         "en" : "HandAction",
         "ja" : "HandAction"
       }
-    },
-    {
-      "key" : "HammeringActionHardSpecial3Drops",
-      "type" : "ActionTag",
-      "name" : {
-        "zh" : "\u91CD\u9524\u52A8\u4F5C-\u7279\u6B8A3\u4EA7\u51FA",
-        "en" : "HammeringActionHardSpecial3Drops",
-        "ja" : "HammeringActionHardSpecial3Drops"
-      }
     }
   ],
-  "BlueprintResult"               : [
+  "IngredientDurabilityAveragesReplaceResultDurabilities" : true,
+  "BlueprintResult"                                       : [
     {
       "DroppedCard" : {
-        "key" : "IronSlagCrushed",
+        "key" : "RedstonePowder",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__BogIronCrushed__CardImage",
+        "icon"     : "CardData__RedstonePowder__CardImage",
         "name"     : {
-          "zh" : "\u788E\u94C1\u6E23",
-          "en" : "Crushed Iron Slag",
-          "ja" : "Crushed Iron Slag"
+          "zh" : "\u7EA2\u77F3\u7C89",
+          "en" : "Redstone Powder",
+          "ja" : "Redstone Powder"
         }
       },
       "Quantity"    : {
@@ -391,7 +341,7 @@
       }
     }
   ],
-  "BlueprintStatModifications"    : [
+  "BlueprintStatModifications"                            : [
     {
       "Stat" : {
         "key" : "Skill_Smithing",
@@ -405,7 +355,9 @@
           "ja" : "\u935B\u9020"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 1.0,
         "y" : 1.0
       }
@@ -423,7 +375,9 @@
           "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 10.0,
         "y" : 10.0
       }
@@ -441,7 +395,9 @@
           "ja" : "\u6C5A\u308C"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
@@ -456,36 +412,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
-    },
-    {
-      "Stat" : {
-        "key" : "Stamina",
-        "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
-        "min"  : 0.0,
-        "max"  : 32.0,
-        "name" : {
-          "zh" : "\u8010\u529B",
-          "en" : "Stamina",
-          "ja" : "\u30B9\u30BF\u30DF\u30CA"
-        }
-      },
-      "ValueModifier" : {
-        "x" : -12.0,
-        "y" : -12.0
-      },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -494,48 +433,50 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -183.0,
         "y" : -183.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     }
   ],
-  "RoadDirection"                 : 0,
-  "MainHandUse"                   : 0,
-  "OffHandUse"                    : 0,
-  "BothHandsUse"                  : 0,
-  "RequiredDistance"              : 0,
-  "RequiredWrestlingState"        : 0,
-  "RequiredAmbush"                : 0,
-  "RequiredSelfVulnerableState"   : 0,
-  "RequiredOpponentVulnerableState" : 0,
-  "ActionRange"                     : 0,
-  "AmmoUsageCost"                   : 0.0,
-  "WeaponReach"                     : 0.0,
-  "PlayerAddedCover"                : 0.0,
-  "EnemyAddedCover"                 : 0.0,
-  "PlayerAddedStealth"              : 0.0,
-  "EnemyAddedStealth"               : 0.0,
-  "type"                            : "CardData",
-  "key"                             : "Bp_ProcessIronSlag",
-  "icon"                            : "CardData__BogIronCrushed__CardImage",
-  "name"                            : {
+  "RoadDirection"                                         : 0,
+  "MainHandUse"                                           : 0,
+  "OffHandUse"                                            : 0,
+  "BothHandsUse"                                          : 0,
+  "RequiredDistance"                                      : 0,
+  "RequiredWrestlingState"                                : 0,
+  "RequiredAmbush"                                        : 0,
+  "RequiredSelfVulnerableState"                           : 0,
+  "RequiredOpponentVulnerableState"                       : 0,
+  "ActionRange"                                           : 0,
+  "AmmoUsageCost"                                         : 0.0,
+  "WeaponReach"                                           : 0.0,
+  "PlayerAddedCover"                                      : 0.0,
+  "EnemyAddedCover"                                       : 0.0,
+  "PlayerAddedStealth"                                    : 0.0,
+  "EnemyAddedStealth"                                     : 0.0,
+  "type"                                                  : "CardData",
+  "key"                                                   : "Bp_ProcessIronSlag",
+  "icon"                                                  : "CardData__BogIronCrushed__CardImage",
+  "name"                                                  : {
     "zh" : "\u5904\u7406\u94C1\u6E23",
     "en" : "Process Iron Slag",
     "ja" : "Process Iron Slag"
   },
-  "_transformTo"                    : [
+  "_transformTo"                                          : [
     {
       "source" : {
-        "key" : "IronSlagCrushed",
+        "key" : "RedstonePowder",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__BogIronCrushed__CardImage",
+        "icon"     : "CardData__RedstonePowder__CardImage",
         "name"     : {
-          "zh" : "\u788E\u94C1\u6E23",
-          "en" : "Crushed Iron Slag",
-          "ja" : "Crushed Iron Slag"
+          "zh" : "\u7EA2\u77F3\u7C89",
+          "en" : "Redstone Powder",
+          "ja" : "Redstone Powder"
         }
       },
       "description" : {
@@ -545,5 +486,5 @@
       }
     }
   ],
-  "_uuid"                           : "c31ea4db20c29174f90625e78c088ee6"
+  "_uuid"                                                 : "c31ea4db20c29174f90625e78c088ee6"
 }

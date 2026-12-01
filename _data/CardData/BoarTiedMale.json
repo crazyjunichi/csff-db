@@ -31,7 +31,7 @@
     {
       "key" : "tag_Large",
       "type" : "CardTag",
-      "count" : 126,
+      "count" : 165,
       "name"  : {
         "zh" : "\u5927\u7684",
         "en" : "Large",
@@ -41,7 +41,7 @@
     {
       "key" : "tag_WildBigAnimal",
       "type" : "CardTag",
-      "count" : 24,
+      "count" : 42,
       "name"  : {
         "zh" : "\u5927\u578B\u91CE\u751F\u52A8\u7269",
         "en" : "Wild Big Animal",
@@ -71,7 +71,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__BeeSkep__FuelCapacity-OverrideIcon"
+      "FileName" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-SpoilageTime-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 0,
@@ -205,7 +205,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__AlembicOff__UsageDurability-OverrideIcon"
+      "FileName" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 0,
@@ -395,7 +395,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "GameStat__Assertiveness__FeedbackInfo-Icon"
+      "FileName" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-Progress-OverrideIcon"
     },
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
@@ -417,7 +417,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__BoarFreeFemale__SpecialDurability1-OverrideIcon"
+      "FileName" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-SpecialDurability1-OverrideIcon"
     },
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
@@ -480,7 +480,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__AppleweedPlantedDormant__SpecialDurability2-OverrideIcon"
+      "FileName" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-SpecialDurability2-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 1,
@@ -538,7 +538,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__AppleweedPlantedDormant__SpecialDurability2-OverrideIcon"
+      "FileName" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-SpecialDurability2-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 1,
@@ -693,7 +693,7 @@
           {
             "key" : "tag_SugarsMedium",
             "type" : "CardTag",
-            "count" : 121,
+            "count" : 122,
             "name"  : {
               "zh" : "\u4E2D\u7B49\u7CD6\u5206",
               "en" : "Medium Sugars",
@@ -858,7 +858,7 @@
             "key" : "StoneHeavy",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__StoneHeavy__CardImage",
+            "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
             "name"     : {
               "zh" : "\u5927\u77F3\u5757",
               "en" : "Heavy Stone",
@@ -873,8 +873,8 @@
             "count" : 11,
             "name"  : {
               "zh" : "\u5207\u5272\u5DE5\u5177",
-              "en" : "Cutter",
-              "ja" : "Cutter"
+              "en" : "Cutting Tool",
+              "ja" : "Cutting Tool"
             }
           },
           {
@@ -941,7 +941,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -970,7 +970,9 @@
               "ja" : "\u6D41\u3057\u305F\u8840"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 720.0,
             "y" : 720.0
           }
@@ -988,11 +990,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1007,7 +1011,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 20.0,
             "y" : 20.0
           }
@@ -1016,7 +1022,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1025,17 +1031,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1044,11 +1052,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges" : {
@@ -1431,7 +1441,7 @@
           "key" : "StoneHeavy",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__StoneHeavy__CardImage",
+          "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
           "name"     : {
             "zh" : "\u5927\u77F3\u5757",
             "en" : "Heavy Stone",

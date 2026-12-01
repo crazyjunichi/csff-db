@@ -1,0 +1,62 @@
+
+{
+  "DutyName" : {
+    "zh" : "\u8FDB\u98DF",
+    "en" : "Goat Herd Feed Salt",
+    "ja" : "Goat Herd Feed Salt"
+  },
+  "MaxPerformPerDay" : 0,
+  "DutyConditions"   : {
+    "PlayerUsesCard" : 0,
+    "RequiredNPCStatValues" : [
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentExists",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u5B58\u5728",
+            "en" : "AgentExists",
+            "ja" : "AgentExists"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ]
+  },
+  "DifferentConditionsWhenPerformed" : true,
+  "DutyExecutionOptions"             : 2,
+  "ActionSequence"                   : [
+    {
+      "key" : "GoatHerdFeedSalt",
+      "type" : "ChangeNPCStatDutyAction",
+      "name" : {
+        "zh" : "GoatHerdFeedSalt",
+        "en" : "GoatHerdFeedSalt",
+        "ja" : "GoatHerdFeedSalt"
+      }
+    },
+    {
+      "key" : "GoatHerdDestroyFeedSalt",
+      "type" : "AffectItemsDutyAction",
+      "name" : {
+        "zh" : "GoatHerdDestroyFeedSalt",
+        "en" : "GoatHerdDestroyFeedSalt",
+        "ja" : "GoatHerdDestroyFeedSalt"
+      }
+    }
+  ],
+  "GiveUpOptions"                    : 0,
+  "GiveUpTicks"                      : 0,
+  "type"                             : "NPCDuty",
+  "key"                              : "AgentDuty_GoatHerd_FeedSalt",
+  "name"                             : {
+    "zh" : "\u8FDB\u98DF",
+    "en" : "Goat Herd Feed Salt",
+    "ja" : "Goat Herd Feed Salt"
+  },
+  "_uuid"                            : "2dbb6057a55e205ed1dda6ba826db84e"
+}

@@ -118,6 +118,60 @@
           "FileName" : "CardData__ToolOrWeaponBlunt_Shovel_Metal__AlternateNames-5-Art-CardImage"
         }
       }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 150.0,
+          "y" : 150.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Gold Shovel",
+        "en" : "Gold Shovel",
+        "ja" : "Gold Shovel"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeaponBlunt_Shovel_Metal__AlternateNames-6-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 160.0,
+          "y" : 160.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Silver Shovel",
+        "en" : "Silver Shovel",
+        "ja" : "Silver Shovel"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeaponBlunt_Shovel_Metal__AlternateNames-7-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 170.0,
+          "y" : 170.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Lead Shovel",
+        "en" : "Lead Shovel",
+        "ja" : "Lead Shovel"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeaponBlunt_Shovel_Metal__AlternateNames-8-Art-CardImage"
+        }
+      }
     }
   ],
   "CardImage"       : {
@@ -144,7 +198,7 @@
       "count" : 39,
       "name"  : {
         "zh" : "\u9524",
-        "en" : "Hammer",
+        "en" : "Hammering Tool",
         "ja" : "\u30CF\u30F3\u30DE\u30FC"
       }
     },
@@ -161,7 +215,7 @@
     {
       "key" : "tag_TraderInterestX2Metal",
       "type" : "CardTag",
-      "count" : 93,
+      "count" : 100,
       "name"  : {
         "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u91D1\u5C5E)",
         "en" : "tag_MetalTraderInterest",
@@ -1233,10 +1287,32 @@
       },
       {
         "source" : {
+          "key" : "Imp_MineConstructionLocationBlackstoneMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Blackstone Mine (East)",
+            "ja" : "New Blackstone Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Imp_MineConstructionLocationCopperMineEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u4E1C\uFF09",
             "en" : "New Copper Mine (East)",
@@ -1255,10 +1331,54 @@
       },
       {
         "source" : {
+          "key" : "Imp_MineConstructionLocationGoldMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u91D1\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Gold Mine (East)",
+            "ja" : "New Gold Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationSilverstoneMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Silverstone Mine (East)",
+            "ja" : "New Silverstone Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Imp_PathEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u4E1C\u65B9\u9053\u8DEF",
             "en" : "Path East",
@@ -1280,7 +1400,7 @@
           "key" : "Imp_PathNorth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u5317\u65B9\u9053\u8DEF",
             "en" : "Path North",
@@ -1302,7 +1422,7 @@
           "key" : "Imp_PathNorthEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u4E1C\u5317\u65B9\u9053\u8DEF",
             "en" : "Path Northeast",
@@ -1324,7 +1444,7 @@
           "key" : "Imp_PathNorthWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u897F\u5317\u65B9\u9053\u8DEF",
             "en" : "Path Northwest",
@@ -1346,7 +1466,7 @@
           "key" : "Imp_PathSouth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u5357\u65B9\u9053\u8DEF",
             "en" : "Path South",
@@ -1368,7 +1488,7 @@
           "key" : "Imp_PathSouthEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u4E1C\u5357\u65B9\u9053\u8DEF",
             "en" : "Path Southeast",
@@ -1390,7 +1510,7 @@
           "key" : "Imp_PathSouthWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u897F\u5357\u65B9\u9053\u8DEF",
             "en" : "Path Southwest",
@@ -1412,7 +1532,7 @@
           "key" : "Imp_PathWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u897F\u65B9\u9053\u8DEF",
             "en" : "Path West",
@@ -1522,7 +1642,7 @@
           "key" : "River_ThicketAlder_HagSwamp",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CharacterPerk__Pk_5_26_SwampStart__PerkIcon",
+          "icon"     : "GuideEntry__GE_AlderWetlands__OverrideIllustration",
           "name"     : {
             "zh" : "\u8001\u5DEB\u6CBC\u6CFD",
             "en" : "Hag Swamp",
@@ -1544,7 +1664,7 @@
           "key" : "Imp_IcePit",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_IcePit__CardImage",
+          "icon"     : "GuideEntry__GE_IcePit__OverrideIllustration",
           "name"     : {
             "zh" : "\u51B0\u7A96",
             "en" : "Ice Pit",
@@ -1563,10 +1683,32 @@
       },
       {
         "source" : {
+          "key" : "Imp_VentilationShaft",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "GuideEntry__GE_VentilationShaft__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u901A\u98CE\u4E95",
+            "en" : "Ventilation Shaft",
+            "ja" : "Ventilation Shaft"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Imp_Windows",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_Windows__CardImage",
+          "icon"     : "GuideEntry__GE_SanctuaryAndIndoorLife__OverrideIllustration",
           "name"     : {
             "zh" : "\u7A97\u6237",
             "en" : "Windows",
@@ -1588,7 +1730,7 @@
           "key" : "River",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "\u6CB3\u6D41",
             "en" : "River",
@@ -1610,7 +1752,7 @@
           "key" : "RiverBog",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "River Marsh",
             "en" : "River Marsh",
@@ -1632,7 +1774,7 @@
           "key" : "RiverLake",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "River Lake",
             "en" : "River Lake",
@@ -1654,7 +1796,7 @@
           "key" : "RiverMarsh",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "River Marsh",
             "en" : "River Marsh",
@@ -1676,7 +1818,7 @@
           "key" : "RiverMire",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "River Marsh",
             "en" : "River Marsh",
@@ -1698,7 +1840,7 @@
           "key" : "RiverSwamp",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "River Marsh",
             "en" : "River Marsh",
@@ -1720,7 +1862,7 @@
           "key" : "StreamQEE",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "\u6EAA\u6D41",
             "en" : "Stream",
@@ -1748,7 +1890,7 @@
     "TextDisplay"           : 2,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__Antler__UsageDurability-OverrideIcon"
+      "FileName" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 0,
@@ -2075,7 +2217,7 @@
           "type" : "CardData",
           "CardType" : 7,
           "name"     : {
-            "zh" : "Honey",
+            "zh" : "\u8702\u871C",
             "en" : "Honey",
             "ja" : "Honey"
           }
@@ -3060,14 +3202,80 @@
       },
       {
         "source" : {
+          "key" : "Imp_MineConstructionLocationBlackstoneMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Blackstone Mine (East)",
+            "ja" : "New Blackstone Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Imp_MineConstructionLocationCopperMineEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u4E1C\uFF09",
             "en" : "New Copper Mine (East)",
             "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5357\uFF09"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationGoldMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u91D1\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Gold Mine (East)",
+            "ja" : "New Gold Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationSilverstoneMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Silverstone Mine (East)",
+            "ja" : "New Silverstone Mine (East)"
           }
         },
         "description" : {
@@ -3239,7 +3447,7 @@
           "key" : "Imp_PathEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u4E1C\u65B9\u9053\u8DEF",
             "en" : "Path East",
@@ -3261,7 +3469,7 @@
           "key" : "Imp_PathNorth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u5317\u65B9\u9053\u8DEF",
             "en" : "Path North",
@@ -3283,7 +3491,7 @@
           "key" : "Imp_PathNorthEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u4E1C\u5317\u65B9\u9053\u8DEF",
             "en" : "Path Northeast",
@@ -3305,7 +3513,7 @@
           "key" : "Imp_PathNorthWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u897F\u5317\u65B9\u9053\u8DEF",
             "en" : "Path Northwest",
@@ -3327,7 +3535,7 @@
           "key" : "Imp_PathSouth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u5357\u65B9\u9053\u8DEF",
             "en" : "Path South",
@@ -3349,7 +3557,7 @@
           "key" : "Imp_PathSouthEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u4E1C\u5357\u65B9\u9053\u8DEF",
             "en" : "Path Southeast",
@@ -3371,7 +3579,7 @@
           "key" : "Imp_PathSouthWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u897F\u5357\u65B9\u9053\u8DEF",
             "en" : "Path Southwest",
@@ -3393,7 +3601,7 @@
           "key" : "Imp_PathWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+          "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
           "name"     : {
             "zh" : "\u897F\u65B9\u9053\u8DEF",
             "en" : "Path West",
@@ -3434,6 +3642,424 @@
       },
       {
         "source" : {
+          "key" : "BarrenBirch_GoatRavine",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+          "name"     : {
+            "zh" : "\u5C71\u7F8A\u6DF1\u8C37",
+            "en" : "Goat Ravine",
+            "ja" : "Goat Ravine"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "BarrenPine_DeathCliffs",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+          "name"     : {
+            "zh" : "\u4EA1\u8005\u5CED\u58C1",
+            "en" : "Death Cliffs",
+            "ja" : "Death Cliffs"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "BarrenPine_RockyRidge",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_RockyRidge__CardImage",
+          "name"     : {
+            "zh" : "\u5D99\u5CCB\u5C71\u810A",
+            "en" : "Rocky Ridge",
+            "ja" : "Rocky Ridge"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "BarrenPine_RockyStreams",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+          "name"     : {
+            "zh" : "\u788E\u77F3\u6EAA\u6D41",
+            "en" : "Rocky Streams",
+            "ja" : "Rocky Streams"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "BarrenPine_SouthernRock",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
+          "name"     : {
+            "zh" : "\u5357\u5883\u5DE8\u5CA9",
+            "en" : "Southern Rock",
+            "ja" : "Southern Rock"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "BarrenPine_TreacherousCliffs",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_TreacherousCliffs__CardImage",
+          "name"     : {
+            "zh" : "\u7EDD\u58C1\u9669\u5CF0",
+            "en" : "Treacherous Cliffs",
+            "ja" : "Treacherous Cliffs"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "BarrenPine_WildRidge",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_RockyRidge__CardImage",
+          "name"     : {
+            "zh" : "\u8352\u91CE\u5C71\u810A",
+            "en" : "Wild Ridge",
+            "ja" : "Wild Ridge"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "BarrenPine_WindCanyon",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+          "name"     : {
+            "zh" : "\u98CE\u8680\u5CE1\u8C37",
+            "en" : "Wind Canyon",
+            "ja" : "Wind Canyon"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "BarrenPine_WindyPines",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
+          "name"     : {
+            "zh" : "\u98CE\u5578\u677E\u6797",
+            "en" : "Windy Pines",
+            "ja" : "Windy Pines"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Barren_BarrenHeights",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Barren_BarrenHeights__CardImage",
+          "name"     : {
+            "zh" : "\u82CD\u51C9\u9AD8\u5730",
+            "en" : "Barren Heights",
+            "ja" : "Barren Heights"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Barren_DeathRidge",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_RockyRidge__CardImage",
+          "name"     : {
+            "zh" : "\u4EA1\u8005\u5C71\u810A",
+            "en" : "Death Ridge",
+            "ja" : "Death Ridge"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Barren_HighPlateau",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Barren_BarrenHeights__CardImage",
+          "name"     : {
+            "zh" : "\u4E91\u4E0A\u9AD8\u539F",
+            "en" : "High Plateau",
+            "ja" : "High Plateau"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Barren_LichenHeath",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Barren_LichenHeath__CardImage",
+          "name"     : {
+            "zh" : "\u5730\u8863\u8352\u539F",
+            "en" : "Lichen Heath",
+            "ja" : "Lichen Heath"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Barren_MountainFields",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Barren_MountainFields__CardImage",
+          "name"     : {
+            "zh" : "\u9AD8\u5C71\u539F\u91CE",
+            "en" : "Mountain Fields",
+            "ja" : "Mountain Fields"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Barren_MountainGorge",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_TreacherousCliffs__CardImage",
+          "name"     : {
+            "zh" : "\u6DF1\u5C71\u5CE1\u8C37",
+            "en" : "Mountain Gorge",
+            "ja" : "Mountain Gorge"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Barren_RockyHeights",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Barren_MountainFields__CardImage",
+          "name"     : {
+            "zh" : "\u5D99\u5CCB\u9AD8\u5730",
+            "en" : "Rocky Heights",
+            "ja" : "Rocky Heights"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Barren_StaggeredRocks",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+          "name"     : {
+            "zh" : "\u53E0\u77F3\u5CA9\u7FA4",
+            "en" : "Staggered Rocks",
+            "ja" : "Staggered Rocks"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Barren_WarmSprings",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Barren_WarmSprings__CardImage",
+          "name"     : {
+            "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+            "en" : "Warm Springs",
+            "ja" : "Warm Springs"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Barren_WindyHeights",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Barren_BarrenHeights__CardImage",
+          "name"     : {
+            "zh" : "\u75BE\u98CE\u9AD8\u5730",
+            "en" : "Windy Heights",
+            "ja" : "Windy Heights"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "ClearingAlder_SwampHill",
           "type" : "CardData",
           "CardType" : 8,
@@ -3446,6 +4072,72 @@
         },
         "description" : {
           "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "ClearingBirch_BirchEnd",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+          "name"     : {
+            "zh" : "\u6866\u6797\u5C3D\u5934",
+            "en" : "Birch End",
+            "ja" : "Birch End"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "ClearingBirch_CaveHollow",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
+          "name"     : {
+            "zh" : "\u6D1E\u7A74\u5E7D\u8C37",
+            "en" : "Cave Hollow",
+            "ja" : "Cave Hollow"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "ClearingBirch_GreenCleft",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__ClearingBirch_GreenCleft__CardImage",
+          "name"     : {
+            "zh" : "\u7FE0\u8272\u88C2\u9699",
+            "en" : "Green Cleft",
+            "ja" : "Green Cleft"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
           "en" : "Action: Shovel Snow",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
         },
@@ -3569,7 +4261,7 @@
           "key" : "ClearingPine_DampHollow",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+          "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
           "name"     : {
             "zh" : "\u6F6E\u6DA6\u5E7D\u8C37",
             "en" : "Damp Hollow",
@@ -3591,7 +4283,7 @@
           "key" : "ClearingPine_DeadHollow",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+          "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
           "name"     : {
             "zh" : "\u6B7B\u4EA1\u5E7D\u8C37",
             "en" : "Dead Hollow",
@@ -3632,6 +4324,50 @@
       },
       {
         "source" : {
+          "key" : "ClearingPine_GoatValley",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__ClearingBirch_GreenCleft__CardImage",
+          "name"     : {
+            "zh" : "\u5C71\u7F8A\u5E7D\u8C37",
+            "en" : "Goat Valley",
+            "ja" : "Goat Valley"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "ClearingPine_HeatherCliffs",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+          "name"     : {
+            "zh" : "\u77F3\u5357\u60AC\u5D16",
+            "en" : "Heather Cliffs",
+            "ja" : "Heather Cliffs"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "ClearingPine_HeatherGlade",
           "type" : "CardData",
           "CardType" : 8,
@@ -3657,7 +4393,7 @@
           "key" : "ClearingPine_MoonHillsQEE",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+          "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
           "name"     : {
             "zh" : "\u6708\u4E18",
             "en" : "Moon Hills",
@@ -3668,6 +4404,28 @@
           "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
           "en" : "Action: Shovel Snow",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u96EA\u3092\u63BB\u304F"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "ClearingPine_MountainMeadows",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__ClearingPine_FlowerGlade__CardImage",
+          "name"     : {
+            "zh" : "\u5C71\u5730\u8349\u7538",
+            "en" : "Mountain Meadows",
+            "ja" : "Mountain Meadows"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
         },
         "value"       : {
           "x" : -1.0,
@@ -3720,10 +4478,54 @@
       },
       {
         "source" : {
+          "key" : "ClearingPine_RedCliffs",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+          "name"     : {
+            "zh" : "\u8D64\u5CA9\u60AC\u5D16",
+            "en" : "Red Cliffs",
+            "ja" : "Red Cliffs"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "ClearingPine_SecretVale",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__ClearingPine_SecretVale__CardImage",
+          "name"     : {
+            "zh" : "\u79D8\u5883\u5E7D\u8C37",
+            "en" : "Secret Vale",
+            "ja" : "Secret Vale"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "ClearingPine_StillHollow",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+          "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
           "name"     : {
             "zh" : "\u9759\u8C27\u7A7A\u6D1E",
             "en" : "Still Hollow",
@@ -3734,6 +4536,50 @@
           "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
           "en" : "Action: Shovel Snow",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u96EA\u3092\u63BB\u304F"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "ClearingPine_WindHills",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Barren_WarmSprings__CardImage",
+          "name"     : {
+            "zh" : "\u98CE\u541F\u5C71\u4E18",
+            "en" : "Wind Hills",
+            "ja" : "Wind Hills"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "ClearingPine_WoundedGorge",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_TreacherousCliffs__CardImage",
+          "name"     : {
+            "zh" : "\u4F24\u75D5\u5CE1\u8C37",
+            "en" : "Wounded Gorge",
+            "ja" : "Wounded Gorge"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
         },
         "value"       : {
           "x" : -1.0,
@@ -3830,6 +4676,72 @@
       },
       {
         "source" : {
+          "key" : "GroveBirch_BirchRavine",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "GuideEntry__GE_NorthernWoods__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u6866\u6797\u6DF1\u58D1",
+            "en" : "Birch Ravine",
+            "ja" : "Birch Ravine"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "GroveBirch_BirchWoods",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "GuideEntry__GE_NorthernWoods__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u767D\u6866\u6797\u5730",
+            "en" : "Birch Woods",
+            "ja" : "Birch Woods"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "GroveBirch_LastWoods",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "GuideEntry__GE_NorthernWoods__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u5C3D\u5934\u6811\u6797",
+            "en" : "Last Woods",
+            "ja" : "Last Woods"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "GroveOak_BoulderGrove",
           "type" : "CardData",
           "CardType" : 8,
@@ -3877,7 +4789,7 @@
           "key" : "GroveOak_MossyGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+          "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u82D4\u7EFF\u6797\u5730",
             "en" : "Mossy Grove",
@@ -3899,7 +4811,7 @@
           "key" : "GroveOak_MuddyGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+          "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u6CE5\u6CDE\u6797\u5730",
             "en" : "Muddy Grove",
@@ -4009,7 +4921,7 @@
           "key" : "GroveOak_PrimevalWoods",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+          "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u539F\u521D\u68EE\u6797",
             "en" : "Primeval Woods",
@@ -4031,7 +4943,7 @@
           "key" : "GroveOak_SacredGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GroveOak_SacredGrove__CardImage",
+          "icon"     : "GuideEntry__GE_SacredOak__OverrideIllustration",
           "name"     : {
             "zh" : "\u795E\u5723\u4E4B\u68EE",
             "en" : "Sacred Grove",
@@ -4116,10 +5028,76 @@
       },
       {
         "source" : {
+          "key" : "GrovePine_AntlerPass",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
+          "name"     : {
+            "zh" : "\u9E7F\u89D2\u9698\u53E3",
+            "en" : "Antler Pass",
+            "ja" : "Antler Pass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "GrovePine_CliffPines",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
+          "name"     : {
+            "zh" : "\u5D16\u7554\u677E\u6797",
+            "en" : "Cliff Pines",
+            "ja" : "Cliff Pines"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "GrovePine_ClimbingWoods",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__GroveOak_BoulderGrove__CardImage",
+          "name"     : {
+            "zh" : "\u6500\u884C\u6797\u5730",
+            "en" : "Climbing Woods",
+            "ja" : "Climbing Woods"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "GrovePine_CrowPines",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+          "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
           "name"     : {
             "zh" : "\u4E4C\u9E26\u677E\u6797",
             "en" : "Crow Pines",
@@ -4141,7 +5119,7 @@
           "key" : "GrovePine_DeerGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+          "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u9E7F\u9E23\u677E\u6797",
             "en" : "Deer Grove",
@@ -4185,7 +5163,7 @@
           "key" : "GrovePine_ElevatedGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+          "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
           "name"     : {
             "zh" : "\u9AD8\u67B6\u6797\u5730",
             "en" : "Elevated Grove",
@@ -4207,7 +5185,7 @@
           "key" : "GrovePine_HighGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+          "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
           "name"     : {
             "zh" : "\u9AD8\u5730\u6797\u5730",
             "en" : "High Grove",
@@ -4226,10 +5204,54 @@
       },
       {
         "source" : {
+          "key" : "GrovePine_HighWoods",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
+          "name"     : {
+            "zh" : "\u9AD8\u6728\u6797\u5730",
+            "en" : "High Woods",
+            "ja" : "High Woods"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "GrovePine_HoofedForest",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
+          "name"     : {
+            "zh" : "\u8E44\u5370\u68EE\u6797",
+            "en" : "Hoofed Forest",
+            "ja" : "Hoofed Forest"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "GrovePine_HowlingWoodsQEE",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+          "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
           "name"     : {
             "zh" : "\u72FC\u568E\u5E7D\u5F84",
             "en" : "Howling Woods",
@@ -4251,7 +5273,7 @@
           "key" : "GrovePine_LakeGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+          "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
           "name"     : {
             "zh" : "\u6E56\u7554\u6797\u5730",
             "en" : "Lake Grove",
@@ -4273,7 +5295,7 @@
           "key" : "GrovePine_MountainGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+          "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
           "name"     : {
             "zh" : "\u5C71\u5730\u6797\u5730",
             "en" : "Mountain Grove",
@@ -4295,7 +5317,7 @@
           "key" : "GrovePine_OldHollow",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+          "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
           "name"     : {
             "zh" : "\u53E4\u65E7\u5BC2\u8C37",
             "en" : "Old Hollow",
@@ -4317,7 +5339,7 @@
           "key" : "GrovePine_PeacefulGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+          "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u5E73\u548C\u6797\u5730",
             "en" : "Peaceful Grove",
@@ -4339,7 +5361,7 @@
           "key" : "GrovePine_PineGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+          "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
           "name"     : {
             "zh" : "\u677E\u6811\u6797\u5730",
             "en" : "Pine Grove",
@@ -4350,6 +5372,50 @@
           "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
           "en" : "Action: Shovel Snow",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u96EA\u3092\u63BB\u304F"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "GrovePine_ReindeerWoods",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u9A6F\u9E7F\u6797\u6D77",
+            "en" : "Reindeer Woods",
+            "ja" : "Reindeer Woods"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "GrovePine_RiverCliffs",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__ClearingPine_BadgerHillQEE__CardImage",
+          "name"     : {
+            "zh" : "\u6CB3\u7554\u5CED\u58C1",
+            "en" : "River Cliffs",
+            "ja" : "River Cliffs"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
         },
         "value"       : {
           "x" : -1.0,
@@ -4383,7 +5449,7 @@
           "key" : "GrovePine_RockyPines",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+          "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u5CA9\u810A\u677E\u6797",
             "en" : "Rocky Pines",
@@ -4405,7 +5471,7 @@
           "key" : "GrovePine_SlopedGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+          "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u5761\u9053\u6797\u5730",
             "en" : "Sloped Grove",
@@ -4427,7 +5493,7 @@
           "key" : "GrovePine_SwayingPines",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+          "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
           "name"     : {
             "zh" : "\u6447\u66F3\u677E\u6797",
             "en" : "Swaying Pines",
@@ -4471,7 +5537,7 @@
           "key" : "GrovePine_WindGrove",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+          "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u98CE\u8BED\u6797\u5730",
             "en" : "Wind Grove",
@@ -4493,7 +5559,7 @@
           "key" : "GrovePine_WindNeedlesQEE",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+          "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
           "name"     : {
             "zh" : "\u98CE\u9488\u677E\u6797",
             "en" : "Wind Needles",
@@ -4526,6 +5592,204 @@
           "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
           "en" : "Action: Shovel Snow",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u96EA\u3092\u63BB\u304F"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Permasnow_Icewall",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Permasnow_Icewall__CardImage",
+          "name"     : {
+            "zh" : "\u51B0\u96EA\u9AD8\u5899",
+            "en" : "Icewall",
+            "ja" : "Icewall"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Permasnow_MountainSummit",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Permasnow_MountainSummit__CardImage",
+          "name"     : {
+            "zh" : "\u96EA\u5C71\u4E4B\u5DC5",
+            "en" : "Mountain Summit",
+            "ja" : "Mountain Summit"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Permasnow_Snowfields",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Permasnow_Snowfields__CardImage",
+          "name"     : {
+            "zh" : "\u832B\u832B\u96EA\u539F",
+            "en" : "Snowfields",
+            "ja" : "Snowfields"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Permasnow_SnowyHighlands",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "GuideEntry__GE_SnowyHighlands__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u96EA\u57DF\u9AD8\u5730",
+            "en" : "Snowy Highlands",
+            "ja" : "Snowy Highlands"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Permasnow_SnowyPass",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Permasnow_Snowfields__CardImage",
+          "name"     : {
+            "zh" : "\u96EA\u5CAD\u9698\u53E3",
+            "en" : "Snowy Pass",
+            "ja" : "Snowy Pass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Permasnow_SummitRidge",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_RockyRidge__AlternateNames-0-Art-CardImage",
+          "name"     : {
+            "zh" : "\u9876\u5CF0\u5C71\u810A",
+            "en" : "Summit Ridge",
+            "ja" : "Summit Ridge"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Permasnow_WesternClimb",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "GuideEntry__GE_SnowyHighlands__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u897F\u4FA7\u6500\u9053",
+            "en" : "Western Climb",
+            "ja" : "Western Climb"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Permasnow_WesternPeak",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Permasnow_MountainSummit__CardImage",
+          "name"     : {
+            "zh" : "\u897F\u90E8\u5C71\u5CF0",
+            "en" : "Western Peak",
+            "ja" : "Western Peak"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Permasnow_WhiteRidge",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__BarrenPine_RockyRidge__AlternateNames-0-Art-CardImage",
+          "name"     : {
+            "zh" : "\u7691\u767D\u96EA\u5CAD",
+            "en" : "White Ridge",
+            "ja" : "White Ridge"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
         },
         "value"       : {
           "x" : -1.0,
@@ -4757,7 +6021,7 @@
           "key" : "River_ClearingAlder_ReedPool",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__ReedPatch__CardImage",
+          "icon"     : "GuideEntry__GE_ReedPatch__OverrideIllustration",
           "name"     : {
             "zh" : "\u82A6\u82C7\u6C60\u5858",
             "en" : "Reed Pool",
@@ -4812,6 +6076,28 @@
           "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
           "en" : "Action: Shovel Snow",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u96EA\u3092\u63BB\u304F"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "River_ClearingPine_HiddenLake",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__River_ClearingPine_HiddenLake__CardImage",
+          "name"     : {
+            "zh" : "\u9690\u79D8\u6E56\u6CCA",
+            "en" : "Hidden Lake",
+            "ja" : "Hidden Lake"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
         },
         "value"       : {
           "x" : -1.0,
@@ -5018,6 +6304,50 @@
       },
       {
         "source" : {
+          "key" : "River_GrovePine_NorthernRiver",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CharacterPerk__Pk_5_26_RiverClearingStart__PerkIcon",
+          "name"     : {
+            "zh" : "\u5317\u65B9\u6CB3\u6D41",
+            "en" : "Northern River",
+            "ja" : "Northern River"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "River_GrovePine_RiverCanyon",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__River_GrovePine_RiverCanyon__CardImage",
+          "name"     : {
+            "zh" : "\u5E7D\u6DF1\u6CB3\u8C37",
+            "en" : "River Canyon",
+            "ja" : "River Canyon"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+          "en" : "Action: Shovel Snow",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "River_GrovePine_RiverPass",
           "type" : "CardData",
           "CardType" : 8,
@@ -5109,7 +6439,7 @@
           "key" : "River_ThicketAlder_HagSwamp",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CharacterPerk__Pk_5_26_SwampStart__PerkIcon",
+          "icon"     : "GuideEntry__GE_AlderWetlands__OverrideIllustration",
           "name"     : {
             "zh" : "\u8001\u5DEB\u6CBC\u6CFD",
             "en" : "Hag Swamp",
@@ -5131,7 +6461,7 @@
           "key" : "River_ThicketAlder_HagSwamp",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CharacterPerk__Pk_5_26_SwampStart__PerkIcon",
+          "icon"     : "GuideEntry__GE_AlderWetlands__OverrideIllustration",
           "name"     : {
             "zh" : "\u8001\u5DEB\u6CBC\u6CFD",
             "en" : "Hag Swamp",
@@ -5307,7 +6637,7 @@
           "key" : "ThicketOak_LostWoods",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+          "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u8FF7\u6797\u5E7D\u5F84",
             "en" : "Lost Woods",
@@ -5351,7 +6681,7 @@
           "key" : "ThicketOak_MuddyWay",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+          "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u6CE5\u6CDE\u5C0F\u5F84",
             "en" : "Muddy Way",
@@ -5417,7 +6747,7 @@
           "key" : "ThicketOak_WhisperingThicket",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+          "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u7D6E\u8BED\u98CE\u6797",
             "en" : "Whispering Thicket",
@@ -5483,7 +6813,7 @@
           "key" : "ThicketPine_CliffThicket",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+          "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u65AD\u5D16\u4E1B\u6797",
             "en" : "Cliff Thicket",
@@ -5527,7 +6857,7 @@
           "key" : "ThicketPine_MountainThicket",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+          "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
           "name"     : {
             "zh" : "\u5C71\u810A\u4E1B\u6797",
             "en" : "Mountain Thicket",
@@ -5615,7 +6945,7 @@
           "key" : "ThicketPine_PineSlopesQEE",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+          "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
           "name"     : {
             "zh" : "\u677E\u6797\u5761\u5730",
             "en" : "Pine Slopes",
@@ -5637,7 +6967,7 @@
           "key" : "ThicketPine_ShadyPines",
           "type" : "CardData",
           "CardType" : 8,
-          "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+          "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
           "name"     : {
             "zh" : "\u6D53\u836B\u677E\u6797",
             "en" : "Shady Pines",
@@ -5681,7 +7011,7 @@
           "key" : "Imp_IcePit",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_IcePit__CardImage",
+          "icon"     : "GuideEntry__GE_IcePit__OverrideIllustration",
           "name"     : {
             "zh" : "\u51B0\u7A96",
             "en" : "Ice Pit",
@@ -5700,10 +7030,32 @@
       },
       {
         "source" : {
+          "key" : "Imp_VentilationShaft",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "GuideEntry__GE_VentilationShaft__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u901A\u98CE\u4E95",
+            "en" : "Ventilation Shaft",
+            "ja" : "Ventilation Shaft"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Imp_Windows",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_Windows__CardImage",
+          "icon"     : "GuideEntry__GE_SanctuaryAndIndoorLife__OverrideIllustration",
           "name"     : {
             "zh" : "\u7A97\u6237",
             "en" : "Windows",
@@ -5779,27 +7131,6 @@
           "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
           "en" : "Action: Break",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u58CA\u3059"
-        },
-        "value"       : {
-          "x" : -1.0,
-          "y" : -1.0
-        }
-      },
-      {
-        "source" : {
-          "key" : "BoneSplinters",
-          "type" : "CardData",
-          "CardType" : 0,
-          "name"     : {
-            "zh" : "\u9AA8\u5934\u788E\u7247",
-            "en" : "Bone Splinters",
-            "ja" : "\u9AA8\u306E\u7834\u7247"
-          }
-        },
-        "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
-          "en" : "Action: Grind",
-          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u3059\u308A\u6F70\u3059"
         },
         "value"       : {
           "x" : -1.0,
@@ -6317,7 +7648,7 @@
           "key" : "HagPond",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__HagPond__CardImage",
+          "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
           "name"     : {
             "zh" : "\u8001\u5DEB\u6C60\u5858",
             "en" : "Hag Pond",
@@ -6339,7 +7670,7 @@
           "key" : "HagPondFrozen",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__HagPond__CardImage",
+          "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
           "name"     : {
             "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
             "en" : "Frozen Hag Pond",
@@ -6361,7 +7692,7 @@
           "key" : "HagPondFrozen",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__HagPond__CardImage",
+          "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
           "name"     : {
             "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
             "en" : "Frozen Hag Pond",
@@ -6383,7 +7714,7 @@
           "key" : "HagPondFrozen",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__HagPond__CardImage",
+          "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
           "name"     : {
             "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
             "en" : "Frozen Hag Pond",
@@ -6405,7 +7736,7 @@
           "key" : "IceHolePond",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__IceHolePond__CardImage",
+          "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
           "name"     : {
             "zh" : "\u51B0\u6D1E",
             "en" : "Ice Hole",
@@ -6427,7 +7758,7 @@
           "key" : "IceHoleRiver",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__IceHolePond__CardImage",
+          "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
           "name"     : {
             "zh" : "\u51B0\u6D1E",
             "en" : "Ice Hole",
@@ -6471,7 +7802,7 @@
           "key" : "PondFrozen",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__Pond__SeasonsArt-WinterArt-CardImage",
+          "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
           "name"     : {
             "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
             "en" : "Frozen Pond",
@@ -6493,7 +7824,7 @@
           "key" : "PondFrozen",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__Pond__SeasonsArt-WinterArt-CardImage",
+          "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
           "name"     : {
             "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
             "en" : "Frozen Pond",
@@ -6515,7 +7846,7 @@
           "key" : "PondFrozen",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__Pond__SeasonsArt-WinterArt-CardImage",
+          "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
           "name"     : {
             "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
             "en" : "Frozen Pond",
@@ -6534,52 +7865,10 @@
       },
       {
         "source" : {
-          "key" : "Puddle",
-          "type" : "CardData",
-          "CardType" : 2,
-          "name"     : {
-            "zh" : "\u5E72\u6DB8\u7684\u5C0F\u6C34\u5858",
-            "en" : "Dry Puddle",
-            "ja" : "\u4E7E\u71E5\u3057\u305F\u6C34\u6E9C\u3081"
-          }
-        },
-        "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1A\u6316\u6CE5\u5DF4",
-          "en" : "Action: Dig Up Mud",
-          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6CE5\u3092\u6398\u308A\u51FA\u3059"
-        },
-        "value"       : {
-          "x" : -1.0,
-          "y" : -1.0
-        }
-      },
-      {
-        "source" : {
-          "key" : "Puddle",
-          "type" : "CardData",
-          "CardType" : 2,
-          "name"     : {
-            "zh" : "\u5E72\u6DB8\u7684\u5C0F\u6C34\u5858",
-            "en" : "Dry Puddle",
-            "ja" : "\u4E7E\u71E5\u3057\u305F\u6C34\u6E9C\u3081"
-          }
-        },
-        "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1A\u6316\u5E72\u571F",
-          "en" : "Action: Dig Up Dirt",
-          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u571F\u3092\u6398\u308A\u51FA\u3059"
-        },
-        "value"       : {
-          "x" : -1.0,
-          "y" : -1.0
-        }
-      },
-      {
-        "source" : {
           "key" : "River",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "\u6CB3\u6D41",
             "en" : "River",
@@ -6601,7 +7890,7 @@
           "key" : "RiverBog",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "River Marsh",
             "en" : "River Marsh",
@@ -6623,7 +7912,7 @@
           "key" : "RiverLake",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "River Lake",
             "en" : "River Lake",
@@ -6645,7 +7934,7 @@
           "key" : "RiverMarsh",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "River Marsh",
             "en" : "River Marsh",
@@ -6667,7 +7956,7 @@
           "key" : "RiverMire",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "River Marsh",
             "en" : "River Marsh",
@@ -6689,7 +7978,7 @@
           "key" : "RiverSwamp",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "River Marsh",
             "en" : "River Marsh",
@@ -6799,7 +8088,7 @@
           "key" : "StreamQEE",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "\u6EAA\u6D41",
             "en" : "Stream",
@@ -6810,6 +8099,28 @@
           "zh" : "\u52A8\u4F5C\uFF1A\u6316\u6CE5\u5DF4",
           "en" : "Action: Dig Up Mud",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6CE5\u3092\u3059\u304F\u3046"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "WarmSpring",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__WarmSpring__CardImage",
+          "name"     : {
+            "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+            "en" : "Warm Spring",
+            "ja" : "Warm Spring"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ADig Up Mud",
+          "en" : "Action: Dig Up Mud",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADig Up Mud"
         },
         "value"       : {
           "x" : -1.0,
@@ -7216,6 +8527,9 @@
       120.0,
       130.0,
       140.0,
+      150.0,
+      160.0,
+      170.0,
       200.0
     ],
     "RatePerDaytimePoint"      : 0.0,
@@ -7261,6 +8575,27 @@
           "y" : 140.0
         },
         "Value" : 42000.0
+      },
+      {
+        "Range" : {
+          "x" : 150.0,
+          "y" : 150.0
+        },
+        "Value" : 378000.0
+      },
+      {
+        "Range" : {
+          "x" : 160.0,
+          "y" : 160.0
+        },
+        "Value" : 90000.0
+      },
+      {
+        "Range" : {
+          "x" : 170.0,
+          "y" : 170.0
+        },
+        "Value" : -2400.0
       },
       {
         "Range" : {
@@ -7323,7 +8658,7 @@
             "key" : "StoneHeavy",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__StoneHeavy__CardImage",
+            "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
             "name"     : {
               "zh" : "\u5927\u77F3\u5757",
               "en" : "Heavy Stone",
@@ -7406,7 +8741,7 @@
             "key" : "StoneSmall",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+            "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
             "name"     : {
               "zh" : "\u77F3\u5934",
               "en" : "Stone",
@@ -7610,11 +8945,13 @@
               "ja" : "Quality Bonus"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -100.0,
             "y" : -100.0
           },
-          "InstantModifier" : true
+          "InstantModifier"    : true
         }
       ],
       "InterpolatedStatModifications"          : [
@@ -7631,7 +8968,9 @@
               "ja" : "Quality Bonus"
             }
           },
-          "Value"           : {
+          "TargetMode"      : 0,
+          "AdjacentDirections" : 0,
+          "Value"              : {
             "Active" : true,
             "InputValueRange" : {
               "x" : 0.0,
@@ -7750,11 +9089,13 @@
               "ja" : "Quality Bonus"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -100.0,
             "y" : -100.0
           },
-          "InstantModifier" : true
+          "InstantModifier"    : true
         }
       ],
       "InterpolatedStatModifications"          : [
@@ -7771,7 +9112,9 @@
               "ja" : "Quality Bonus"
             }
           },
-          "Value"           : {
+          "TargetMode"      : 0,
+          "AdjacentDirections" : 0,
+          "Value"              : {
             "Active" : true,
             "InputValueRange" : {
               "x" : 0.0,
@@ -9204,6 +10547,858 @@
       },
       "RoomDirection"                 : 0,
       "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 1,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 150 (Gold) + Beauty is 0 = Calculate Usage, Sharpness and Beauty",
+        "en" : "Metal Type 150 (Gold) + Beauty is 0 = Calculate Usage, Sharpness and Beauty",
+        "ja" : "Metal Type 150 (Gold) + Beauty is 0 = Calculate Usage, Sharpness and Beauty"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredProgressPercent" : {
+          "MaxValue" : 0.0,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.15,
+          "FloatValue" : 0.15,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "StatInterpolatedDurabilityChanges" : [
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 2.0,
+                "y" : 5.0
+              },
+              "WhenOutOfRange"   : 1,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          },
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 2,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 14.0,
+                "y" : 29.0
+              },
+              "WhenOutOfRange"   : 1,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          },
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 8,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 50.0,
+                "y" : 100.0
+              },
+              "WhenOutOfRange"   : 1,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 2,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 150 (Gold) + Recently sharpened is 1 = Calculate sharpness",
+        "en" : "Metal Type 150 (Gold) + Recently sharpened is 1 = Calculate sharpness",
+        "ja" : "Metal Type 150 (Gold) + Recently sharpened is 1 = Calculate sharpness"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredFuelPercent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity" : 0.0,
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.15,
+          "FloatValue" : 0.15,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "FuelChange"                : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "StatInterpolatedDurabilityChanges" : [
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 2.0,
+                "y" : 5.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 1,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 160 (Silver) + Beauty is 0 = Calculate Usage, Sharpness and Beauty",
+        "en" : "Metal Type 160 (Silver) + Beauty is 0 = Calculate Usage, Sharpness and Beauty",
+        "ja" : "Metal Type 160 (Silver) + Beauty is 0 = Calculate Usage, Sharpness and Beauty"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredProgressPercent" : {
+          "MaxValue" : 0.0,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.16,
+          "FloatValue" : 0.16,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "StatInterpolatedDurabilityChanges" : [
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 5.0,
+                "y" : 11.0
+              },
+              "WhenOutOfRange"   : 1,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          },
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 2,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 44.0,
+                "y" : 89.0
+              },
+              "WhenOutOfRange"   : 1,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          },
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 8,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 40.0,
+                "y" : 80.0
+              },
+              "WhenOutOfRange"   : 1,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 2,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 160 (Silver) + Recently sharpened is 1 = Calculate sharpness",
+        "en" : "Metal Type 160 (Silver) + Recently sharpened is 1 = Calculate sharpness",
+        "ja" : "Metal Type 160 (Silver) + Recently sharpened is 1 = Calculate sharpness"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredFuelPercent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity" : 0.0,
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.16,
+          "FloatValue" : 0.16,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "FuelChange"                : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "StatInterpolatedDurabilityChanges" : [
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 5.0,
+                "y" : 11.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 1,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 170 (Lead) + Beauty is 0 = Calculate Usage, Sharpness and Beauty",
+        "en" : "Metal Type 170 (Lead) + Beauty is 0 = Calculate Usage, Sharpness and Beauty",
+        "ja" : "Metal Type 170 (Lead) + Beauty is 0 = Calculate Usage, Sharpness and Beauty"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredProgressPercent" : {
+          "MaxValue" : 0.0,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.17,
+          "FloatValue" : 0.17,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "StatInterpolatedDurabilityChanges" : [
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 1.0,
+                "y" : 3.0
+              },
+              "WhenOutOfRange"   : 1,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          },
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 2,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 9.0,
+                "y" : 19.0
+              },
+              "WhenOutOfRange"   : 1,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          },
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 8,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 5.0,
+                "y" : 15.0
+              },
+              "WhenOutOfRange"   : 1,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 2,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 170 (Lead) + Recently sharpened is 1 = Calculate sharpness",
+        "en" : "Metal Type 170 (Lead) + Recently sharpened is 1 = Calculate sharpness",
+        "ja" : "Metal Type 170 (Lead) + Recently sharpened is 1 = Calculate sharpness"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredFuelPercent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity" : 0.0,
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.17,
+          "FloatValue" : 0.17,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "FuelChange"                : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "StatInterpolatedDurabilityChanges" : [
+          {
+            "InputStat" : {
+              "key" : "QualityCraftingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 100.0,
+              "name" : {
+                "zh" : "\u54C1\u8D28\u5236\u4F5C\u52A0\u6210",
+                "en" : "Quality Bonus",
+                "ja" : "Quality Bonus"
+              }
+            },
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 1.0,
+                "y" : 3.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 0,
+      "ActionCooldown" : 0,
+      "OncePerTick"    : true,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Apply silver combat property",
+        "en" : "Apply silver combat property",
+        "ja" : "Apply silver combat property"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredLiquidQuantity" : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.16,
+          "FloatValue" : 0.16,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "AddedSpiceTags"            : [
+          {
+            "key" : "CombatSpice_SilverSpiritual",
+            "type" : "SpiceTag",
+            "name" : {
+              "zh" : "Spiritual",
+              "en" : "Spiritual",
+              "ja" : "Spiritual"
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 0,
+      "ActionCooldown" : 0,
+      "OncePerTick"    : true,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Apply non-silver combat property below silver",
+        "en" : "Apply non-silver combat property below silver",
+        "ja" : "Apply non-silver combat property below silver"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredLiquidQuantity" : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.159,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "AddedSpiceTags"            : [
+          {
+            "key" : "CombatSpice_NonSilverMetal",
+            "type" : "SpiceTag",
+            "name" : {
+              "zh" : "Spiritual",
+              "en" : "Spiritual",
+              "ja" : "Spiritual"
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 0,
+      "ActionCooldown" : 0,
+      "OncePerTick"    : true,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Apply non-silver combat property above silver",
+        "en" : "Apply non-silver combat property above silver",
+        "ja" : "Apply non-silver combat property above silver"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredLiquidQuantity" : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 0.161,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "AddedSpiceTags"            : [
+          {
+            "key" : "CombatSpice_NonSilverMetal",
+            "type" : "SpiceTag",
+            "name" : {
+              "zh" : "Spiritual",
+              "en" : "Spiritual",
+              "ja" : "Spiritual"
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
     }
   ],
   "DismantleActions"            : [
@@ -9228,7 +11423,7 @@
                 "key" : "Twigs",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__Twigs__CardImage",
+                "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u679D",
                   "en" : "Twigs",
@@ -9333,6 +11528,12 @@
   "DeconstructMiniTicks"          : 0,
   "RoadDirection"                 : 0,
   "IsWeapon"                      : true,
+  "WeaponMoves"                   : [
+    {
+      "key" : "WeaponMaterial_DefaultAttack",
+      "type" : "WeaponMove"
+    }
+  ],
   "MainHandUse"                   : 0,
   "OffHandUse"                    : 0,
   "BothHandsUse"                  : 0,
@@ -9353,7 +11554,7 @@
         "max"  : 150.0,
         "name" : {
           "zh" : "\u68CD\u672F",
-          "en" : "ClubFighting",
+          "en" : "Club Fighting",
           "ja" : "\u91D1\u68D2\u4F7F\u3044"
         }
       },
@@ -9407,7 +11608,7 @@
         "max"  : 150.0,
         "name" : {
           "zh" : "\u68CD\u672F",
-          "en" : "ClubFighting",
+          "en" : "Club Fighting",
           "ja" : "\u91D1\u68D2\u4F7F\u3044"
         }
       },
@@ -9437,11 +11638,13 @@
         "max"  : 150.0,
         "name" : {
           "zh" : "\u68CD\u672F",
-          "en" : "ClubFighting",
+          "en" : "Club Fighting",
           "ja" : "\u91D1\u68D2\u4F7F\u3044"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 0.5,
         "y" : 0.5
       }
@@ -9523,7 +11726,6 @@
         "key" : "Bp_CopperShovel",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperShovel__CardImage",
         "name"     : {
           "zh" : "Copper Shovel",
           "en" : "Copper Shovel",
@@ -9865,7 +12067,7 @@
         "type" : "CardData",
         "CardType" : 7,
         "name"     : {
-          "zh" : "Honey",
+          "zh" : "\u8702\u871C",
           "en" : "Honey",
           "ja" : "Honey"
         }
@@ -10670,14 +12872,68 @@
     },
     {
       "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Blackstone Mine (East)",
+          "ja" : "New Blackstone Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Imp_MineConstructionLocationCopperMineEast",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u4E1C\uFF09",
           "en" : "New Copper Mine (East)",
           "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5357\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Gold Mine (East)",
+          "ja" : "New Gold Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Silverstone Mine (East)",
+          "ja" : "New Silverstone Mine (East)"
         }
       },
       "description" : {
@@ -10817,7 +13073,7 @@
         "key" : "Imp_PathEast",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+        "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
         "name"     : {
           "zh" : "\u4E1C\u65B9\u9053\u8DEF",
           "en" : "Path East",
@@ -10835,7 +13091,7 @@
         "key" : "Imp_PathNorth",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+        "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
         "name"     : {
           "zh" : "\u5317\u65B9\u9053\u8DEF",
           "en" : "Path North",
@@ -10853,7 +13109,7 @@
         "key" : "Imp_PathNorthEast",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+        "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
         "name"     : {
           "zh" : "\u4E1C\u5317\u65B9\u9053\u8DEF",
           "en" : "Path Northeast",
@@ -10871,7 +13127,7 @@
         "key" : "Imp_PathNorthWest",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+        "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
         "name"     : {
           "zh" : "\u897F\u5317\u65B9\u9053\u8DEF",
           "en" : "Path Northwest",
@@ -10889,7 +13145,7 @@
         "key" : "Imp_PathSouth",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+        "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
         "name"     : {
           "zh" : "\u5357\u65B9\u9053\u8DEF",
           "en" : "Path South",
@@ -10907,7 +13163,7 @@
         "key" : "Imp_PathSouthEast",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+        "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
         "name"     : {
           "zh" : "\u4E1C\u5357\u65B9\u9053\u8DEF",
           "en" : "Path Southeast",
@@ -10925,7 +13181,7 @@
         "key" : "Imp_PathSouthWest",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+        "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
         "name"     : {
           "zh" : "\u897F\u5357\u65B9\u9053\u8DEF",
           "en" : "Path Southwest",
@@ -10943,7 +13199,7 @@
         "key" : "Imp_PathWest",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_HuntingFencesEast__CardImage",
+        "icon"     : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
         "name"     : {
           "zh" : "\u897F\u65B9\u9053\u8DEF",
           "en" : "Path West",
@@ -10976,6 +13232,348 @@
     },
     {
       "source" : {
+        "key" : "BarrenBirch_GoatRavine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u7F8A\u6DF1\u8C37",
+          "en" : "Goat Ravine",
+          "ja" : "Goat Ravine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_DeathCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u4EA1\u8005\u5CED\u58C1",
+          "en" : "Death Cliffs",
+          "ja" : "Death Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_RockyRidge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_RockyRidge__CardImage",
+        "name"     : {
+          "zh" : "\u5D99\u5CCB\u5C71\u810A",
+          "en" : "Rocky Ridge",
+          "ja" : "Rocky Ridge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_RockyStreams",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+        "name"     : {
+          "zh" : "\u788E\u77F3\u6EAA\u6D41",
+          "en" : "Rocky Streams",
+          "ja" : "Rocky Streams"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_SouthernRock",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
+        "name"     : {
+          "zh" : "\u5357\u5883\u5DE8\u5CA9",
+          "en" : "Southern Rock",
+          "ja" : "Southern Rock"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_TreacherousCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_TreacherousCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u7EDD\u58C1\u9669\u5CF0",
+          "en" : "Treacherous Cliffs",
+          "ja" : "Treacherous Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_WildRidge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_RockyRidge__CardImage",
+        "name"     : {
+          "zh" : "\u8352\u91CE\u5C71\u810A",
+          "en" : "Wild Ridge",
+          "ja" : "Wild Ridge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_WindCanyon",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+        "name"     : {
+          "zh" : "\u98CE\u8680\u5CE1\u8C37",
+          "en" : "Wind Canyon",
+          "ja" : "Wind Canyon"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_WindyPines",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
+        "name"     : {
+          "zh" : "\u98CE\u5578\u677E\u6797",
+          "en" : "Windy Pines",
+          "ja" : "Windy Pines"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_BarrenHeights",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Barren_BarrenHeights__CardImage",
+        "name"     : {
+          "zh" : "\u82CD\u51C9\u9AD8\u5730",
+          "en" : "Barren Heights",
+          "ja" : "Barren Heights"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_DeathRidge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_RockyRidge__CardImage",
+        "name"     : {
+          "zh" : "\u4EA1\u8005\u5C71\u810A",
+          "en" : "Death Ridge",
+          "ja" : "Death Ridge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_HighPlateau",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Barren_BarrenHeights__CardImage",
+        "name"     : {
+          "zh" : "\u4E91\u4E0A\u9AD8\u539F",
+          "en" : "High Plateau",
+          "ja" : "High Plateau"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_LichenHeath",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Barren_LichenHeath__CardImage",
+        "name"     : {
+          "zh" : "\u5730\u8863\u8352\u539F",
+          "en" : "Lichen Heath",
+          "ja" : "Lichen Heath"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_MountainFields",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Barren_MountainFields__CardImage",
+        "name"     : {
+          "zh" : "\u9AD8\u5C71\u539F\u91CE",
+          "en" : "Mountain Fields",
+          "ja" : "Mountain Fields"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_MountainGorge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_TreacherousCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u6DF1\u5C71\u5CE1\u8C37",
+          "en" : "Mountain Gorge",
+          "ja" : "Mountain Gorge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_RockyHeights",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Barren_MountainFields__CardImage",
+        "name"     : {
+          "zh" : "\u5D99\u5CCB\u9AD8\u5730",
+          "en" : "Rocky Heights",
+          "ja" : "Rocky Heights"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_StaggeredRocks",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+        "name"     : {
+          "zh" : "\u53E0\u77F3\u5CA9\u7FA4",
+          "en" : "Staggered Rocks",
+          "ja" : "Staggered Rocks"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_WarmSprings",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Barren_WarmSprings__CardImage",
+        "name"     : {
+          "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+          "en" : "Warm Springs",
+          "ja" : "Warm Springs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_WindyHeights",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Barren_BarrenHeights__CardImage",
+        "name"     : {
+          "zh" : "\u75BE\u98CE\u9AD8\u5730",
+          "en" : "Windy Heights",
+          "ja" : "Windy Heights"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
         "key" : "ClearingAlder_SwampHill",
         "type" : "CardData",
         "CardType" : 8,
@@ -10988,6 +13586,60 @@
       },
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingBirch_BirchEnd",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u6866\u6797\u5C3D\u5934",
+          "en" : "Birch End",
+          "ja" : "Birch End"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingBirch_CaveHollow",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
+        "name"     : {
+          "zh" : "\u6D1E\u7A74\u5E7D\u8C37",
+          "en" : "Cave Hollow",
+          "ja" : "Cave Hollow"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingBirch_GreenCleft",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingBirch_GreenCleft__CardImage",
+        "name"     : {
+          "zh" : "\u7FE0\u8272\u88C2\u9699",
+          "en" : "Green Cleft",
+          "ja" : "Green Cleft"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
         "en" : "Action: Shovel Snow",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
       }
@@ -11087,7 +13739,7 @@
         "key" : "ClearingPine_DampHollow",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name"     : {
           "zh" : "\u6F6E\u6DA6\u5E7D\u8C37",
           "en" : "Damp Hollow",
@@ -11105,7 +13757,7 @@
         "key" : "ClearingPine_DeadHollow",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name"     : {
           "zh" : "\u6B7B\u4EA1\u5E7D\u8C37",
           "en" : "Dead Hollow",
@@ -11138,6 +13790,42 @@
     },
     {
       "source" : {
+        "key" : "ClearingPine_GoatValley",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingBirch_GreenCleft__CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u7F8A\u5E7D\u8C37",
+          "en" : "Goat Valley",
+          "ja" : "Goat Valley"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_HeatherCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u77F3\u5357\u60AC\u5D16",
+          "en" : "Heather Cliffs",
+          "ja" : "Heather Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
         "key" : "ClearingPine_HeatherGlade",
         "type" : "CardData",
         "CardType" : 8,
@@ -11159,7 +13847,7 @@
         "key" : "ClearingPine_MoonHillsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u6708\u4E18",
           "en" : "Moon Hills",
@@ -11170,6 +13858,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
         "en" : "Action: Shovel Snow",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u96EA\u3092\u63BB\u304F"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_MountainMeadows",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingPine_FlowerGlade__CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u5730\u8349\u7538",
+          "en" : "Mountain Meadows",
+          "ja" : "Mountain Meadows"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
       }
     },
     {
@@ -11210,10 +13916,46 @@
     },
     {
       "source" : {
+        "key" : "ClearingPine_RedCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u8D64\u5CA9\u60AC\u5D16",
+          "en" : "Red Cliffs",
+          "ja" : "Red Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_SecretVale",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingPine_SecretVale__CardImage",
+        "name"     : {
+          "zh" : "\u79D8\u5883\u5E7D\u8C37",
+          "en" : "Secret Vale",
+          "ja" : "Secret Vale"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
         "key" : "ClearingPine_StillHollow",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name"     : {
           "zh" : "\u9759\u8C27\u7A7A\u6D1E",
           "en" : "Still Hollow",
@@ -11224,6 +13966,42 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
         "en" : "Action: Shovel Snow",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u96EA\u3092\u63BB\u304F"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_WindHills",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Barren_WarmSprings__CardImage",
+        "name"     : {
+          "zh" : "\u98CE\u541F\u5C71\u4E18",
+          "en" : "Wind Hills",
+          "ja" : "Wind Hills"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_WoundedGorge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_TreacherousCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u4F24\u75D5\u5CE1\u8C37",
+          "en" : "Wounded Gorge",
+          "ja" : "Wounded Gorge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
       }
     },
     {
@@ -11300,6 +14078,60 @@
     },
     {
       "source" : {
+        "key" : "GroveBirch_BirchRavine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "GuideEntry__GE_NorthernWoods__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u6866\u6797\u6DF1\u58D1",
+          "en" : "Birch Ravine",
+          "ja" : "Birch Ravine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GroveBirch_BirchWoods",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "GuideEntry__GE_NorthernWoods__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u767D\u6866\u6797\u5730",
+          "en" : "Birch Woods",
+          "ja" : "Birch Woods"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GroveBirch_LastWoods",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "GuideEntry__GE_NorthernWoods__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5C3D\u5934\u6811\u6797",
+          "en" : "Last Woods",
+          "ja" : "Last Woods"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
         "key" : "GroveOak_BoulderGrove",
         "type" : "CardData",
         "CardType" : 8,
@@ -11339,7 +14171,7 @@
         "key" : "GroveOak_MossyGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u82D4\u7EFF\u6797\u5730",
           "en" : "Mossy Grove",
@@ -11357,7 +14189,7 @@
         "key" : "GroveOak_MuddyGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u6CDE\u6797\u5730",
           "en" : "Muddy Grove",
@@ -11447,7 +14279,7 @@
         "key" : "GroveOak_PrimevalWoods",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u539F\u521D\u68EE\u6797",
           "en" : "Primeval Woods",
@@ -11465,7 +14297,7 @@
         "key" : "GroveOak_SacredGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_SacredGrove__CardImage",
+        "icon"     : "GuideEntry__GE_SacredOak__OverrideIllustration",
         "name"     : {
           "zh" : "\u795E\u5723\u4E4B\u68EE",
           "en" : "Sacred Grove",
@@ -11534,10 +14366,64 @@
     },
     {
       "source" : {
+        "key" : "GrovePine_AntlerPass",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
+        "name"     : {
+          "zh" : "\u9E7F\u89D2\u9698\u53E3",
+          "en" : "Antler Pass",
+          "ja" : "Antler Pass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_CliffPines",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
+        "name"     : {
+          "zh" : "\u5D16\u7554\u677E\u6797",
+          "en" : "Cliff Pines",
+          "ja" : "Cliff Pines"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_ClimbingWoods",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__GroveOak_BoulderGrove__CardImage",
+        "name"     : {
+          "zh" : "\u6500\u884C\u6797\u5730",
+          "en" : "Climbing Woods",
+          "ja" : "Climbing Woods"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
         "key" : "GrovePine_CrowPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u4E4C\u9E26\u677E\u6797",
           "en" : "Crow Pines",
@@ -11555,7 +14441,7 @@
         "key" : "GrovePine_DeerGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u9E7F\u9E23\u677E\u6797",
           "en" : "Deer Grove",
@@ -11591,7 +14477,7 @@
         "key" : "GrovePine_ElevatedGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u9AD8\u67B6\u6797\u5730",
           "en" : "Elevated Grove",
@@ -11609,7 +14495,7 @@
         "key" : "GrovePine_HighGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u9AD8\u5730\u6797\u5730",
           "en" : "High Grove",
@@ -11624,10 +14510,46 @@
     },
     {
       "source" : {
+        "key" : "GrovePine_HighWoods",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
+        "name"     : {
+          "zh" : "\u9AD8\u6728\u6797\u5730",
+          "en" : "High Woods",
+          "ja" : "High Woods"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_HoofedForest",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
+        "name"     : {
+          "zh" : "\u8E44\u5370\u68EE\u6797",
+          "en" : "Hoofed Forest",
+          "ja" : "Hoofed Forest"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
         "key" : "GrovePine_HowlingWoodsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u72FC\u568E\u5E7D\u5F84",
           "en" : "Howling Woods",
@@ -11645,7 +14567,7 @@
         "key" : "GrovePine_LakeGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u6E56\u7554\u6797\u5730",
           "en" : "Lake Grove",
@@ -11663,7 +14585,7 @@
         "key" : "GrovePine_MountainGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u5C71\u5730\u6797\u5730",
           "en" : "Mountain Grove",
@@ -11681,7 +14603,7 @@
         "key" : "GrovePine_OldHollow",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name"     : {
           "zh" : "\u53E4\u65E7\u5BC2\u8C37",
           "en" : "Old Hollow",
@@ -11699,7 +14621,7 @@
         "key" : "GrovePine_PeacefulGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E73\u548C\u6797\u5730",
           "en" : "Peaceful Grove",
@@ -11717,7 +14639,7 @@
         "key" : "GrovePine_PineGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u677E\u6811\u6797\u5730",
           "en" : "Pine Grove",
@@ -11728,6 +14650,42 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
         "en" : "Action: Shovel Snow",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u96EA\u3092\u63BB\u304F"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_ReindeerWoods",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u9A6F\u9E7F\u6797\u6D77",
+          "en" : "Reindeer Woods",
+          "ja" : "Reindeer Woods"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_RiverCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingPine_BadgerHillQEE__CardImage",
+        "name"     : {
+          "zh" : "\u6CB3\u7554\u5CED\u58C1",
+          "en" : "River Cliffs",
+          "ja" : "River Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
       }
     },
     {
@@ -11753,7 +14711,7 @@
         "key" : "GrovePine_RockyPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5CA9\u810A\u677E\u6797",
           "en" : "Rocky Pines",
@@ -11771,7 +14729,7 @@
         "key" : "GrovePine_SlopedGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5761\u9053\u6797\u5730",
           "en" : "Sloped Grove",
@@ -11789,7 +14747,7 @@
         "key" : "GrovePine_SwayingPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u6447\u66F3\u677E\u6797",
           "en" : "Swaying Pines",
@@ -11825,7 +14783,7 @@
         "key" : "GrovePine_WindGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u8BED\u6797\u5730",
           "en" : "Wind Grove",
@@ -11843,7 +14801,7 @@
         "key" : "GrovePine_WindNeedlesQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u98CE\u9488\u677E\u6797",
           "en" : "Wind Needles",
@@ -11872,6 +14830,168 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
         "en" : "Action: Shovel Snow",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u96EA\u3092\u63BB\u304F"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Permasnow_Icewall",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Permasnow_Icewall__CardImage",
+        "name"     : {
+          "zh" : "\u51B0\u96EA\u9AD8\u5899",
+          "en" : "Icewall",
+          "ja" : "Icewall"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Permasnow_MountainSummit",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Permasnow_MountainSummit__CardImage",
+        "name"     : {
+          "zh" : "\u96EA\u5C71\u4E4B\u5DC5",
+          "en" : "Mountain Summit",
+          "ja" : "Mountain Summit"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Permasnow_Snowfields",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Permasnow_Snowfields__CardImage",
+        "name"     : {
+          "zh" : "\u832B\u832B\u96EA\u539F",
+          "en" : "Snowfields",
+          "ja" : "Snowfields"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Permasnow_SnowyHighlands",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "GuideEntry__GE_SnowyHighlands__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u96EA\u57DF\u9AD8\u5730",
+          "en" : "Snowy Highlands",
+          "ja" : "Snowy Highlands"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Permasnow_SnowyPass",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Permasnow_Snowfields__CardImage",
+        "name"     : {
+          "zh" : "\u96EA\u5CAD\u9698\u53E3",
+          "en" : "Snowy Pass",
+          "ja" : "Snowy Pass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Permasnow_SummitRidge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_RockyRidge__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u9876\u5CF0\u5C71\u810A",
+          "en" : "Summit Ridge",
+          "ja" : "Summit Ridge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Permasnow_WesternClimb",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "GuideEntry__GE_SnowyHighlands__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u897F\u4FA7\u6500\u9053",
+          "en" : "Western Climb",
+          "ja" : "Western Climb"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Permasnow_WesternPeak",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Permasnow_MountainSummit__CardImage",
+        "name"     : {
+          "zh" : "\u897F\u90E8\u5C71\u5CF0",
+          "en" : "Western Peak",
+          "ja" : "Western Peak"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Permasnow_WhiteRidge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_RockyRidge__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u7691\u767D\u96EA\u5CAD",
+          "en" : "White Ridge",
+          "ja" : "White Ridge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
       }
     },
     {
@@ -12059,7 +15179,7 @@
         "key" : "River_ClearingAlder_ReedPool",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ReedPatch__CardImage",
+        "icon"     : "GuideEntry__GE_ReedPatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u82A6\u82C7\u6C60\u5858",
           "en" : "Reed Pool",
@@ -12106,6 +15226,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u94F2\u96EA",
         "en" : "Action: Shovel Snow",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u96EA\u3092\u63BB\u304F"
+      }
+    },
+    {
+      "source" : {
+        "key" : "River_ClearingPine_HiddenLake",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__River_ClearingPine_HiddenLake__CardImage",
+        "name"     : {
+          "zh" : "\u9690\u79D8\u6E56\u6CCA",
+          "en" : "Hidden Lake",
+          "ja" : "Hidden Lake"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
       }
     },
     {
@@ -12272,6 +15410,42 @@
     },
     {
       "source" : {
+        "key" : "River_GrovePine_NorthernRiver",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CharacterPerk__Pk_5_26_RiverClearingStart__PerkIcon",
+        "name"     : {
+          "zh" : "\u5317\u65B9\u6CB3\u6D41",
+          "en" : "Northern River",
+          "ja" : "Northern River"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
+        "key" : "River_GrovePine_RiverCanyon",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__River_GrovePine_RiverCanyon__CardImage",
+        "name"     : {
+          "zh" : "\u5E7D\u6DF1\u6CB3\u8C37",
+          "en" : "River Canyon",
+          "ja" : "River Canyon"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AShovel Snow",
+        "en" : "Action: Shovel Snow",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AShovel Snow"
+      }
+    },
+    {
+      "source" : {
         "key" : "River_GrovePine_RiverPass",
         "type" : "CardData",
         "CardType" : 8,
@@ -12347,7 +15521,7 @@
         "key" : "River_ThicketAlder_HagSwamp",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CharacterPerk__Pk_5_26_SwampStart__PerkIcon",
+        "icon"     : "GuideEntry__GE_AlderWetlands__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6CBC\u6CFD",
           "en" : "Hag Swamp",
@@ -12365,7 +15539,7 @@
         "key" : "River_ThicketAlder_HagSwamp",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CharacterPerk__Pk_5_26_SwampStart__PerkIcon",
+        "icon"     : "GuideEntry__GE_AlderWetlands__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6CBC\u6CFD",
           "en" : "Hag Swamp",
@@ -12509,7 +15683,7 @@
         "key" : "ThicketOak_LostWoods",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u8FF7\u6797\u5E7D\u5F84",
           "en" : "Lost Woods",
@@ -12545,7 +15719,7 @@
         "key" : "ThicketOak_MuddyWay",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u6CDE\u5C0F\u5F84",
           "en" : "Muddy Way",
@@ -12599,7 +15773,7 @@
         "key" : "ThicketOak_WhisperingThicket",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u7D6E\u8BED\u98CE\u6797",
           "en" : "Whispering Thicket",
@@ -12653,7 +15827,7 @@
         "key" : "ThicketPine_CliffThicket",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u65AD\u5D16\u4E1B\u6797",
           "en" : "Cliff Thicket",
@@ -12689,7 +15863,7 @@
         "key" : "ThicketPine_MountainThicket",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C71\u810A\u4E1B\u6797",
           "en" : "Mountain Thicket",
@@ -12761,7 +15935,7 @@
         "key" : "ThicketPine_PineSlopesQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u677E\u6797\u5761\u5730",
           "en" : "Pine Slopes",
@@ -12779,7 +15953,7 @@
         "key" : "ThicketPine_ShadyPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u6D53\u836B\u677E\u6797",
           "en" : "Shady Pines",
@@ -12815,7 +15989,7 @@
         "key" : "Imp_IcePit",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_IcePit__CardImage",
+        "icon"     : "GuideEntry__GE_IcePit__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u7A96",
           "en" : "Ice Pit",
@@ -12830,10 +16004,28 @@
     },
     {
       "source" : {
+        "key" : "Imp_VentilationShaft",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "GuideEntry__GE_VentilationShaft__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u901A\u98CE\u4E95",
+          "en" : "Ventilation Shaft",
+          "ja" : "Ventilation Shaft"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Imp_Windows",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_Windows__CardImage",
+        "icon"     : "GuideEntry__GE_SanctuaryAndIndoorLife__OverrideIllustration",
         "name"     : {
           "zh" : "\u7A97\u6237",
           "en" : "Windows",
@@ -12868,7 +16060,7 @@
         "key" : "NettleStemsDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettleStemsDried__CardImage",
+        "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u8368\u9EBB\u830E",
           "en" : "Dried Nettle Stems",
@@ -12886,7 +16078,7 @@
         "key" : "NettleStemsFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettleStemsDried__CardImage",
+        "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u8368\u9EBB\u830E",
           "en" : "Fresh Nettle Stems",
@@ -12940,7 +16132,7 @@
         "key" : "WheatGrainsRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_WheatGrains__CardImage",
+        "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u7C92",
           "en" : "Wheat Grains",
@@ -12958,7 +16150,7 @@
         "key" : "WheatMaltedWheat",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_WheatGrains__CardImage",
+        "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u9EA6\u82BD",
           "en" : "Malted Wheat",
@@ -12976,7 +16168,7 @@
         "key" : "NettleLeavesBlanchedBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u712F\u8368\u9EBB",
           "en" : "Blanched Nettles",
@@ -12994,7 +16186,7 @@
         "key" : "TurnrootBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "NPCCharacterPerk__PartnerPerk_KnowledgeFarmer__PerkIcon",
+        "icon"     : "GuideEntry__GE_MashedTurnroot__OverrideIllustration",
         "name"     : {
           "zh" : "\u716E\u7FFB\u6839",
           "en" : "Boiled Turnroot",
@@ -13009,10 +16201,28 @@
     },
     {
       "source" : {
+        "key" : "LichenDried",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Lichen__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5E72\u5730\u8863",
+          "en" : "Dried Lichen",
+          "ja" : "Dried Lichen"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
+      }
+    },
+    {
+      "source" : {
         "key" : "NettleLeavesRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u8368\u9EBB\u53F6",
           "en" : "Nettle Leaves",
@@ -13084,7 +16294,7 @@
         "key" : "JuniperberriesFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperBerriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_JuniperBerries__OverrideIllustration",
         "name"     : {
           "zh" : "\u675C\u677E\u5B50",
           "en" : "Juniper Berries",
@@ -13120,7 +16330,7 @@
         "key" : "SpringberriesFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpringberriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_Springberries__OverrideIllustration",
         "name"     : {
           "zh" : "\u6625\u8393",
           "en" : "Springberries",
@@ -13246,7 +16456,7 @@
         "key" : "HeatherFlowersDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HeatherFlowersDried__CardImage",
+        "icon"     : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u71E5\u7684\u5E1A\u77F3\u5357\u82B1",
           "en" : "Dry Heather Flowers",
@@ -13264,7 +16474,7 @@
         "key" : "JuniperberriesRoasted",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperBerriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_JuniperBerries__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u675C\u677E\u5B50",
           "en" : "Roasted Juniper Berries",
@@ -13282,7 +16492,7 @@
         "key" : "SpiritMushroomsDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpiritMushroomsDried__CardImage",
+        "icon"     : "GuideEntry__GE_MatureSpiritMushrooms__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u7075\u9B42\u83C7",
           "en" : "Dry Spirit Mushrooms",
@@ -13300,7 +16510,7 @@
         "key" : "WildGarlicDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Bp_Fungicide__CardImage",
+        "icon"     : "GuideEntry__GE_PreparedWildGarlic__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u91CE\u849C",
           "en" : "Dried Wild Garlic",
@@ -13336,7 +16546,7 @@
         "key" : "WolfsbaneDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "SpiceTag__Spice_WolfsbanePowder__CustomSpiceIcon",
+        "icon"     : "GuideEntry__GE_DryWolfsbane__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u4E4C\u5934",
           "en" : "Dry Wolfsbane",
@@ -13347,6 +16557,42 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u78E8\u308A\u6F70\u3059"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Blackstone",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Blackstone__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3",
+          "en" : "Blackstone",
+          "ja" : "Blackstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BlackstoneSlag",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__BlackstoneSlag__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3\u77FF\u6E23",
+          "en" : "Blackstone Slag",
+          "ja" : "Blackstone Slag"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
       }
     },
     {
@@ -13437,23 +16683,6 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u58CA\u3059"
-      }
-    },
-    {
-      "source" : {
-        "key" : "BoneSplinters",
-        "type" : "CardData",
-        "CardType" : 0,
-        "name"     : {
-          "zh" : "\u9AA8\u5934\u788E\u7247",
-          "en" : "Bone Splinters",
-          "ja" : "\u9AA8\u306E\u7834\u7247"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
-        "en" : "Action: Grind",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u3059\u308A\u6F70\u3059"
       }
     },
     {
@@ -13818,6 +17047,42 @@
     },
     {
       "source" : {
+        "key" : "Flint",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_FlintBlessing__CardImage",
+        "name"     : {
+          "zh" : "\u71E7\u77F3",
+          "en" : "Flint",
+          "ja" : "\u706B\u6253\u77F3"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "en" : "Action: Crush",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Goldstone",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_Goldstone__CardImage",
+        "name"     : {
+          "zh" : "Goldstone",
+          "en" : "Goldstone",
+          "ja" : "Goldstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "en" : "Action: Crush",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
+      }
+    },
+    {
+      "source" : {
         "key" : "Greenstone",
         "type" : "CardData",
         "CardType" : 0,
@@ -13839,7 +17104,7 @@
         "key" : "GreenstoneSlag",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__GreenstoneSlag__CardImage",
+        "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
         "name"     : {
           "zh" : "\u7EFF\u7089\u77F3",
           "en" : "Greenstone Slag",
@@ -13850,6 +17115,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u7C89\u7815"
+      }
+    },
+    {
+      "source" : {
+        "key" : "IronSlag",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u94C1\u6E23",
+          "en" : "Iron Slag",
+          "ja" : "Iron Slag"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
       }
     },
     {
@@ -13875,7 +17158,7 @@
         "key" : "MudPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MudPile__CardImage",
+        "icon"     : "GuideEntry__GE_MudPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u5806",
           "en" : "Mud Pile",
@@ -13890,10 +17173,64 @@
     },
     {
       "source" : {
+        "key" : "Redstone",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_RedStone__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3",
+          "en" : "Redstone",
+          "ja" : "Redstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "en" : "Action: Crush",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Silverstone",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_Silverstone__CardImage",
+        "name"     : {
+          "zh" : "Silverstone",
+          "en" : "Silverstone",
+          "ja" : "Silverstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "en" : "Action: Crush",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SilverstoneSlag",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SilverstoneSlag__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3\u77FF\u6E23",
+          "en" : "Silverstone Slag",
+          "ja" : "Silverstone Slag"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
+      }
+    },
+    {
+      "source" : {
         "key" : "Sinew",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Sinew__CardImage",
+        "icon"     : "GuideEntry__GE_PoundedSinew__OverrideIllustration",
         "name"     : {
           "zh" : "\u808C\u8171",
           "en" : "Sinew",
@@ -13911,7 +17248,7 @@
         "key" : "Witchstone",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Witchstone__CardImage",
+        "icon"     : "GuideEntry__GE_Witchstone__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DEB\u77F3",
           "en" : "Witchstone",
@@ -13929,7 +17266,7 @@
         "key" : "WitchstoneDead",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WitchstoneDead__CardImage",
+        "icon"     : "GuideEntry__GE_DeadWitchstone__OverrideIllustration",
         "name"     : {
           "zh" : "\u8870\u8D25\u5DEB\u77F3",
           "en" : "Dead Witchstone",
@@ -14001,7 +17338,7 @@
         "key" : "LQ_BillberryWineFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51B0\u51BB\u8D8A\u6A58\u9152",
           "en" : "Frozen Billberry Wine",
@@ -14019,7 +17356,7 @@
         "key" : "LQ_BirchWineFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51BB\u7ED3\u7684\u767D\u6866\u9152",
           "en" : "Frozen Birch Wine",
@@ -14037,7 +17374,7 @@
         "key" : "LQ_HoneyMeadFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51B0\u51BB\u8702\u871C\u9152",
           "en" : "Frozen Mead",
@@ -14055,7 +17392,7 @@
         "key" : "LQ_RyeAleFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51B0\u51BB\u9ED1\u9EA6\u827E\u5C14\u5564\u9152",
           "en" : "Frozen Rye Ale",
@@ -14073,7 +17410,7 @@
         "key" : "LQ_SpringberryWineFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51B0\u51BB\u6625\u8393\u9152",
           "en" : "Frozen Springberry Wine",
@@ -14091,7 +17428,7 @@
         "key" : "LQ_WheatAleFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51B0\u51BB\u5C0F\u9EA6\u827E\u5C14\u5564\u9152",
           "en" : "Frozen Wheat Ale",
@@ -14181,7 +17518,7 @@
         "key" : "HagPond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6C60\u5858",
           "en" : "Hag Pond",
@@ -14199,7 +17536,7 @@
         "key" : "HagPondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
           "en" : "Frozen Hag Pond",
@@ -14217,7 +17554,7 @@
         "key" : "HagPondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
           "en" : "Frozen Hag Pond",
@@ -14235,7 +17572,7 @@
         "key" : "HagPondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
           "en" : "Frozen Hag Pond",
@@ -14253,7 +17590,7 @@
         "key" : "IceHolePond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -14271,7 +17608,7 @@
         "key" : "IceHoleRiver",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -14307,7 +17644,7 @@
         "key" : "PondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Pond__SeasonsArt-WinterArt-CardImage",
+        "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
           "en" : "Frozen Pond",
@@ -14325,7 +17662,7 @@
         "key" : "PondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Pond__SeasonsArt-WinterArt-CardImage",
+        "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
           "en" : "Frozen Pond",
@@ -14343,7 +17680,7 @@
         "key" : "PondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Pond__SeasonsArt-WinterArt-CardImage",
+        "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
           "en" : "Frozen Pond",
@@ -14358,44 +17695,10 @@
     },
     {
       "source" : {
-        "key" : "Puddle",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u5E72\u6DB8\u7684\u5C0F\u6C34\u5858",
-          "en" : "Dry Puddle",
-          "ja" : "\u4E7E\u71E5\u3057\u305F\u6C34\u6E9C\u3081"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u6316\u6CE5\u5DF4",
-        "en" : "Action: Dig Up Mud",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6CE5\u3092\u6398\u308A\u51FA\u3059"
-      }
-    },
-    {
-      "source" : {
-        "key" : "Puddle",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u5E72\u6DB8\u7684\u5C0F\u6C34\u5858",
-          "en" : "Dry Puddle",
-          "ja" : "\u4E7E\u71E5\u3057\u305F\u6C34\u6E9C\u3081"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u6316\u5E72\u571F",
-        "en" : "Action: Dig Up Dirt",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u571F\u3092\u6398\u308A\u51FA\u3059"
-      }
-    },
-    {
-      "source" : {
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -14413,7 +17716,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -14431,7 +17734,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -14449,7 +17752,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -14467,7 +17770,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -14485,7 +17788,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -14592,7 +17895,7 @@
         "key" : "StreamQEE",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6EAA\u6D41",
           "en" : "Stream",
@@ -14603,6 +17906,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6316\u6CE5\u5DF4",
         "en" : "Action: Dig Up Mud",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6CE5\u3092\u3059\u304F\u3046"
+      }
+    },
+    {
+      "source" : {
+        "key" : "WarmSpring",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__WarmSpring__CardImage",
+        "name"     : {
+          "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+          "en" : "Warm Spring",
+          "ja" : "Warm Spring"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ADig Up Mud",
+        "en" : "Action: Dig Up Mud",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADig Up Mud"
       }
     },
     {
@@ -14873,7 +18194,7 @@
         "key" : "Twigs",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Twigs__CardImage",
+        "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
         "name"     : {
           "zh" : "\u6811\u679D",
           "en" : "Twigs",
@@ -14939,7 +18260,7 @@
           "key" : "StoneHeavy",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__StoneHeavy__CardImage",
+          "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
           "name"     : {
             "zh" : "\u5927\u77F3\u5757",
             "en" : "Heavy Stone",
@@ -14950,7 +18271,7 @@
           "key" : "StoneSmall",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+          "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
           "name"     : {
             "zh" : "\u77F3\u5934",
             "en" : "Stone",

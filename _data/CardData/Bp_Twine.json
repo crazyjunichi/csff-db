@@ -248,7 +248,7 @@
             "LiquidEffectScaling"       : 0
           },
           "AffectResultDurabilities" : {
-            "MaskValue" : 64
+            "MaskValue" : 96
           }
         }
       ]
@@ -278,7 +278,8 @@
       }
     }
   ],
-  "BlueprintResult"               : [
+  "IngredientDurabilityAveragesReplaceResultDurabilities" : true,
+  "BlueprintResult"                                       : [
     {
       "DroppedCard" : {
         "key" : "Twine",
@@ -323,7 +324,7 @@
       }
     }
   ],
-  "BlueprintStatModifications"    : [
+  "BlueprintStatModifications"                            : [
     {
       "Stat" : {
         "key" : "Skill_Weaving",
@@ -337,7 +338,9 @@
           "ja" : "\u7E54\u7269"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 0.1,
         "y" : 0.1
       }
@@ -355,7 +358,9 @@
           "ja" : "\u6C5A\u308C"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
@@ -370,17 +375,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -389,13 +396,15 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -404,34 +413,36 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     }
   ],
-  "RoadDirection"                 : 0,
-  "MainHandUse"                   : 0,
-  "OffHandUse"                    : 0,
-  "BothHandsUse"                  : 0,
-  "RequiredDistance"              : 0,
-  "RequiredWrestlingState"        : 0,
-  "RequiredAmbush"                : 0,
-  "RequiredSelfVulnerableState"   : 0,
-  "RequiredOpponentVulnerableState" : 0,
-  "ActionRange"                     : 0,
-  "AmmoUsageCost"                   : 0.0,
-  "WeaponReach"                     : 0.0,
-  "PlayerAddedCover"                : 0.0,
-  "EnemyAddedCover"                 : 0.0,
-  "PlayerAddedStealth"              : 0.0,
-  "EnemyAddedStealth"               : 0.0,
-  "type"                            : "CardData",
-  "key"                             : "Bp_Twine",
-  "icon"                            : "CardData__Bp_LeatherCordage__CardImage",
-  "name"                            : {
+  "RoadDirection"                                         : 0,
+  "MainHandUse"                                           : 0,
+  "OffHandUse"                                            : 0,
+  "BothHandsUse"                                          : 0,
+  "RequiredDistance"                                      : 0,
+  "RequiredWrestlingState"                                : 0,
+  "RequiredAmbush"                                        : 0,
+  "RequiredSelfVulnerableState"                           : 0,
+  "RequiredOpponentVulnerableState"                       : 0,
+  "ActionRange"                                           : 0,
+  "AmmoUsageCost"                                         : 0.0,
+  "WeaponReach"                                           : 0.0,
+  "PlayerAddedCover"                                      : 0.0,
+  "EnemyAddedCover"                                       : 0.0,
+  "PlayerAddedStealth"                                    : 0.0,
+  "EnemyAddedStealth"                                     : 0.0,
+  "type"                                                  : "CardData",
+  "key"                                                   : "Bp_Twine",
+  "icon"                                                  : "CardData__Bp_LeatherCordage__CardImage",
+  "name"                                                  : {
     "zh" : "\u7EC6\u7EBF",
     "en" : "Twine",
     "ja" : "\u7D10"
   },
-  "_gotFrom"                        : [
+  "_gotFrom"                                              : [
     {
       "source" : {
         "key" : "Spindle",
@@ -451,7 +462,7 @@
       }
     }
   ],
-  "_transformTo"                    : [
+  "_transformTo"                                          : [
     {
       "source" : {
         "key" : "Twine",
@@ -471,7 +482,7 @@
       }
     }
   ],
-  "_blueprintContainers"            : [
+  "_blueprintContainers"                                  : [
     {
       "key" : "Spindle",
       "type" : "CardData",
@@ -484,5 +495,5 @@
       }
     }
   ],
-  "_uuid"                           : "61b1d35064a1436439d79d848c663e56"
+  "_uuid"                                                 : "61b1d35064a1436439d79d848c663e56"
 }

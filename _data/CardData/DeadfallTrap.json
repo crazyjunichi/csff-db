@@ -31,7 +31,7 @@
     {
       "key" : "tag_NotSafeFromBears",
       "type" : "CardTag",
-      "count" : 42,
+      "count" : 43,
       "name"  : {
         "zh" : "\u4E0D\u5B89\u5168(\u718A)",
         "en" : "Used for containers that the bear can eat from",
@@ -65,7 +65,7 @@
             "key" : "StoneHeavy",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__StoneHeavy__CardImage",
+            "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
             "name"     : {
               "zh" : "\u5927\u77F3\u5757",
               "en" : "Heavy Stone",
@@ -156,7 +156,7 @@
           "key" : "StoneHeavy",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__StoneHeavy__CardImage",
+          "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
           "name"     : {
             "zh" : "\u5927\u77F3\u5757",
             "en" : "Heavy Stone",
@@ -361,7 +361,7 @@
                 "key" : "Twigs",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__Twigs__CardImage",
+                "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u679D",
                   "en" : "Twigs",
@@ -378,7 +378,7 @@
                 "key" : "StoneHeavy",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__StoneHeavy__CardImage",
+                "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5927\u77F3\u5757",
                   "en" : "Heavy Stone",
@@ -467,7 +467,7 @@
                 "key" : "TricksterFluff",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__TricksterFluff__CardImage",
+                "icon"     : "GuideEntry__GE_TricksterFluff__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8BE1\u672F\u7ED2\u6BDB",
                   "en" : "Trickster Fluff",
@@ -653,6 +653,18 @@
         },
         {
           "Target" : {
+            "key" : "Agent_Hare2",
+            "type" : "NPCAgent",
+            "icon" : "NPCAgent__Agent_Hare__AgentImage",
+            "name" : {
+              "zh" : "\u91CE\u5154",
+              "en" : "Hare",
+              "ja" : "Hare"
+            }
+          }
+        },
+        {
+          "Target" : {
             "key" : "Agent_Fox1",
             "type" : "NPCAgent",
             "icon" : "NPCAgent__Agent_Fox1__AgentImage",
@@ -660,6 +672,18 @@
               "zh" : "\u72D0\u72F8",
               "en" : "Fox",
               "ja" : "\u30AD\u30C4\u30CD"
+            }
+          }
+        },
+        {
+          "Target" : {
+            "key" : "Agent_Fox3",
+            "type" : "NPCAgent",
+            "icon" : "NPCAgent__Agent_Fox1__AgentImage",
+            "name" : {
+              "zh" : "\u72D0\u72F8",
+              "en" : "Fox",
+              "ja" : "Fox"
             }
           }
         },
@@ -964,7 +988,7 @@
             "Stat" : {
               "key" : "WaterLevelVisible",
               "type" : "GameStat",
-              "icon" : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+              "icon" : "GuideEntry__GE_River__OverrideIllustration",
               "min"  : -7665.0,
               "max"  : 7665.0,
               "name" : {
@@ -1033,7 +1057,7 @@
         {
           "key" : "tag_FeedHerbiOmni",
           "type" : "CardTag",
-          "count" : 67,
+          "count" : 68,
           "name"  : {
             "zh" : "\u8349\u98DF\u548C\u6742\u98DF\u52A8\u7269\u9972\u6599",
             "en" : "Feed for Herbivores and Omnivores",
@@ -1112,7 +1136,9 @@
               "ja" : "\u7F60\u4F5C\u308A\u306E\u30B9\u30AD\u30EB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.5,
             "y" : 0.5
           }
@@ -1156,7 +1182,7 @@
                 "count" : 27,
                 "name"  : {
                   "zh" : "\u90C1\u90C1\u8471\u8471\u7684\u73AF\u5883",
-                  "en" : "Lush Enviroment",
+                  "en" : "Lush Environment",
                   "ja" : "\u7DD1\u8C4A\u304B\u306A\u74B0\u5883"
                 }
               },
@@ -1196,7 +1222,7 @@
               "TagOnBoard" : {
                 "key" : "tag_RodentHabitat",
                 "type" : "CardTag",
-                "count" : 98,
+                "count" : 149,
                 "name"  : {
                   "zh" : "\u556E\u9F7F\u52A8\u7269\u6816\u606F\u5730",
                   "en" : "Rodent Habitat",
@@ -1264,7 +1290,9 @@
                   "ja" : "\u30CD\u30BA\u30DF\u306E\u6570"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : -1000.0,
                 "y" : -1000.0
               }
@@ -1281,7 +1309,9 @@
                   "ja" : "Animals Caught Mouse or Squirell"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : 1.0,
                 "y" : 1.0
               }
@@ -1302,7 +1332,7 @@
               "TagOnBoard" : {
                 "key" : "tag_FrogHabitat",
                 "type" : "CardTag",
-                "count" : 33,
+                "count" : 36,
                 "name"  : {
                   "zh" : "\u9752\u86D9\u6816\u606F\u5730",
                   "en" : "Frog Habitat",
@@ -1370,7 +1400,9 @@
                   "ja" : "\u30AB\u30A8\u30EB\u306E\u6570"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : -1000.0,
                 "y" : -1000.0
               }
@@ -1387,7 +1419,9 @@
                   "ja" : "Animals Caught Mouse or Squirell"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : 1.0,
                 "y" : 1.0
               }
@@ -1424,7 +1458,7 @@
               "TagOnBoard" : {
                 "key" : "tag_RodentHabitat",
                 "type" : "CardTag",
-                "count" : 98,
+                "count" : 149,
                 "name"  : {
                   "zh" : "\u556E\u9F7F\u52A8\u7269\u6816\u606F\u5730",
                   "en" : "Rodent Habitat",
@@ -1492,7 +1526,9 @@
                   "ja" : "\u30EA\u30B9\u306E\u6570"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : -1000.0,
                 "y" : -1000.0
               }
@@ -1509,7 +1545,9 @@
                   "ja" : "Animals Caught Mouse or Squirell"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : 1.0,
                 "y" : 1.0
               }
@@ -1638,7 +1676,7 @@
         "key" : "StoneHeavy",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__StoneHeavy__CardImage",
+        "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
         "name"     : {
           "zh" : "\u5927\u77F3\u5757",
           "en" : "Heavy Stone",
@@ -1656,7 +1694,7 @@
         "key" : "Twigs",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Twigs__CardImage",
+        "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
         "name"     : {
           "zh" : "\u6811\u679D",
           "en" : "Twigs",
@@ -1674,7 +1712,7 @@
         "key" : "StoneHeavy",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__StoneHeavy__CardImage",
+        "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
         "name"     : {
           "zh" : "\u5927\u77F3\u5757",
           "en" : "Heavy Stone",
@@ -1692,7 +1730,7 @@
         "key" : "TricksterFluff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TricksterFluff__CardImage",
+        "icon"     : "GuideEntry__GE_TricksterFluff__OverrideIllustration",
         "name"     : {
           "zh" : "\u8BE1\u672F\u7ED2\u6BDB",
           "en" : "Trickster Fluff",
@@ -1746,7 +1784,7 @@
         "key" : "StoneHeavy",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__StoneHeavy__CardImage",
+        "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
         "name"     : {
           "zh" : "\u5927\u77F3\u5757",
           "en" : "Heavy Stone",

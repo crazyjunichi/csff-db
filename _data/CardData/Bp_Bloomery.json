@@ -7,8 +7,8 @@
   },
   "CardDescription" : {
     "zh" : "\u6E29\u5EA6\u8DB3\u4EE5\u7194\u70BC\u94C1\u7684\u7194\u7089\u3002\u4EC5\u63A5\u53D7\u7164\u4F5C\u4E3A\u71C3\u6599\u3002\n\n\u9700\u8981\u98CE\u7BB1\u6216\u5728\u591A\u98CE\u7684\u533A\u57DF\u624D\u80FD\u8FBE\u5230\u8DB3\u591F\u9AD8\u7684\u6E29\u5EA6\u3002",
-    "en" : "A furnace hot enough to smelt iron. Only accept coal as fuel.\n\nRequires bellows or a windy location to reach high enough temperatures.",
-    "ja" : "A furnace hot enough to smelt iron. Only accept coal as fuel.\n\nRequires bellows or a windy location to reach high enough temperatures."
+    "en" : "A furnace hot enough to smelt iron. It accepts only coal as fuel.\n\nRequires bellows or a windy location to reach high enough temperatures.",
+    "ja" : "A furnace hot enough to smelt iron. It accepts only coal as fuel.\n\nRequires bellows or a windy location to reach high enough temperatures."
   },
   "CardImage"       : {
     "FileName" : "CardData__Bloomery__CardImage"
@@ -167,7 +167,7 @@
       "Stat" : {
         "key" : "Sheltered",
         "type" : "GameStat",
-        "icon" : "CardData__Antler__UsageDurability-OverrideIcon",
+        "icon" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon",
         "min"  : 0.0,
         "max"  : 1.0,
         "name" : {
@@ -203,7 +203,7 @@
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -318,7 +318,7 @@
             "key" : "Twigs",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__Twigs__CardImage",
+            "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
             "name"     : {
               "zh" : "\u6811\u679D",
               "en" : "Twigs",
@@ -424,7 +424,9 @@
           "ja" : "\u30AF\u30E9\u30D5\u30C6\u30A3\u30F3\u30B0"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       }
@@ -442,7 +444,9 @@
           "ja" : "\u6C5A\u308C"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
@@ -457,17 +461,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -476,17 +482,19 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -495,11 +503,13 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -43.0,
         "y" : -43.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
@@ -514,7 +524,9 @@
           "ja" : "\u6E80\u8DB3\u611F"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 5.0,
         "y" : 5.0
       }

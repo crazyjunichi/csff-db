@@ -118,6 +118,60 @@
           "FileName" : "CardData__ToolOrWeaponBlunt_ArrowBroadhead_Metal__AlternateNames-5-Art-CardImage"
         }
       }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 150.0,
+          "y" : 150.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Blunt Gold Broadhead Arrow",
+        "en" : "Blunt Gold Broadhead Arrow",
+        "ja" : "Blunt Gold Broadhead Arrow"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeaponBlunt_ArrowBroadhead_Metal__AlternateNames-6-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 160.0,
+          "y" : 160.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Blunt Silver Broadhead Arrow",
+        "en" : "Blunt Silver Broadhead Arrow",
+        "ja" : "Blunt Silver Broadhead Arrow"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeaponBlunt_ArrowBroadhead_Metal__AlternateNames-7-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 170.0,
+          "y" : 170.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Blunt Lead Broadhead Arrow",
+        "en" : "Blunt Lead Broadhead Arrow",
+        "ja" : "Blunt Lead Broadhead Arrow"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeaponBlunt_ArrowBroadhead_Metal__AlternateNames-8-Art-CardImage"
+        }
+      }
     }
   ],
   "CardImage"       : {
@@ -131,7 +185,7 @@
     {
       "key" : "tag_Arrows",
       "type" : "CardTag",
-      "count" : 8,
+      "count" : 7,
       "name"  : {
         "zh" : "\u7BAD",
         "en" : "Arrows",
@@ -141,7 +195,7 @@
     {
       "key" : "tag_SpiritWeapon",
       "type" : "CardTag",
-      "count" : 44,
+      "count" : 45,
       "name"  : {
         "zh" : "\u53EF\u7CBE\u9B44\u9644\u9B54\u6B66\u5668",
         "en" : "Enchantable by Spirit",
@@ -151,7 +205,7 @@
     {
       "key" : "tag_TraderInterestX2Metal",
       "type" : "CardTag",
-      "count" : 93,
+      "count" : 100,
       "name"  : {
         "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u91D1\u5C5E)",
         "en" : "tag_MetalTraderInterest",
@@ -186,7 +240,7 @@
     "TextDisplay"           : 2,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__Antler__UsageDurability-OverrideIcon"
+      "FileName" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 0,
@@ -336,7 +390,7 @@
           "key" : "Bp_DuckEnchantment",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "NPCAgent__Agent_Partridge1__AgentImage",
+          "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
           "name"     : {
             "zh" : "\u9E2D\u5B50\u9644\u9B54",
             "en" : "Duck Enchantment",
@@ -696,9 +750,9 @@
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1A\u7EC3\u4E60",
+          "zh" : "\u52A8\u4F5C\uFF1ATrain",
           "en" : "Action: Train",
-          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u8A13\u7DF4"
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATrain"
         },
         "value"       : {
           "x" : -1.0,
@@ -882,6 +936,9 @@
       120.0,
       130.0,
       140.0,
+      150.0,
+      160.0,
+      170.0,
       200.0
     ],
     "RatePerDaytimePoint"      : 0.0,
@@ -930,6 +987,27 @@
       },
       {
         "Range" : {
+          "x" : 150.0,
+          "y" : 150.0
+        },
+        "Value" : 31500.0
+      },
+      {
+        "Range" : {
+          "x" : 160.0,
+          "y" : 160.0
+        },
+        "Value" : 7500.0
+      },
+      {
+        "Range" : {
+          "x" : 170.0,
+          "y" : 170.0
+        },
+        "Value" : -200.0
+      },
+      {
+        "Range" : {
           "x" : 200.0,
           "y" : 200.0
         },
@@ -965,7 +1043,7 @@
             "key" : "StoneHeavy",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__StoneHeavy__CardImage",
+            "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
             "name"     : {
               "zh" : "\u5927\u77F3\u5757",
               "en" : "Heavy Stone",
@@ -1049,7 +1127,7 @@
             "key" : "StoneSmall",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+            "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
             "name"     : {
               "zh" : "\u77F3\u5934",
               "en" : "Stone",
@@ -1476,7 +1554,7 @@
         "key" : "Bp_DuckEnchantment",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "NPCAgent__Agent_Partridge1__AgentImage",
+        "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
         "name"     : {
           "zh" : "\u9E2D\u5B50\u9644\u9B54",
           "en" : "Duck Enchantment",
@@ -1976,7 +2054,7 @@
           "key" : "StoneHeavy",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__StoneHeavy__CardImage",
+          "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
           "name"     : {
             "zh" : "\u5927\u77F3\u5757",
             "en" : "Heavy Stone",
@@ -1987,7 +2065,7 @@
           "key" : "StoneSmall",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+          "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
           "name"     : {
             "zh" : "\u77F3\u5934",
             "en" : "Stone",

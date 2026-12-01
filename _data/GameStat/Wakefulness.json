@@ -10,6 +10,8 @@
     "en" : "Shows how awake you are. Lack of sleep lowers your wellbeing and can alter your mind state.",
     "ja" : "\u3069\u306E\u304F\u3089\u3044\u76EE\u304C\u899A\u3081\u3066\u308B\u304B\u3092\u793A\u3059\u3002\u7761\u7720\u304C\u8DB3\u308A\u3066\u306A\u3044\u3068\u5E78\u798F\u5EA6\u304C\u4E0B\u304C\u308A\u3001\u7CBE\u795E\u72B6\u614B\u3092\u5909\u3048\u308B\u3002"
   },
+  "Scope"       : 2,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 96.0,
   "MinMaxValue"                 : {
@@ -71,7 +73,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.1,
             "y" : -0.1
           }
@@ -89,7 +93,9 @@
               "ja" : "\u30A8\u30CD\u30EB\u30AE\u30FC"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.1,
             "y" : -0.1
           }
@@ -103,11 +109,13 @@
             "max"  : 300.0,
             "name" : {
               "zh" : "\u7CBE\u795E\u5931\u5E38",
-              "en" : "Altered Mindstate",
+              "en" : "Altered Mind State",
               "ja" : "\u5909\u308F\u3063\u305F\u7CBE\u795E\u72B6\u614B"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.5,
             "y" : 0.5
           }
@@ -125,7 +133,9 @@
               "ja" : "\u77E5\u899A"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           }
@@ -170,7 +180,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.25,
             "y" : -0.25
           }
@@ -188,7 +200,9 @@
               "ja" : "\u30A8\u30CD\u30EB\u30AE\u30FC"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.25,
             "y" : -0.25
           }
@@ -202,11 +216,13 @@
             "max"  : 300.0,
             "name" : {
               "zh" : "\u7CBE\u795E\u5931\u5E38",
-              "en" : "Altered Mindstate",
+              "en" : "Altered Mind State",
               "ja" : "\u5909\u308F\u3063\u305F\u7CBE\u795E\u72B6\u614B"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -224,7 +240,9 @@
               "ja" : "\u77E5\u899A"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -20.0,
             "y" : -20.0
           }
@@ -480,48 +498,6 @@
     },
     {
       "source" : {
-        "key" : "StoolPlaced",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u7B80\u6613\u51F3\u5B50",
-          "en" : "Rustic Stool",
-          "ja" : "\u30B7\u30F3\u30D7\u30EB\u306A\u30B9\u30C4\u30FC\u30EB"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u51A5\u60F3",
-        "en" : "Action: Meditate",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u7791\u60F3\u3059\u308B"
-      },
-      "value"       : {
-        "x" : 4.0,
-        "y" : 4.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "StoolPlaced",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u7B80\u6613\u51F3\u5B50",
-          "en" : "Rustic Stool",
-          "ja" : "\u30B7\u30F3\u30D7\u30EB\u306A\u30B9\u30C4\u30FC\u30EB"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u51A5\u60F3",
-        "en" : "Action: Meditate",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u7791\u60F3\u3059\u308B"
-      },
-      "value"       : {
-        "x" : 4.0,
-        "y" : 4.0
-      }
-    },
-    {
-      "source" : {
         "key" : "Hideout",
         "type" : "CardData",
         "CardType" : 2,
@@ -606,6 +582,29 @@
       "value"       : {
         "x" : 3.0,
         "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Oxygen",
+        "type" : "GameStat",
+        "icon" : "GameStat__Depth__DefaultStatusIcon",
+        "min"  : 0.0,
+        "max"  : 16.0,
+        "name" : {
+          "zh" : "\u6C27\u6C14",
+          "en" : "Oxygen",
+          "ja" : "Oxygen"
+        }
+      },
+      "description" : {
+        "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1AOxygen Deprived",
+        "en" : "Status Stage: Oxygen Deprived",
+        "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1AOxygen Deprived"
+      },
+      "value"       : {
+        "x" : -24.0,
+        "y" : -24.0
       }
     },
     {
@@ -715,7 +714,7 @@
         "key" : "SpiritShrine_Willow_SacredWillow",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Willow_SacredWillow__CardImage",
+        "icon"     : "GuideEntry__GE_SacredWillow__OverrideIllustration",
         "name"     : {
           "zh" : "\u795E\u5723\u67F3\u6811",
           "en" : "Sacred Willow",
@@ -1715,7 +1714,7 @@
       "source" : {
         "key" : "Muscimol",
         "type" : "GameStat",
-        "icon" : "GameStat__Headache__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_IbotenicAcid__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 96.0,
         "name" : {
@@ -1738,7 +1737,7 @@
       "source" : {
         "key" : "Muscimol",
         "type" : "GameStat",
-        "icon" : "GameStat__Headache__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_IbotenicAcid__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 96.0,
         "name" : {
@@ -1761,7 +1760,7 @@
       "source" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -1784,7 +1783,7 @@
       "source" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -1807,7 +1806,7 @@
       "source" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {

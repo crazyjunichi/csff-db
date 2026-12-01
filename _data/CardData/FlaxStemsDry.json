@@ -96,7 +96,7 @@
           "key" : "NettleStemsPlantedGrowing",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__NettlePatchWild__CardImage",
+          "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
           "name"     : {
             "zh" : "\u751F\u957F\u4E2D\u7684\u8368\u9EBB\u830E",
             "en" : "Planted Nettle Stems ",
@@ -134,7 +134,7 @@
   "Progress"                    : {
     "CardStatName" : {
       "zh" : "\u8425\u517B",
-      "en" : "Nutrition",
+      "en" : "Cow Nutrition",
       "ja" : "\u6804\u990A"
     },
     "RandomStartingOffset" : 0.0,
@@ -156,46 +156,26 @@
   },
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
+    "CardStatName" : {
+      "zh" : "Reindeer Nutrition",
+      "en" : "Reindeer Nutrition",
+      "ja" : "Reindeer Nutrition"
+    },
     "RandomStartingOffset" : 0.0,
-    "MaxValue"             : 2.0,
+    "MaxValue"             : 100.0,
     "RatePerDaytimePoint"  : 0.0,
     "ExtraRateWhenEquipped" : 0.0,
-    "HidingOptions"         : 3,
+    "HidingOptions"         : 1,
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__AcornFlourRaw__SpecialDurability1-OverrideIcon"
+      "FileName" : "CardData__AcornDoughRaw__SpecialDurability2-OverrideIcon"
     },
     "OnZeroNotification"    : 0,
-    "HasActionOnFull"       : true,
     "OnFullNotification"    : 0,
-    "OnFull"                : {
-      "DaytimeCost" : 0,
-      "UseMiniTicks" : 0,
-      "ReceivingCardChanges" : {
-        "ModType" : 2,
-        "TransformInto" : {
-          "key" : "FishMeatLeanCooked",
-          "type" : "CardData",
-          "CardType" : 0,
-          "icon"     : "CardData__FishMeatFattyBoiled__CardImage",
-          "name"     : {
-            "zh" : "\u719F\u7626\u9C7C\u8089",
-            "en" : "Cooked Lean Fish Meat",
-            "ja" : "\u706B\u3092\u901A\u3057\u305F\u8D64\u8EAB\u306E\u9B5A\u8089"
-          }
-        },
-        "TransformToLiquidQuantity" : 0.0,
-        "TransferSpoilage"          : true,
-        "TransferSpecial2"          : true,
-        "TransferSpecial4"          : true,
-        "LiquidEffectScaling"       : 0
-      },
-      "FadeToBlack"          : 0,
-      "RoomDirection"        : 0,
-      "ExitDirection"        : 0
-    },
+    "CountsForTradingValue" : true,
     "FloatValue"            : 0.0,
+    "Active"                : true,
     "durabilityKey"         : "SpecialDurability1"
   },
   "SpecialDurability2"          : {
@@ -399,11 +379,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -418,7 +400,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 5.0,
             "y" : 5.0
           }
@@ -427,7 +411,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -436,11 +420,13 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -2.0,
             "y" : -2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -454,7 +440,9 @@
               "en" : "Gratification",
               "ja" : "\u6E80\u8DB3\u611F"
             }
-          }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
         }
       ],
       "ReceivingCardChanges"          : {
@@ -773,7 +761,7 @@
         "key" : "Imp_IcePit",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_IcePit__CardImage",
+        "icon"     : "GuideEntry__GE_IcePit__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u7A96",
           "en" : "Ice Pit",
@@ -842,6 +830,168 @@
     },
     {
       "source" : {
+        "key" : "GoatFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Goats__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5C71\u7F8A\u5E7C\u5D3D",
+          "en" : "Goat Kid",
+          "ja" : "Goat Kid"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GoatFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u5C71\u7F8A",
+          "en" : "Goat Doe",
+          "ja" : "Goat Doe"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GoatFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u5C71\u7F8A",
+          "en" : "Goat Buck",
+          "ja" : "Goat Buck"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeCalf__CardImage",
+        "name"     : {
+          "zh" : "\u9A6F\u9E7F\u5E7C\u5D3D",
+          "en" : "Reindeer Calf",
+          "ja" : "Reindeer Calf"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u9A6F\u9E7F",
+          "en" : "Reindeer Cow",
+          "ja" : "Reindeer Cow"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u9A6F\u9E7F",
+          "en" : "Reindeer Bull",
+          "ja" : "Reindeer Bull"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Sheep__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u7F8A\u7F94",
+          "en" : "Lamb",
+          "ja" : "Lamb"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SheepFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u7F8A",
+          "en" : "Ewe",
+          "ja" : "Ewe"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SheepFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u7F8A",
+          "en" : "Ram",
+          "ja" : "Ram"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
         "key" : "Clay",
         "type" : "CardData",
         "CardType" : 0,
@@ -863,7 +1013,7 @@
         "key" : "MudPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MudPile__CardImage",
+        "icon"     : "GuideEntry__GE_MudPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u5806",
           "en" : "Mud Pile",
@@ -1151,7 +1301,7 @@
         "key" : "Imp_IcePit",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_IcePit__CardImage",
+        "icon"     : "GuideEntry__GE_IcePit__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u7A96",
           "en" : "Ice Pit",

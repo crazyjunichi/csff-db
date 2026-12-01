@@ -11,7 +11,7 @@
     "ja" : "Increases comfort and insulation, and stops animals from leaving the place."
   },
   "CardImage"       : {
-    "FileName" : "CardData__Imp_Door__CardImage"
+    "FileName" : "GuideEntry__GE_Door__OverrideIllustration"
   },
   "CardType"        : 10,
   "ObjectWeight"    : 0.0,
@@ -21,7 +21,7 @@
     {
       "key" : "tag_Secure",
       "type" : "CardTag",
-      "count" : 16,
+      "count" : 25,
       "name"  : {
         "zh" : "\u5B89\u5168\u7684",
         "en" : "Secure",
@@ -154,7 +154,9 @@
           "ja" : "\u5B89\u606F\u5EA6"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 100.0,
         "y" : 100.0
       }
@@ -172,7 +174,7 @@
             "key" : "Path_FangvaleFromWolfCave",
             "type" : "CardData",
             "CardType" : 2,
-            "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+            "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
             "name"     : {
               "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
               "en" : "Exit (Open)",
@@ -194,7 +196,7 @@
             "key" : "Path_OldHollowFromCave",
             "type" : "CardData",
             "CardType" : 2,
-            "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+            "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
             "name"     : {
               "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
               "en" : "Exit (Open)",
@@ -205,7 +207,7 @@
             "key" : "Path_PineSlopesFromCave",
             "type" : "CardData",
             "CardType" : 2,
-            "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+            "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
             "name"     : {
               "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
               "en" : "Exit (Open)",
@@ -216,7 +218,7 @@
             "key" : "Path_RiverPassFromCave",
             "type" : "CardData",
             "CardType" : 2,
-            "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+            "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
             "name"     : {
               "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
               "en" : "Exit (Open)",
@@ -227,7 +229,7 @@
             "key" : "Path_RockyPinesFromBearCave",
             "type" : "CardData",
             "CardType" : 2,
-            "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+            "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
             "name"     : {
               "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
               "en" : "Exit (Open)",
@@ -238,7 +240,7 @@
             "key" : "Path_ShadyThicketFromCave",
             "type" : "CardData",
             "CardType" : 2,
-            "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+            "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
             "name"     : {
               "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
               "en" : "Exit (Open)",
@@ -249,7 +251,7 @@
             "key" : "Path_StillHollowFromCave",
             "type" : "CardData",
             "CardType" : 2,
-            "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+            "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
             "name"     : {
               "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
               "en" : "Exit (Open)",
@@ -283,7 +285,9 @@
               "ja" : "\u4F53\u611F\u6E29\u5EA6"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -517,7 +521,9 @@
           "ja" : "\u30AF\u30E9\u30D5\u30C6\u30A3\u30F3\u30B0"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 1.0,
         "y" : 1.0
       }
@@ -535,17 +541,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -554,17 +562,19 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -573,7 +583,9 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -43.0,
         "y" : -43.0
       }
@@ -591,7 +603,9 @@
           "ja" : "\u30B9\u30C8\u30EC\u30B9"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
       }
@@ -615,7 +629,7 @@
   "EnemyAddedStealth"                  : 0.0,
   "type"                               : "CardData",
   "key"                                : "Imp_Door",
-  "icon"                               : "CardData__Imp_Door__CardImage",
+  "icon"                               : "GuideEntry__GE_Door__OverrideIllustration",
   "name"                               : {
     "zh" : "\u95E8",
     "en" : "Door",
@@ -716,10 +730,298 @@
     },
     {
       "source" : {
+        "key" : "Path_BirchEndFromShelterCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_BirchEndFromShelterCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_BirchEndFromShelterCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_BirchEndFromShelterCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromIronCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromIronCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromIronCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromIronCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromLongCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromLongCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromLongCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromLongCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromStreamCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromStreamCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromStreamCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromStreamCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
         "key" : "Path_FangvaleFromWolfCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -737,7 +1039,7 @@
         "key" : "Path_FangvaleFromWolfCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -755,7 +1057,7 @@
         "key" : "Path_FangvaleFromWolfCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -773,7 +1075,151 @@
         "key" : "Path_FangvaleFromWolfCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_GreenCleftFromBigCopperCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_GreenCleftFromBigCopperCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_GreenCleftFromBigCopperCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_GreenCleftFromBigCopperCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_GreenCleftFromSmallCopperCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_GreenCleftFromSmallCopperCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_GreenCleftFromSmallCopperCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_GreenCleftFromSmallCopperCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -860,10 +1306,82 @@
     },
     {
       "source" : {
+        "key" : "Path_IcewallFromIceCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_IcewallFromIceCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_IcewallFromIceCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_IcewallFromIceCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
         "key" : "Path_OldHollowFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -881,7 +1399,7 @@
         "key" : "Path_OldHollowFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -899,7 +1417,7 @@
         "key" : "Path_OldHollowFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -917,7 +1435,7 @@
         "key" : "Path_OldHollowFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -935,7 +1453,7 @@
         "key" : "Path_PineSlopesFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -953,7 +1471,7 @@
         "key" : "Path_PineSlopesFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -971,7 +1489,7 @@
         "key" : "Path_PineSlopesFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -989,7 +1507,79 @@
         "key" : "Path_PineSlopesFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_RedCliffsFromCliffCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_RedCliffsFromCliffCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_RedCliffsFromCliffCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_RedCliffsFromCliffCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1007,7 +1597,7 @@
         "key" : "Path_RiverPassFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1025,7 +1615,7 @@
         "key" : "Path_RiverPassFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1043,7 +1633,7 @@
         "key" : "Path_RiverPassFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1061,7 +1651,7 @@
         "key" : "Path_RiverPassFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1079,7 +1669,7 @@
         "key" : "Path_RockyPinesFromBearCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1097,7 +1687,7 @@
         "key" : "Path_RockyPinesFromBearCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1115,7 +1705,7 @@
         "key" : "Path_RockyPinesFromBearCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1133,7 +1723,79 @@
         "key" : "Path_RockyPinesFromBearCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_SecretValeFromValeCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_SecretValeFromValeCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_SecretValeFromValeCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_SecretValeFromValeCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1151,7 +1813,7 @@
         "key" : "Path_ShadyThicketFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1169,7 +1831,7 @@
         "key" : "Path_ShadyThicketFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1187,7 +1849,7 @@
         "key" : "Path_ShadyThicketFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1205,7 +1867,151 @@
         "key" : "Path_ShadyThicketFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_SnowyHighlandsFromLastCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_SnowyHighlandsFromLastCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_SnowyHighlandsFromLastCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_SnowyHighlandsFromLastCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_StaggeredRocksFromCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_StaggeredRocksFromCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_StaggeredRocksFromCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_StaggeredRocksFromCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1223,7 +2029,7 @@
         "key" : "Path_StillHollowFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1241,7 +2047,7 @@
         "key" : "Path_StillHollowFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1259,7 +2065,7 @@
         "key" : "Path_StillHollowFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1277,7 +2083,151 @@
         "key" : "Path_StillHollowFromCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_TreacherousCliffsFromSecretCliffCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_TreacherousCliffsFromSecretCliffCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_TreacherousCliffsFromSecretCliffCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_TreacherousCliffsFromSecretCliffCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADoorClosedPathfinding",
+        "en" : "Passive Effect: DoorClosedPathfinding",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADoorClosedPathfinding"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_WindCanyonFromBlackCrack",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClose",
+        "en" : "Action: Close",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClose"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_WindCanyonFromBlackCrack",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AOpen",
+        "en" : "Action: Open",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AOpen"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_WindCanyonFromBlackCrack",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AClosed Door - Insulation",
+        "en" : "Passive Effect: Closed Door - Insulation",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AClosed Door - Insulation"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_WindCanyonFromBlackCrack",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",
@@ -1444,6 +2394,168 @@
           "zh" : "\u516C\u725B",
           "en" : "Bull",
           "ja" : "\u30AA\u30B9\u725B"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u8FC7\u5EA6\u62E5\u6324\uFF08tag_largeAnimal\uFF0C-0.1 \u5E78\u798F\u5EA6\uFF09",
+        "en" : "Passive Effect: Overcrowding tag_largeAnimal (-0.1 happines)",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AOvercrowding tag_largeAnimal (-0.1 happines)"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Goats__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5C71\u7F8A\u5E7C\u5D3D",
+          "en" : "Goat Kid",
+          "ja" : "Goat Kid"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u8FC7\u5EA6\u62E5\u6324\uFF08tag_largeAnimal\uFF0C-0.1 \u5E78\u798F\u5EA6\uFF09",
+        "en" : "Passive Effect: Overcrowding tag_largeAnimal (-0.1 happines)",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AOvercrowding tag_largeAnimal (-0.1 happines)"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GoatFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u5C71\u7F8A",
+          "en" : "Goat Doe",
+          "ja" : "Goat Doe"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u8FC7\u5EA6\u62E5\u6324\uFF08tag_largeAnimal\uFF0C-0.1 \u5E78\u798F\u5EA6\uFF09",
+        "en" : "Passive Effect: Overcrowding tag_largeAnimal (-0.1 happines)",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AOvercrowding tag_largeAnimal (-0.1 happines)"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GoatFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u5C71\u7F8A",
+          "en" : "Goat Buck",
+          "ja" : "Goat Buck"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u8FC7\u5EA6\u62E5\u6324\uFF08tag_largeAnimal\uFF0C-0.1 \u5E78\u798F\u5EA6\uFF09",
+        "en" : "Passive Effect: Overcrowding tag_largeAnimal (-0.1 happines)",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AOvercrowding tag_largeAnimal (-0.1 happines)"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeCalf__CardImage",
+        "name"     : {
+          "zh" : "\u9A6F\u9E7F\u5E7C\u5D3D",
+          "en" : "Reindeer Calf",
+          "ja" : "Reindeer Calf"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u8FC7\u5EA6\u62E5\u6324\uFF08tag_largeAnimal\uFF0C-0.1 \u5E78\u798F\u5EA6\uFF09",
+        "en" : "Passive Effect: Overcrowding tag_largeAnimal (-0.1 happines)",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AOvercrowding tag_largeAnimal (-0.1 happines)"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u9A6F\u9E7F",
+          "en" : "Reindeer Cow",
+          "ja" : "Reindeer Cow"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u8FC7\u5EA6\u62E5\u6324\uFF08tag_largeAnimal\uFF0C-0.1 \u5E78\u798F\u5EA6\uFF09",
+        "en" : "Passive Effect: Overcrowding tag_largeAnimal (-0.1 happines)",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AOvercrowding tag_largeAnimal (-0.1 happines)"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u9A6F\u9E7F",
+          "en" : "Reindeer Bull",
+          "ja" : "Reindeer Bull"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u8FC7\u5EA6\u62E5\u6324\uFF08tag_largeAnimal\uFF0C-0.1 \u5E78\u798F\u5EA6\uFF09",
+        "en" : "Passive Effect: Overcrowding tag_largeAnimal (-0.1 happines)",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AOvercrowding tag_largeAnimal (-0.1 happines)"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Sheep__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u7F8A\u7F94",
+          "en" : "Lamb",
+          "ja" : "Lamb"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u8FC7\u5EA6\u62E5\u6324\uFF08tag_largeAnimal\uFF0C-0.1 \u5E78\u798F\u5EA6\uFF09",
+        "en" : "Passive Effect: Overcrowding tag_largeAnimal (-0.1 happines)",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AOvercrowding tag_largeAnimal (-0.1 happines)"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SheepFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u7F8A",
+          "en" : "Ewe",
+          "ja" : "Ewe"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u8FC7\u5EA6\u62E5\u6324\uFF08tag_largeAnimal\uFF0C-0.1 \u5E78\u798F\u5EA6\uFF09",
+        "en" : "Passive Effect: Overcrowding tag_largeAnimal (-0.1 happines)",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AOvercrowding tag_largeAnimal (-0.1 happines)"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SheepFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u7F8A",
+          "en" : "Ram",
+          "ja" : "Ram"
         }
       },
       "description" : {

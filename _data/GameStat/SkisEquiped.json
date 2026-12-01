@@ -11,6 +11,8 @@
     "ja" : "Active when Skies are equiped. Causes actions tagged with downhill traveling to take less time and consume less stamina but only if there is moderate or higher snow. Has value of 1 if snow is moderate and value of 2 if snow is deep."
   },
   "IsRuntimeOnly" : true,
+  "Scope"         : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -70,7 +72,7 @@
               "Stat" : {
                 "key" : "Stamina",
                 "type" : "GameStat",
-                "icon" : "GameStat__Stamina__DefaultStatusIcon",
+                "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
                 "min"  : 0.0,
                 "max"  : 32.0,
                 "name" : {
@@ -79,11 +81,13 @@
                   "ja" : "\u30B9\u30BF\u30DF\u30CA"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : 3.0,
                 "y" : 3.0
               },
-              "ApplyEachTick" : true
+              "ApplyEachTick"      : true
             },
             {
               "Stat" : {
@@ -98,11 +102,13 @@
                   "ja" : "\u6E80\u8DB3\u611F"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : 25.0,
                 "y" : 25.0
               },
-              "InstantModifier" : true
+              "InstantModifier"    : true
             }
           ],
           "FadeToBlack"        : 0
@@ -152,7 +158,7 @@
               "Stat" : {
                 "key" : "Stamina",
                 "type" : "GameStat",
-                "icon" : "GameStat__Stamina__DefaultStatusIcon",
+                "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
                 "min"  : 0.0,
                 "max"  : 32.0,
                 "name" : {
@@ -161,11 +167,13 @@
                   "ja" : "\u30B9\u30BF\u30DF\u30CA"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : 3.0,
                 "y" : 3.0
               },
-              "ApplyEachTick" : true
+              "ApplyEachTick"      : true
             },
             {
               "Stat" : {
@@ -180,11 +188,13 @@
                   "ja" : "\u6E80\u8DB3\u611F"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : 25.0,
                 "y" : 25.0
               },
-              "InstantModifier" : true
+              "InstantModifier"    : true
             }
           ],
           "FadeToBlack"        : 0

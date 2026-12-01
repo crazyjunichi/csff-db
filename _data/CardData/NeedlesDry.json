@@ -11,7 +11,7 @@
     "ja" : "\u706B\u53E3\u3001\u5806\u80A5\u306E\u4E2D\u8EAB\u3084\u9178\u6027\u571F\u58CC\u5264\u3068\u3057\u3066\u4F7F\u3048\u308B\u3002"
   },
   "CardImage"       : {
-    "FileName" : "CardData__JuniperNeedlesDry__CardImage"
+    "FileName" : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration"
   },
   "CardType"        : 0,
   "ObjectWeight"    : 100.0,
@@ -51,7 +51,7 @@
     {
       "key" : "tag_FibersPoor",
       "type" : "CardTag",
-      "count" : 10,
+      "count" : 11,
       "name"  : {
         "zh" : "\u5C11\u91CF\u7EA4\u7EF4\u8D28",
         "en" : "Poor Fibers",
@@ -81,7 +81,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__Antler__UsageDurability-OverrideIcon"
+      "FileName" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 1,
@@ -99,7 +99,7 @@
           "key" : "RottenRemains",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__RavagedCrop__CardImage",
+          "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
           "name"     : {
             "zh" : "\u8150\u70C2\u7269",
             "en" : "Rotten Remains",
@@ -123,7 +123,7 @@
           "key" : "RottenRemains",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__RavagedCrop__CardImage",
+          "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
           "name"     : {
             "zh" : "\u8150\u70C2\u7269",
             "en" : "Rotten Remains",
@@ -224,7 +224,7 @@
   "Progress"                    : {
     "CardStatName" : {
       "zh" : "\u8425\u517B",
-      "en" : "Nutrition",
+      "en" : "Cow Nutrition",
       "ja" : "\u6804\u990A"
     },
     "RandomStartingOffset" : 0.0,
@@ -270,16 +270,26 @@
   },
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
+    "CardStatName" : {
+      "zh" : "Reindeer Nutrition",
+      "en" : "Reindeer Nutrition",
+      "ja" : "Reindeer Nutrition"
+    },
     "RandomStartingOffset" : 0.0,
-    "MaxValue"             : 0.0,
+    "MaxValue"             : 100.0,
     "RatePerDaytimePoint"  : 0.0,
     "ExtraRateWhenEquipped" : 0.0,
-    "HidingOptions"         : 0,
+    "HidingOptions"         : 1,
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
+    "OverrideIcon"          : {
+      "FileName" : "CardData__AcornDoughRaw__SpecialDurability2-OverrideIcon"
+    },
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
+    "CountsForTradingValue" : true,
     "FloatValue"            : 0.0,
+    "Active"                : true,
     "durabilityKey"         : "SpecialDurability1",
     "_valueModifications"   : [
       {
@@ -403,7 +413,9 @@
               "ja" : "\u58EB\u6C17"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -421,7 +433,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 40.0,
             "y" : 40.0
           }
@@ -502,7 +516,9 @@
               "ja" : "\u58EB\u6C17"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -520,7 +536,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           }
@@ -556,7 +574,7 @@
           {
             "key" : "tag_FireSource",
             "type" : "CardTag",
-            "count" : 20,
+            "count" : 19,
             "name"  : {
               "zh" : "\u706B\u6E90",
               "en" : "Fire Source",
@@ -586,7 +604,9 @@
               "ja" : "\u58EB\u6C17"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -676,7 +696,9 @@
               "ja" : "\u58EB\u6C17"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -779,13 +801,139 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "NeedlesDry",
-  "icon"                            : "CardData__JuniperNeedlesDry__CardImage",
+  "icon"                            : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
   "name"                            : {
     "zh" : "\u5E72\u677E\u9488",
     "en" : "Dry Needles",
     "ja" : "\u4E7E\u71E5\u3057\u305F\u91DD"
   },
   "_gotFrom"                        : [
+    {
+      "source" : {
+        "key" : "BarrenPine_DeathCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u4EA1\u8005\u5CED\u58C1",
+          "en" : "Death Cliffs",
+          "ja" : "Death Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_RockyRidge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_RockyRidge__CardImage",
+        "name"     : {
+          "zh" : "\u5D99\u5CCB\u5C71\u810A",
+          "en" : "Rocky Ridge",
+          "ja" : "Rocky Ridge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_SouthernRock",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
+        "name"     : {
+          "zh" : "\u5357\u5883\u5DE8\u5CA9",
+          "en" : "Southern Rock",
+          "ja" : "Southern Rock"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_TreacherousCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_TreacherousCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u7EDD\u58C1\u9669\u5CF0",
+          "en" : "Treacherous Cliffs",
+          "ja" : "Treacherous Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_WildRidge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_RockyRidge__CardImage",
+        "name"     : {
+          "zh" : "\u8352\u91CE\u5C71\u810A",
+          "en" : "Wild Ridge",
+          "ja" : "Wild Ridge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_WindCanyon",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+        "name"     : {
+          "zh" : "\u98CE\u8680\u5CE1\u8C37",
+          "en" : "Wind Canyon",
+          "ja" : "Wind Canyon"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_WindyPines",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
+        "name"     : {
+          "zh" : "\u98CE\u5578\u677E\u6797",
+          "en" : "Windy Pines",
+          "ja" : "Windy Pines"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
     {
       "source" : {
         "key" : "ClearingPine_BadgerHillQEE",
@@ -809,7 +957,7 @@
         "key" : "ClearingPine_DampHollow",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name"     : {
           "zh" : "\u6F6E\u6DA6\u5E7D\u8C37",
           "en" : "Damp Hollow",
@@ -827,7 +975,7 @@
         "key" : "ClearingPine_DeadHollow",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name"     : {
           "zh" : "\u6B7B\u4EA1\u5E7D\u8C37",
           "en" : "Dead Hollow",
@@ -860,6 +1008,42 @@
     },
     {
       "source" : {
+        "key" : "ClearingPine_GoatValley",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingBirch_GreenCleft__CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u7F8A\u5E7D\u8C37",
+          "en" : "Goat Valley",
+          "ja" : "Goat Valley"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_HeatherCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u77F3\u5357\u60AC\u5D16",
+          "en" : "Heather Cliffs",
+          "ja" : "Heather Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
         "key" : "ClearingPine_HeatherGlade",
         "type" : "CardData",
         "CardType" : 8,
@@ -881,7 +1065,7 @@
         "key" : "ClearingPine_MoonHillsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u6708\u4E18",
           "en" : "Moon Hills",
@@ -892,6 +1076,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u7406",
         "en" : "Action: Clear",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u53D6\u308A\u9664\u304F"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_MountainMeadows",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingPine_FlowerGlade__CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u5730\u8349\u7538",
+          "en" : "Mountain Meadows",
+          "ja" : "Mountain Meadows"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
       }
     },
     {
@@ -932,10 +1134,46 @@
     },
     {
       "source" : {
+        "key" : "ClearingPine_RedCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u8D64\u5CA9\u60AC\u5D16",
+          "en" : "Red Cliffs",
+          "ja" : "Red Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_SecretVale",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingPine_SecretVale__CardImage",
+        "name"     : {
+          "zh" : "\u79D8\u5883\u5E7D\u8C37",
+          "en" : "Secret Vale",
+          "ja" : "Secret Vale"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
         "key" : "ClearingPine_StillHollow",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name"     : {
           "zh" : "\u9759\u8C27\u7A7A\u6D1E",
           "en" : "Still Hollow",
@@ -950,10 +1188,100 @@
     },
     {
       "source" : {
+        "key" : "ClearingPine_WindHills",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Barren_WarmSprings__CardImage",
+        "name"     : {
+          "zh" : "\u98CE\u541F\u5C71\u4E18",
+          "en" : "Wind Hills",
+          "ja" : "Wind Hills"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_WoundedGorge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_TreacherousCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u4F24\u75D5\u5CE1\u8C37",
+          "en" : "Wounded Gorge",
+          "ja" : "Wounded Gorge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_AntlerPass",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
+        "name"     : {
+          "zh" : "\u9E7F\u89D2\u9698\u53E3",
+          "en" : "Antler Pass",
+          "ja" : "Antler Pass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_CliffPines",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
+        "name"     : {
+          "zh" : "\u5D16\u7554\u677E\u6797",
+          "en" : "Cliff Pines",
+          "ja" : "Cliff Pines"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_ClimbingWoods",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__GroveOak_BoulderGrove__CardImage",
+        "name"     : {
+          "zh" : "\u6500\u884C\u6797\u5730",
+          "en" : "Climbing Woods",
+          "ja" : "Climbing Woods"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
         "key" : "GrovePine_CrowPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u4E4C\u9E26\u677E\u6797",
           "en" : "Crow Pines",
@@ -971,7 +1299,7 @@
         "key" : "GrovePine_DeerGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u9E7F\u9E23\u677E\u6797",
           "en" : "Deer Grove",
@@ -1007,7 +1335,7 @@
         "key" : "GrovePine_ElevatedGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u9AD8\u67B6\u6797\u5730",
           "en" : "Elevated Grove",
@@ -1025,7 +1353,7 @@
         "key" : "GrovePine_HighGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u9AD8\u5730\u6797\u5730",
           "en" : "High Grove",
@@ -1040,10 +1368,46 @@
     },
     {
       "source" : {
+        "key" : "GrovePine_HighWoods",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
+        "name"     : {
+          "zh" : "\u9AD8\u6728\u6797\u5730",
+          "en" : "High Woods",
+          "ja" : "High Woods"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_HoofedForest",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
+        "name"     : {
+          "zh" : "\u8E44\u5370\u68EE\u6797",
+          "en" : "Hoofed Forest",
+          "ja" : "Hoofed Forest"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
         "key" : "GrovePine_HowlingWoodsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u72FC\u568E\u5E7D\u5F84",
           "en" : "Howling Woods",
@@ -1061,7 +1425,7 @@
         "key" : "GrovePine_LakeGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u6E56\u7554\u6797\u5730",
           "en" : "Lake Grove",
@@ -1079,7 +1443,7 @@
         "key" : "GrovePine_MountainGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u5C71\u5730\u6797\u5730",
           "en" : "Mountain Grove",
@@ -1097,7 +1461,7 @@
         "key" : "GrovePine_OldHollow",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon"     : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name"     : {
           "zh" : "\u53E4\u65E7\u5BC2\u8C37",
           "en" : "Old Hollow",
@@ -1115,7 +1479,7 @@
         "key" : "GrovePine_PeacefulGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E73\u548C\u6797\u5730",
           "en" : "Peaceful Grove",
@@ -1133,7 +1497,7 @@
         "key" : "GrovePine_PineGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u677E\u6811\u6797\u5730",
           "en" : "Pine Grove",
@@ -1144,6 +1508,42 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u7406",
         "en" : "Action: Clear",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u53D6\u308A\u9664\u304F"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_ReindeerWoods",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u9A6F\u9E7F\u6797\u6D77",
+          "en" : "Reindeer Woods",
+          "ja" : "Reindeer Woods"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_RiverCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingPine_BadgerHillQEE__CardImage",
+        "name"     : {
+          "zh" : "\u6CB3\u7554\u5CED\u58C1",
+          "en" : "River Cliffs",
+          "ja" : "River Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
       }
     },
     {
@@ -1169,7 +1569,7 @@
         "key" : "GrovePine_RockyPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5CA9\u810A\u677E\u6797",
           "en" : "Rocky Pines",
@@ -1187,7 +1587,7 @@
         "key" : "GrovePine_SlopedGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5761\u9053\u6797\u5730",
           "en" : "Sloped Grove",
@@ -1205,7 +1605,7 @@
         "key" : "GrovePine_SwayingPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u6447\u66F3\u677E\u6797",
           "en" : "Swaying Pines",
@@ -1241,7 +1641,7 @@
         "key" : "GrovePine_WindGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u8BED\u6797\u5730",
           "en" : "Wind Grove",
@@ -1259,7 +1659,7 @@
         "key" : "GrovePine_WindNeedlesQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u98CE\u9488\u677E\u6797",
           "en" : "Wind Needles",
@@ -1364,6 +1764,24 @@
     },
     {
       "source" : {
+        "key" : "River_GrovePine_NorthernRiver",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CharacterPerk__Pk_5_26_RiverClearingStart__PerkIcon",
+        "name"     : {
+          "zh" : "\u5317\u65B9\u6CB3\u6D41",
+          "en" : "Northern River",
+          "ja" : "Northern River"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
         "key" : "River_GrovePine_RiverPass",
         "type" : "CardData",
         "CardType" : 8,
@@ -1439,7 +1857,7 @@
         "key" : "ThicketPine_CliffThicket",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u65AD\u5D16\u4E1B\u6797",
           "en" : "Cliff Thicket",
@@ -1475,7 +1893,7 @@
         "key" : "ThicketPine_MountainThicket",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C71\u810A\u4E1B\u6797",
           "en" : "Mountain Thicket",
@@ -1547,7 +1965,7 @@
         "key" : "ThicketPine_PineSlopesQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u677E\u6797\u5761\u5730",
           "en" : "Pine Slopes",
@@ -1565,7 +1983,7 @@
         "key" : "ThicketPine_ShadyPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u6D53\u836B\u677E\u6797",
           "en" : "Shady Pines",
@@ -1601,7 +2019,7 @@
         "key" : "LQ_NeedlesDried",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -1619,7 +2037,7 @@
         "key" : "LQ_NeedlesDried",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -1653,7 +2071,7 @@
       "source" : {
         "key" : "Pk_5_14_OldHollowStart",
         "type" : "CharacterPerk",
-        "icon" : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon" : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name" : {
           "zh" : "\u53E4\u65E7\u5BC2\u8C37\u5F00\u5C40",
           "en" : "Old Hollow Start",
@@ -1881,6 +2299,168 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u990C\u3092\u3042\u3052\u308B"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Goats__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5C71\u7F8A\u5E7C\u5D3D",
+          "en" : "Goat Kid",
+          "ja" : "Goat Kid"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GoatFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u5C71\u7F8A",
+          "en" : "Goat Doe",
+          "ja" : "Goat Doe"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GoatFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u5C71\u7F8A",
+          "en" : "Goat Buck",
+          "ja" : "Goat Buck"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeCalf__CardImage",
+        "name"     : {
+          "zh" : "\u9A6F\u9E7F\u5E7C\u5D3D",
+          "en" : "Reindeer Calf",
+          "ja" : "Reindeer Calf"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u9A6F\u9E7F",
+          "en" : "Reindeer Cow",
+          "ja" : "Reindeer Cow"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u9A6F\u9E7F",
+          "en" : "Reindeer Bull",
+          "ja" : "Reindeer Bull"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Sheep__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u7F8A\u7F94",
+          "en" : "Lamb",
+          "ja" : "Lamb"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SheepFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u7F8A",
+          "en" : "Ewe",
+          "ja" : "Ewe"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SheepFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u7F8A",
+          "en" : "Ram",
+          "ja" : "Ram"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
       }
     },
     {
@@ -2118,23 +2698,6 @@
     },
     {
       "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
-        "en" : "Action: Light Tinder",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u706B\u3092\u3064\u3051\u308B"
-      }
-    },
-    {
-      "source" : {
         "key" : "Kiln",
         "type" : "CardData",
         "CardType" : 2,
@@ -2192,7 +2755,7 @@
         "key" : "SaunaStoveExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -2423,7 +2986,7 @@
         "type" : "CardData",
         "CardType" : 0,
         "name"     : {
-          "zh" : "Goat",
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u6BCD\u5C71\u7F8A",
           "en" : "Goat",
           "ja" : "Goat"
         }
@@ -2474,7 +3037,7 @@
         "type" : "CardData",
         "CardType" : 0,
         "name"     : {
-          "zh" : "Male Goat",
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u516C\u5C71\u7F8A",
           "en" : "Male Goat",
           "ja" : "Male Goat"
         }
@@ -2772,16 +3335,6 @@
             "zh" : "\u706B\u7089",
             "en" : "Hearth",
             "ja" : "\u7089\u8FBA"
-          }
-        },
-        {
-          "key" : "HearthAwakened",
-          "type" : "CardData",
-          "CardType" : 2,
-          "name"     : {
-            "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-            "en" : "Awakened Hearth",
-            "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
           }
         },
         {

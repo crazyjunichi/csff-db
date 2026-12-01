@@ -1,0 +1,783 @@
+
+{
+  "CardName" : {
+    "zh" : "\u5730\u8863\u7C89",
+    "en" : "Lichen Powder",
+    "ja" : "Lichen Powder"
+  },
+  "CardImage" : {
+    "FileName" : "CardData__BogMyrtleLeavesPowder__CardImage"
+  },
+  "CardType"  : 0,
+  "ObjectWeight" : 16.66,
+  "WeightReductionWhenEquipped" : 0.0,
+  "TradingValue"                : 50.0,
+  "CardTags"                    : [
+    {
+      "key" : "tag_Boilable",
+      "type" : "CardTag",
+      "count" : 213,
+      "name"  : {
+        "zh" : "\u53EF\u716E\u7684",
+        "en" : "Boilable",
+        "ja" : "\u8339\u3067\u308C\u308B"
+      }
+    },
+    {
+      "key" : "tag_Powder",
+      "type" : "CardTag",
+      "count" : 36,
+      "name"  : {
+        "zh" : "\u7C89\u672B",
+        "en" : "Powder",
+        "ja" : "\u30D1\u30A6\u30C0\u30FC"
+      }
+    }
+  ],
+  "MapStructureType"            : 0,
+  "SpiceTags"                   : [
+    {
+      "key" : "Spice_Fireroot",
+      "type" : "SpiceTag",
+      "icon" : "CardData__FirerootPowder__CardImage",
+      "name" : {
+        "zh" : "\u706B\u6839",
+        "en" : "Fireroot",
+        "ja" : "\u30D5\u30A1\u30A4\u30E4\u30FC\u30EB\u30FC\u30C8"
+      }
+    }
+  ],
+  "FlavourFadeRate"             : 0.0,
+  "AlwaysUpdate"                : true,
+  "CanBeTrashed"                : true,
+  "ToggleablePiling"            : true,
+  "DoesNotPinAutomatically"     : true,
+  "SpoilageTime"                : {
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 3600.0,
+    "RatePerDaytimePoint"  : 0.5,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 1,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OverrideIcon"          : {
+      "FileName" : "CardData__AcornDoughRaw__SpoilageTime-OverrideIcon"
+    },
+    "OnZeroNotification"    : 0,
+    "OnZero"                : {
+      "DaytimeCost" : 0,
+      "UseMiniTicks" : 0,
+      "ReceivingCardChanges" : {
+        "ModType" : 2,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0
+      },
+      "FadeToBlack"          : 0,
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
+    },
+    "HasActionOnFull"       : true,
+    "OnFullNotification"    : 1,
+    "OnFull"                : {
+      "DaytimeCost" : 0,
+      "UseMiniTicks" : 0,
+      "ReceivingCardChanges" : {
+        "ModType" : 2,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0
+      },
+      "FadeToBlack"          : 0,
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
+    },
+    "FloatValue"            : 0.0,
+    "durabilityKey"         : "SpoilageTime",
+    "_rateModifications"    : [
+      {
+        "source" : {
+          "key" : "ClayBowl",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CookingRecipeGroup__BowlsCookingGroup__DefaultImages-0",
+          "name"     : {
+            "zh" : "\u9676\u7897",
+            "en" : "Clay Bowl",
+            "ja" : "\u7C98\u571F\u306E\u30DC\u30A6\u30EB"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u716E",
+          "en" : "Action: Boil",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u8339\u3067\u308B"
+        },
+        "value"       : {
+          "x" : -1.625,
+          "y" : -1.625
+        }
+      },
+      {
+        "source" : {
+          "key" : "ClayCauldron",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Bp_ClayCauldron__CardImage",
+          "name"     : {
+            "zh" : "\u7C98\u571F\u5927\u9505",
+            "en" : "Clay Cauldron",
+            "ja" : "\u7C98\u571F\u306E\u934B"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u716E",
+          "en" : "Action: Boil",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABoil"
+        },
+        "value"       : {
+          "x" : -1.625,
+          "y" : -1.625
+        }
+      },
+      {
+        "source" : {
+          "key" : "CookingPot",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Bp_CookingPot__CardImage",
+          "name"     : {
+            "zh" : "\u70F9\u996A\u9505",
+            "en" : "Cooking Pot",
+            "ja" : "\u6599\u7406\u30DD\u30C3\u30C8"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u716E",
+          "en" : "Action: Boil",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u8339\u3067\u308B"
+        },
+        "value"       : {
+          "x" : -1.625,
+          "y" : -1.625
+        }
+      }
+    ]
+  },
+  "UsageDurability"             : {
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 0.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 0,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "HasActionOnZero"       : true,
+    "OnZeroNotification"    : 0,
+    "OnZero"                : {
+      "DaytimeCost" : 0,
+      "UseMiniTicks" : 0,
+      "ReceivingCardChanges" : {
+        "ModType" : 3,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0
+      },
+      "FadeToBlack"          : 0,
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
+    },
+    "OnFullNotification"    : 0,
+    "FloatValue"            : 2.0,
+    "durabilityKey"         : "UsageDurability"
+  },
+  "FuelCapacity"                : {
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 0.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 0,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OnZeroNotification"    : 0,
+    "OnFullNotification"    : 0,
+    "FloatValue"            : 0.0,
+    "durabilityKey"         : "FuelCapacity",
+    "_rateModifications"    : [
+      {
+        "source" : {
+          "key" : "ClayBowl",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CookingRecipeGroup__BowlsCookingGroup__DefaultImages-0",
+          "name"     : {
+            "zh" : "\u9676\u7897",
+            "en" : "Clay Bowl",
+            "ja" : "\u7C98\u571F\u306E\u30DC\u30A6\u30EB"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u716E",
+          "en" : "Action: Boil",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u8339\u3067\u308B"
+        },
+        "value"       : {
+          "x" : 200.0,
+          "y" : 200.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "ClayCauldron",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Bp_ClayCauldron__CardImage",
+          "name"     : {
+            "zh" : "\u7C98\u571F\u5927\u9505",
+            "en" : "Clay Cauldron",
+            "ja" : "\u7C98\u571F\u306E\u934B"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u716E",
+          "en" : "Action: Boil",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABoil"
+        },
+        "value"       : {
+          "x" : 200.0,
+          "y" : 200.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "CookingPot",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Bp_CookingPot__CardImage",
+          "name"     : {
+            "zh" : "\u70F9\u996A\u9505",
+            "en" : "Cooking Pot",
+            "ja" : "\u6599\u7406\u30DD\u30C3\u30C8"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u716E",
+          "en" : "Action: Boil",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u8339\u3067\u308B"
+        },
+        "value"       : {
+          "x" : 200.0,
+          "y" : 200.0
+        }
+      }
+    ]
+  },
+  "Progress"                    : {
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 336.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 0,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OnZeroNotification"    : 0,
+    "HasActionOnFull"       : true,
+    "OnFullNotification"    : 1,
+    "OnFull"                : {
+      "DaytimeCost" : 0,
+      "UseMiniTicks" : 0,
+      "ReceivingCardChanges" : {
+        "ModType" : 2,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0
+      },
+      "FadeToBlack"          : 0,
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
+    },
+    "FloatValue"            : 0.0,
+    "durabilityKey"         : "Progress"
+  },
+  "LiquidEvaporationRate"       : 0.0,
+  "SpecialDurability1"          : {
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 1.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 3,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OverrideIcon"          : {
+      "FileName" : "CardData__AcornFlourRaw__SpecialDurability1-OverrideIcon"
+    },
+    "OnZeroNotification"    : 0,
+    "HasActionOnFull"       : true,
+    "OnFullNotification"    : 0,
+    "OnFull"                : {
+      "DaytimeCost" : 0,
+      "UseMiniTicks" : 0,
+      "ReceivingCardChanges" : {
+        "ModType" : 2,
+        "TransformInto" : {
+          "key" : "FirerootBoiled",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__CattailRootBoiled__CardImage",
+          "name"     : {
+            "zh" : "\u716E\u719F\u7684\u706B\u6839",
+            "en" : "Boiled Fireroot",
+            "ja" : "\u8339\u3067\u305F\u30D5\u30A1\u30A4\u30E4\u30FC\u30EB\u30FC\u30C8"
+          }
+        },
+        "TransformToLiquidQuantity" : 0.0,
+        "TransferSpoilage"          : true,
+        "TransferFuel"              : true,
+        "TransferSpecial2"          : true,
+        "TransferSpecial4"          : true,
+        "LiquidEffectScaling"       : 0
+      },
+      "FadeToBlack"          : 0,
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
+    },
+    "FloatValue"            : 0.0,
+    "durabilityKey"         : "SpecialDurability1"
+  },
+  "SpecialDurability2"          : {
+    "CardStatName" : {
+      "zh" : "\u54C1\u8D28",
+      "en" : "Quality",
+      "ja" : "Quality"
+    },
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 192.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 0,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OverrideIcon"          : {
+      "FileName" : "CardData__AcornDoughRaw__SpecialDurability2-OverrideIcon"
+    },
+    "OnZeroNotification"    : 0,
+    "OnFullNotification"    : 0,
+    "CountsForTradingValue" : true,
+    "FloatValue"            : 0.0,
+    "Active"                : true,
+    "durabilityKey"         : "SpecialDurability2",
+    "_rateModifications"    : [
+      {
+        "source" : {
+          "key" : "ClayCauldron",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Bp_ClayCauldron__CardImage",
+          "name"     : {
+            "zh" : "\u7C98\u571F\u5927\u9505",
+            "en" : "Clay Cauldron",
+            "ja" : "\u7C98\u571F\u306E\u934B"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u716E",
+          "en" : "Action: Boil",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABoil"
+        },
+        "value"       : {
+          "x" : 2.0,
+          "y" : 2.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "CookingPot",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Bp_CookingPot__CardImage",
+          "name"     : {
+            "zh" : "\u70F9\u996A\u9505",
+            "en" : "Cooking Pot",
+            "ja" : "\u6599\u7406\u30DD\u30C3\u30C8"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u716E",
+          "en" : "Action: Boil",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u8339\u3067\u308B"
+        },
+        "value"       : {
+          "x" : 2.0,
+          "y" : 2.0
+        }
+      }
+    ]
+  },
+  "SpecialDurability3"          : {
+    "CardStatName" : {
+      "zh" : "\u7814\u78E8",
+      "en" : "Mill",
+      "ja" : "Mill"
+    },
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 1.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 2,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OnZeroNotification"    : 0,
+    "OnFullNotification"    : 0,
+    "FloatValue"            : 0.0,
+    "Active"                : true,
+    "durabilityKey"         : "SpecialDurability3"
+  },
+  "SpecialDurability4"          : {
+    "CardStatName" : {
+      "zh" : "\u6CB8\u817E",
+      "en" : "Boil",
+      "ja" : "Boil"
+    },
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 1.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 3,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OverrideIcon"          : {
+      "FileName" : "CardData__AcornDoughRaw__SpecialDurability1-OverrideIcon"
+    },
+    "OnZeroNotification"    : 0,
+    "HasActionOnFull"       : true,
+    "OnFullNotification"    : 0,
+    "OnFull"                : {
+      "DaytimeCost" : 0,
+      "UseMiniTicks" : 0,
+      "ReceivingCardChanges" : {
+        "ModType" : 2,
+        "TransformInto" : {
+          "key" : "LichenMash",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "GuideEntry__GE_Lichen__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u5730\u8863\u7CCA",
+            "en" : "Lichen Mash",
+            "ja" : "Lichen Mash"
+          }
+        },
+        "TransformToLiquidQuantity" : 0.0,
+        "TransferSpoilage"          : true,
+        "TransferUsage"             : true,
+        "TransferFuel"              : true,
+        "TransferCharges"           : true,
+        "TransferSpecial1"          : true,
+        "TransferSpecial2"          : true,
+        "TransferSpecial3"          : true,
+        "TransferSpecial4"          : true,
+        "ModifyDurability"          : true,
+        "LiquidEffectScaling"       : 0
+      },
+      "FadeToBlack"          : 0,
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
+    },
+    "FloatValue"            : 0.0,
+    "Active"                : true,
+    "durabilityKey"         : "SpecialDurability4",
+    "_rateModifications"    : [
+      {
+        "source" : {
+          "key" : "ClayBowl",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CookingRecipeGroup__BowlsCookingGroup__DefaultImages-0",
+          "name"     : {
+            "zh" : "\u9676\u7897",
+            "en" : "Clay Bowl",
+            "ja" : "\u7C98\u571F\u306E\u30DC\u30A6\u30EB"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u716E",
+          "en" : "Action: Boil",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u8339\u3067\u308B"
+        },
+        "value"       : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "ClayCauldron",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Bp_ClayCauldron__CardImage",
+          "name"     : {
+            "zh" : "\u7C98\u571F\u5927\u9505",
+            "en" : "Clay Cauldron",
+            "ja" : "\u7C98\u571F\u306E\u934B"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u716E",
+          "en" : "Action: Boil",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABoil"
+        },
+        "value"       : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "CookingPot",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Bp_CookingPot__CardImage",
+          "name"     : {
+            "zh" : "\u70F9\u996A\u9505",
+            "en" : "Cooking Pot",
+            "ja" : "\u6599\u7406\u30DD\u30C3\u30C8"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u716E",
+          "en" : "Action: Boil",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u8339\u3067\u308B"
+        },
+        "value"       : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ]
+  },
+  "OnStatsChangeActions"        : [
+    {
+      "RepeatOptions" : 1,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Add QuernMillingBonus to Quality",
+        "en" : "Add QuernMillingBonus to Quality",
+        "ja" : "Add QuernMillingBonus to Quality"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredProgressPercent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredLiquidQuantity"  : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "Special2Change"            : {
+          "x" : 25.0,
+          "y" : 25.0
+        },
+        "StatInterpolatedDurabilityChanges" : [
+          {
+            "InputStat" : {
+              "key" : "QuernMillingBonus",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 76800.0,
+              "name" : {
+                "zh" : "\u77F3\u78E8\u7814\u78E8\u52A0\u6210",
+                "en" : "Quern Milling Bonus",
+                "ja" : "Quern Milling Bonus"
+              }
+            },
+            "OutputDurability" : 64,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 76800.0
+              },
+              "OutputValueRange" : {
+                "x" : 0.0,
+                "y" : 192.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    }
+  ],
+  "MaxLiquidCapacity"           : 0.0,
+  "MinQuantityLeftAfterATransfer" : 0.0,
+  "OpenOnTab"                     : 0,
+  "MaxWeightCapacity"             : 0.0,
+  "ContentWeightReduction"        : 0.0,
+  "UnlockNotifications"           : 0,
+  "BlueprintUnlockTicksCost"      : 0.0,
+  "ResearchedNotification"        : 0,
+  "BuildingDaytimeCost"           : 0,
+  "BuildingMiniTicks"             : 0,
+  "DeconstructDaytimeCost"        : 0,
+  "DeconstructMiniTicks"          : 0,
+  "RoadDirection"                 : 0,
+  "MainHandUse"                   : 0,
+  "OffHandUse"                    : 0,
+  "BothHandsUse"                  : 0,
+  "RequiredDistance"              : 0,
+  "RequiredWrestlingState"        : 0,
+  "RequiredAmbush"                : 0,
+  "RequiredSelfVulnerableState"   : 0,
+  "RequiredOpponentVulnerableState" : 0,
+  "ActionRange"                     : 0,
+  "AmmoUsageCost"                   : 0.0,
+  "WeaponReach"                     : 0.0,
+  "PlayerAddedCover"                : 0.0,
+  "EnemyAddedCover"                 : 0.0,
+  "PlayerAddedStealth"              : 0.0,
+  "EnemyAddedStealth"               : 0.0,
+  "type"                            : "CardData",
+  "key"                             : "LichenPowder",
+  "icon"                            : "CardData__BogMyrtleLeavesPowder__CardImage",
+  "name"                            : {
+    "zh" : "\u5730\u8863\u7C89",
+    "en" : "Lichen Powder",
+    "ja" : "Lichen Powder"
+  },
+  "tradingValueRange"               : {
+    "x" : 50.0,
+    "y" : 50.0
+  },
+  "_gotFrom"                        : [
+    {
+      "source" : {
+        "key" : "LichenDried",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Lichen__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5E72\u5730\u8863",
+          "en" : "Dried Lichen",
+          "ja" : "Dried Lichen"
+        }
+      },
+      "description" : {
+        "zh" : "Mill \u8FBE\u5230\u6700\u5927",
+        "en" : "Mill Full",
+        "ja" : "Mill \u30D5\u30EB"
+      }
+    },
+    {
+      "source" : {
+        "key" : "LichenDried",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Lichen__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5E72\u5730\u8863",
+          "en" : "Dried Lichen",
+          "ja" : "Dried Lichen"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
+      }
+    }
+  ],
+  "_transformTo"                    : [
+    {
+      "source" : {
+        "key" : "LichenMash",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Lichen__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5730\u8863\u7CCA",
+          "en" : "Lichen Mash",
+          "ja" : "Lichen Mash"
+        }
+      },
+      "description" : {
+        "zh" : "Boil \u8FBE\u5230\u6700\u5927",
+        "en" : "Boil Full",
+        "ja" : "Boil \u30D5\u30EB"
+      }
+    }
+  ],
+  "_containers"                     : [
+    {
+      "key" : "ClayBowl",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "CookingRecipeGroup__BowlsCookingGroup__DefaultImages-0",
+      "name"     : {
+        "zh" : "\u9676\u7897",
+        "en" : "Clay Bowl",
+        "ja" : "\u7C98\u571F\u306E\u30DC\u30A6\u30EB"
+      }
+    },
+    {
+      "key" : "ClayCauldron",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "CardData__Bp_ClayCauldron__CardImage",
+      "name"     : {
+        "zh" : "\u7C98\u571F\u5927\u9505",
+        "en" : "Clay Cauldron",
+        "ja" : "\u7C98\u571F\u306E\u934B"
+      }
+    },
+    {
+      "key" : "CookingPot",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "CardData__Bp_CookingPot__CardImage",
+      "name"     : {
+        "zh" : "\u70F9\u996A\u9505",
+        "en" : "Cooking Pot",
+        "ja" : "\u6599\u7406\u30DD\u30C3\u30C8"
+      }
+    },
+    {
+      "key" : "ClayJar_Fermenter",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "CardData__Bp_ClayJar__CardImage",
+      "name"     : {
+        "zh" : "\u5C0F\u9676\u7F50",
+        "en" : "Clay Jar",
+        "ja" : "\u7C98\u571F\u306E\u74F6"
+      }
+    }
+  ],
+  "_uuid"                           : "6aa1b1eec3eb5144fb5c325193230789"
+}

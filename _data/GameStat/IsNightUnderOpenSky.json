@@ -10,6 +10,8 @@
     "en" : "Moon is visible between 17:00 and 07:00 but only if OpenSky is on board",
     "ja" : "Dev?"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -26,7 +28,7 @@
           "Target" : {
             "key" : "tag_OpenSky",
             "type" : "CardTag",
-            "count" : 102,
+            "count" : 153,
             "name"  : {
               "zh" : "\u5F00\u9614\u7684\u5929\u7A7A",
               "en" : "Open Sky",
@@ -67,7 +69,7 @@
           "Stat" : {
             "key" : "MoonShapeVisible",
             "type" : "GameStat",
-            "icon" : "GameStat__MoonShapeVisible__Statuses-0-Icon",
+            "icon" : "GuideEntry__GE_MoonPhase__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 6.0,
             "name" : {
@@ -76,7 +78,9 @@
               "ja" : "\u6708\u9F62"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -100.0,
             "y" : -100.0
           }

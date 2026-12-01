@@ -1,0 +1,67 @@
+
+{
+  "ItemSelection" : {
+    "ItemPool" : [
+      {
+        "Target" : {
+          "Target" : {
+            "key" : "Bp_Sling",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_Sling__CardImage",
+            "name"     : {
+              "zh" : "\u6295\u77F3\u7D22",
+              "en" : "Sling",
+              "ja" : "Sling"
+            }
+          }
+        },
+        "Quantity" : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ],
+    "SearchPriority" : 1,
+    "OwnershipPriority" : 0,
+    "DutyPriority"      : 2,
+    "Containers"        : {
+      "CanLookInContainers" : true
+    },
+    "DebugItemSelection" : true
+  },
+  "AffectType"    : 4,
+  "SimpleAffectDuration" : 0,
+  "BpIngredientsSelection" : {
+    "SearchPriority" : 0,
+    "OwnershipPriority" : 1,
+    "DutyPriority"      : 0,
+    "Containers"        : {
+      "CanLookInContainers" : true,
+      "NOTAllowedContainers" : [
+        {
+          "Target" : {
+            "key" : "Bp_Sling",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_Sling__CardImage",
+            "name"     : {
+              "zh" : "\u6295\u77F3\u7D22",
+              "en" : "Sling",
+              "ja" : "Sling"
+            }
+          }
+        }
+      ]
+    },
+    "DebugItemSelection" : true
+  },
+  "key"                    : "Work on Bp_Sling (CardData)",
+  "type"                   : "NPCDutyAction",
+  "name"                   : {
+    "zh" : "\u5236\u4F5C\uFF1ASling",
+    "en" : "Work on Sling",
+    "ja" : "Work on Bp_Sling (CardData)"
+  },
+  "actionType"             : "AffectItemsDutyAction"
+}

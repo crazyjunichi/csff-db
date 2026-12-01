@@ -27,7 +27,7 @@
     {
       "key" : "tag_GardenableContainer",
       "type" : "CardTag",
-      "count" : 2,
+      "count" : 1,
       "name"  : {
         "zh" : "\u751F\u957F\u4E2D\u7684\u519C\u7530",
         "en" : "Growing Crop Field",
@@ -947,7 +947,7 @@
           "key" : "LQ_SpiritEarth",
           "type" : "CardData",
           "CardType" : 9,
-          "icon"     : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+          "icon"     : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
           "name"     : {
             "zh" : "\u5927\u5730\u7CBE\u9B44",
             "en" : "Earth Spirit",
@@ -1488,16 +1488,6 @@
             }
           },
           {
-            "key" : "LQ_Insecticide",
-            "type" : "CardData",
-            "CardType" : 9,
-            "name"     : {
-              "zh" : "\u6740\u866B\u5242",
-              "en" : "Insecticide",
-              "ja" : "\u6BBA\u866B\u5264"
-            }
-          },
-          {
             "key" : "LQ_Firebrew",
             "type" : "CardData",
             "CardType" : 9,
@@ -1546,22 +1536,11 @@
             "key" : "LQ_GarlicWater",
             "type" : "CardData",
             "CardType" : 9,
-            "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
             "name"     : {
               "zh" : "\u849C\u6C34",
               "en" : "Garlic Water",
               "ja" : "\u30CB\u30F3\u30CB\u30AF\u6C34"
-            }
-          },
-          {
-            "key" : "LQ_Fungicide",
-            "type" : "CardData",
-            "CardType" : 9,
-            "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
-            "name"     : {
-              "zh" : "\u9664\u83CC\u5242",
-              "en" : "Fungicide",
-              "ja" : "\u6BBA\u83CC\u5264"
             }
           }
         ]
@@ -1598,7 +1577,7 @@
             "key" : "LeavesDry",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__LeavesDry__CardImage",
+            "icon"     : "GuideEntry__GE_DryLeaves__OverrideIllustration",
             "name"     : {
               "zh" : "\u67AF\u53F6",
               "en" : "Dry Leaves",
@@ -1609,7 +1588,7 @@
             "key" : "MossDry",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__HealersMoss__CardImage",
+            "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
             "name"     : {
               "zh" : "\u5E72\u82D4\u85D3",
               "en" : "Dry Moss",
@@ -1678,7 +1657,7 @@
             "key" : "LQ_LeavesDry",
             "type" : "CardData",
             "CardType" : 9,
-            "icon"     : "CardData__LQ_LeavesDry__CardImage",
+            "icon"     : "GuideEntry__GE_BeddingMaterial__OverrideIllustration",
             "name"     : {
               "zh" : "\u67AF\u53F6",
               "en" : "Dry Leaves",
@@ -1742,7 +1721,7 @@
             "key" : "NeedlesDry",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+            "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
             "name"     : {
               "zh" : "\u5E72\u677E\u9488",
               "en" : "Dry Needles",
@@ -1753,7 +1732,7 @@
             "key" : "JuniperNeedlesDry",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+            "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
             "name"     : {
               "zh" : "\u5E72\u675C\u677E\u9488",
               "en" : "Dry Juniper Needles",
@@ -1822,7 +1801,7 @@
             "key" : "LQ_NeedlesDried",
             "type" : "CardData",
             "CardType" : 9,
-            "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+            "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
             "name"     : {
               "zh" : "\u5E72\u677E\u9488",
               "en" : "Dry Needles",
@@ -2255,7 +2234,7 @@
           "Stat" : {
             "key" : "Skill_Herbalism",
             "type" : "GameStat",
-            "icon" : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -2264,7 +2243,9 @@
               "ja" : "\u85AC\u8349\u5B66"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -2273,7 +2254,7 @@
           "Stat" : {
             "key" : "EarthAffinity",
             "type" : "GameStat",
-            "icon" : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
             "min"  : 0.0,
             "max"  : 1000.0,
             "name" : {
@@ -2282,11 +2263,13 @@
               "ja" : "\u5730\u306E\u89AA\u548C\u6027"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -2301,11 +2284,13 @@
               "ja" : "\u5730\u306E\u6B32\u6C42"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -18.0,
             "y" : -18.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -2320,11 +2305,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -2339,17 +2326,19 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -2358,11 +2347,13 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -4.0,
             "y" : -4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -2377,11 +2368,13 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges"          : {
@@ -2543,7 +2536,7 @@
           {
             "key" : "tag_OpenSky",
             "type" : "CardTag",
-            "count" : 102,
+            "count" : 153,
             "name"  : {
               "zh" : "\u5F00\u9614\u7684\u5929\u7A7A",
               "en" : "Open Sky",
@@ -2601,7 +2594,7 @@
           {
             "key" : "tag_Env_River",
             "type" : "CardTag",
-            "count" : 27,
+            "count" : 29,
             "name"  : {
               "zh" : "\u6CB3\u6D41\u5730\u5F62",
               "en" : "Used for the Flood System. It has to be on the Enviroment Card to be visible to nested Enviroments like Mud Hut. Do not move it to the location card. ",
@@ -2638,7 +2631,7 @@
             "Stat" : {
               "key" : "WaterLevel",
               "type" : "GameStat",
-              "icon" : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+              "icon" : "GuideEntry__GE_River__OverrideIllustration",
               "min"  : 0.0,
               "max"  : 7665.0,
               "name" : {
@@ -2741,7 +2734,7 @@
           {
             "key" : "tag_Inlands_Coniferous_HighAcidity",
             "type" : "CardTag",
-            "count" : 38,
+            "count" : 87,
             "name"  : {
               "zh" : "\u9AD8\u9178\u5EA6",
               "en" : "High Acidity",
@@ -2771,7 +2764,7 @@
           {
             "key" : "tag_Wetlands_HighAcidity",
             "type" : "CardTag",
-            "count" : 14,
+            "count" : 16,
             "name"  : {
               "zh" : "\u9AD8\u9178\u5EA6",
               "en" : "High Acidity",
@@ -3245,7 +3238,7 @@
         "key" : "LQ_SpiritEarth",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+        "icon"     : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
         "name"     : {
           "zh" : "\u5927\u5730\u7CBE\u9B44",
           "en" : "Earth Spirit",

@@ -1,0 +1,44 @@
+
+{
+  "OverrideModifiersTarget" : {
+    "TargetAgent" : {
+      "Target" : {
+        "key" : "Agent_Fox3",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_Fox1__AgentImage",
+        "name" : {
+          "zh" : "\u72D0\u72F8",
+          "en" : "Fox",
+          "ja" : "Fox"
+        }
+      }
+    },
+    "Method"      : 0
+  },
+  "NPCStatModifiers"        : [
+    {
+      "TargetStat" : {
+        "key" : "AgentBurrowAbandoned",
+        "type" : "NPCStat",
+        "name" : {
+          "zh" : "\u9057\u5F03\u6D1E\u7A74",
+          "en" : "AgentBurrowAbandoned",
+          "ja" : "AgentBurrowAbandoned"
+        }
+      },
+      "UseAssociatedAgent" : true,
+      "ValueChange"        : {
+        "x" : -1.0,
+        "y" : -1.0
+      }
+    }
+  ],
+  "key"                     : "Fox3ResetBurrowAbandoned",
+  "type"                    : "NPCDutyAction",
+  "name"                    : {
+    "zh" : "\u72D0\u72F83\u91CD\u7F6E\u5DE2\u7A74\u5E9F\u5F03",
+    "en" : "Fox3ResetBurrowAbandoned",
+    "ja" : "Fox3ResetBurrowAbandoned"
+  },
+  "actionType"              : "ChangeNPCStatDutyAction"
+}

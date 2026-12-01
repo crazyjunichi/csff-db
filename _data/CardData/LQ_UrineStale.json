@@ -21,7 +21,7 @@
     {
       "key" : "tag_Heatable",
       "type" : "CardTag",
-      "count" : 371,
+      "count" : 372,
       "name"  : {
         "zh" : "\u53EF\u52A0\u70ED\u7684",
         "en" : "Heatable",
@@ -206,7 +206,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__Antler__UsageDurability-OverrideIcon"
+      "FileName" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon"
     },
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
@@ -254,14 +254,8 @@
       "FileName" : "CardData__AcornDoughRaw__FuelCapacity-OverrideIcon"
     },
     "OnZeroNotification"    : 0,
-    "HasActionOnFull"       : true,
     "OnFullNotification"    : 0,
     "OnFull"                : {
-      "ActionName" : {
-        "zh" : "\u8F6C\u5316\u6210\u6C64",
-        "en" : "Turn to broth",
-        "ja" : "\u716E\u6C41\u306B\u3059\u308B"
-      },
       "DaytimeCost" : 0,
       "UseMiniTicks" : 0,
       "RequiredReceivingContainerTag" : [
@@ -421,7 +415,7 @@
           "key" : "KilnExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u7A91\u7089",
             "en" : "Kiln",
@@ -465,7 +459,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -548,7 +542,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__AppleweedPlantedDormant__SpecialDurability2-OverrideIcon"
+      "FileName" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-SpecialDurability2-OverrideIcon"
     },
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
@@ -610,7 +604,9 @@
               "ja" : "\u5410\u304D\u6C17"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 12.0,
             "y" : 12.0
           }
@@ -619,7 +615,7 @@
           "Stat" : {
             "key" : "Headache",
             "type" : "GameStat",
-            "icon" : "GameStat__Headache__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_IbotenicAcid__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 48.0,
             "name" : {
@@ -628,7 +624,9 @@
               "ja" : "\u982D\u75DB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 12.0,
             "y" : 12.0
           }
@@ -698,7 +696,7 @@
           {
             "key" : "tag_ContainerOpenSmall",
             "type" : "CardTag",
-            "count" : 9,
+            "count" : 8,
             "name"  : {
               "zh" : "\u5C0F\u578B\u655E\u53E3\u5BB9\u5668",
               "en" : "Small Open Container",
@@ -750,7 +748,7 @@
           {
             "key" : "tag_ContainerOpenLarge",
             "type" : "CardTag",
-            "count" : 10,
+            "count" : 9,
             "name"  : {
               "zh" : "\u5927\u578B\u655E\u53E3\u5BB9\u5668",
               "en" : "Large Open Container",
@@ -846,7 +844,7 @@
         "key" : "MeatIntestinesRawDirty",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatIntestinesRaw__CardImage",
+        "icon"     : "GuideEntry__GE_ParasiticGutInfection__OverrideIllustration",
         "name"     : {
           "zh" : "\u8840\u6C61\u80A0\u5B50",
           "en" : "Dirty Intestines",
@@ -990,7 +988,7 @@
         "key" : "OLD_SkinLeather",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__UsageDurability-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
         "name"     : {
           "zh" : "\u76AE\u9769",
           "en" : "Leather",
@@ -1080,7 +1078,7 @@
         "key" : "SkinLeatherVeryLarge",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__UsageDurability-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
         "name"     : {
           "zh" : "\u7279\u5927\u5757\u76AE\u9769",
           "en" : "Very Large Leather",
@@ -1091,6 +1089,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6DA4",
         "en" : "Action: Wash",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6D17\u3046"
+      }
+    },
+    {
+      "source" : {
+        "key" : "WoolRaw",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Fibers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u751F\u7F8A\u6BDB",
+          "en" : "Raw Wool",
+          "ja" : "Raw Wool"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AWash Raw Wool",
+        "en" : "Action: Wash Raw Wool",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWash Raw Wool"
       }
     },
     {
@@ -1164,23 +1180,6 @@
         "zh" : "\u53D8\u8D28 \u8FBE\u5230\u6700\u5927",
         "en" : "Staleness Full",
         "ja" : "\u719F\u6210\u5EA6 \u30D5\u30EB"
-      }
-    },
-    {
-      "source" : {
-        "key" : "OLD_LQ_StewWater",
-        "type" : "CardData",
-        "CardType" : 9,
-        "name"     : {
-          "zh" : "\u6C34",
-          "en" : "Water",
-          "ja" : "\u6C34"
-        }
-      },
-      "description" : {
-        "zh" : "\u6DB2\u4F53\u6E29\u5EA6 \u8FBE\u5230\u6700\u5927",
-        "en" : "Liquid Temperature Full",
-        "ja" : "\u6DB2\u4F53\u6E29\u5EA6 \u30D5\u30EB"
       }
     }
   ],

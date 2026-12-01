@@ -11,7 +11,7 @@
     "ja" : "\u65E5\u5149\u3092\u907F\u3051\u3066\u4FDD\u7BA1\u3059\u3079\u304D\u731B\u6BD2\u6027\u306E\u7269\u8CEA\u3002\n\n\u7C89\u7815\u3059\u308B\u3068\u3001\u308B\u3064\u307C\u5185\u3067\u30B4\u30FC\u30B9\u30C8\u30D6\u30ED\u30F3\u30BA\u3092\u4F5C\u308B\u6750\u6599\u3068\u3057\u3066\u4F7F\u7528\u3067\u304D\u308B\u3002"
   },
   "CardImage"       : {
-    "FileName" : "CardData__WitchstoneDead__CardImage"
+    "FileName" : "GuideEntry__GE_DeadWitchstone__OverrideIllustration"
   },
   "CardType"        : 0,
   "ObjectWeight"    : 100.0,
@@ -78,7 +78,7 @@
                 "key" : "Twigs",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__Twigs__CardImage",
+                "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u679D",
                   "en" : "Twigs",
@@ -195,7 +195,7 @@
           "key" : "WitchstoneDead",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__WitchstoneDead__CardImage",
+          "icon"     : "GuideEntry__GE_DeadWitchstone__OverrideIllustration",
           "name"     : {
             "zh" : "\u8870\u8D25\u5DEB\u77F3",
             "en" : "Dead Witchstone",
@@ -217,7 +217,7 @@
           "key" : "WitchstoneDead",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__WitchstoneDead__CardImage",
+          "icon"     : "GuideEntry__GE_DeadWitchstone__OverrideIllustration",
           "name"     : {
             "zh" : "\u8870\u8D25\u5DEB\u77F3",
             "en" : "Dead Witchstone",
@@ -303,7 +303,7 @@
                 "key" : "GreenstoneSlag",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__GreenstoneSlag__CardImage",
+                "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u7EFF\u7089\u77F3",
                   "en" : "Greenstone Slag",
@@ -383,7 +383,7 @@
             "count" : 39,
             "name"  : {
               "zh" : "\u9524",
-              "en" : "Hammer",
+              "en" : "Hammering Tool",
               "ja" : "\u30CF\u30F3\u30DE\u30FC"
             }
           }
@@ -433,7 +433,7 @@
           "TriggerTag" : {
             "key" : "tag_EnvIndoors",
             "type" : "CardTag",
-            "count" : 50,
+            "count" : 81,
             "name"  : {
               "zh" : "\u5BA4\u5185",
               "en" : "Indoors",
@@ -448,7 +448,7 @@
           "Stat" : {
             "key" : "Skill_Herbalism",
             "type" : "GameStat",
-            "icon" : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -457,7 +457,9 @@
               "ja" : "\u85AC\u8349\u5B66"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -475,7 +477,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           }
@@ -493,11 +497,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -512,17 +518,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -531,13 +539,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -546,11 +556,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "InterpolatedStatModifications" : [
@@ -568,7 +580,9 @@
               "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u4E2D\u6BD2"
             }
           },
-          "Value"           : {
+          "TargetMode"      : 0,
+          "AdjacentDirections" : 0,
+          "Value"              : {
             "Active" : true,
             "InputValueRange" : {
               "x" : 0.0,
@@ -589,7 +603,7 @@
           "key" : "WitchstoneDustDead",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__WitchstoneDustDead__CardImage",
+          "icon"     : "GuideEntry__GE_DeadWitchstoneDust__OverrideIllustration",
           "name"     : {
             "zh" : "\u8870\u8D25\u5DEB\u77F3\u7C89\u672B",
             "en" : "Dead Witchstone Dust",
@@ -615,7 +629,7 @@
             "key" : "StoneMortarAndPestle",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__StoneMortarAndPestle__CardImage",
+            "icon"     : "GuideEntry__GE_StoneMortarAndPestle__OverrideIllustration",
             "name"     : {
               "zh" : "\u77F3\u81FC\u548C\u77F3\u6775",
               "en" : "Stone Mortar and Pestle",
@@ -669,7 +683,7 @@
           "TriggerTag" : {
             "key" : "tag_EnvIndoors",
             "type" : "CardTag",
-            "count" : 50,
+            "count" : 81,
             "name"  : {
               "zh" : "\u5BA4\u5185",
               "en" : "Indoors",
@@ -684,7 +698,7 @@
           "Stat" : {
             "key" : "Skill_Herbalism",
             "type" : "GameStat",
-            "icon" : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -693,7 +707,9 @@
               "ja" : "\u85AC\u8349\u5B66"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -711,7 +727,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           }
@@ -729,11 +747,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -748,17 +768,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -767,13 +789,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -782,11 +806,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "InterpolatedStatModifications" : [
@@ -804,7 +830,9 @@
               "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u4E2D\u6BD2"
             }
           },
-          "Value"           : {
+          "TargetMode"      : 0,
+          "AdjacentDirections" : 0,
+          "Value"              : {
             "Active" : true,
             "InputValueRange" : {
               "x" : 0.0,
@@ -825,7 +853,7 @@
           "key" : "WitchstoneDustDead",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__WitchstoneDustDead__CardImage",
+          "icon"     : "GuideEntry__GE_DeadWitchstoneDust__OverrideIllustration",
           "name"     : {
             "zh" : "\u8870\u8D25\u5DEB\u77F3\u7C89\u672B",
             "en" : "Dead Witchstone Dust",
@@ -853,7 +881,7 @@
             "count" : 39,
             "name"  : {
               "zh" : "\u9524",
-              "en" : "Hammer",
+              "en" : "Hammering Tool",
               "ja" : "\u30CF\u30F3\u30DE\u30FC"
             }
           }
@@ -903,7 +931,7 @@
           "Stat" : {
             "key" : "Skill_Herbalism",
             "type" : "GameStat",
-            "icon" : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -912,7 +940,9 @@
               "ja" : "\u85AC\u8349\u5B66"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -930,7 +960,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           }
@@ -948,11 +980,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -967,17 +1001,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -986,13 +1022,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1001,11 +1039,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "InterpolatedStatModifications" : [
@@ -1023,7 +1063,9 @@
               "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u4E2D\u6BD2"
             }
           },
-          "Value"           : {
+          "TargetMode"      : 0,
+          "AdjacentDirections" : 0,
+          "Value"              : {
             "Active" : true,
             "InputValueRange" : {
               "x" : 0.0,
@@ -1044,7 +1086,7 @@
           "key" : "WitchstoneDustDead",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__WitchstoneDustDead__CardImage",
+          "icon"     : "GuideEntry__GE_DeadWitchstoneDust__OverrideIllustration",
           "name"     : {
             "zh" : "\u8870\u8D25\u5DEB\u77F3\u7C89\u672B",
             "en" : "Dead Witchstone Dust",
@@ -1070,7 +1112,7 @@
             "key" : "StoneMortarAndPestle",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__StoneMortarAndPestle__CardImage",
+            "icon"     : "GuideEntry__GE_StoneMortarAndPestle__OverrideIllustration",
             "name"     : {
               "zh" : "\u77F3\u81FC\u548C\u77F3\u6775",
               "en" : "Stone Mortar and Pestle",
@@ -1124,7 +1166,7 @@
           "Stat" : {
             "key" : "Skill_Herbalism",
             "type" : "GameStat",
-            "icon" : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -1133,7 +1175,9 @@
               "ja" : "\u85AC\u8349\u5B66"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -1151,7 +1195,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           }
@@ -1169,11 +1215,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1188,17 +1236,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1207,13 +1257,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1222,11 +1274,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "InterpolatedStatModifications" : [
@@ -1244,7 +1298,9 @@
               "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u4E2D\u6BD2"
             }
           },
-          "Value"           : {
+          "TargetMode"      : 0,
+          "AdjacentDirections" : 0,
+          "Value"              : {
             "Active" : true,
             "InputValueRange" : {
               "x" : 0.0,
@@ -1265,7 +1321,7 @@
           "key" : "WitchstoneDustDead",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__WitchstoneDustDead__CardImage",
+          "icon"     : "GuideEntry__GE_DeadWitchstoneDust__OverrideIllustration",
           "name"     : {
             "zh" : "\u8870\u8D25\u5DEB\u77F3\u7C89\u672B",
             "en" : "Dead Witchstone Dust",
@@ -1315,7 +1371,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "WitchstoneDead",
-  "icon"                            : "CardData__WitchstoneDead__CardImage",
+  "icon"                            : "GuideEntry__GE_DeadWitchstone__OverrideIllustration",
   "name"                            : {
     "zh" : "\u8870\u8D25\u5DEB\u77F3",
     "en" : "Dead Witchstone",
@@ -1327,7 +1383,7 @@
         "key" : "Witchstone",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Witchstone__CardImage",
+        "icon"     : "GuideEntry__GE_Witchstone__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DEB\u77F3",
           "en" : "Witchstone",
@@ -1347,7 +1403,7 @@
         "key" : "WitchstoneDustDead",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WitchstoneDustDead__CardImage",
+        "icon"     : "GuideEntry__GE_DeadWitchstoneDust__OverrideIllustration",
         "name"     : {
           "zh" : "\u8870\u8D25\u5DEB\u77F3\u7C89\u672B",
           "en" : "Dead Witchstone Dust",

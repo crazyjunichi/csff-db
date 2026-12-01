@@ -21,7 +21,7 @@
     {
       "key" : "tag_Preservable",
       "type" : "CardTag",
-      "count" : 383,
+      "count" : 412,
       "name"  : {
         "zh" : "\u53EF\u50A8\u5B58\u7684",
         "en" : "Preservable",
@@ -31,7 +31,7 @@
     {
       "key" : "tag_WildBigAnimal",
       "type" : "CardTag",
-      "count" : 24,
+      "count" : 42,
       "name"  : {
         "zh" : "\u5927\u578B\u91CE\u751F\u52A8\u7269",
         "en" : "Wild Big Animal",
@@ -51,7 +51,7 @@
     {
       "key" : "tag_Carcass",
       "type" : "CardTag",
-      "count" : 42,
+      "count" : 65,
       "name"  : {
         "zh" : "\u5C38\u4F53",
         "en" : "Carcass",
@@ -104,7 +104,7 @@
                 "key" : "RottenRemains",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__RavagedCrop__CardImage",
+                "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8150\u70C2\u7269",
                   "en" : "Rotten Remains",
@@ -165,7 +165,7 @@
                 "key" : "RottenRemains",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__RavagedCrop__CardImage",
+                "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8150\u70C2\u7269",
                   "en" : "Rotten Remains",
@@ -544,7 +544,7 @@
                 "key" : "RottenRemains",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__RavagedCrop__CardImage",
+                "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8150\u70C2\u7269",
                   "en" : "Rotten Remains",
@@ -848,8 +848,8 @@
             "count" : 11,
             "name"  : {
               "zh" : "\u5207\u5272\u5DE5\u5177",
-              "en" : "Cutter",
-              "ja" : "Cutter"
+              "en" : "Cutting Tool",
+              "ja" : "Cutting Tool"
             }
           }
         ]
@@ -978,7 +978,7 @@
                 "key" : "MeatRaw",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__MeatLungRaw__CardImage",
+                "icon"     : "GuideEntry__GE_BaitIngredient__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8089",
                   "en" : "Meat",
@@ -1050,7 +1050,7 @@
                 "key" : "MeatRaw",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__MeatLungRaw__CardImage",
+                "icon"     : "GuideEntry__GE_BaitIngredient__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8089",
                   "en" : "Meat",
@@ -1156,7 +1156,7 @@
                 "key" : "MeatBrainMush",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__MeatBrainMush__CardImage",
+                "icon"     : "GuideEntry__GE_BrainMush__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8111\u6D46",
                   "en" : "Brain Mush",
@@ -1170,10 +1170,10 @@
             },
             {
               "DroppedCard" : {
-                "key" : "TumourRaw",
+                "key" : "StrangeGrowthRaw",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__TumourBoiled__CardImage",
+                "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u751F\u589E\u751F\u7624",
                   "en" : "Strange Growth",
@@ -1260,7 +1260,9 @@
               "ja" : "\u9769\u52A0\u5DE5\u306E\u30B9\u30AD\u30EB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -1278,7 +1280,9 @@
               "ja" : "\u89E3\u4F53"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -1296,11 +1300,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1315,7 +1321,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 35.0,
             "y" : 35.0
           }
@@ -1324,7 +1332,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1333,11 +1341,13 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -8.0,
             "y" : -8.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1352,7 +1362,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -1370,7 +1382,9 @@
               "ja" : "\u30AD\u30C4\u30CD\u306E\u6B32\u6C42"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -96.0,
             "y" : -96.0
           }
@@ -1388,11 +1402,13 @@
               "ja" : "\u72FC\u306E\u6B32\u6C42"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -24.0,
             "y" : -24.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "InterpolatedStatModifications" : [
@@ -1410,7 +1426,9 @@
               "ja" : "Hollowness"
             }
           },
-          "Value"           : {
+          "TargetMode"      : 0,
+          "AdjacentDirections" : 0,
+          "Value"              : {
             "Active" : true,
             "InputValueRange" : {
               "x" : 0.0,
@@ -1447,7 +1465,7 @@
             {
               "key" : "tag_EnvIndoors",
               "type" : "CardTag",
-              "count" : 50,
+              "count" : 81,
               "name"  : {
                 "zh" : "\u5BA4\u5185",
                 "en" : "Indoors",
@@ -1570,7 +1588,9 @@
               "ja" : "\u7363\u306E\u89AA\u548C\u6027"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 25.0,
             "y" : 25.0
           }
@@ -1588,11 +1608,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1607,7 +1629,9 @@
               "ja" : "\u6D1E\u5BDF\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.1,
             "y" : 0.1
           }
@@ -1684,7 +1708,7 @@
             "max"  : 300.0,
             "name" : {
               "zh" : "\u7CBE\u795E\u5931\u5E38",
-              "en" : "Altered Mindstate",
+              "en" : "Altered Mind State",
               "ja" : "\u5909\u308F\u3063\u305F\u7CBE\u795E\u72B6\u614B"
             }
           },
@@ -1804,11 +1828,13 @@
               "ja" : "\u610F\u5FD7\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -50.0,
             "y" : -50.0
           },
-          "IgnoreNovelty" : true
+          "IgnoreNovelty"      : true
         },
         {
           "Stat" : {
@@ -1823,7 +1849,9 @@
               "ja" : "\u7363\u306E\u89AA\u548C\u6027"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 12.0,
             "y" : 12.0
           }
@@ -1841,7 +1869,9 @@
               "ja" : "\u30AD\u30C4\u30CD\u306E\u6B32\u6C42"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -96.0,
             "y" : -96.0
           }
@@ -1859,7 +1889,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1874,17 +1906,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -48.0,
             "y" : -48.0
           },
-          "IgnoreNovelty" : true
+          "IgnoreNovelty"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1893,13 +1927,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1908,11 +1944,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges"          : {
@@ -1943,7 +1981,9 @@
           "ja" : "\u6DF1\u3044"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 50.0,
         "y" : 50.0
       }
@@ -2092,7 +2132,7 @@
             "Tag" : {
               "key" : "Spice_JuniperBerries",
               "type" : "SpiceTag",
-              "icon" : "CardData__JuniperberriesCrushed__CardImage",
+              "icon" : "GuideEntry__GE_CrushedJuniperBerries__OverrideIllustration",
               "name" : {
                 "zh" : "\u675C\u677E\u5B50",
                 "en" : "Juniper Berries",
@@ -2279,6 +2319,23 @@
         "en" : "NPC Action",
         "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
       }
+    },
+    {
+      "source" : {
+        "key" : "Agent_Fox3",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_Fox1__AgentImage",
+        "name" : {
+          "zh" : "\u72D0\u72F8",
+          "en" : "Fox",
+          "ja" : "Fox"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      }
     }
   ],
   "_useFor"                              : [
@@ -2341,7 +2398,7 @@
         "key" : "SnareTrapTriggered",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SnareTrapTriggered__CardImage",
+        "icon"     : "GuideEntry__GE_SnareTrap__OverrideIllustration",
         "name"     : {
           "zh" : "\u5957\u7D22\u9677\u9631",
           "en" : "Snare Trap",
@@ -2379,7 +2436,7 @@
         "key" : "RottenRemains",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RavagedCrop__CardImage",
+        "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u8150\u70C2\u7269",
           "en" : "Rotten Remains",
@@ -2487,7 +2544,7 @@
         "key" : "MeatRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatLungRaw__CardImage",
+        "icon"     : "GuideEntry__GE_BaitIngredient__OverrideIllustration",
         "name"     : {
           "zh" : "\u8089",
           "en" : "Meat",
@@ -2541,7 +2598,7 @@
         "key" : "MeatBrainMush",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatBrainMush__CardImage",
+        "icon"     : "GuideEntry__GE_BrainMush__OverrideIllustration",
         "name"     : {
           "zh" : "\u8111\u6D46",
           "en" : "Brain Mush",
@@ -2556,10 +2613,10 @@
     },
     {
       "source" : {
-        "key" : "TumourRaw",
+        "key" : "StrangeGrowthRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u589E\u751F\u7624",
           "en" : "Strange Growth",
@@ -2611,7 +2668,7 @@
       "key" : "SnareTrapTriggered",
       "type" : "CardData",
       "CardType" : 2,
-      "icon"     : "CardData__SnareTrapTriggered__CardImage",
+      "icon"     : "GuideEntry__GE_SnareTrap__OverrideIllustration",
       "name"     : {
         "zh" : "\u5957\u7D22\u9677\u9631",
         "en" : "Snare Trap",

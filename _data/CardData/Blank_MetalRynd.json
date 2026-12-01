@@ -67,7 +67,7 @@
     {
       "key" : "tag_Heatable",
       "type" : "CardTag",
-      "count" : 371,
+      "count" : 372,
       "name"  : {
         "zh" : "\u53EF\u52A0\u70ED\u7684",
         "en" : "Heatable",
@@ -77,7 +77,7 @@
     {
       "key" : "tag_SmeltsAt1100",
       "type" : "CardTag",
-      "count" : 61,
+      "count" : 70,
       "name"  : {
         "zh" : "\u7194\u70B91100",
         "en" : "tag_SmeltsAt1100",
@@ -87,7 +87,7 @@
     {
       "key" : "tag_ToolBlank",
       "type" : "CardTag",
-      "count" : 21,
+      "count" : 22,
       "name"  : {
         "zh" : "\u5DE5\u5177\u576F",
         "en" : "Copper Tool Shape",
@@ -97,7 +97,7 @@
     {
       "key" : "tag_TraderInterestX2Metal",
       "type" : "CardTag",
-      "count" : 93,
+      "count" : 100,
       "name"  : {
         "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u91D1\u5C5E)",
         "en" : "tag_MetalTraderInterest",
@@ -177,7 +177,7 @@
                 "key" : "Twigs",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__Twigs__CardImage",
+                "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u679D",
                   "en" : "Twigs",
@@ -620,7 +620,7 @@
           "key" : "KilnExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u7A91\u7089",
             "en" : "Kiln",
@@ -664,7 +664,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -720,7 +720,7 @@
                 "key" : "MetalBarUnfinished",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+                "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
                   "en" : "Unfinished Metal Bar",
@@ -1039,7 +1039,7 @@
           "key" : "MetalBarFinished",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+          "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
           "name"     : {
             "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u952D",
             "en" : "Heated Metal Bar",
@@ -1086,7 +1086,7 @@
           "key" : "MetalBarFinished",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+          "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
           "name"     : {
             "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u952D",
             "en" : "Heated Metal Bar",
@@ -1184,7 +1184,7 @@
           "key" : "MetalBarFinished",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+          "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
           "name"     : {
             "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u952D",
             "en" : "Heated Metal Bar",
@@ -1293,7 +1293,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1348,7 +1348,9 @@
               "ja" : "\u935B\u9020"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -1366,11 +1368,13 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1385,11 +1389,13 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -2.0,
             "y" : -2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1404,11 +1410,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1423,7 +1431,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           }
@@ -1432,7 +1442,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1441,17 +1451,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -12.0,
             "y" : -12.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1460,11 +1472,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -183.0,
             "y" : -183.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1479,7 +1493,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -1810,11 +1826,13 @@
               "ja" : "Quality Bonus"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -100.0,
             "y" : -100.0
           },
-          "InstantModifier" : true
+          "InstantModifier"    : true
         }
       ],
       "InterpolatedStatModifications" : [
@@ -1831,7 +1849,9 @@
               "ja" : "Quality Bonus"
             }
           },
-          "Value"           : {
+          "TargetMode"      : 0,
+          "AdjacentDirections" : 0,
+          "Value"              : {
             "Active" : true,
             "InputValueRange" : {
               "x" : 0.0,
@@ -2312,7 +2332,7 @@
         "key" : "MetalBarUnfinished",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+        "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
         "name"     : {
           "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
           "en" : "Unfinished Metal Bar",

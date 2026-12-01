@@ -10,6 +10,8 @@
     "en" : "Tracks how many winters have begun and caps at level 6.",
     "ja" : "Tracks how many winters have begun and caps at level 6."
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -76,7 +78,9 @@
               "ja" : "Base Temperature"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           }
@@ -113,7 +117,9 @@
               "ja" : "Base Temperature"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -6.0,
             "y" : -6.0
           }
@@ -150,7 +156,9 @@
               "ja" : "Base Temperature"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -9.0,
             "y" : -9.0
           }
@@ -187,7 +195,9 @@
               "ja" : "Base Temperature"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -12.0,
             "y" : -12.0
           }
@@ -224,7 +234,9 @@
               "ja" : "Base Temperature"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -15.0,
             "y" : -15.0
           }
@@ -396,6 +408,26 @@
     }
   ],
   "_requires"                   : [
+    {
+      "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 6.0
+      }
+    },
     {
       "source" : {
         "key" : "Tgr_Rainmaker",

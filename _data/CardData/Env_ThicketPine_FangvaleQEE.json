@@ -13,7 +13,7 @@
     {
       "key" : "NOT_USED_tag_FloodSafe",
       "type" : "CardTag",
-      "count" : 140,
+      "count" : 192,
       "name"  : {
         "zh" : "\u4E0D\u6015\u6D2A\u6C34",
         "en" : "Safe from Floods",
@@ -33,11 +33,41 @@
     {
       "key" : "tag_Env_WolfDrinkingArea",
       "type" : "CardTag",
-      "count" : 19,
+      "count" : 22,
       "name"  : {
         "zh" : "\u72FC\u7FA4\u996E\u6C34\u533A",
         "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
         "ja" : "Used for Agent Duties. Has to be on an Enviroment Card. "
+      }
+    },
+    {
+      "key" : "tag_Env_Altitude2",
+      "type" : "CardTag",
+      "count" : 42,
+      "name"  : {
+        "zh" : "Altitude2",
+        "en" : "Altitude2",
+        "ja" : "Altitude2"
+      }
+    },
+    {
+      "key" : "tag_Env_Outside",
+      "type" : "CardTag",
+      "count" : 149,
+      "name"  : {
+        "zh" : "\u5BA4\u5916",
+        "en" : "Outside",
+        "ja" : "Outside"
+      }
+    },
+    {
+      "key" : "tag_Env_HasCave",
+      "type" : "CardTag",
+      "count" : 17,
+      "name"  : {
+        "zh" : "Has Cave",
+        "en" : "Has Cave",
+        "ja" : "Has Cave"
       }
     }
   ],
@@ -284,7 +314,7 @@
         "key" : "StreamInvisibleQEE",
         "type" : "CardData",
         "CardType" : 13,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "Invisible Stream",
           "en" : "Invisible Stream",
@@ -327,7 +357,7 @@
         "key" : "TreeLargePine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLargePine__CardImage",
+        "icon"     : "GuideEntry__GE_PineTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811",
           "en" : "Pine Tree",
@@ -370,7 +400,7 @@
         "key" : "TreeSmallPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeSmallAlder__CardImage",
+        "icon"     : "GuideEntry__GE_SmallAlderTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u677E\u6811",
           "en" : "Small Pine Tree",
@@ -434,10 +464,46 @@
   "_gotFrom"                        : [
     {
       "source" : {
+        "key" : "ClearingPine_HeatherCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u77F3\u5357\u60AC\u5D16",
+          "en" : "Heather Cliffs",
+          "ja" : "Heather Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AEast",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AEast"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_HeatherCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u77F3\u5357\u60AC\u5D16",
+          "en" : "Heather Cliffs",
+          "ja" : "Heather Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ANorth",
+        "en" : "Action: North",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ANorth"
+      }
+    },
+    {
+      "source" : {
         "key" : "GrovePine_HowlingWoodsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u72FC\u568E\u5E7D\u5F84",
           "en" : "Howling Woods",
@@ -455,7 +521,7 @@
         "key" : "GrovePine_HowlingWoodsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u72FC\u568E\u5E7D\u5F84",
           "en" : "Howling Woods",
@@ -473,7 +539,7 @@
         "key" : "GrovePine_HowlingWoodsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u72FC\u568E\u5E7D\u5F84",
           "en" : "Howling Woods",
@@ -506,10 +572,28 @@
     },
     {
       "source" : {
+        "key" : "ThicketPine_FangvaleQEE",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__GrovePine_EasternWildWoods__CardImage",
+        "name"     : {
+          "zh" : "\u72FC\u7259\u8C37",
+          "en" : "Fangvale",
+          "ja" : "\u7259\u306E\u8C37"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AWest",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWest"
+      }
+    },
+    {
+      "source" : {
         "key" : "Path_FangvaleFromWolfCave",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
         "name"     : {
           "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
           "en" : "Exit (Open)",

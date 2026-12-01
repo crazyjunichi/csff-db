@@ -5,6 +5,8 @@
     "en" : "Land Sickness",
     "ja" : "\u9678\u9154\u3044"
   },
+  "Scope"    : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -54,7 +56,9 @@
               "ja" : "\u5410\u304D\u6C17"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.5,
             "y" : 0.5
           }
@@ -91,7 +95,9 @@
               "ja" : "\u5410\u304D\u6C17"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -128,7 +134,9 @@
               "ja" : "\u5410\u304D\u6C17"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 1.5,
             "y" : 1.5
           }
@@ -205,28 +213,6 @@
     }
   ],
   "_modifierRates"              : [
-    {
-      "source" : {
-        "key" : "Env_Coop",
-        "type" : "CardData",
-        "CardType" : 4,
-        "icon"     : "CardData__Coop__CardImage",
-        "name"     : {
-          "zh" : "\u7B3C\u5B50",
-          "en" : "Coop",
-          "ja" : "\u9CE5\u5C0F\u5C4B"
-        }
-      },
-      "description" : {
-        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u9646\u5730\u4E0D\u9002\u4FEE\u6B63",
-        "en" : "Passive Effect: Land Sickness Fix",
-        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ALand Sickness Fix"
-      },
-      "value"       : {
-        "x" : -8.0,
-        "y" : -8.0
-      }
-    },
     {
       "source" : {
         "key" : "Env_Enclosure",

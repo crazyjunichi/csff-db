@@ -6,7 +6,7 @@
     "ja" : "Yarn"
   },
   "CardImage" : {
-    "FileName" : "CardData__Bp_Yarn__CardImage"
+    "FileName" : "ContentPage____PageIllustration"
   },
   "CardType"  : 7,
   "ObjectWeight" : 0.0,
@@ -243,7 +243,7 @@
             "LiquidEffectScaling"       : 0
           },
           "AffectResultDurabilities" : {
-            "MaskValue" : 64
+            "MaskValue" : 96
           }
         }
       ]
@@ -264,13 +264,14 @@
       }
     }
   ],
-  "BlueprintResult"               : [
+  "IngredientDurabilityAveragesReplaceResultDurabilities" : true,
+  "BlueprintResult"                                       : [
     {
       "DroppedCard" : {
         "key" : "YarnFiber",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Bp_Yarn__CardImage",
+        "icon"     : "ContentPage____PageIllustration",
         "name"     : {
           "zh" : "\u7EBF\u56E2",
           "en" : "Yarn",
@@ -309,7 +310,7 @@
       }
     }
   ],
-  "BlueprintStatModifications"    : [
+  "BlueprintStatModifications"                            : [
     {
       "Stat" : {
         "key" : "Skill_Weaving",
@@ -323,7 +324,9 @@
           "ja" : "\u7E54\u7269"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 0.25,
         "y" : 0.25
       }
@@ -341,7 +344,9 @@
           "ja" : "\u6C5A\u308C"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
@@ -356,17 +361,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -375,13 +382,15 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -390,34 +399,36 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     }
   ],
-  "RoadDirection"                 : 0,
-  "MainHandUse"                   : 0,
-  "OffHandUse"                    : 0,
-  "BothHandsUse"                  : 0,
-  "RequiredDistance"              : 0,
-  "RequiredWrestlingState"        : 0,
-  "RequiredAmbush"                : 0,
-  "RequiredSelfVulnerableState"   : 0,
-  "RequiredOpponentVulnerableState" : 0,
-  "ActionRange"                     : 0,
-  "AmmoUsageCost"                   : 0.0,
-  "WeaponReach"                     : 0.0,
-  "PlayerAddedCover"                : 0.0,
-  "EnemyAddedCover"                 : 0.0,
-  "PlayerAddedStealth"              : 0.0,
-  "EnemyAddedStealth"               : 0.0,
-  "type"                            : "CardData",
-  "key"                             : "Bp_YarnFromTwine",
-  "icon"                            : "CardData__Bp_Yarn__CardImage",
-  "name"                            : {
+  "RoadDirection"                                         : 0,
+  "MainHandUse"                                           : 0,
+  "OffHandUse"                                            : 0,
+  "BothHandsUse"                                          : 0,
+  "RequiredDistance"                                      : 0,
+  "RequiredWrestlingState"                                : 0,
+  "RequiredAmbush"                                        : 0,
+  "RequiredSelfVulnerableState"                           : 0,
+  "RequiredOpponentVulnerableState"                       : 0,
+  "ActionRange"                                           : 0,
+  "AmmoUsageCost"                                         : 0.0,
+  "WeaponReach"                                           : 0.0,
+  "PlayerAddedCover"                                      : 0.0,
+  "EnemyAddedCover"                                       : 0.0,
+  "PlayerAddedStealth"                                    : 0.0,
+  "EnemyAddedStealth"                                     : 0.0,
+  "type"                                                  : "CardData",
+  "key"                                                   : "Bp_YarnFromTwine",
+  "icon"                                                  : "ContentPage____PageIllustration",
+  "name"                                                  : {
     "zh" : "\u7EBF\u56E2",
     "en" : "Yarn",
     "ja" : "Yarn"
   },
-  "_gotFrom"                        : [
+  "_gotFrom"                                              : [
     {
       "source" : {
         "key" : "Spindle",
@@ -437,13 +448,13 @@
       }
     }
   ],
-  "_transformTo"                    : [
+  "_transformTo"                                          : [
     {
       "source" : {
         "key" : "YarnFiber",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Bp_Yarn__CardImage",
+        "icon"     : "ContentPage____PageIllustration",
         "name"     : {
           "zh" : "\u7EBF\u56E2",
           "en" : "Yarn",
@@ -457,7 +468,7 @@
       }
     }
   ],
-  "_blueprintContainers"            : [
+  "_blueprintContainers"                                  : [
     {
       "key" : "Spindle",
       "type" : "CardData",
@@ -470,5 +481,5 @@
       }
     }
   ],
-  "_uuid"                           : "4f4035eb5f9889e4f87778b77a156476"
+  "_uuid"                                                 : "4f4035eb5f9889e4f87778b77a156476"
 }

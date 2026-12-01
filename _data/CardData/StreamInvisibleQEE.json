@@ -5,25 +5,46 @@
     "en" : "Invisible Stream",
     "ja" : "Invisible Stream"
   },
-  "CardImage" : {
-    "FileName" : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage"
-  },
-  "SeasonsArt" : {
-    "WinterArt" : {
-      "CardImage" : {
-        "FileName" : "CardData__FrozenRiver__CardImage"
+  "AlternateNames" : [
+    {
+      "StatConditions" : [
+        {
+          "Stat" : {
+            "key" : "SnowInvisible",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 480.0,
+            "name" : {
+              "zh" : "\u96EA(\u4E0D\u53EF\u89C1)",
+              "en" : "Snow Invisible",
+              "ja" : "Snow Invisible"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 49.0,
+            "y" : 480.0
+          }
+        }
+      ],
+      "Art"            : {
+        "CardImage" : {
+          "FileName" : "CardData__FrozenRiver__CardImage"
+        }
       }
     }
+  ],
+  "CardImage"      : {
+    "FileName" : "GuideEntry__GE_River__OverrideIllustration"
   },
-  "CardType"   : 13,
-  "ObjectWeight" : 0.0,
+  "CardType"       : 13,
+  "ObjectWeight"   : 0.0,
   "WeightReductionWhenEquipped" : 0.0,
   "TradingValue"                : 0.0,
   "CardTags"                    : [
     {
       "key" : "tag_ShallowWater",
       "type" : "CardTag",
-      "count" : 17,
+      "count" : 18,
       "name"  : {
         "zh" : "\u6D45\u6C34\u57DF",
         "en" : "Shallow Water",
@@ -33,7 +54,7 @@
     {
       "key" : "tag_WoundCleaningLocation",
       "type" : "CardTag",
-      "count" : 15,
+      "count" : 16,
       "name"  : {
         "zh" : "\u6CB3\u6D41",
         "en" : "River",
@@ -161,7 +182,7 @@
           "Stat" : {
             "key" : "WaterLevel",
             "type" : "GameStat",
-            "icon" : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+            "icon" : "GuideEntry__GE_River__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 7665.0,
             "name" : {
@@ -208,7 +229,7 @@
           "key" : "StreamQEE",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "\u6EAA\u6D41",
             "en" : "Stream",
@@ -252,7 +273,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "StreamInvisibleQEE",
-  "icon"                            : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+  "icon"                            : "GuideEntry__GE_River__OverrideIllustration",
   "name"                            : {
     "zh" : "Invisible Stream",
     "en" : "Invisible Stream",
@@ -264,7 +285,7 @@
         "key" : "StreamQEE",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6EAA\u6D41",
           "en" : "Stream",
@@ -322,7 +343,7 @@
         "key" : "StreamQEE",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6EAA\u6D41",
           "en" : "Stream",
@@ -338,6 +359,76 @@
   ],
   "_existInEnv"                     : [
     {
+      "key" : "Env_BarrenBirch_GoatRavine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u5C71\u7F8A\u6DF1\u8C37",
+        "en" : "Goat Ravine",
+        "ja" : "Goat Ravine"
+      }
+    },
+    {
+      "key" : "Env_BarrenPine_RockyStreams",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u788E\u77F3\u6EAA\u6D41",
+        "en" : "Rocky Streams",
+        "ja" : "Rocky Streams"
+      }
+    },
+    {
+      "key" : "Env_BarrenPine_WindCanyon",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u98CE\u8680\u5CE1\u8C37",
+        "en" : "Wind Canyon",
+        "ja" : "Wind Canyon"
+      }
+    },
+    {
+      "key" : "Env_Barren_HighPlateau",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u4E91\u4E0A\u9AD8\u539F",
+        "en" : "High Plateau",
+        "ja" : "High Plateau"
+      }
+    },
+    {
+      "key" : "Env_Barren_StaggeredRocks",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u53E0\u77F3\u5CA9\u7FA4",
+        "en" : "Staggered Rocks",
+        "ja" : "Staggered Rocks"
+      }
+    },
+    {
+      "key" : "Env_CaveStreamCave",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u6EAA\u7554\u6D1E\u7A74",
+        "en" : "Stream Cave",
+        "ja" : "Stream Cave"
+      }
+    },
+    {
+      "key" : "Env_ClearingBirch_CaveHollow",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u6D1E\u7A74\u5E7D\u8C37",
+        "en" : "Cave Hollow",
+        "ja" : "Cave Hollow"
+      }
+    },
+    {
       "key" : "Env_ClearingPine_DampHollow",
       "type" : "CardData",
       "CardType" : 4,
@@ -346,6 +437,46 @@
         "zh" : "\u6F6E\u6DA6\u5E7D\u8C37",
         "en" : "Damp Hollow",
         "ja" : "\u6E7F\u3063\u305F\u7AAA\u5730"
+      }
+    },
+    {
+      "key" : "Env_ClearingPine_GoatValley",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u5C71\u7F8A\u5E7D\u8C37",
+        "en" : "Goat Valley",
+        "ja" : "Goat Valley"
+      }
+    },
+    {
+      "key" : "Env_ClearingPine_SecretVale",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u79D8\u5883\u5E7D\u8C37",
+        "en" : "Secret Vale",
+        "ja" : "Secret Vale"
+      }
+    },
+    {
+      "key" : "Env_GrovePine_AntlerPass",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u9E7F\u89D2\u9698\u53E3",
+        "en" : "Antler Pass",
+        "ja" : "Antler Pass"
+      }
+    },
+    {
+      "key" : "Env_GrovePine_CliffPines",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u5D16\u7554\u677E\u6797",
+        "en" : "Cliff Pines",
+        "ja" : "Cliff Pines"
       }
     },
     {
@@ -369,6 +500,16 @@
       }
     },
     {
+      "key" : "Env_GrovePine_ReindeerWoods",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u9A6F\u9E7F\u6797\u6D77",
+        "en" : "Reindeer Woods",
+        "ja" : "Reindeer Woods"
+      }
+    },
+    {
       "key" : "Env_GrovePine_WolfPassQEE",
       "type" : "CardData",
       "CardType" : 4,
@@ -376,6 +517,16 @@
         "zh" : "\u72FC\u568E\u9698\u53E3",
         "en" : "Wolf Pass",
         "ja" : "\u72FC\u306E\u5CE0"
+      }
+    },
+    {
+      "key" : "Env_Permasnow_Icewall",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u51B0\u96EA\u9AD8\u5899",
+        "en" : "Icewall",
+        "ja" : "Icewall"
       }
     },
     {

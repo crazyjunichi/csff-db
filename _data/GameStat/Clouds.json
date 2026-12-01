@@ -5,6 +5,8 @@
     "en" : "Clouds",
     "ja" : "\u96F2"
   },
+  "Scope"    : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 350.0,
   "MinMaxValue"                 : {
@@ -34,6 +36,28 @@
   "min"                         : 0.0,
   "max"                         : 768.0,
   "_modifierValues"             : [
+    {
+      "source" : {
+        "key" : "OLD_Weather_4_HeavyRain",
+        "type" : "CardData",
+        "CardType" : 5,
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
+        "name"     : {
+          "zh" : "\u5927\u96E8",
+          "en" : "Heavy Rain",
+          "ja" : "\u6FC0\u3057\u3044\u96E8"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 5.0
+      }
+    },
     {
       "source" : {
         "key" : "Weather_0_Clear",
@@ -80,14 +104,14 @@
     },
     {
       "source" : {
-        "key" : "Weather_4_HeavyRain",
+        "key" : "Weather_4_HeavyRainHeavySnow",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_1_Drizzle__CardImage",
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
         "name"     : {
           "zh" : "\u5927\u96E8",
           "en" : "Heavy Rain",
-          "ja" : "\u6FC0\u3057\u3044\u96E8"
+          "ja" : "Heavy Rain"
         }
       },
       "description" : {
@@ -146,10 +170,10 @@
   "_modifierRates"              : [
     {
       "source" : {
-        "key" : "Weather_1_Drizzle",
+        "key" : "OLD_Weather_1_Drizzle",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_1_Drizzle__CardImage",
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
         "name"     : {
           "zh" : "\u6BDB\u6BDB\u96E8",
           "en" : "Drizzle",
@@ -168,10 +192,10 @@
     },
     {
       "source" : {
-        "key" : "Weather_2_LightRain",
+        "key" : "OLD_Weather_2_LightRain",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_1_Drizzle__CardImage",
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
         "name"     : {
           "zh" : "\u5C0F\u96E8",
           "en" : "Light Rain",
@@ -190,10 +214,10 @@
     },
     {
       "source" : {
-        "key" : "Weather_2_LightSnow",
+        "key" : "OLD_Weather_2_LightSnow",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_1_Drizzle__CardImage",
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
         "name"     : {
           "zh" : "\u5C0F\u96EA",
           "en" : "Light Snow",
@@ -212,10 +236,10 @@
     },
     {
       "source" : {
-        "key" : "Weather_3_ModerateRain",
+        "key" : "OLD_Weather_3_ModerateRain",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_1_Drizzle__CardImage",
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
         "name"     : {
           "zh" : "\u548C\u98CE\u7EC6\u96E8",
           "en" : "Moderate Rain",
@@ -234,10 +258,10 @@
     },
     {
       "source" : {
-        "key" : "Weather_3_ModerateSnow",
+        "key" : "OLD_Weather_3_ModerateSnow",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_1_Drizzle__CardImage",
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
         "name"     : {
           "zh" : "\u4E2D\u96EA",
           "en" : "Moderate Snow",
@@ -256,10 +280,10 @@
     },
     {
       "source" : {
-        "key" : "Weather_4_HeavyRain",
+        "key" : "OLD_Weather_4_HeavyRain",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_1_Drizzle__CardImage",
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
         "name"     : {
           "zh" : "\u5927\u96E8",
           "en" : "Heavy Rain",
@@ -278,10 +302,10 @@
     },
     {
       "source" : {
-        "key" : "Weather_4_HeavySnow",
+        "key" : "OLD_Weather_4_HeavySnow",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_1_Drizzle__CardImage",
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
         "name"     : {
           "zh" : "\u5927\u96EA",
           "en" : "Heavy Snow",
@@ -300,10 +324,10 @@
     },
     {
       "source" : {
-        "key" : "Weather_5_Blizzard",
+        "key" : "OLD_Weather_5_Blizzard",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_5_Blizzard__CardImage",
+        "icon"     : "CardData__OLD_Weather_5_Blizzard__CardImage",
         "name"     : {
           "zh" : "\u66B4\u98CE\u96EA",
           "en" : "Blizzard",
@@ -322,14 +346,124 @@
     },
     {
       "source" : {
-        "key" : "Weather_5_TorrentialRain",
+        "key" : "OLD_Weather_5_TorrentialRain",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_5_Blizzard__CardImage",
+        "icon"     : "CardData__OLD_Weather_5_Blizzard__CardImage",
         "name"     : {
           "zh" : "\u503E\u76C6\u5927\u96E8",
           "en" : "Torrential Rain",
           "ja" : "\u8C6A\u96E8"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : -38.0,
+        "y" : -38.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Weather_1_DrizzleLightSnow",
+        "type" : "CardData",
+        "CardType" : 5,
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
+        "name"     : {
+          "zh" : "\u6BDB\u6BDB\u96E8",
+          "en" : "Drizzle",
+          "ja" : "Drizzle"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : -1.0,
+        "y" : -1.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Weather_2_LightRainLightSnow",
+        "type" : "CardData",
+        "CardType" : 5,
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
+        "name"     : {
+          "zh" : "\u5C0F\u96E8",
+          "en" : "Light Rain",
+          "ja" : "Light Rain"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : -2.0,
+        "y" : -2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Weather_3_ModerateRainModerateSnow",
+        "type" : "CardData",
+        "CardType" : 5,
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
+        "name"     : {
+          "zh" : "\u4E2D\u96E8",
+          "en" : "Moderate Rain",
+          "ja" : "Moderate Rain"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : -6.0,
+        "y" : -6.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Weather_4_HeavyRainHeavySnow",
+        "type" : "CardData",
+        "CardType" : 5,
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
+        "name"     : {
+          "zh" : "\u5927\u96E8",
+          "en" : "Heavy Rain",
+          "ja" : "Heavy Rain"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : -16.0,
+        "y" : -16.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Weather_5_TorrentialRainBlizzard",
+        "type" : "CardData",
+        "CardType" : 5,
+        "icon"     : "CardData__OLD_Weather_5_Blizzard__CardImage",
+        "name"     : {
+          "zh" : "\u503E\u76C6\u5927\u96E8",
+          "en" : "Torrential Rain",
+          "ja" : "Torrential Rain"
         }
       },
       "description" : {
@@ -763,6 +897,226 @@
   "_requires"                   : [
     {
       "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 745.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 745.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 384.0,
+        "y" : 745.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 432.0,
+        "y" : 745.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 432.0,
+        "y" : 745.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 480.0,
+        "y" : 745.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 480.0,
+        "y" : 745.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 529.0,
+        "y" : 745.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 529.0,
+        "y" : 745.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 577.0,
+        "y" : 768.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Tgr_Rainmaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "OLD_Tgr_Rainmaker",
+          "en" : "OLD_Tgr_Rainmaker",
+          "ja" : "OLD_Tgr_Rainmaker"
+        }
+      },
+      "description" : {
+        "zh" : "OLD_Tgr_Rainmaker",
+        "en" : "OLD_Tgr_Rainmaker",
+        "ja" : "OLD_Tgr_Rainmaker"
+      },
+      "value"       : {
+        "x" : 577.0,
+        "y" : 768.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Tgr_Rainmaker",
         "type" : "SelfTriggeredAction",
         "name" : {
@@ -857,46 +1211,6 @@
         "ja" : "Tgr_Rainmaker"
       },
       "value"       : {
-        "x" : 432.0,
-        "y" : 745.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "Tgr_Rainmaker",
-        "type" : "SelfTriggeredAction",
-        "name" : {
-          "zh" : "Tgr_Rainmaker",
-          "en" : "Tgr_Rainmaker",
-          "ja" : "Tgr_Rainmaker"
-        }
-      },
-      "description" : {
-        "zh" : "Tgr_Rainmaker",
-        "en" : "Tgr_Rainmaker",
-        "ja" : "Tgr_Rainmaker"
-      },
-      "value"       : {
-        "x" : 480.0,
-        "y" : 745.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "Tgr_Rainmaker",
-        "type" : "SelfTriggeredAction",
-        "name" : {
-          "zh" : "Tgr_Rainmaker",
-          "en" : "Tgr_Rainmaker",
-          "ja" : "Tgr_Rainmaker"
-        }
-      },
-      "description" : {
-        "zh" : "Tgr_Rainmaker",
-        "en" : "Tgr_Rainmaker",
-        "ja" : "Tgr_Rainmaker"
-      },
-      "value"       : {
         "x" : 480.0,
         "y" : 745.0
       }
@@ -919,46 +1233,6 @@
       "value"       : {
         "x" : 529.0,
         "y" : 745.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "Tgr_Rainmaker",
-        "type" : "SelfTriggeredAction",
-        "name" : {
-          "zh" : "Tgr_Rainmaker",
-          "en" : "Tgr_Rainmaker",
-          "ja" : "Tgr_Rainmaker"
-        }
-      },
-      "description" : {
-        "zh" : "Tgr_Rainmaker",
-        "en" : "Tgr_Rainmaker",
-        "ja" : "Tgr_Rainmaker"
-      },
-      "value"       : {
-        "x" : 529.0,
-        "y" : 745.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "Tgr_Rainmaker",
-        "type" : "SelfTriggeredAction",
-        "name" : {
-          "zh" : "Tgr_Rainmaker",
-          "en" : "Tgr_Rainmaker",
-          "ja" : "Tgr_Rainmaker"
-        }
-      },
-      "description" : {
-        "zh" : "Tgr_Rainmaker",
-        "en" : "Tgr_Rainmaker",
-        "ja" : "Tgr_Rainmaker"
-      },
-      "value"       : {
-        "x" : 577.0,
-        "y" : 768.0
       }
     },
     {

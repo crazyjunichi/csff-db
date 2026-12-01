@@ -11,7 +11,7 @@
     "ja" : "An ancient rotten oak. There's something special about it."
   },
   "CardImage"       : {
-    "FileName" : "CardData__SpiritShrine_Rott_RottenOak__CardImage"
+    "FileName" : "GuideEntry__GE_RottenOak__OverrideIllustration"
   },
   "CardType"        : 2,
   "ObjectWeight"    : 1000.0,
@@ -21,7 +21,7 @@
     {
       "key" : "tag_SpiritShrine",
       "type" : "CardTag",
-      "count" : 11,
+      "count" : 12,
       "name"  : {
         "zh" : "\u7CBE\u9B44\u796D\u575B",
         "en" : "Spirit Shrine",
@@ -69,7 +69,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__AlembicOff__UsageDurability-OverrideIcon"
+      "FileName" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon"
     },
     "OnZeroNotification"    : 0,
     "OnZero"                : {
@@ -107,7 +107,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__Antler__UsageDurability-OverrideIcon"
+      "FileName" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 1,
@@ -129,7 +129,7 @@
                 "key" : "Twigs",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__Twigs__CardImage",
+                "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u679D",
                   "en" : "Twigs",
@@ -146,7 +146,7 @@
                 "key" : "LeavesFresh",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__LQ_LeavesDry__CardImage",
+                "icon"     : "GuideEntry__GE_BeddingMaterial__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u53F6",
                   "en" : "Fresh Leaves",
@@ -174,7 +174,9 @@
               "ja" : "Oak Blight Maxed Forever"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -186,7 +188,7 @@
           "key" : "TreeLog",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__TreeLog__CardImage",
+          "icon"     : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
           "name"     : {
             "zh" : "\u6811\u5E72",
             "en" : "Tree Log",
@@ -210,7 +212,7 @@
           "key" : "SpiritShrine_Rott_RottenOak",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__SpiritShrine_Rott_RottenOak__CardImage",
+          "icon"     : "GuideEntry__GE_RottenOak__OverrideIllustration",
           "name"     : {
             "zh" : "\u67AF\u6A61\u6811",
             "en" : "Rotten Oak",
@@ -342,7 +344,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -411,7 +413,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 60.0,
             "y" : 60.0
           }
@@ -420,7 +424,6 @@
           "Stat" : {
             "key" : "Stat_StealthMalus",
             "type" : "GameStat",
-            "icon" : "GameStat__Stat_StealthMalus__Statuses-0-Icon",
             "min"  : 0.0,
             "max"  : 12.0,
             "name" : {
@@ -429,17 +432,19 @@
               "ja" : "Stealth Malus"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Skill_Woodworking",
             "type" : "GameStat",
-            "icon" : "NPCCharacterPerk__PartnerPerk_KnowledgeWoodworker__PerkIcon",
+            "icon" : "GuideEntry__GE_WolfFigure__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -448,7 +453,9 @@
               "ja" : "\u6728\u5DE5\u306E\u30B9\u30AD\u30EB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -466,11 +473,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -485,11 +494,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -504,7 +515,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -513,7 +526,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -522,17 +535,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -541,17 +556,19 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -143.0,
             "y" : -143.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "EarthAffinity",
             "type" : "GameStat",
-            "icon" : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
             "min"  : 0.0,
             "max"  : 1000.0,
             "name" : {
@@ -560,25 +577,17 @@
               "ja" : "\u5730\u306E\u89AA\u548C\u6027"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -100.0,
             "y" : -100.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges" : {
         "ModType" : 1,
-        "TransformInto" : {
-          "key" : "LargeTreeFelled",
-          "type" : "CardData",
-          "CardType" : 2,
-          "name"     : {
-            "zh" : "\u5012\u4E0B\u7684\u5927\u6811",
-            "en" : "Felled Large Tree",
-            "ja" : "\u5012\u308C\u305F\u5927\u304D\u306A\u6728"
-          }
-        },
         "TransformToLiquidQuantity" : 0.0,
         "LiquidEffectScaling"       : 0,
         "ChargesChange"             : {
@@ -704,7 +713,7 @@
   "EnemyAddedStealth"                    : 0.0,
   "type"                                 : "CardData",
   "key"                                  : "SpiritShrine_Rott_RottenOak",
-  "icon"                                 : "CardData__SpiritShrine_Rott_RottenOak__CardImage",
+  "icon"                                 : "GuideEntry__GE_RottenOak__OverrideIllustration",
   "name"                                 : {
     "zh" : "\u67AF\u6A61\u6811",
     "en" : "Rotten Oak",
@@ -716,7 +725,7 @@
         "key" : "Twigs",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Twigs__CardImage",
+        "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
         "name"     : {
           "zh" : "\u6811\u679D",
           "en" : "Twigs",
@@ -734,7 +743,7 @@
         "key" : "LeavesFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_BeddingMaterial__OverrideIllustration",
         "name"     : {
           "zh" : "\u6811\u53F6",
           "en" : "Fresh Leaves",
@@ -752,7 +761,7 @@
         "key" : "TreeLog",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TreeLog__CardImage",
+        "icon"     : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
         "name"     : {
           "zh" : "\u6811\u5E72",
           "en" : "Tree Log",

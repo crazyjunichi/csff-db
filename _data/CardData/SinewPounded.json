@@ -11,7 +11,7 @@
     "ja" : "\u7D10\u6750\u306B\u52A0\u5DE5\u3067\u304D\u308B"
   },
   "CardImage"       : {
-    "FileName" : "CardData__Sinew__CardImage"
+    "FileName" : "GuideEntry__GE_PoundedSinew__OverrideIllustration"
   },
   "CardType"        : 0,
   "ObjectWeight"    : 40.0,
@@ -94,7 +94,7 @@
           "key" : "ReedsDry",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__ReedsDry__CardImage",
+          "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
           "name"     : {
             "zh" : "\u5E72\u82A6\u82C7",
             "en" : "Dry Reeds",
@@ -322,11 +322,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -340,13 +342,15 @@
               "en" : "Filth",
               "ja" : "\u6C5A\u308C"
             }
-          }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -355,11 +359,13 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -2.0,
             "y" : -2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -373,7 +379,9 @@
               "en" : "Gratification",
               "ja" : "\u6E80\u8DB3\u611F"
             }
-          }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
         }
       ],
       "ReceivingCardChanges"    : {
@@ -426,7 +434,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "SinewPounded",
-  "icon"                            : "CardData__Sinew__CardImage",
+  "icon"                            : "GuideEntry__GE_PoundedSinew__OverrideIllustration",
   "name"                            : {
     "zh" : "\u6376\u6253\u5B8C\u7684\u808C\u8171",
     "en" : "Pounded Sinew",
@@ -442,7 +450,7 @@
         "key" : "Sinew",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Sinew__CardImage",
+        "icon"     : "GuideEntry__GE_PoundedSinew__OverrideIllustration",
         "name"     : {
           "zh" : "\u808C\u8171",
           "en" : "Sinew",

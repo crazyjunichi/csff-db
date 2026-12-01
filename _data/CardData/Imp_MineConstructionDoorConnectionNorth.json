@@ -11,7 +11,7 @@
     "ja" : "\u4E8C\u3064\u306E\u5751\u9053\u3092\u63A5\u7D9A\u3059\u308B\u3002"
   },
   "CardImage"       : {
-    "FileName" : "CardData__Bp_CopperMine__CardImage"
+    "FileName" : "CardData__Bp_BlackstoneMine__CardImage"
   },
   "TravelArts"      : [
     {
@@ -314,7 +314,7 @@
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -407,7 +407,7 @@
             "key" : "TreeLog",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__TreeLog__CardImage",
+            "icon"     : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
             "name"     : {
               "zh" : "\u6811\u5E72",
               "en" : "Tree Log",
@@ -453,7 +453,9 @@
           "ja" : "\u30AF\u30E9\u30D5\u30C6\u30A3\u30F3\u30B0"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 1.0,
         "y" : 1.0
       }
@@ -471,17 +473,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -490,17 +494,19 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -509,7 +515,9 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -43.0,
         "y" : -43.0
       }
@@ -527,7 +535,9 @@
           "ja" : "\u30B9\u30C8\u30EC\u30B9"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
       }
@@ -538,7 +548,7 @@
     "key" : "MineConstructionDoorConnectionNorth",
     "type" : "CardData",
     "CardType" : 2,
-    "icon"     : "CardData__Bp_CopperMine__CardImage",
+    "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
     "name"     : {
       "zh" : "\u77FF\u4E95\uFF08\u5317\uFF09",
       "en" : "Mine (North)",
@@ -549,7 +559,7 @@
     "key" : "MineConstructionDoorConnectionSouth",
     "type" : "CardData",
     "CardType" : 2,
-    "icon"     : "CardData__Bp_CopperMine__CardImage",
+    "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
     "name"     : {
       "zh" : "\u77FF\u4E95\uFF08\u5357\uFF09",
       "en" : "Mine (South)",
@@ -574,7 +584,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "Imp_MineConstructionDoorConnectionNorth",
-  "icon"                            : "CardData__Bp_CopperMine__CardImage",
+  "icon"                            : "CardData__Bp_BlackstoneMine__CardImage",
   "name"                            : {
     "zh" : "\u65B0\u95E8\uFF08\u5317\uFF09",
     "en" : "New Door (North)",
@@ -583,10 +593,28 @@
   "_gotFrom"                        : [
     {
       "source" : {
+        "key" : "Bp_BlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3\u77FF",
+          "en" : "Blackstone Mine",
+          "ja" : "Blackstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u89E3\u9501",
+        "en" : "Blueprint Unlock",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8\u89E3\u653E"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_CopperMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u94DC\u77FF\u4E95",
           "en" : "Copper Mine",
@@ -604,7 +632,7 @@
         "key" : "Bp_FlintMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u71E7\u77F3\u77FF\u4E95",
           "en" : "Flint Mine",
@@ -619,10 +647,64 @@
     },
     {
       "source" : {
+        "key" : "Bp_GoldMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77FF",
+          "en" : "Gold Mine",
+          "ja" : "Gold Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u89E3\u9501",
+        "en" : "Blueprint Unlock",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8\u89E3\u653E"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_IronMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF",
+          "en" : "Iron Mine",
+          "ja" : "Iron Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u89E3\u9501",
+        "en" : "Blueprint Unlock",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8\u89E3\u653E"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_SilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3\u77FF",
+          "en" : "Silverstone Mine",
+          "ja" : "Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u89E3\u9501",
+        "en" : "Blueprint Unlock",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8\u89E3\u653E"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_WitchStoneMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u4E95",
           "en" : "Witchstone Mine",

@@ -11,7 +11,7 @@
     "ja" : "\u71C3\u6599\u3001\u98FC\u6599\u3001\u5C4B\u6839\u6750\u3001\u5BDD\u5E8A\u6750\u3068\u3057\u3066\u4F7F\u3048\u308B"
   },
   "CardImage"       : {
-    "FileName" : "CardData__NettleStemsDried__CardImage"
+    "FileName" : "GuideEntry__GE_DriedNettleStems__OverrideIllustration"
   },
   "CardType"        : 0,
   "ObjectWeight"    : 100.0,
@@ -31,7 +31,7 @@
     {
       "key" : "tag_Fuel",
       "type" : "CardTag",
-      "count" : 23,
+      "count" : 22,
       "name"  : {
         "zh" : "\u71C3\u6599",
         "en" : "Fuel",
@@ -41,7 +41,7 @@
     {
       "key" : "tag_FeedHerbi",
       "type" : "CardTag",
-      "count" : 25,
+      "count" : 28,
       "name"  : {
         "zh" : "\u8349\u98DF\u52A8\u7269\u9972\u6599",
         "en" : "Feed for Herbivores",
@@ -192,7 +192,7 @@
   "Progress"                    : {
     "CardStatName" : {
       "zh" : "\u8425\u517B",
-      "en" : "Nutrition",
+      "en" : "Cow Nutrition",
       "ja" : "\u6804\u990A"
     },
     "RandomStartingOffset" : 0.0,
@@ -214,16 +214,26 @@
   },
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
+    "CardStatName" : {
+      "zh" : "Reindeer Nutrition",
+      "en" : "Reindeer Nutrition",
+      "ja" : "Reindeer Nutrition"
+    },
     "RandomStartingOffset" : 0.0,
-    "MaxValue"             : 0.0,
+    "MaxValue"             : 100.0,
     "RatePerDaytimePoint"  : 0.0,
     "ExtraRateWhenEquipped" : 0.0,
-    "HidingOptions"         : 0,
+    "HidingOptions"         : 1,
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
+    "OverrideIcon"          : {
+      "FileName" : "CardData__AcornDoughRaw__SpecialDurability2-OverrideIcon"
+    },
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
-    "FloatValue"            : 0.0,
+    "CountsForTradingValue" : true,
+    "FloatValue"            : 50.0,
+    "Active"                : true,
     "durabilityKey"         : "SpecialDurability1",
     "_valueModifications"   : [
       {
@@ -328,7 +338,9 @@
               "ja" : "\u4F53\u611F\u6E29\u5EA6"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -346,7 +358,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -0.125,
             "y" : -0.125
           }
@@ -392,7 +406,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "WheatStraw",
-  "icon"                            : "CardData__NettleStemsDried__CardImage",
+  "icon"                            : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
   "name"                            : {
     "zh" : "\u9EA6\u6746",
     "en" : "Wheat Straw",
@@ -1305,7 +1319,7 @@
         "key" : "Imp_Door",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_Door__CardImage",
+        "icon"     : "GuideEntry__GE_Door__OverrideIllustration",
         "name"     : {
           "zh" : "\u95E8",
           "en" : "Door",
@@ -1323,7 +1337,7 @@
         "key" : "Imp_EarthenFloors",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_EarthenFloors__CardImage",
+        "icon"     : "GuideEntry__GE_EarthenFloors__OverrideIllustration",
         "name"     : {
           "zh" : "\u592F\u571F\u5730\u9762",
           "en" : "Earthen Floors",
@@ -1359,7 +1373,7 @@
         "key" : "Imp_IcePit",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_IcePit__CardImage",
+        "icon"     : "GuideEntry__GE_IcePit__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u7A96",
           "en" : "Ice Pit",
@@ -1446,6 +1460,168 @@
     },
     {
       "source" : {
+        "key" : "GoatFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Goats__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5C71\u7F8A\u5E7C\u5D3D",
+          "en" : "Goat Kid",
+          "ja" : "Goat Kid"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GoatFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u5C71\u7F8A",
+          "en" : "Goat Doe",
+          "ja" : "Goat Doe"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GoatFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u5C71\u7F8A",
+          "en" : "Goat Buck",
+          "ja" : "Goat Buck"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeCalf__CardImage",
+        "name"     : {
+          "zh" : "\u9A6F\u9E7F\u5E7C\u5D3D",
+          "en" : "Reindeer Calf",
+          "ja" : "Reindeer Calf"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u9A6F\u9E7F",
+          "en" : "Reindeer Cow",
+          "ja" : "Reindeer Cow"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u9A6F\u9E7F",
+          "en" : "Reindeer Bull",
+          "ja" : "Reindeer Bull"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Sheep__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u7F8A\u7F94",
+          "en" : "Lamb",
+          "ja" : "Lamb"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SheepFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u7F8A",
+          "en" : "Ewe",
+          "ja" : "Ewe"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SheepFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SheepFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u7F8A",
+          "en" : "Ram",
+          "ja" : "Ram"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
         "key" : "Clay",
         "type" : "CardData",
         "CardType" : 0,
@@ -1467,7 +1643,7 @@
         "key" : "MudPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MudPile__CardImage",
+        "icon"     : "GuideEntry__GE_MudPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u5806",
           "en" : "Mud Pile",
@@ -1661,23 +1837,6 @@
     },
     {
       "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u6DFB\u5165\u71C3\u6599",
-        "en" : "Action: Feed Fuel",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u71C3\u6599\u3092\u5165\u308C\u308B"
-      }
-    },
-    {
-      "source" : {
         "key" : "Kiln",
         "type" : "CardData",
         "CardType" : 2,
@@ -1699,7 +1858,7 @@
         "key" : "KilnExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u7A91\u7089",
           "en" : "Kiln",
@@ -1735,7 +1894,7 @@
         "key" : "OvenExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u7BB1",
           "en" : "Oven",
@@ -1771,7 +1930,7 @@
         "key" : "SaunaStoveExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -1789,7 +1948,7 @@
         "key" : "SaunaStoveExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -1930,7 +2089,7 @@
         "type" : "CardData",
         "CardType" : 0,
         "name"     : {
-          "zh" : "Goat",
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u6BCD\u5C71\u7F8A",
           "en" : "Goat",
           "ja" : "Goat"
         }
@@ -1981,7 +2140,7 @@
         "type" : "CardData",
         "CardType" : 0,
         "name"     : {
-          "zh" : "Male Goat",
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u516C\u5C71\u7F8A",
           "en" : "Male Goat",
           "ja" : "Male Goat"
         }
@@ -2891,7 +3050,7 @@
         "key" : "Imp_Door",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_Door__CardImage",
+        "icon"     : "GuideEntry__GE_Door__OverrideIllustration",
         "name"     : {
           "zh" : "\u95E8",
           "en" : "Door",
@@ -2909,7 +3068,7 @@
         "key" : "Imp_EarthenFloors",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_EarthenFloors__CardImage",
+        "icon"     : "GuideEntry__GE_EarthenFloors__OverrideIllustration",
         "name"     : {
           "zh" : "\u592F\u571F\u5730\u9762",
           "en" : "Earthen Floors",
@@ -2945,7 +3104,7 @@
         "key" : "Imp_IcePit",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_IcePit__CardImage",
+        "icon"     : "GuideEntry__GE_IcePit__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u7A96",
           "en" : "Ice Pit",
@@ -3107,7 +3266,7 @@
       "key" : "SnareTrapTriggered",
       "type" : "CardData",
       "CardType" : 2,
-      "icon"     : "CardData__SnareTrapTriggered__CardImage",
+      "icon"     : "GuideEntry__GE_SnareTrap__OverrideIllustration",
       "name"     : {
         "zh" : "\u5957\u7D22\u9677\u9631",
         "en" : "Snare Trap",

@@ -1,0 +1,48 @@
+
+{
+  "MovementType" : 0,
+  "MoveDestination" : 3,
+  "DestinationSelection" : 2,
+  "MoveToTags"           : [
+    {
+      "key" : "tag_Env_Hare2HidingArea",
+      "type" : "CardTag",
+      "count" : 3,
+      "name"  : {
+        "zh" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
+        "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
+        "ja" : "Used for Agent Duties. Has to be on an Enviroment Card. "
+      }
+    }
+  ],
+  "IgnoreCurrentLocation" : true,
+  "LeaveTracks"           : true,
+  "CostRequirements"      : 2,
+  "MoveCosts"             : [
+    {
+      "TargetStat" : {
+        "key" : "AgentStamina",
+        "type" : "NPCStat",
+        "name" : {
+          "zh" : "\u8010\u529B",
+          "en" : "AgentStamina",
+          "ja" : "AgentStamina"
+        }
+      },
+      "UseAssociatedAgent" : true,
+      "ValueChange"        : {
+        "x" : -9.0,
+        "y" : -9.0
+      }
+    }
+  ],
+  "RequiredForSelectingDuty" : true,
+  "key"                      : "HareFleeMove2",
+  "type"                     : "NPCDutyAction",
+  "name"                     : {
+    "zh" : "\u91CE\u5154\u9003\u8DD1\u79FB\u52A82",
+    "en" : "HareFleeMove2",
+    "ja" : "HareFleeMove2"
+  },
+  "actionType"               : "MoveDutyAction"
+}

@@ -10,6 +10,8 @@
     "en" : "Reduced by lung damage and some diseases. Causes pain and reduces stamina and wellbeing.",
     "ja" : "\u80BA\u306E\u30C0\u30E1\u30FC\u30B8\u3068\u4E00\u90E8\u306E\u75C5\u6C17\u3067\u843D\u3061\u308B\u3002\u75DB\u307F\u306E\u539F\u56E0\u306B\u306A\u308A\u3001\u30B9\u30BF\u30DF\u30CA\u3092\u4E0B\u3052\u3001\u5065\u5EB7\u72B6\u614B\u3092\u60AA\u304F\u3059\u308B\u3002"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 1000.0,
   "MinMaxValue"                 : {
@@ -32,7 +34,7 @@
     "a" : 1.0
   },
   "DefaultStatusIcon"           : {
-    "FileName" : "GameStat__LungCapacity__DefaultStatusIcon"
+    "FileName" : "GameStat__Depth__DefaultStatusIcon"
   },
   "Statuses"                    : [
     {
@@ -42,7 +44,7 @@
         "ja" : "\u8EFD\u5EA6\u306E\u80BA\u6D3B\u91CF\u4F4E\u4E0B"
       },
       "Icon"     : {
-        "FileName" : "GameStat__LungCapacity__DefaultStatusIcon"
+        "FileName" : "GameStat__Depth__DefaultStatusIcon"
       },
       "ValueRange" : {
         "m_X" : 751,
@@ -62,7 +64,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.25,
             "y" : -0.25
           }
@@ -71,7 +75,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -80,7 +84,9 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.5,
             "y" : -0.5
           }
@@ -98,7 +104,9 @@
               "ja" : "\u30A8\u30CD\u30EB\u30AE\u30FC"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.1,
             "y" : -0.1
           }
@@ -118,7 +126,7 @@
         "ja" : "\u666E\u901A\u306E\u80BA\u6D3B\u91CF\u4F4E\u4E0B"
       },
       "Icon"     : {
-        "FileName" : "GameStat__LungCapacity__DefaultStatusIcon"
+        "FileName" : "GameStat__Depth__DefaultStatusIcon"
       },
       "ValueRange" : {
         "m_X" : 251,
@@ -138,7 +146,9 @@
               "ja" : "\u75DB\u307F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 175.0,
             "y" : 175.0
           }
@@ -156,7 +166,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.5,
             "y" : -0.5
           }
@@ -165,7 +177,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -174,7 +186,9 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -1.0,
             "y" : -1.0
           }
@@ -192,7 +206,9 @@
               "ja" : "\u30A8\u30CD\u30EB\u30AE\u30FC"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.25,
             "y" : -0.25
           }
@@ -212,7 +228,7 @@
         "ja" : "\u91CD\u5EA6\u306E\u80BA\u6D3B\u91CF\u4F4E\u4E0B"
       },
       "Icon"     : {
-        "FileName" : "GameStat__LungCapacity__DefaultStatusIcon"
+        "FileName" : "GameStat__Depth__DefaultStatusIcon"
       },
       "ValueRange" : {
         "m_X" : 0,
@@ -232,7 +248,9 @@
               "ja" : "\u75DB\u307F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 350.0,
             "y" : 350.0
           }
@@ -250,7 +268,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -1.0,
             "y" : -1.0
           }
@@ -259,7 +279,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -268,7 +288,9 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -1.5,
             "y" : -1.5
           }
@@ -286,7 +308,9 @@
               "ja" : "\u30A8\u30CD\u30EB\u30AE\u30FC"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.5,
             "y" : -0.5
           }
@@ -306,13 +330,13 @@
   "ShowActionEffects"           : true,
   "FeedbackInfo"                : {
     "Icon" : {
-      "FileName" : "GameStat__LungCapacity__DefaultStatusIcon"
+      "FileName" : "GameStat__Depth__DefaultStatusIcon"
     },
     "StepValue" : 10.0
   },
   "type"                        : "GameStat",
   "key"                         : "LungCapacity",
-  "icon"                        : "GameStat__LungCapacity__DefaultStatusIcon",
+  "icon"                        : "GameStat__Depth__DefaultStatusIcon",
   "name"                        : {
     "zh" : "\u80BA\u5BB9\u91CF",
     "en" : "Lung Capacity",

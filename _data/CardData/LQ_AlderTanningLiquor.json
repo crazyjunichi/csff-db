@@ -7,8 +7,8 @@
   },
   "CardDescription" : {
     "zh" : "\u5E94\u5728\u97A3\u9769\u5751\u4E2D\u5C06\u517D\u76AE\u6D78\u5165\u5176\u4E2D\uFF0C\u4F7F\u5176\u53D8\u6210\u76AE\u9769\u3002\n\n\u901A\u8FC7\u6DFB\u52A0\u8DB3\u591F\u7684\u5A92\u67D3\u5242\uFF08\u78B1\u6DB2\u6216\u53D8\u8D28/\u9648\u5316\u7684\u5C3F\u6DB2\uFF09\uFF0C\u53EF\u4EE5\u5C06\u5176\u53D8\u6210\u7EA2\u8272\u67D3\u6599\u3002",
-    "en" : "Should submerge hides in it within a tanning pit to transform them into leather.\n\nIt can be turned into red dye by adding enought mordant (lye or stale/aged urine).",
-    "ja" : "Should submerge hides in it within a tanning pit to transform them into leather.\n\nIt can be turned into red dye by adding enought mordant (lye or stale/aged urine)."
+    "en" : "Should submerge hides in it within a tanning pit to transform them into leather.\n\nIt can be turned into red dye by adding enough mordant (lye or stale/aged urine).",
+    "ja" : "Should submerge hides in it within a tanning pit to transform them into leather.\n\nIt can be turned into red dye by adding enough mordant (lye or stale/aged urine)."
   },
   "CardType"        : 9,
   "ObjectWeight"    : 0.33,
@@ -63,7 +63,7 @@
           "key" : "LQ_Water",
           "type" : "CardData",
           "CardType" : 9,
-          "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+          "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
           "name"     : {
             "zh" : "\u6C34",
             "en" : "Water",
@@ -176,14 +176,8 @@
       "FileName" : "CardData__AcornDoughRaw__FuelCapacity-OverrideIcon"
     },
     "OnZeroNotification"    : 0,
-    "HasActionOnFull"       : true,
     "OnFullNotification"    : 0,
     "OnFull"                : {
-      "ActionName" : {
-        "zh" : "\u8F6C\u5316\u6210\u6C64",
-        "en" : "Turn to broth",
-        "ja" : "Turn to broth"
-      },
       "DaytimeCost" : 0,
       "UseMiniTicks" : 0,
       "RequiredReceivingContainerTag" : [
@@ -293,7 +287,7 @@
           "key" : "LQ_RedDye",
           "type" : "CardData",
           "CardType" : 9,
-          "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+          "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
           "name"     : {
             "zh" : "\u7EA2\u8272\u67D3\u6599",
             "en" : "Red Dye",
@@ -387,7 +381,7 @@
           "key" : "TanningPit",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__TanningPit__CardImage",
+          "icon"     : "GuideEntry__GE_TanningPit__OverrideIllustration",
           "name"     : {
             "zh" : "\u97A3\u5236\u5751",
             "en" : "Tanning Pit",
@@ -411,7 +405,9 @@
               "ja" : "FillTheClayPitWIthTanningLiquor"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -456,7 +452,7 @@
           {
             "key" : "tag_OpenSky",
             "type" : "CardTag",
-            "count" : 102,
+            "count" : 153,
             "name"  : {
               "zh" : "\u5F00\u9614\u7684\u5929\u7A7A",
               "en" : "Open Sky",
@@ -521,7 +517,7 @@
           {
             "key" : "tag_OpenSky",
             "type" : "CardTag",
-            "count" : 102,
+            "count" : 153,
             "name"  : {
               "zh" : "\u5F00\u9614\u7684\u5929\u7A7A",
               "en" : "Open Sky",
@@ -586,7 +582,7 @@
           {
             "key" : "tag_OpenSky",
             "type" : "CardTag",
-            "count" : 102,
+            "count" : 153,
             "name"  : {
               "zh" : "\u5F00\u9614\u7684\u5929\u7A7A",
               "en" : "Open Sky",
@@ -716,27 +712,10 @@
   "_transformTo"                    : [
     {
       "source" : {
-        "key" : "OLD_LQ_StewWater",
-        "type" : "CardData",
-        "CardType" : 9,
-        "name"     : {
-          "zh" : "\u6C34",
-          "en" : "Water",
-          "ja" : "\u6C34"
-        }
-      },
-      "description" : {
-        "zh" : "\u6DB2\u4F53\u6E29\u5EA6 \u8FBE\u5230\u6700\u5927",
-        "en" : "Liquid Temperature Full",
-        "ja" : "Liquid Temperature \u30D5\u30EB"
-      }
-    },
-    {
-      "source" : {
         "key" : "LQ_RedDye",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u7EA2\u8272\u67D3\u6599",
           "en" : "Red Dye",

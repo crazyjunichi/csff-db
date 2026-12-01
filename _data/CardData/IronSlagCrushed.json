@@ -17,18 +17,6 @@
   "ObjectWeight"    : 200.0,
   "WeightReductionWhenEquipped" : 0.0,
   "TradingValue"                : 0.0,
-  "CardTags"                    : [
-    {
-      "key" : "tag_SmeltsAt1300",
-      "type" : "CardTag",
-      "count" : 5,
-      "name"  : {
-        "zh" : "\u7194\u70B91300",
-        "en" : "tag_SmeltsAt1100",
-        "ja" : "tag_SmeltsAt1100"
-      }
-    }
-  ],
   "MapStructureType"            : 0,
   "FlavourFadeRate"             : 0.0,
   "AlwaysUpdate"                : true,
@@ -110,53 +98,7 @@
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
     "FloatValue"            : 0.0,
-    "durabilityKey"         : "FuelCapacity",
-    "_rateModifications"    : [
-      {
-        "source" : {
-          "key" : "Bloomery",
-          "type" : "CardData",
-          "CardType" : 2,
-          "icon"     : "CardData__Bloomery__CardImage",
-          "name"     : {
-            "zh" : "\u5757\u70BC\u7089",
-            "en" : "Bloomery",
-            "ja" : "Bloomery"
-          }
-        },
-        "description" : {
-          "zh" : "\u8F6C\u5316\uFF1ATemperature 1100+: Smelts things which require 1100+ or 1300+ temperature",
-          "en" : "Action: Temperature 1100+: Smelts things which require 1100+ or 1300+ temperature",
-          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATemperature 1100+: Smelts things which require 1100+ or 1300+ temperature"
-        },
-        "value"       : {
-          "x" : 200.0,
-          "y" : 200.0
-        }
-      },
-      {
-        "source" : {
-          "key" : "BloomeryExtinguished",
-          "type" : "CardData",
-          "CardType" : 2,
-          "icon"     : "CardData__BloomeryExtinguished__CardImage",
-          "name"     : {
-            "zh" : "\u5757\u70BC\u7089",
-            "en" : "Bloomery",
-            "ja" : "Bloomery"
-          }
-        },
-        "description" : {
-          "zh" : "\u8F6C\u5316\uFF1A\u6E29\u5EA6 1100+\uFF1A\u7194\u70BC\u9700\u8981 1100+ \u6216 1300 \u6E29\u5EA6\u7684\u7269\u54C1",
-          "en" : "Action: Temperature 1100+: Smelts things which require 1100+ or 1300 temperature",
-          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATemperature 1100+: Smelts things which require 1100+ or 1300 temperature"
-        },
-        "value"       : {
-          "x" : 200.0,
-          "y" : 200.0
-        }
-      }
-    ]
+    "durabilityKey"         : "FuelCapacity"
   },
   "Progress"                    : {
     "CardStatName" : {
@@ -175,7 +117,6 @@
       "FileName" : "CardData__AcornDoughRaw__SpecialDurability1-OverrideIcon"
     },
     "OnZeroNotification"    : 0,
-    "HasActionOnFull"       : true,
     "OnFullNotification"    : 1,
     "OnFull"                : {
       "ActionDescription" : {
@@ -197,7 +138,7 @@
           "key" : "IronBloom",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__IronBloom__CardImage",
+          "icon"     : "GuideEntry__GE_IronBloom__OverrideIllustration",
           "name"     : {
             "zh" : "\u5757\u70BC\u94C1",
             "en" : "Iron Bloom",
@@ -214,7 +155,6 @@
       "ExitDirection"        : 0
     },
     "FloatValue"            : 0.0,
-    "Active"                : true,
     "durabilityKey"         : "Progress",
     "_rateModifications"    : [
       {
@@ -260,28 +200,6 @@
           "x" : -1.0,
           "y" : -1.0
         }
-      },
-      {
-        "source" : {
-          "key" : "Bloomery",
-          "type" : "CardData",
-          "CardType" : 2,
-          "icon"     : "CardData__Bloomery__CardImage",
-          "name"     : {
-            "zh" : "\u5757\u70BC\u7089",
-            "en" : "Bloomery",
-            "ja" : "Bloomery"
-          }
-        },
-        "description" : {
-          "zh" : "\u8F6C\u5316\uFF1ATemperature 1100+: Smelts things which require 1100+ or 1300+ temperature",
-          "en" : "Action: Temperature 1100+: Smelts things which require 1100+ or 1300+ temperature",
-          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATemperature 1100+: Smelts things which require 1100+ or 1300+ temperature"
-        },
-        "value"       : {
-          "x" : 1.0,
-          "y" : 1.0
-        }
       }
     ]
   },
@@ -319,31 +237,7 @@
     "OnFullNotification"    : 0,
     "FloatValue"            : 0.0,
     "Active"                : true,
-    "durabilityKey"         : "SpecialDurability2",
-    "_valueModifications"   : [
-      {
-        "source" : {
-          "key" : "IronSlag",
-          "type" : "CardData",
-          "CardType" : 0,
-          "icon"     : "CardData__GreenstoneSlag__CardImage",
-          "name"     : {
-            "zh" : "\u94C1\u6E23",
-            "en" : "Iron Slag",
-            "ja" : "Iron Slag"
-          }
-        },
-        "description" : {
-          "zh" : "\u84DD\u56FE\u6750\u6599",
-          "en" : "Blueprint Material",
-          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8\u6750\u6599"
-        },
-        "value"       : {
-          "x" : 0.0,
-          "y" : 100.0
-        }
-      }
-    ]
+    "durabilityKey"         : "SpecialDurability2"
   },
   "SpecialDurability3"          : {
     "RandomStartingOffset" : 0.0,
@@ -515,6 +409,44 @@
   "_gotFrom"                        : [
     {
       "source" : {
+        "key" : "IronSlag",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u94C1\u6E23",
+          "en" : "Iron Slag",
+          "ja" : "Iron Slag"
+        }
+      },
+      "description" : {
+        "zh" : "\u7279\u6B8A3 \u8FBE\u5230\u6700\u5927",
+        "en" : "Special3 Full",
+        "ja" : "\u7279\u6B8A3 \u30D5\u30EB"
+      }
+    },
+    {
+      "source" : {
+        "key" : "IronSlag",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u94C1\u6E23",
+          "en" : "Iron Slag",
+          "ja" : "Iron Slag"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
+      }
+    }
+  ],
+  "_useFor"                         : [
+    {
+      "source" : {
         "key" : "Bp_ProcessIronSlag",
         "type" : "CardData",
         "CardType" : 7,
@@ -535,20 +467,20 @@
   "_transformTo"                    : [
     {
       "source" : {
-        "key" : "IronBloom",
+        "key" : "Bp_ProcessIronSlag",
         "type" : "CardData",
-        "CardType" : 0,
-        "icon"     : "CardData__IronBloom__CardImage",
+        "CardType" : 7,
+        "icon"     : "CardData__BogIronCrushed__CardImage",
         "name"     : {
-          "zh" : "\u5757\u70BC\u94C1",
-          "en" : "Iron Bloom",
-          "ja" : "Iron Bloom"
+          "zh" : "\u5904\u7406\u94C1\u6E23",
+          "en" : "Process Iron Slag",
+          "ja" : "Process Iron Slag"
         }
       },
       "description" : {
-        "zh" : "\u7194\u70BC \u8FBE\u5230\u6700\u5927",
-        "en" : "Smelted Full",
-        "ja" : "Smelted \u30D5\u30EB"
+        "zh" : "\u84DD\u56FE",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
       }
     }
   ],

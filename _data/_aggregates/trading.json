@@ -154,7 +154,7 @@
         "key" : "WheatGrainsRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_WheatGrains__CardImage",
+        "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u7C92",
           "en" : "Wheat Grains",
@@ -198,7 +198,7 @@
         "key" : "WheatGrist",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_WheatGrains__CardImage",
+        "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u788E\u9EA6\u82BD",
           "en" : "Wheat Grist",
@@ -220,7 +220,7 @@
         "key" : "WheatMaltedWheat",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_WheatGrains__CardImage",
+        "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u9EA6\u82BD",
           "en" : "Malted Wheat",
@@ -242,7 +242,7 @@
         "key" : "WheatMaltingWheat",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_WheatGrains__CardImage",
+        "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
         "name"     : {
           "zh" : "\u6B63\u5728\u53D1\u82BD\u7684\u5C0F\u9EA6",
           "en" : "Malting Wheat",
@@ -284,8 +284,16 @@
         {
           "name" : {
             "zh" : "\u8425\u517B",
-            "en" : "Nutrition",
+            "en" : "Cow Nutrition",
             "ja" : "\u6804\u990A"
+          },
+          "max"  : 100.0
+        },
+        {
+          "name" : {
+            "zh" : "Reindeer nutrition",
+            "en" : "Reindeer nutrition",
+            "ja" : "Reindeer nutrition"
           },
           "max"  : 100.0
         }
@@ -297,6 +305,10 @@
           "bonusMin" : 0.0,
           "bonusMax" : 0.0,
           "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
             [
               0.0,
               1.0
@@ -536,6 +548,44 @@
             "zh" : "\u54C1\u8D28",
             "en" : "Quality",
             "ja" : "\u30AF\u30AA\u30EA\u30C6\u30A3"
+          },
+          "max"  : 192.0
+        }
+      ],
+      "variants"     : [
+        {
+          "min" : 12.5,
+          "max" : 50.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "LichenPowder",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__BogMyrtleLeavesPowder__CardImage",
+        "name"     : {
+          "zh" : "\u5730\u8863\u7C89",
+          "en" : "Lichen Powder",
+          "ja" : "Lichen Powder"
+        }
+      },
+      "base" : 50.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
           },
           "max"  : 192.0
         }
@@ -875,6 +925,258 @@
     },
     {
       "link" : {
+        "key" : "GoatFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Goats__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5C71\u7F8A\u5E7C\u5D3D",
+          "en" : "Goat Kid",
+          "ja" : "Goat Kid"
+        }
+      },
+      "base" : 2000.0,
+      "variants" : [
+        {
+          "min" : 2000.0,
+          "max" : 2000.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0
+        }
+      ],
+      "interests" : [
+        {
+          "trader" : "Agent_TraderAnimal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GoatFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GoatFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u5C71\u7F8A",
+          "en" : "Goat Doe",
+          "ja" : "Goat Doe"
+        }
+      },
+      "base" : 4000.0,
+      "variants" : [
+        {
+          "min" : 4000.0,
+          "max" : 4000.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0
+        }
+      ],
+      "interests" : [
+        {
+          "trader" : "Agent_TraderAnimal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GoatFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GoatFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u5C71\u7F8A",
+          "en" : "Goat Buck",
+          "ja" : "Goat Buck"
+        }
+      },
+      "base" : 4000.0,
+      "variants" : [
+        {
+          "min" : 4000.0,
+          "max" : 4000.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0
+        }
+      ],
+      "interests" : [
+        {
+          "trader" : "Agent_TraderAnimal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "ReindeerFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeCalf__CardImage",
+        "name"     : {
+          "zh" : "\u9A6F\u9E7F\u5E7C\u5D3D",
+          "en" : "Reindeer Calf",
+          "ja" : "Reindeer Calf"
+        }
+      },
+      "base" : 4000.0,
+      "variants" : [
+        {
+          "min" : 4000.0,
+          "max" : 4000.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0
+        }
+      ],
+      "interests" : [
+        {
+          "trader" : "Agent_TraderAnimal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "ReindeerFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u9A6F\u9E7F",
+          "en" : "Reindeer Cow",
+          "ja" : "Reindeer Cow"
+        }
+      },
+      "base" : 8000.0,
+      "variants" : [
+        {
+          "min" : 8000.0,
+          "max" : 8000.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0
+        }
+      ],
+      "interests" : [
+        {
+          "trader" : "Agent_TraderAnimal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "ReindeerFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__ReindeerFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u9A6F\u9E7F",
+          "en" : "Reindeer Bull",
+          "ja" : "Reindeer Bull"
+        }
+      },
+      "base" : 10000.0,
+      "variants" : [
+        {
+          "min" : 10000.0,
+          "max" : 10000.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0
+        }
+      ],
+      "interests" : [
+        {
+          "trader" : "Agent_TraderAnimal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "SheepFreeCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Sheep__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u7F8A\u7F94",
+          "en" : "Lamb",
+          "ja" : "Lamb"
+        }
+      },
+      "base" : 2000.0,
+      "variants" : [
+        {
+          "min" : 2000.0,
+          "max" : 2000.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0
+        }
+      ],
+      "interests" : [
+        {
+          "trader" : "Agent_TraderAnimal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "SheepFreeFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SheepFreeFemale__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u7F8A",
+          "en" : "Ewe",
+          "ja" : "Ewe"
+        }
+      },
+      "base" : 4000.0,
+      "variants" : [
+        {
+          "min" : 4000.0,
+          "max" : 4000.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0
+        }
+      ],
+      "interests" : [
+        {
+          "trader" : "Agent_TraderAnimal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "SheepFreeMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SheepFreeMale__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u7F8A",
+          "en" : "Ram",
+          "ja" : "Ram"
+        }
+      },
+      "base" : 4000.0,
+      "variants" : [
+        {
+          "min" : 4000.0,
+          "max" : 4000.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0
+        }
+      ],
+      "interests" : [
+        {
+          "trader" : "Agent_TraderAnimal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
         "key" : "ChickenFreeChick",
         "type" : "CardData",
         "CardType" : 0,
@@ -1090,7 +1392,7 @@
         "key" : "WoodCarving_Maiden",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__MoonMaidenBlessing__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_MaidenFigure__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C11\u5973\u6728\u96D5",
           "en" : "Maiden Figure",
@@ -1128,7 +1430,7 @@
         "key" : "WoodCarving_Warrior",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WoodCarving_Warrior__CardImage",
+        "icon"     : "GuideEntry__GE_WarriorFigure__OverrideIllustration",
         "name"     : {
           "zh" : "\u6218\u58EB\u6728\u96D5",
           "en" : "Warrior Figure",
@@ -1166,7 +1468,7 @@
         "key" : "WoodCarving_Wolf",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "NPCCharacterPerk__PartnerPerk_KnowledgeWoodworker__PerkIcon",
+        "icon"     : "GuideEntry__GE_WolfFigure__OverrideIllustration",
         "name"     : {
           "zh" : "\u72FC\u6728\u96D5",
           "en" : "Wolf Figure",
@@ -1358,7 +1660,7 @@
         "key" : "LeechBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__HummingWidowLeechProtection__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_Leeches__OverrideIllustration",
         "name"     : {
           "zh" : "\u716E\u719F\u7684\u6C34\u86ED",
           "en" : "Boiled Leech",
@@ -1646,7 +1948,7 @@
         "key" : "PineCones",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__PineCones__CardImage",
+        "icon"     : "GuideEntry__GE_PineCones__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u679C",
           "en" : "Pine Cones",
@@ -2358,7 +2660,7 @@
         "key" : "Leech",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__HummingWidowLeechProtection__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_Leeches__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u86ED",
           "en" : "Leech",
@@ -2380,7 +2682,7 @@
         "key" : "MinnowRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MinnowRaw__CardImage",
+        "icon"     : "GuideEntry__GE_Minnows__OverrideIllustration",
         "name"     : {
           "zh" : "\u9CA6\u9C7C",
           "en" : "Minnow",
@@ -2402,7 +2704,7 @@
         "key" : "PineNutsDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeadowgrassSeeds__CardImage",
+        "icon"     : "GuideEntry__GE_MeadowgrassSeeds__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u5B50",
           "en" : "Dried Pine Nuts",
@@ -2424,7 +2726,7 @@
         "key" : "PineNutsRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeadowgrassSeeds__CardImage",
+        "icon"     : "GuideEntry__GE_MeadowgrassSeeds__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u5B50",
           "en" : "Pine Nuts",
@@ -3108,7 +3410,7 @@
         "key" : "LeechCooked",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__HummingWidowLeechProtection__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_Leeches__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u6C34\u86ED",
           "en" : "Cooked Leech",
@@ -3282,7 +3584,7 @@
         "key" : "MeatKidneyDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatKidneyBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Kidney__OverrideIllustration",
         "name"     : {
           "zh" : "\u80BE\u810F\u5E72",
           "en" : "Dried Kidney",
@@ -3396,7 +3698,7 @@
         "key" : "MeatRichSausageDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatRichSausageBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_RichSausage__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u8089\u704C\u80A0",
           "en" : "Dried Rich Sausage",
@@ -3434,7 +3736,7 @@
         "key" : "MeatSausageDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatRichSausageBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_RichSausage__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u9999\u80A0",
           "en" : "Dried Sausage",
@@ -3472,7 +3774,7 @@
         "key" : "MeatStomachCalfDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_Milk__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Stomach__OverrideIllustration",
         "name"     : {
           "zh" : "\u80C3\u5E72",
           "en" : "Dried Stomach",
@@ -3510,7 +3812,7 @@
         "key" : "MeatStomachDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_Milk__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Stomach__OverrideIllustration",
         "name"     : {
           "zh" : "\u80C3\u5E72",
           "en" : "Dried Stomach",
@@ -3608,7 +3910,7 @@
         "key" : "PineNutsRoasted",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeadowgrassSeeds__CardImage",
+        "icon"     : "GuideEntry__GE_MeadowgrassSeeds__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u677E\u5B50",
           "en" : "Roasted Pine Nuts",
@@ -3630,7 +3932,7 @@
         "key" : "SpiritMushroomsDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpiritMushroomsDried__CardImage",
+        "icon"     : "GuideEntry__GE_MatureSpiritMushrooms__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u7075\u9B42\u83C7",
           "en" : "Dry Spirit Mushrooms",
@@ -3665,10 +3967,10 @@
     },
     {
       "link" : {
-        "key" : "TumourDried",
+        "key" : "StrangeGrowthDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u589E\u751F\u7624\u5E72",
           "en" : "Dried Growth",
@@ -3706,7 +4008,7 @@
         "key" : "TurnrootDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "NPCCharacterPerk__PartnerPerk_KnowledgeFarmer__PerkIcon",
+        "icon"     : "GuideEntry__GE_MashedTurnroot__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u7FFB\u6839",
           "en" : "Dried Turnroot",
@@ -3754,7 +4056,7 @@
         "key" : "WildGarlicDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Bp_Fungicide__CardImage",
+        "icon"     : "GuideEntry__GE_PreparedWildGarlic__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u91CE\u849C",
           "en" : "Dried Wild Garlic",
@@ -3828,6 +4130,98 @@
           "max" : 50.0,
           "bonusMin" : 0.0,
           "bonusMax" : 0.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "Blackstone",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Blackstone__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3",
+          "en" : "Blackstone",
+          "ja" : "Blackstone"
+        }
+      },
+      "base" : 250.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "min" : 62.5,
+          "max" : 250.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "interests"    : [
+        {
+          "trader" : "Agent_TraderGrimbard",
+          "mult"   : 4.0
+        },
+        {
+          "trader" : "Agent_TraderMetal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "BlackstonePowder",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__BlackstonePowder__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3\u7C89",
+          "en" : "Blackstone Powder",
+          "ja" : "Blackstone Powder"
+        }
+      },
+      "base" : 275.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "min" : 68.75,
+          "max" : 275.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "interests"    : [
+        {
+          "trader" : "Agent_TraderMetal",
+          "mult"   : 2.0
         }
       ]
     },
@@ -3950,6 +4344,57 @@
           "max"  : 1500.0,
           "bonusMin" : 1125.0,
           "bonusMax" : 1125.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Broadhead Blank",
+            "en" : "Gold Broadhead Blank",
+            "ja" : "Gold Broadhead Blank"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 23625.0,
+          "bonusMax" : 23625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Broadhead Blank",
+            "en" : "Silver Broadhead Blank",
+            "ja" : "Silver Broadhead Blank"
+          },
+          "min"  : 1500.0,
+          "max"  : 6000.0,
+          "bonusMin" : 5625.0,
+          "bonusMax" : 5625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Broadhead Blank",
+            "en" : "Lead Broadhead Blank",
+            "ja" : "Lead Broadhead Blank"
+          },
+          "min"  : 56.25,
+          "max"  : 225.0,
+          "bonusMin" : -150.0,
+          "bonusMax" : -150.0,
           "pct"      : [
             [
               0.0,
@@ -4090,6 +4535,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Arrowhead Blank",
+            "en" : "Gold Arrowhead Blank",
+            "ja" : "Gold Arrowhead Blank"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 23625.0,
+          "bonusMax" : 23625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Arrowhead Blank",
+            "en" : "Silver Arrowhead Blank",
+            "ja" : "Silver Arrowhead Blank"
+          },
+          "min"  : 1500.0,
+          "max"  : 6000.0,
+          "bonusMin" : 5625.0,
+          "bonusMax" : 5625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Arrowhead Blank",
+            "en" : "Lead Arrowhead Blank",
+            "ja" : "Lead Arrowhead Blank"
+          },
+          "min"  : 56.25,
+          "max"  : 225.0,
+          "bonusMin" : -150.0,
+          "bonusMax" : -150.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -4224,6 +4720,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Axe Blank",
+            "en" : "Gold Axe Blank",
+            "ja" : "Gold Axe Blank"
+          },
+          "min"  : 72000.0,
+          "max"  : 288000.0,
+          "bonusMin" : 283500.0,
+          "bonusMax" : 283500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Axe Blank",
+            "en" : "Silver Axe Blank",
+            "ja" : "Silver Axe Blank"
+          },
+          "min"  : 18000.0,
+          "max"  : 72000.0,
+          "bonusMin" : 67500.0,
+          "bonusMax" : 67500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Axe Blank",
+            "en" : "Lead Axe Blank",
+            "ja" : "Lead Axe Blank"
+          },
+          "min"  : 675.0,
+          "max"  : 2700.0,
+          "bonusMin" : -1800.0,
+          "bonusMax" : -1800.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -4312,6 +4859,39 @@
           "max"  : 9000.0,
           "bonusMin" : 6750.0,
           "bonusMax" : 6750.0
+        },
+        {
+          "name" : {
+            "zh" : "Gold Butchering Knife Blank",
+            "en" : "Gold Butchering Knife Blank",
+            "ja" : "Gold Butchering Knife Blank"
+          },
+          "min"  : 144000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0
+        },
+        {
+          "name" : {
+            "zh" : "Silver Butchering Knife Blank",
+            "en" : "Silver Butchering Knife Blank",
+            "ja" : "Silver Butchering Knife Blank"
+          },
+          "min"  : 36000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0
+        },
+        {
+          "name" : {
+            "zh" : "Lead Butchering Knife Blank",
+            "en" : "Lead Butchering Knife Blank",
+            "ja" : "Lead Butchering Knife Blank"
+          },
+          "min"  : 1350.0,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0
         }
       ],
       "interests" : [
@@ -4446,6 +5026,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Chisel Blank",
+            "en" : "Gold Chisel Blank",
+            "ja" : "Gold Chisel Blank"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Chisel Blank",
+            "en" : "Silver Chisel Blank",
+            "ja" : "Silver Chisel Blank"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Chisel Blank",
+            "en" : "Lead Chisel Blank",
+            "ja" : "Lead Chisel Blank"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -4574,6 +5205,57 @@
           "max"  : 9000.0,
           "bonusMin" : 6750.0,
           "bonusMax" : 6750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Drawknife Blank",
+            "en" : "Gold Drawknife Blank",
+            "ja" : "Gold Drawknife Blank"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Drawknife Blank",
+            "en" : "Silver Drawknife Blank",
+            "ja" : "Silver Drawknife Blank"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Drawknife Blank",
+            "en" : "Lead Drawknife Blank",
+            "ja" : "Lead Drawknife Blank"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
           "pct"      : [
             [
               0.0,
@@ -4861,6 +5543,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Hoe Blank",
+            "en" : "Gold Hoe Blank",
+            "ja" : "Gold Hoe Blank"
+          },
+          "min"  : 72000.0,
+          "max"  : 288000.0,
+          "bonusMin" : 283500.0,
+          "bonusMax" : 283500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Hoe Blank",
+            "en" : "Silver Hoe Blank",
+            "ja" : "Silver Hoe Blank"
+          },
+          "min"  : 18000.0,
+          "max"  : 72000.0,
+          "bonusMin" : 67500.0,
+          "bonusMax" : 67500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Hoe Blank",
+            "en" : "Lead Hoe Blank",
+            "ja" : "Lead Hoe Blank"
+          },
+          "min"  : 675.0,
+          "max"  : 2700.0,
+          "bonusMin" : -1800.0,
+          "bonusMax" : -1800.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -5012,6 +5745,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Hunting Spear Blank",
+            "en" : "Gold Hunting Spear Blank",
+            "ja" : "Gold Hunting Spear Blank"
+          },
+          "min"  : 72000.0,
+          "max"  : 288000.0,
+          "bonusMin" : 283500.0,
+          "bonusMax" : 283500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Hunting Spear Blank",
+            "en" : "Silver Hunting Spear Blank",
+            "ja" : "Silver Hunting Spear Blank"
+          },
+          "min"  : 18000.0,
+          "max"  : 72000.0,
+          "bonusMin" : 67500.0,
+          "bonusMax" : 67500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Hunting Spear Blank",
+            "en" : "Lead Hunting Spear Blank",
+            "ja" : "Lead Hunting Spear Blank"
+          },
+          "min"  : 675.0,
+          "max"  : 2700.0,
+          "bonusMin" : -1800.0,
+          "bonusMax" : -1800.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -5140,6 +5924,57 @@
           "max"  : 9000.0,
           "bonusMin" : 6750.0,
           "bonusMax" : 6750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Knife Blank",
+            "en" : "Gold Knife Blank",
+            "ja" : "Gold Knife Blank"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Knife Blank",
+            "en" : "Silver Knife Blank",
+            "ja" : "Silver Knife Blank"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Knife Blank",
+            "en" : "Lead Knife Blank",
+            "ja" : "Lead Knife Blank"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
           "pct"      : [
             [
               0.0,
@@ -5280,6 +6115,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Meat Hook Blank",
+            "en" : "Gold Meat Hook Blank",
+            "ja" : "Gold Meat Hook Blank"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Meat Hook Blank",
+            "en" : "Silver Meat Hook Blank",
+            "ja" : "Silver Meat Hook Blank"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Meat Hook Blank",
+            "en" : "Lead Meat Hook Blank",
+            "ja" : "Lead Meat Hook Blank"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -5323,6 +6209,55 @@
           "max"  : 18000.0,
           "bonusMin" : 13500.0,
           "bonusMax" : 13500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "interests"    : [
+        {
+          "trader" : "Agent_TraderMetal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "Blank_MetalPliers",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "Metal Pliers Blank",
+          "en" : "Metal Pliers Blank",
+          "ja" : "Metal Pliers Blank"
+        }
+      },
+      "base" : 2250.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Iron Pliers Blank",
+            "en" : "Iron Pliers Blank",
+            "ja" : "Iron Pliers Blank"
+          },
+          "min"  : 2250.0,
+          "max"  : 9000.0,
+          "bonusMin" : 6750.0,
+          "bonusMax" : 6750.0,
           "pct"      : [
             [
               0.0,
@@ -5465,8 +6400,8 @@
         {
           "name" : {
             "zh" : "\u9752\u94DC\u5927\u9570\u5200\u576F",
-            "en" : "Tin Bronze ScytheBlank",
-            "ja" : "Tin Bronze ScytheBlank"
+            "en" : "Tin Bronze Scythe Blank",
+            "ja" : "Tin Bronze Scythe Blank"
           },
           "min"  : 4500.0,
           "max"  : 18000.0,
@@ -5506,6 +6441,57 @@
           "max"  : 18000.0,
           "bonusMin" : 13500.0,
           "bonusMax" : 13500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Scythe Blank",
+            "en" : "Gold Scythe Blank",
+            "ja" : "Gold Scythe Blank"
+          },
+          "min"  : 72000.0,
+          "max"  : 288000.0,
+          "bonusMin" : 283500.0,
+          "bonusMax" : 283500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Scythe Blank",
+            "en" : "Silver Scythe Blank",
+            "ja" : "Silver Scythe Blank"
+          },
+          "min"  : 18000.0,
+          "max"  : 72000.0,
+          "bonusMin" : 67500.0,
+          "bonusMax" : 67500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Scythe Blank",
+            "en" : "Lead Scythe Blank",
+            "ja" : "Lead Scythe Blank"
+          },
+          "min"  : 675.0,
+          "max"  : 2700.0,
+          "bonusMin" : -1800.0,
+          "bonusMax" : -1800.0,
           "pct"      : [
             [
               0.0,
@@ -5657,6 +6643,57 @@
           "max"  : 18000.0,
           "bonusMin" : 13500.0,
           "bonusMax" : 13500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Shovel Blank",
+            "en" : "Gold Shovel Blank",
+            "ja" : "Gold Shovel Blank"
+          },
+          "min"  : 72000.0,
+          "max"  : 288000.0,
+          "bonusMin" : 283500.0,
+          "bonusMax" : 283500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Shovel Blank",
+            "en" : "Silver Shovel Blank",
+            "ja" : "Silver Shovel Blank"
+          },
+          "min"  : 18000.0,
+          "max"  : 72000.0,
+          "bonusMin" : 67500.0,
+          "bonusMax" : 67500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Shovel Blank",
+            "en" : "Lead Shovel Blank",
+            "ja" : "Lead Shovel Blank"
+          },
+          "min"  : 675.0,
+          "max"  : 2700.0,
+          "bonusMin" : -1800.0,
+          "bonusMax" : -1800.0,
           "pct"      : [
             [
               0.0,
@@ -5848,6 +6885,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Sickle Blank",
+            "en" : "Gold Sickle Blank",
+            "ja" : "Gold Sickle Blank"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Sickle Blank",
+            "en" : "Silver Sickle Blank",
+            "ja" : "Silver Sickle Blank"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Sickle Blank",
+            "en" : "Lead Sickle Blank",
+            "ja" : "Lead Sickle Blank"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -5976,6 +7064,57 @@
           "max"  : 9000.0,
           "bonusMin" : 6750.0,
           "bonusMax" : 6750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Skinning Knife Blank",
+            "en" : "Gold Skinning Knife Blank",
+            "ja" : "Gold Skinning Knife Blank"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Skinning Knife Blank",
+            "en" : "Silver Skinning Knife Blank",
+            "ja" : "Silver Skinning Knife Blank"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Skinning Knife Blank",
+            "en" : "Lead Skinning Knife Blank",
+            "ja" : "Lead Skinning Knife Blank"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
           "pct"      : [
             [
               0.0,
@@ -6218,6 +7357,108 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Spear Head Blank",
+            "en" : "Gold Spear Head Blank",
+            "ja" : "Gold Spear Head Blank"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Gold Spear Head Blank",
+            "en" : "Heated Gold Spear Head Blank",
+            "ja" : "Heated Gold Spear Head Blank"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Spear Head Blank",
+            "en" : "Silver Spear Head Blank",
+            "ja" : "Silver Spear Head Blank"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Silver Spear Head Blank",
+            "en" : "Heated Silver Spear Head Blank",
+            "ja" : "Heated Silver Spear Head Blank"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Spear Head Blank",
+            "en" : "Lead Spear Head Blank",
+            "ja" : "Lead Spear Head Blank"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Lead Spear Head Blank",
+            "en" : "Heated Lead Spear Head Blank",
+            "ja" : "Heated Lead Spear Head Blank"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -6454,6 +7695,108 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Spoon Bit Blank",
+            "en" : "Gold Spoon Bit Blank",
+            "ja" : "Gold Spoon Bit Blank"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Gold Spoon Bit Blank",
+            "en" : "Heated Gold Spoon Bit Blank",
+            "ja" : "Heated Gold Spoon Bit Blank"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Spoon Bit Blank",
+            "en" : "Silver Spoon Bit Blank",
+            "ja" : "Silver Spoon Bit Blank"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Silver Spoon Bit Blank",
+            "en" : "Heated Silver Spoon Bit Blank",
+            "ja" : "Heated Silver Spoon Bit Blank"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Spoon Bit Blank",
+            "en" : "Lead Spoon Bit Blank",
+            "ja" : "Lead Spoon Bit Blank"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Lead Spoon Bit Blank",
+            "en" : "Heated Lead Spoon Bit Blank",
+            "ja" : "Heated Lead Spoon Bit Blank"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -6536,6 +7879,436 @@
         {
           "trader" : "Agent_TraderMetal",
           "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GemBindglass",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Gemstones__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u539F\u7F1A\u6676\u73BB\u7483",
+          "en" : "Raw Bindglass",
+          "ja" : "Raw Bindglass"
+        }
+      },
+      "base" : 500.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Polished Bindglass",
+            "en" : "Polished Bindglass",
+            "ja" : "Polished Bindglass"
+          },
+          "min"  : 250.0,
+          "max"  : 1000.0,
+          "bonusMin" : 500.0,
+          "bonusMax" : 500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GemBloodstone",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GemBloodstone__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u539F\u8840\u77F3",
+          "en" : "Raw Bloodstone",
+          "ja" : "Raw Bloodstone"
+        }
+      },
+      "base" : 300.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Polished Bloodstone",
+            "en" : "Polished Bloodstone",
+            "ja" : "Polished Bloodstone"
+          },
+          "min"  : 150.0,
+          "max"  : 600.0,
+          "bonusMin" : 300.0,
+          "bonusMax" : 300.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GemCrystal",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_FlintBlessing__CardImage",
+        "name"     : {
+          "zh" : "\u539F\u6C34\u6676",
+          "en" : "Raw Crystal",
+          "ja" : "Raw Crystal"
+        }
+      },
+      "base" : 100.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Polished Crystal",
+            "en" : "Polished Crystal",
+            "ja" : "Polished Crystal"
+          },
+          "min"  : 50.0,
+          "max"  : 200.0,
+          "bonusMin" : 100.0,
+          "bonusMax" : 100.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GemDawnglass",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GemDawnglass__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u539F\u6668\u5149\u73BB\u7483",
+          "en" : "Raw Dawnglass",
+          "ja" : "Raw Dawnglass"
+        }
+      },
+      "base" : 800.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Polished Dawnglass",
+            "en" : "Polished Dawnglass",
+            "ja" : "Polished Dawnglass"
+          },
+          "min"  : 400.0,
+          "max"  : 1600.0,
+          "bonusMin" : 800.0,
+          "bonusMax" : 800.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GemDuskglass",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GemDuskglass__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u539F\u66AE\u5149\u73BB\u7483",
+          "en" : "Raw Duskglass",
+          "ja" : "Raw Duskglass"
+        }
+      },
+      "base" : 600.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Polished Duskglass",
+            "en" : "Polished Duskglass",
+            "ja" : "Polished Duskglass"
+          },
+          "min"  : 300.0,
+          "max"  : 1200.0,
+          "bonusMin" : 600.0,
+          "bonusMax" : 600.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GemEmerald",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GemEmerald__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u539F\u7956\u6BCD\u7EFF",
+          "en" : "Raw Emerald",
+          "ja" : "Raw Emerald"
+        }
+      },
+      "base" : 10000.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Polished Emerald",
+            "en" : "Polished Emerald",
+            "ja" : "Polished Emerald"
+          },
+          "min"  : 5000.0,
+          "max"  : 20000.0,
+          "bonusMin" : 10000.0,
+          "bonusMax" : 10000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GemHoneyfire",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GemHoneyfire__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u539F\u871C\u706B",
+          "en" : "Raw Honeyfire",
+          "ja" : "Raw Honeyfire"
+        }
+      },
+      "base" : 1000.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Polished Honeyfire",
+            "en" : "Polished Honeyfire",
+            "ja" : "Polished Honeyfire"
+          },
+          "min"  : 500.0,
+          "max"  : 2000.0,
+          "bonusMin" : 1000.0,
+          "bonusMax" : 1000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GemlDreamstone",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GemlDreamstone__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u539F\u68A6\u77F3",
+          "en" : "Raw Dreamstone",
+          "ja" : "Raw Dreamstone"
+        }
+      },
+      "base" : 400.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Polished Dreamstone",
+            "en" : "Polished Dreamstone",
+            "ja" : "Polished Dreamstone"
+          },
+          "min"  : 200.0,
+          "max"  : 800.0,
+          "bonusMin" : 400.0,
+          "bonusMax" : 400.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GemRuby",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Witchstone__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u539F\u7EA2\u5B9D\u77F3",
+          "en" : "Raw Ruby",
+          "ja" : "Raw Ruby"
+        }
+      },
+      "base" : 10000.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Polished Ruby",
+            "en" : "Polished Ruby",
+            "ja" : "Polished Ruby"
+          },
+          "min"  : 5000.0,
+          "max"  : 20000.0,
+          "bonusMin" : 10000.0,
+          "bonusMax" : 10000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "GemSapphire",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GemSapphire__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u539F\u84DD\u5B9D\u77F3",
+          "en" : "Raw Sapphire",
+          "ja" : "Raw Sapphire"
+        }
+      },
+      "base" : 10000.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Polished Sapphire",
+            "en" : "Polished Sapphire",
+            "ja" : "Polished Sapphire"
+          },
+          "min"  : 5000.0,
+          "max"  : 20000.0,
+          "bonusMin" : 10000.0,
+          "bonusMax" : 10000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ]
     },
@@ -6636,7 +8409,7 @@
         "key" : "IronBloom",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__IronBloom__CardImage",
+        "icon"     : "GuideEntry__GE_IronBloom__OverrideIllustration",
         "name"     : {
           "zh" : "\u5757\u70BC\u94C1",
           "en" : "Iron Bloom",
@@ -6713,7 +8486,7 @@
         "key" : "MetalBarFinished",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+        "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
         "name"     : {
           "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u952D",
           "en" : "Heated Metal Bar",
@@ -6935,6 +8708,108 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Bar",
+            "en" : "Gold Bar",
+            "ja" : "Gold Bar"
+          },
+          "min"  : 24000.0,
+          "max"  : 96000.0,
+          "bonusMin" : 94500.0,
+          "bonusMax" : 94500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Gold Bar",
+            "en" : "Heated Gold Bar",
+            "ja" : "Heated Gold Bar"
+          },
+          "min"  : 24000.0,
+          "max"  : 96000.0,
+          "bonusMin" : 94500.0,
+          "bonusMax" : 94500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Bar",
+            "en" : "Silver Bar",
+            "ja" : "Silver Bar"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 22500.0,
+          "bonusMax" : 22500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Silver Bar",
+            "en" : "Heated Silver Bar",
+            "ja" : "Heated Silver Bar"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 22500.0,
+          "bonusMax" : 22500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Bar",
+            "en" : "Lead Bar",
+            "ja" : "Lead Bar"
+          },
+          "min"  : 225.0,
+          "max"  : 900.0,
+          "bonusMin" : -600.0,
+          "bonusMax" : -600.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Lead Bar",
+            "en" : "Heated Lead Bar",
+            "ja" : "Heated Lead Bar"
+          },
+          "min"  : 225.0,
+          "max"  : 900.0,
+          "bonusMin" : -600.0,
+          "bonusMax" : -600.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -6949,7 +8824,7 @@
         "key" : "MetalBarUnfinished",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+        "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
         "name"     : {
           "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
           "en" : "Unfinished Metal Bar",
@@ -7165,6 +9040,108 @@
           "max"  : 6000.0,
           "bonusMin" : 4500.0,
           "bonusMax" : 4500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Gold Bar",
+            "en" : "Unfinished Gold Bar",
+            "ja" : "Unfinished Gold Bar"
+          },
+          "min"  : 24000.0,
+          "max"  : 96000.0,
+          "bonusMin" : 94500.0,
+          "bonusMax" : 94500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Heated Gold Bar",
+            "en" : "Unfinished Heated Gold Bar",
+            "ja" : "Unfinished Heated Gold Bar"
+          },
+          "min"  : 24000.0,
+          "max"  : 96000.0,
+          "bonusMin" : 94500.0,
+          "bonusMax" : 94500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Silver Bar",
+            "en" : "Unfinished Silver Bar",
+            "ja" : "Unfinished Silver Bar"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 22500.0,
+          "bonusMax" : 22500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Heated Silver Bar",
+            "en" : "Unfinished Heated Silver Bar",
+            "ja" : "Unfinished Heated Silver Bar"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 22500.0,
+          "bonusMax" : 22500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Lead Bar",
+            "en" : "Unfinished Lead Bar",
+            "ja" : "Unfinished Lead Bar"
+          },
+          "min"  : 225.0,
+          "max"  : 900.0,
+          "bonusMin" : -600.0,
+          "bonusMax" : -600.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Heated Lead Bar",
+            "en" : "Unfinished Heated Lead Bar",
+            "ja" : "Unfinished Heated Lead Bar"
+          },
+          "min"  : 225.0,
+          "max"  : 900.0,
+          "bonusMin" : -600.0,
+          "bonusMax" : -600.0,
           "pct"      : [
             [
               0.0,
@@ -7463,6 +9440,132 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Nugget",
+            "en" : "Gold Nugget",
+            "ja" : "Gold Nugget"
+          },
+          "min"  : 4000.0,
+          "max"  : 16000.0,
+          "bonusMin" : 15750.0,
+          "bonusMax" : 15750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Gold Nugget",
+            "en" : "Heated Gold Nugget",
+            "ja" : "Heated Gold Nugget"
+          },
+          "min"  : 4000.0,
+          "max"  : 16000.0,
+          "bonusMin" : 15750.0,
+          "bonusMax" : 15750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Nugget",
+            "en" : "Silver Nugget",
+            "ja" : "Silver Nugget"
+          },
+          "min"  : 1000.0,
+          "max"  : 4000.0,
+          "bonusMin" : 3750.0,
+          "bonusMax" : 3750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Silver Nugget",
+            "en" : "Heated Silver Nugget",
+            "ja" : "Heated Silver Nugget"
+          },
+          "min"  : 1000.0,
+          "max"  : 4000.0,
+          "bonusMin" : 3750.0,
+          "bonusMax" : 3750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Nugget",
+            "en" : "Lead Nugget",
+            "ja" : "Lead Nugget"
+          },
+          "min"  : 37.5,
+          "max"  : 150.0,
+          "bonusMin" : -100.0,
+          "bonusMax" : -100.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Lead Nugget",
+            "en" : "Heated Lead Nugget",
+            "ja" : "Heated Lead Nugget"
+          },
+          "min"  : 37.5,
+          "max"  : 150.0,
+          "bonusMin" : -100.0,
+          "bonusMax" : -100.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -7699,6 +9802,108 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Wire",
+            "en" : "Gold Wire",
+            "ja" : "Gold Wire"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 23625.0,
+          "bonusMax" : 23625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Gold Wire",
+            "en" : "Heated Gold Wire",
+            "ja" : "Heated Gold Wire"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 23625.0,
+          "bonusMax" : 23625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Wire",
+            "en" : "Silver Wire",
+            "ja" : "Silver Wire"
+          },
+          "min"  : 1500.0,
+          "max"  : 6000.0,
+          "bonusMin" : 5625.0,
+          "bonusMax" : 5625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Silver Wire",
+            "en" : "Heated Silver Wire",
+            "ja" : "Heated Silver Wire"
+          },
+          "min"  : 1500.0,
+          "max"  : 6000.0,
+          "bonusMin" : 5625.0,
+          "bonusMax" : 5625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Wire",
+            "en" : "Lead Wire",
+            "ja" : "Lead Wire"
+          },
+          "min"  : 56.25,
+          "max"  : 225.0,
+          "bonusMin" : -150.0,
+          "bonusMax" : -150.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Heated Lead Wire",
+            "en" : "Heated Lead Wire",
+            "ja" : "Heated Lead Wire"
+          },
+          "min"  : 56.25,
+          "max"  : 225.0,
+          "bonusMin" : -150.0,
+          "bonusMax" : -150.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ]
     },
@@ -7929,6 +10134,108 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Gold Wire",
+            "en" : "Unfinished Gold Wire",
+            "ja" : "Unfinished Gold Wire"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 23625.0,
+          "bonusMax" : 23625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Heated Gold Wire",
+            "en" : "Unfinished Heated Gold Wire",
+            "ja" : "Unfinished Heated Gold Wire"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 23625.0,
+          "bonusMax" : 23625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Silver Wire",
+            "en" : "Unfinished Silver Wire",
+            "ja" : "Unfinished Silver Wire"
+          },
+          "min"  : 1500.0,
+          "max"  : 6000.0,
+          "bonusMin" : 5625.0,
+          "bonusMax" : 5625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Heated Silver Wire",
+            "en" : "Unfinished Heated Silver Wire",
+            "ja" : "Unfinished Heated Silver Wire"
+          },
+          "min"  : 1500.0,
+          "max"  : 6000.0,
+          "bonusMin" : 5625.0,
+          "bonusMax" : 5625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Lead Wire",
+            "en" : "Unfinished Lead Wire",
+            "ja" : "Unfinished Lead Wire"
+          },
+          "min"  : 56.25,
+          "max"  : 225.0,
+          "bonusMin" : -150.0,
+          "bonusMax" : -150.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Unfinished Heated Lead Wire",
+            "en" : "Unfinished Heated Lead Wire",
+            "ja" : "Unfinished Heated Lead Wire"
+          },
+          "min"  : 56.25,
+          "max"  : 225.0,
+          "bonusMin" : -150.0,
+          "bonusMax" : -150.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ]
     },
@@ -8051,6 +10358,57 @@
           "max"  : 1500.0,
           "bonusMin" : 1125.0,
           "bonusMax" : 1125.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Broadhead",
+            "en" : "Gold Broadhead",
+            "ja" : "Gold Broadhead"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 23625.0,
+          "bonusMax" : 23625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Broadhead",
+            "en" : "Silver Broadhead",
+            "ja" : "Silver Broadhead"
+          },
+          "min"  : 1500.0,
+          "max"  : 6000.0,
+          "bonusMin" : 5625.0,
+          "bonusMax" : 5625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Broadhead",
+            "en" : "Lead Broadhead",
+            "ja" : "Lead Broadhead"
+          },
+          "min"  : 56.25,
+          "max"  : 225.0,
+          "bonusMin" : -150.0,
+          "bonusMax" : -150.0,
           "pct"      : [
             [
               0.0,
@@ -8191,6 +10549,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Arrowhead",
+            "en" : "Gold Arrowhead",
+            "ja" : "Gold Arrowhead"
+          },
+          "min"  : 6000.0,
+          "max"  : 24000.0,
+          "bonusMin" : 23625.0,
+          "bonusMax" : 23625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Arrowhead",
+            "en" : "Silver Arrowhead",
+            "ja" : "Silver Arrowhead"
+          },
+          "min"  : 1500.0,
+          "max"  : 6000.0,
+          "bonusMin" : 5625.0,
+          "bonusMax" : 5625.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Arrowhead",
+            "en" : "Lead Arrowhead",
+            "ja" : "Lead Arrowhead"
+          },
+          "min"  : 56.25,
+          "max"  : 225.0,
+          "bonusMin" : -150.0,
+          "bonusMax" : -150.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -8319,6 +10728,57 @@
           "max"  : 18000.0,
           "bonusMin" : 13500.0,
           "bonusMax" : 13500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Axe Head",
+            "en" : "Gold Axe Head",
+            "ja" : "Gold Axe Head"
+          },
+          "min"  : 72000.0,
+          "max"  : 288000.0,
+          "bonusMin" : 283500.0,
+          "bonusMax" : 283500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Axe Head",
+            "en" : "Silver Axe Head",
+            "ja" : "Silver Axe Head"
+          },
+          "min"  : 18000.0,
+          "max"  : 72000.0,
+          "bonusMin" : 67500.0,
+          "bonusMax" : 67500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Axe Head",
+            "en" : "Lead Axe Head",
+            "ja" : "Lead Axe Head"
+          },
+          "min"  : 675.0,
+          "max"  : 2700.0,
+          "bonusMin" : -1800.0,
+          "bonusMax" : -1800.0,
           "pct"      : [
             [
               0.0,
@@ -8459,6 +10919,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Butchering Knife Blade",
+            "en" : "Gold Butchering Knife Blade",
+            "ja" : "Gold Butchering Knife Blade"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Butchering Knife Blade",
+            "en" : "Silver Butchering Knife Blade",
+            "ja" : "Silver Butchering Knife Blade"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Butchering Knife Blade",
+            "en" : "Lead Butchering Knife Blade",
+            "ja" : "Lead Butchering Knife Blade"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -8593,6 +11104,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Chisel Blade",
+            "en" : "Gold Chisel Blade",
+            "ja" : "Gold Chisel Blade"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Chisel Blade",
+            "en" : "Silver Chisel Blade",
+            "ja" : "Silver Chisel Blade"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Chisel Blade",
+            "en" : "Lead Chisel Blade",
+            "ja" : "Lead Chisel Blade"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -8721,6 +11283,57 @@
           "max"  : 9000.0,
           "bonusMin" : 6750.0,
           "bonusMax" : 6750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Drawknife Blade",
+            "en" : "Gold Drawknife Blade",
+            "ja" : "Gold Drawknife Blade"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Drawknife Blade",
+            "en" : "Silver Drawknife Blade",
+            "ja" : "Silver Drawknife Blade"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Drawknife Blade",
+            "en" : "Lead Drawknife Blade",
+            "ja" : "Lead Drawknife Blade"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
           "pct"      : [
             [
               0.0,
@@ -9008,6 +11621,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Hoe Head",
+            "en" : "Gold Hoe Head",
+            "ja" : "Gold Hoe Head"
+          },
+          "min"  : 72000.0,
+          "max"  : 288000.0,
+          "bonusMin" : 283500.0,
+          "bonusMax" : 283500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Hoe Head",
+            "en" : "Silver Hoe Head",
+            "ja" : "Silver Hoe Head"
+          },
+          "min"  : 18000.0,
+          "max"  : 72000.0,
+          "bonusMin" : 67500.0,
+          "bonusMax" : 67500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Hoe Head",
+            "en" : "Lead Hoe Head",
+            "ja" : "Lead Hoe Head"
+          },
+          "min"  : 675.0,
+          "max"  : 2700.0,
+          "bonusMin" : -1800.0,
+          "bonusMax" : -1800.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -9136,6 +11800,57 @@
           "max"  : 18000.0,
           "bonusMin" : 13500.0,
           "bonusMax" : 13500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Hunting Spearhead",
+            "en" : "Gold Hunting Spearhead",
+            "ja" : "Gold Hunting Spearhead"
+          },
+          "min"  : 72000.0,
+          "max"  : 288000.0,
+          "bonusMin" : 283500.0,
+          "bonusMax" : 283500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Hunting Spearhead",
+            "en" : "Silver Hunting Spearhead",
+            "ja" : "Silver Hunting Spearhead"
+          },
+          "min"  : 18000.0,
+          "max"  : 72000.0,
+          "bonusMin" : 67500.0,
+          "bonusMax" : 67500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Hunting Spearhead",
+            "en" : "Lead Hunting Spearhead",
+            "ja" : "Lead Hunting Spearhead"
+          },
+          "min"  : 675.0,
+          "max"  : 2700.0,
+          "bonusMin" : -1800.0,
+          "bonusMax" : -1800.0,
           "pct"      : [
             [
               0.0,
@@ -9276,6 +11991,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Knife Blade",
+            "en" : "Gold Knife Blade",
+            "ja" : "Gold Knife Blade"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Knife Blade",
+            "en" : "Silver Knife Blade",
+            "ja" : "Silver Knife Blade"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Knife Blade",
+            "en" : "Lead Knife Blade",
+            "ja" : "Lead Knife Blade"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -9364,6 +12130,39 @@
           "max"  : 9000.0,
           "bonusMin" : 6750.0,
           "bonusMax" : 6750.0
+        },
+        {
+          "name" : {
+            "zh" : "Gold Meat Hook",
+            "en" : "Gold Meat Hook",
+            "ja" : "Gold Meat Hook"
+          },
+          "min"  : 144000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0
+        },
+        {
+          "name" : {
+            "zh" : "Silver Meat Hook",
+            "en" : "Silver Meat Hook",
+            "ja" : "Silver Meat Hook"
+          },
+          "min"  : 36000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0
+        },
+        {
+          "name" : {
+            "zh" : "Lead Meat Hook",
+            "en" : "Lead Meat Hook",
+            "ja" : "Lead Meat Hook"
+          },
+          "min"  : 1350.0,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0
         }
       ],
       "interests" : [
@@ -9596,6 +12395,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Scythe Blade",
+            "en" : "Gold Scythe Blade",
+            "ja" : "Gold Scythe Blade"
+          },
+          "min"  : 72000.0,
+          "max"  : 288000.0,
+          "bonusMin" : 283500.0,
+          "bonusMax" : 283500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Scythe Blade",
+            "en" : "Silver Scythe Blade",
+            "ja" : "Silver Scythe Blade"
+          },
+          "min"  : 18000.0,
+          "max"  : 72000.0,
+          "bonusMin" : 67500.0,
+          "bonusMax" : 67500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Scythe Blade",
+            "en" : "Lead Scythe Blade",
+            "ja" : "Lead Scythe Blade"
+          },
+          "min"  : 675.0,
+          "max"  : 2700.0,
+          "bonusMin" : -1800.0,
+          "bonusMax" : -1800.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -9724,6 +12574,57 @@
           "max"  : 18000.0,
           "bonusMin" : 13500.0,
           "bonusMax" : 13500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Shovel Head",
+            "en" : "Gold Shovel Head",
+            "ja" : "Gold Shovel Head"
+          },
+          "min"  : 72000.0,
+          "max"  : 288000.0,
+          "bonusMin" : 283500.0,
+          "bonusMax" : 283500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Shovel Head",
+            "en" : "Silver Shovel Head",
+            "ja" : "Silver Shovel Head"
+          },
+          "min"  : 18000.0,
+          "max"  : 72000.0,
+          "bonusMin" : 67500.0,
+          "bonusMax" : 67500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Shovel Head",
+            "en" : "Lead Shovel Head",
+            "ja" : "Lead Shovel Head"
+          },
+          "min"  : 675.0,
+          "max"  : 2700.0,
+          "bonusMin" : -1800.0,
+          "bonusMax" : -1800.0,
           "pct"      : [
             [
               0.0,
@@ -9864,6 +12765,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Sickle Blade",
+            "en" : "Gold Sickle Blade",
+            "ja" : "Gold Sickle Blade"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Sickle Blade",
+            "en" : "Silver Sickle Blade",
+            "ja" : "Silver Sickle Blade"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Sickle Blade",
+            "en" : "Lead Sickle Blade",
+            "ja" : "Lead Sickle Blade"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -9998,6 +12950,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Skinning Knife Blade",
+            "en" : "Gold Skinning Knife Blade",
+            "ja" : "Gold Skinning Knife Blade"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Skinning Knife Blade",
+            "en" : "Silver Skinning Knife Blade",
+            "ja" : "Silver Skinning Knife Blade"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Skinning Knife Blade",
+            "en" : "Lead Skinning Knife Blade",
+            "ja" : "Lead Skinning Knife Blade"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -10119,8 +13122,8 @@
         {
           "name" : {
             "zh" : "\u767D\u94C1\u77DB\u5934",
-            "en" : "White Iron Head",
-            "ja" : "White Iron Head"
+            "en" : "White Iron Spear Head",
+            "ja" : "White Iron Spear Head"
           },
           "min"  : 2250.0,
           "max"  : 9000.0,
@@ -10143,6 +13146,57 @@
           "max"  : 9000.0,
           "bonusMin" : 6750.0,
           "bonusMax" : 6750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Spear Head",
+            "en" : "Gold Spear Head",
+            "ja" : "Gold Spear Head"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Spear Head",
+            "en" : "Silver Spear Head",
+            "ja" : "Silver Spear Head"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Spear Head",
+            "en" : "Lead Spear Head",
+            "ja" : "Lead Spear Head"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
           "pct"      : [
             [
               0.0,
@@ -10283,6 +13337,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Spoon Bit",
+            "en" : "Gold Spoon Bit",
+            "ja" : "Gold Spoon Bit"
+          },
+          "min"  : 36000.0,
+          "max"  : 144000.0,
+          "bonusMin" : 141750.0,
+          "bonusMax" : 141750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Spoon Bit",
+            "en" : "Silver Spoon Bit",
+            "ja" : "Silver Spoon Bit"
+          },
+          "min"  : 9000.0,
+          "max"  : 36000.0,
+          "bonusMin" : 33750.0,
+          "bonusMax" : 33750.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Spoon Bit",
+            "en" : "Lead Spoon Bit",
+            "ja" : "Lead Spoon Bit"
+          },
+          "min"  : 337.5,
+          "max"  : 1350.0,
+          "bonusMin" : -900.0,
+          "bonusMax" : -900.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -10297,7 +13402,7 @@
         "key" : "Sinew",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Sinew__CardImage",
+        "icon"     : "GuideEntry__GE_PoundedSinew__OverrideIllustration",
         "name"     : {
           "zh" : "\u808C\u8171",
           "en" : "Sinew",
@@ -10319,7 +13424,7 @@
         "key" : "SinewPounded",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Sinew__CardImage",
+        "icon"     : "GuideEntry__GE_PoundedSinew__OverrideIllustration",
         "name"     : {
           "zh" : "\u6376\u6253\u5B8C\u7684\u808C\u8171",
           "en" : "Pounded Sinew",
@@ -10341,7 +13446,7 @@
         "key" : "Tendon",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Tendon__CardImage",
+        "icon"     : "GuideEntry__GE_Tendon__OverrideIllustration",
         "name"     : {
           "zh" : "\u808C\u8171",
           "en" : "Tendon",
@@ -11511,7 +14616,7 @@
         "key" : "OLD_SkinCured",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u97A3\u5236\u517D\u76AE",
           "en" : "Cured Skin",
@@ -11750,6 +14855,74 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Cured Ram Skin",
+            "en" : "Cured Ram Skin",
+            "ja" : "Cured Ram Skin"
+          },
+          "min"  : 200.0,
+          "max"  : 800.0,
+          "bonusMin" : 800.0,
+          "bonusMax" : 800.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Cured Goat Buck Skin",
+            "en" : "Cured Goat Buck Skin",
+            "ja" : "Cured Goat Buck Skin"
+          },
+          "min"  : 200.0,
+          "max"  : 800.0,
+          "bonusMin" : 800.0,
+          "bonusMax" : 800.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Cured Ewe Skin",
+            "en" : "Cured Ewe Skin",
+            "ja" : "Cured Ewe Skin"
+          },
+          "min"  : 200.0,
+          "max"  : 800.0,
+          "bonusMin" : 800.0,
+          "bonusMax" : 800.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Cured Goat Doe Skin",
+            "en" : "Cured Goat Doe Skin",
+            "ja" : "Cured Goat Doe Skin"
+          },
+          "min"  : 200.0,
+          "max"  : 800.0,
+          "bonusMin" : 800.0,
+          "bonusMax" : 800.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ]
     },
@@ -11758,7 +14931,7 @@
         "key" : "OLD_SkinLeather",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__UsageDurability-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
         "name"     : {
           "zh" : "\u76AE\u9769",
           "en" : "Leather",
@@ -12199,6 +15372,48 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Reindeer Cow Leather",
+            "en" : "Reindeer Cow Leather",
+            "ja" : "Reindeer Cow Leather"
+          },
+          "min"  : 800.0,
+          "max"  : 3200.0,
+          "bonusMin" : 3200.0,
+          "bonusMax" : 3200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Reindeer Bull Leather",
+            "en" : "Reindeer Bull Leather",
+            "ja" : "Reindeer Bull Leather"
+          },
+          "min"  : 800.0,
+          "max"  : 3200.0,
+          "bonusMin" : 3200.0,
+          "bonusMax" : 3200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -12371,6 +15586,111 @@
             "zh" : "\u539F\u521D\u72FC\u76AE\u9769",
             "en" : "Primeval Wolf Leather",
             "ja" : "\u592A\u53E4\u72FC\u306E\u9769"
+          },
+          "min"  : 400.0,
+          "max"  : 1600.0,
+          "bonusMin" : 1600.0,
+          "bonusMax" : 1600.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Reindeer Calf Leather",
+            "en" : "Reindeer Calf Leather",
+            "ja" : "Reindeer Calf Leather"
+          },
+          "min"  : 400.0,
+          "max"  : 1600.0,
+          "bonusMin" : 1600.0,
+          "bonusMax" : 1600.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Ram Leather",
+            "en" : "Ram Leather",
+            "ja" : "Ram Leather"
+          },
+          "min"  : 400.0,
+          "max"  : 1600.0,
+          "bonusMin" : 1600.0,
+          "bonusMax" : 1600.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Goat Buck Leather",
+            "en" : "Goat Buck Leather",
+            "ja" : "Goat Buck Leather"
+          },
+          "min"  : 400.0,
+          "max"  : 1600.0,
+          "bonusMin" : 1600.0,
+          "bonusMax" : 1600.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Ewe Leather",
+            "en" : "Ewe Leather",
+            "ja" : "Ewe Leather"
+          },
+          "min"  : 400.0,
+          "max"  : 1600.0,
+          "bonusMin" : 1600.0,
+          "bonusMax" : 1600.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Goat Doe Leather",
+            "en" : "Goat Doe Leather",
+            "ja" : "Goat Doe Leather"
           },
           "min"  : 400.0,
           "max"  : 1600.0,
@@ -12697,6 +16017,90 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Lamb Leather",
+            "en" : "Lamb Leather",
+            "ja" : "Lamb Leather"
+          },
+          "min"  : 200.0,
+          "max"  : 596.0,
+          "bonusMin" : 800.0,
+          "bonusMax" : 800.0,
+          "pct"      : [
+            [
+              0.0,
+              0.490000009536743
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Goat Kid Leather",
+            "en" : "Goat Kid Leather",
+            "ja" : "Goat Kid Leather"
+          },
+          "min"  : 200.0,
+          "max"  : 596.0,
+          "bonusMin" : 800.0,
+          "bonusMax" : 800.0,
+          "pct"      : [
+            [
+              0.0,
+              0.490000009536743
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lamb Leather",
+            "en" : "Lamb Leather",
+            "ja" : "Lamb Leather"
+          },
+          "min"  : 200.0,
+          "max"  : 800.0,
+          "bonusMin" : 800.0,
+          "bonusMax" : 800.0,
+          "pct"      : [
+            [
+              0.5,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Goat Kid Leather",
+            "en" : "Goat Kid Leather",
+            "ja" : "Goat Kid Leather"
+          },
+          "min"  : 200.0,
+          "max"  : 800.0,
+          "bonusMin" : 800.0,
+          "bonusMax" : 800.0,
+          "pct"      : [
+            [
+              0.5,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -12711,7 +16115,7 @@
         "key" : "SkinLeatherVeryLarge",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__UsageDurability-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
         "name"     : {
           "zh" : "\u7279\u5927\u5757\u76AE\u9769",
           "en" : "Very Large Leather",
@@ -13072,7 +16476,7 @@
         "key" : "StoneMortarAndPestle",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__StoneMortarAndPestle__CardImage",
+        "icon"     : "GuideEntry__GE_StoneMortarAndPestle__OverrideIllustration",
         "name"     : {
           "zh" : "\u77F3\u81FC\u548C\u77F3\u6775",
           "en" : "Stone Mortar and Pestle",
@@ -13214,6 +16618,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Broadhead Arrow",
+            "en" : "Blunt Gold Broadhead Arrow",
+            "ja" : "Blunt Gold Broadhead Arrow"
+          },
+          "min"  : 8000.0,
+          "max"  : 32000.0,
+          "bonusMin" : 31500.0,
+          "bonusMax" : 31500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Broadhead Arrow",
+            "en" : "Blunt Silver Broadhead Arrow",
+            "ja" : "Blunt Silver Broadhead Arrow"
+          },
+          "min"  : 2000.0,
+          "max"  : 8000.0,
+          "bonusMin" : 7500.0,
+          "bonusMax" : 7500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Broadhead Arrow",
+            "en" : "Blunt Lead Broadhead Arrow",
+            "ja" : "Blunt Lead Broadhead Arrow"
+          },
+          "min"  : 75.0,
+          "max"  : 300.0,
+          "bonusMin" : -200.0,
+          "bonusMax" : -200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -13342,6 +16797,57 @@
           "max"  : 2000.0,
           "bonusMin" : 1500.0,
           "bonusMax" : 1500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Arrow",
+            "en" : "Blunt Gold Arrow",
+            "ja" : "Blunt Gold Arrow"
+          },
+          "min"  : 8000.0,
+          "max"  : 32000.0,
+          "bonusMin" : 31500.0,
+          "bonusMax" : 31500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Arrow",
+            "en" : "Blunt Silver Arrow",
+            "ja" : "Blunt Silver Arrow"
+          },
+          "min"  : 2000.0,
+          "max"  : 8000.0,
+          "bonusMin" : 7500.0,
+          "bonusMax" : 7500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Arrow",
+            "en" : "Blunt Lead Arrow",
+            "ja" : "Blunt Lead Arrow"
+          },
+          "min"  : 75.0,
+          "max"  : 300.0,
+          "bonusMin" : -200.0,
+          "bonusMax" : -200.0,
           "pct"      : [
             [
               0.0,
@@ -13482,6 +16988,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Axe",
+            "en" : "Blunt Gold Axe",
+            "ja" : "Blunt Gold Axe"
+          },
+          "min"  : 96000.0,
+          "max"  : 384000.0,
+          "bonusMin" : 378000.0,
+          "bonusMax" : 378000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Axe",
+            "en" : "Blunt Silver Axe",
+            "ja" : "Blunt Silver Axe"
+          },
+          "min"  : 24000.0,
+          "max"  : 96000.0,
+          "bonusMin" : 90000.0,
+          "bonusMax" : 90000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Axe",
+            "en" : "Blunt Lead Axe",
+            "ja" : "Blunt Lead Axe"
+          },
+          "min"  : 900.0,
+          "max"  : 3600.0,
+          "bonusMin" : -2400.0,
+          "bonusMax" : -2400.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -13610,6 +17167,57 @@
           "max"  : 12000.0,
           "bonusMin" : 9000.0,
           "bonusMax" : 9000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Butchering Knife",
+            "en" : "Blunt Gold Butchering Knife",
+            "ja" : "Blunt Gold Butchering Knife"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Butchering Knife",
+            "en" : "Blunt Silver Butchering Knife",
+            "ja" : "Blunt Silver Butchering Knife"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Butchering Knife",
+            "en" : "Blunt Lead Butchering Knife",
+            "ja" : "Blunt Lead Butchering Knife"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
           "pct"      : [
             [
               0.0,
@@ -13750,6 +17358,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Chisel",
+            "en" : "Blunt Gold Chisel",
+            "ja" : "Blunt Gold Chisel"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Chisel",
+            "en" : "Blunt Silver Chisel",
+            "ja" : "Blunt Silver Chisel"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Chisel",
+            "en" : "Blunt Lead Chisel",
+            "ja" : "Blunt Lead Chisel"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -13878,6 +17537,57 @@
           "max"  : 12000.0,
           "bonusMin" : 9000.0,
           "bonusMax" : 9000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Drawknife",
+            "en" : "Blunt Gold Drawknife",
+            "ja" : "Blunt Gold Drawknife"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Drawknife",
+            "en" : "Blunt Silver Drawknife",
+            "ja" : "Blunt Silver Drawknife"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Drawknife",
+            "en" : "Blunt Lead Drawknife",
+            "ja" : "Blunt Lead Drawknife"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
           "pct"      : [
             [
               0.0,
@@ -14067,6 +17777,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Hoe",
+            "en" : "Blunt Gold Hoe",
+            "ja" : "Blunt Gold Hoe"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Hoe",
+            "en" : "Blunt Silver Hoe",
+            "ja" : "Blunt Silver Hoe"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Hoe",
+            "en" : "Blunt Lead Hoe",
+            "ja" : "Blunt Lead Hoe"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -14195,6 +17956,57 @@
           "max"  : 12000.0,
           "bonusMin" : 9000.0,
           "bonusMax" : 9000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Knife",
+            "en" : "Blunt Gold Knife",
+            "ja" : "Blunt Gold Knife"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Knife",
+            "en" : "Blunt Silver Knife",
+            "ja" : "Blunt Silver Knife"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Knife",
+            "en" : "Blunt Lead Knife",
+            "ja" : "Blunt Lead Knife"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
           "pct"      : [
             [
               0.0,
@@ -14335,6 +18147,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Scythe",
+            "en" : "Blunt Gold Scythe",
+            "ja" : "Blunt Gold Scythe"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Scythe",
+            "en" : "Blunt Silver Scythe",
+            "ja" : "Blunt Silver Scythe"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Scythe",
+            "en" : "Blunt Lead Scythe",
+            "ja" : "Blunt Lead Scythe"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -14463,6 +18326,57 @@
           "max"  : 21000.0,
           "bonusMin" : 18000.0,
           "bonusMax" : 18000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Shovel",
+            "en" : "Blunt Gold Shovel",
+            "ja" : "Blunt Gold Shovel"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Shovel",
+            "en" : "Blunt Silver Shovel",
+            "ja" : "Blunt Silver Shovel"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Shovel",
+            "en" : "Blunt Lead Shovel",
+            "ja" : "Blunt Lead Shovel"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
           "pct"      : [
             [
               0.0,
@@ -14603,6 +18517,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Sickle",
+            "en" : "Blunt Gold Sickle",
+            "ja" : "Blunt Gold Sickle"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Sickle",
+            "en" : "Blunt Silver Sickle",
+            "ja" : "Blunt Silver Sickle"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Sickle",
+            "en" : "Blunt Lead Sickle",
+            "ja" : "Blunt Lead Sickle"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -14731,6 +18696,57 @@
           "max"  : 12000.0,
           "bonusMin" : 9000.0,
           "bonusMax" : 9000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Skinning Knife",
+            "en" : "Blunt Gold Skinning Knife",
+            "ja" : "Blunt Gold Skinning Knife"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Skinning Knife",
+            "en" : "Blunt Silver Skinning Knife",
+            "ja" : "Blunt Silver Skinning Knife"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Skinning Knife",
+            "en" : "Blunt Lead Skinning Knife",
+            "ja" : "Blunt Lead Skinning Knife"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
           "pct"      : [
             [
               0.0,
@@ -14871,6 +18887,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Hunting Spear",
+            "en" : "Blunt Gold Hunting Spear",
+            "ja" : "Blunt Gold Hunting Spear"
+          },
+          "min"  : 96000.0,
+          "max"  : 384000.0,
+          "bonusMin" : 378000.0,
+          "bonusMax" : 378000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Hunting Spear",
+            "en" : "Blunt Silver Hunting Spear",
+            "ja" : "Blunt Silver Hunting Spear"
+          },
+          "min"  : 24000.0,
+          "max"  : 96000.0,
+          "bonusMin" : 90000.0,
+          "bonusMax" : 90000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Hunting Spear",
+            "en" : "Blunt Lead Hunting Spear",
+            "ja" : "Blunt Lead Hunting Spear"
+          },
+          "min"  : 900.0,
+          "max"  : 3600.0,
+          "bonusMin" : -2400.0,
+          "bonusMax" : -2400.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -14999,6 +19066,57 @@
           "max"  : 12000.0,
           "bonusMin" : 9000.0,
           "bonusMax" : 9000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Spear",
+            "en" : "Blunt Gold Spear",
+            "ja" : "Blunt Gold Spear"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Spear",
+            "en" : "Blunt Silver Spear",
+            "ja" : "Blunt Silver Spear"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Spear",
+            "en" : "Blunt Lead Spear",
+            "ja" : "Blunt Lead Spear"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
           "pct"      : [
             [
               0.0,
@@ -15139,6 +19257,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Gold Spoon Auger",
+            "en" : "Blunt Gold Spoon Auger",
+            "ja" : "Blunt Gold Spoon Auger"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Silver Spoon Auger",
+            "en" : "Blunt Silver Spoon Auger",
+            "ja" : "Blunt Silver Spoon Auger"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Blunt Lead Spoon Auger",
+            "en" : "Blunt Lead Spoon Auger",
+            "ja" : "Blunt Lead Spoon Auger"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -15267,6 +19436,57 @@
           "max"  : 24000.0,
           "bonusMin" : 18000.0,
           "bonusMax" : 18000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Axe",
+            "en" : "Gold Axe",
+            "ja" : "Gold Axe"
+          },
+          "min"  : 96000.0,
+          "max"  : 384000.0,
+          "bonusMin" : 378000.0,
+          "bonusMax" : 378000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Axe",
+            "en" : "Silver Axe",
+            "ja" : "Silver Axe"
+          },
+          "min"  : 24000.0,
+          "max"  : 96000.0,
+          "bonusMin" : 90000.0,
+          "bonusMax" : 90000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Axe",
+            "en" : "Lead Axe",
+            "ja" : "Lead Axe"
+          },
+          "min"  : 900.0,
+          "max"  : 3600.0,
+          "bonusMin" : -2400.0,
+          "bonusMax" : -2400.0,
           "pct"      : [
             [
               0.0,
@@ -15407,6 +19627,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Butchering Knife",
+            "en" : "Gold Butchering Knife",
+            "ja" : "Gold Butchering Knife"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Butchering Knife",
+            "en" : "Silver Butchering Knife",
+            "ja" : "Silver Butchering Knife"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Butchering Knife",
+            "en" : "Lead Butchering Knife",
+            "ja" : "Lead Butchering Knife"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -15541,6 +19812,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Chisel",
+            "en" : "Gold Chisel",
+            "ja" : "Gold Chisel"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Chisel",
+            "en" : "Silver Chisel",
+            "ja" : "Silver Chisel"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Chisel",
+            "en" : "Lead Chisel",
+            "ja" : "Lead Chisel"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -15629,6 +19951,39 @@
           "max"  : 12000.0,
           "bonusMin" : 9000.0,
           "bonusMax" : 9000.0
+        },
+        {
+          "name" : {
+            "zh" : "Gold Drawknife",
+            "en" : "Gold Drawknife",
+            "ja" : "Gold Drawknife"
+          },
+          "min"  : 192000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0
+        },
+        {
+          "name" : {
+            "zh" : "Silver Drawknife",
+            "en" : "Silver Drawknife",
+            "ja" : "Silver Drawknife"
+          },
+          "min"  : 48000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0
+        },
+        {
+          "name" : {
+            "zh" : "Lead Drawknife",
+            "en" : "Lead Drawknife",
+            "ja" : "Lead Drawknife"
+          },
+          "min"  : 1800.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0
         }
       ],
       "interests" : [
@@ -15861,6 +20216,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Hoe",
+            "en" : "Gold Hoe",
+            "ja" : "Gold Hoe"
+          },
+          "min"  : 96000.0,
+          "max"  : 384000.0,
+          "bonusMin" : 378000.0,
+          "bonusMax" : 378000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Hoe",
+            "en" : "Silver Hoe",
+            "ja" : "Silver Hoe"
+          },
+          "min"  : 24000.0,
+          "max"  : 96000.0,
+          "bonusMin" : 90000.0,
+          "bonusMax" : 90000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Hoe",
+            "en" : "Lead Hoe",
+            "ja" : "Lead Hoe"
+          },
+          "min"  : 900.0,
+          "max"  : 3600.0,
+          "bonusMin" : -2400.0,
+          "bonusMax" : -2400.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -15989,6 +20395,57 @@
           "max"  : 660.0,
           "bonusMin" : 495.0,
           "bonusMax" : 495.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Hook",
+            "en" : "Gold Hook",
+            "ja" : "Gold Hook"
+          },
+          "min"  : 2640.0,
+          "max"  : 10560.0,
+          "bonusMin" : 10395.0,
+          "bonusMax" : 10395.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Hook",
+            "en" : "Silver Hook",
+            "ja" : "Silver Hook"
+          },
+          "min"  : 660.0,
+          "max"  : 2640.0,
+          "bonusMin" : 2475.0,
+          "bonusMax" : 2475.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Hook",
+            "en" : "Lead Hook",
+            "ja" : "Lead Hook"
+          },
+          "min"  : 24.75,
+          "max"  : 99.0,
+          "bonusMin" : -66.0,
+          "bonusMax" : -66.0,
           "pct"      : [
             [
               0.0,
@@ -16129,6 +20586,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Knife",
+            "en" : "Gold Knife",
+            "ja" : "Gold Knife"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Knife",
+            "en" : "Silver Knife",
+            "ja" : "Silver Knife"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Knife",
+            "en" : "Lead Knife",
+            "ja" : "Lead Knife"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -16143,7 +20651,7 @@
         "key" : "ToolOrWeapon_MeatHook_MetalItem",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardTabGroup__GpTag_SmallHeatedIronBlankOrShape__CustomBpCyclingImages-7",
+        "icon"     : "GuideEntry__GE_MetalMeatHook__OverrideIllustration",
         "name"     : {
           "zh" : "\u91D1\u5C5E\u8089\u94A9",
           "en" : "Metal Meat Hook",
@@ -16217,6 +20725,39 @@
           "max"  : 12000.0,
           "bonusMin" : 9000.0,
           "bonusMax" : 9000.0
+        },
+        {
+          "name" : {
+            "zh" : "Gold Meat Hook",
+            "en" : "Gold Meat Hook",
+            "ja" : "Gold Meat Hook"
+          },
+          "min"  : 192000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0
+        },
+        {
+          "name" : {
+            "zh" : "Silver Meat Hook",
+            "en" : "Silver Meat Hook",
+            "ja" : "Silver Meat Hook"
+          },
+          "min"  : 48000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0
+        },
+        {
+          "name" : {
+            "zh" : "Lead Meat Hook",
+            "en" : "Lead Meat Hook",
+            "ja" : "Lead Meat Hook"
+          },
+          "min"  : 1800.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0
         }
       ],
       "interests" : [
@@ -16231,7 +20772,7 @@
         "key" : "ToolOrWeapon_MeatHook_MetalLocation",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardTabGroup__GpTag_SmallHeatedIronBlankOrShape__CustomBpCyclingImages-7",
+        "icon"     : "GuideEntry__GE_MetalMeatHook__OverrideIllustration",
         "name"     : {
           "zh" : "\u91D1\u5C5E\u8089\u94A9",
           "en" : "Metal Meat Hook",
@@ -16305,6 +20846,39 @@
           "max"  : 12000.0,
           "bonusMin" : 9000.0,
           "bonusMax" : 9000.0
+        },
+        {
+          "name" : {
+            "zh" : "Gold Meat Hook",
+            "en" : "Gold Meat Hook",
+            "ja" : "Gold Meat Hook"
+          },
+          "min"  : 192000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0
+        },
+        {
+          "name" : {
+            "zh" : "Silver Meat Hook",
+            "en" : "Silver Meat Hook",
+            "ja" : "Silver Meat Hook"
+          },
+          "min"  : 48000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0
+        },
+        {
+          "name" : {
+            "zh" : "Lead Meat Hook",
+            "en" : "Lead Meat Hook",
+            "ja" : "Lead Meat Hook"
+          },
+          "min"  : 1800.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0
         }
       ],
       "interests" : [
@@ -16433,6 +21007,57 @@
           "max"  : 660.0,
           "bonusMin" : 495.0,
           "bonusMax" : 495.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Needle",
+            "en" : "Gold Needle",
+            "ja" : "Gold Needle"
+          },
+          "min"  : 2640.0,
+          "max"  : 10560.0,
+          "bonusMin" : 10395.0,
+          "bonusMax" : 10395.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Needle",
+            "en" : "Silver Needle",
+            "ja" : "Silver Needle"
+          },
+          "min"  : 660.0,
+          "max"  : 2640.0,
+          "bonusMin" : 2475.0,
+          "bonusMax" : 2475.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Needle",
+            "en" : "Lead Needle",
+            "ja" : "Lead Needle"
+          },
+          "min"  : 24.75,
+          "max"  : 99.0,
+          "bonusMin" : -66.0,
+          "bonusMax" : -66.0,
           "pct"      : [
             [
               0.0,
@@ -16584,6 +21209,55 @@
     },
     {
       "link" : {
+        "key" : "ToolOrWeapon_Pliers_Metal",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u94B3\u5B50",
+          "en" : "Pliers",
+          "ja" : "Pliers"
+        }
+      },
+      "base" : 3000.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Iron Pliers",
+            "en" : "Iron Pliers",
+            "ja" : "Iron Pliers"
+          },
+          "min"  : 3000.0,
+          "max"  : 12000.0,
+          "bonusMin" : 9000.0,
+          "bonusMax" : 9000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "interests"    : [
+        {
+          "trader" : "Agent_TraderMetal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
         "key" : "ToolOrWeapon_Scythe_Metal",
         "type" : "CardData",
         "CardType" : 0,
@@ -16701,6 +21375,57 @@
           "max"  : 24000.0,
           "bonusMin" : 18000.0,
           "bonusMax" : 18000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Scythe",
+            "en" : "Gold Scythe",
+            "ja" : "Gold Scythe"
+          },
+          "min"  : 96000.0,
+          "max"  : 384000.0,
+          "bonusMin" : 378000.0,
+          "bonusMax" : 378000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Scythe",
+            "en" : "Silver Scythe",
+            "ja" : "Silver Scythe"
+          },
+          "min"  : 24000.0,
+          "max"  : 96000.0,
+          "bonusMin" : 90000.0,
+          "bonusMax" : 90000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Scythe",
+            "en" : "Lead Scythe",
+            "ja" : "Lead Scythe"
+          },
+          "min"  : 900.0,
+          "max"  : 3600.0,
+          "bonusMin" : -2400.0,
+          "bonusMax" : -2400.0,
           "pct"      : [
             [
               0.0,
@@ -16841,6 +21566,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Shovel",
+            "en" : "Gold Shovel",
+            "ja" : "Gold Shovel"
+          },
+          "min"  : 96000.0,
+          "max"  : 384000.0,
+          "bonusMin" : 378000.0,
+          "bonusMax" : 378000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Shovel",
+            "en" : "Silver Shovel",
+            "ja" : "Silver Shovel"
+          },
+          "min"  : 24000.0,
+          "max"  : 96000.0,
+          "bonusMin" : 90000.0,
+          "bonusMax" : 90000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Shovel",
+            "en" : "Lead Shovel",
+            "ja" : "Lead Shovel"
+          },
+          "min"  : 900.0,
+          "max"  : 3600.0,
+          "bonusMin" : -2400.0,
+          "bonusMax" : -2400.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -16969,6 +21745,57 @@
           "max"  : 12000.0,
           "bonusMin" : 9000.0,
           "bonusMax" : 9000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Sickle",
+            "en" : "Gold Sickle",
+            "ja" : "Gold Sickle"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Sickle",
+            "en" : "Silver Sickle",
+            "ja" : "Silver Sickle"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Sickle",
+            "en" : "Lead Sickle",
+            "ja" : "Lead Sickle"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
           "pct"      : [
             [
               0.0,
@@ -17109,6 +21936,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Skinning Knife",
+            "en" : "Gold Skinning Knife",
+            "ja" : "Gold Skinning Knife"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Skinning Knife",
+            "en" : "Silver Skinning Knife",
+            "ja" : "Silver Skinning Knife"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Skinning Knife",
+            "en" : "Lead Skinning Knife",
+            "ja" : "Lead Skinning Knife"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -17237,6 +22115,57 @@
           "max"  : 12000.0,
           "bonusMin" : 9000.0,
           "bonusMax" : 9000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Spoon Auger",
+            "en" : "Gold Spoon Auger",
+            "ja" : "Gold Spoon Auger"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Spoon Auger",
+            "en" : "Silver Spoon Auger",
+            "ja" : "Silver Spoon Auger"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Spoon Auger",
+            "en" : "Lead Spoon Auger",
+            "ja" : "Lead Spoon Auger"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
           "pct"      : [
             [
               0.0,
@@ -17377,6 +22306,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Threaded Gold Needle",
+            "en" : "Threaded Gold Needle",
+            "ja" : "Threaded Gold Needle"
+          },
+          "min"  : 2640.0,
+          "max"  : 10560.0,
+          "bonusMin" : 10395.0,
+          "bonusMax" : 10395.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Threaded Silver Needle",
+            "en" : "Threaded Silver Needle",
+            "ja" : "Threaded Silver Needle"
+          },
+          "min"  : 660.0,
+          "max"  : 2640.0,
+          "bonusMin" : 2475.0,
+          "bonusMax" : 2475.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Threaded Lead Needle",
+            "en" : "Threaded Lead Needle",
+            "ja" : "Threaded Lead Needle"
+          },
+          "min"  : 24.75,
+          "max"  : 99.0,
+          "bonusMin" : -66.0,
+          "bonusMax" : -66.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -17505,6 +22485,57 @@
           "max"  : 8000.0,
           "bonusMin" : 6000.0,
           "bonusMax" : 6000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Torc",
+            "en" : "Gold Torc",
+            "ja" : "Gold Torc"
+          },
+          "min"  : 32000.0,
+          "max"  : 128000.0,
+          "bonusMin" : 126000.0,
+          "bonusMax" : 126000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Torc",
+            "en" : "Silver Torc",
+            "ja" : "Silver Torc"
+          },
+          "min"  : 8000.0,
+          "max"  : 32000.0,
+          "bonusMin" : 30000.0,
+          "bonusMax" : 30000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Torc",
+            "en" : "Lead Torc",
+            "ja" : "Lead Torc"
+          },
+          "min"  : 300.0,
+          "max"  : 1200.0,
+          "bonusMin" : -800.0,
+          "bonusMax" : -800.0,
           "pct"      : [
             [
               0.0,
@@ -17645,6 +22676,427 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Twisted Ring",
+            "en" : "Gold Twisted Ring",
+            "ja" : "Gold Twisted Ring"
+          },
+          "min"  : 8000.0,
+          "max"  : 32000.0,
+          "bonusMin" : 31500.0,
+          "bonusMax" : 31500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Twisted Ring",
+            "en" : "Silver Twisted Ring",
+            "ja" : "Silver Twisted Ring"
+          },
+          "min"  : 2000.0,
+          "max"  : 8000.0,
+          "bonusMin" : 7500.0,
+          "bonusMax" : 7500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Twisted Ring",
+            "en" : "Lead Twisted Ring",
+            "ja" : "Lead Twisted Ring"
+          },
+          "min"  : 75.0,
+          "max"  : 300.0,
+          "bonusMin" : -200.0,
+          "bonusMax" : -200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "interests"    : [
+        {
+          "trader" : "Agent_TraderMetal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "ToolOrWeapon_TwistedRing_MetalSocketed",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_TwistedRing_Metal__CardImage",
+        "name"     : {
+          "zh" : "\u5E26\u9576\u5D4C\u69FD\u7684\u91D1\u5C5E\u626D\u73AF",
+          "en" : "Metal Socketed Twisted Ring",
+          "ja" : "Metal Socketed Twisted Ring"
+        }
+      },
+      "base" : 500.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Copper Socketed Twisted Ring",
+            "en" : "Copper Socketed Twisted Ring",
+            "ja" : "Copper Socketed Twisted Ring"
+          },
+          "min"  : 125.0,
+          "max"  : 500.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Ghost Bronze Socketed Twisted Ring",
+            "en" : "Ghost Bronze Socketed Twisted Ring",
+            "ja" : "Ghost Bronze Socketed Twisted Ring"
+          },
+          "min"  : 250.0,
+          "max"  : 1000.0,
+          "bonusMin" : 500.0,
+          "bonusMax" : 500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Tin Socketed Twisted Ring",
+            "en" : "Tin Socketed Twisted Ring",
+            "ja" : "Tin Socketed Twisted Ring"
+          },
+          "min"  : 2250.0,
+          "max"  : 9000.0,
+          "bonusMin" : 8500.0,
+          "bonusMax" : 8500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Tin Bronze Socketed Twisted Ring",
+            "en" : "Tin Bronze Socketed Twisted Ring",
+            "ja" : "Tin Bronze Socketed Twisted Ring"
+          },
+          "min"  : 500.0,
+          "max"  : 2000.0,
+          "bonusMin" : 1500.0,
+          "bonusMax" : 1500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "White Bronze Socketed Twisted Ring",
+            "en" : "White Bronze Socketed Twisted Ring",
+            "ja" : "White Bronze Socketed Twisted Ring"
+          },
+          "min"  : 1000.0,
+          "max"  : 4000.0,
+          "bonusMin" : 3500.0,
+          "bonusMax" : 3500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Iron Socketed Twisted Ring",
+            "en" : "Iron Socketed Twisted Ring",
+            "ja" : "Iron Socketed Twisted Ring"
+          },
+          "min"  : 500.0,
+          "max"  : 2000.0,
+          "bonusMin" : 1500.0,
+          "bonusMax" : 1500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Socketed Twisted Ring",
+            "en" : "Gold Socketed Twisted Ring",
+            "ja" : "Gold Socketed Twisted Ring"
+          },
+          "min"  : 8000.0,
+          "max"  : 32000.0,
+          "bonusMin" : 31500.0,
+          "bonusMax" : 31500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Socketed Twisted Ring",
+            "en" : "Silver Socketed Twisted Ring",
+            "ja" : "Silver Socketed Twisted Ring"
+          },
+          "min"  : 2000.0,
+          "max"  : 8000.0,
+          "bonusMin" : 7500.0,
+          "bonusMax" : 7500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Socketed Twisted Ring",
+            "en" : "Lead Socketed Twisted Ring",
+            "ja" : "Lead Socketed Twisted Ring"
+          },
+          "min"  : 75.0,
+          "max"  : 300.0,
+          "bonusMin" : -200.0,
+          "bonusMax" : -200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "interests"    : [
+        {
+          "trader" : "Agent_TraderMetal",
+          "mult"   : 2.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "ToolOrWeapon_TwistedRing_MetalSocketedSealed",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_TwistedRing_Metal__CardImage",
+        "name"     : {
+          "zh" : "\u5E26\u9576\u5D4C\u69FD\u7684\u91D1\u5C5E\u626D\u73AF\uFF08\u5DF2\u5C01\uFF09",
+          "en" : "Metal Socketed Twisted Ring",
+          "ja" : "Metal Socketed Twisted Ring"
+        }
+      },
+      "base" : 500.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 100.0
+        }
+      ],
+      "variants"     : [
+        {
+          "name" : {
+            "zh" : "Copper Socketed Twisted Ring",
+            "en" : "Copper Socketed Twisted Ring",
+            "ja" : "Copper Socketed Twisted Ring"
+          },
+          "min"  : 125.0,
+          "max"  : 500.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Ghost Bronze Socketed Twisted Ring",
+            "en" : "Ghost Bronze Socketed Twisted Ring",
+            "ja" : "Ghost Bronze Socketed Twisted Ring"
+          },
+          "min"  : 250.0,
+          "max"  : 1000.0,
+          "bonusMin" : 500.0,
+          "bonusMax" : 500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Tin Socketed Twisted Ring",
+            "en" : "Tin Socketed Twisted Ring",
+            "ja" : "Tin Socketed Twisted Ring"
+          },
+          "min"  : 2250.0,
+          "max"  : 9000.0,
+          "bonusMin" : 8500.0,
+          "bonusMax" : 8500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Tin Bronze Socketed Twisted Ring",
+            "en" : "Tin Bronze Socketed Twisted Ring",
+            "ja" : "Tin Bronze Socketed Twisted Ring"
+          },
+          "min"  : 500.0,
+          "max"  : 2000.0,
+          "bonusMin" : 1500.0,
+          "bonusMax" : 1500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "White Bronze Socketed Twisted Ring",
+            "en" : "White Bronze Socketed Twisted Ring",
+            "ja" : "White Bronze Socketed Twisted Ring"
+          },
+          "min"  : 1000.0,
+          "max"  : 4000.0,
+          "bonusMin" : 3500.0,
+          "bonusMax" : 3500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Iron Socketed Twisted Ring",
+            "en" : "Iron Socketed Twisted Ring",
+            "ja" : "Iron Socketed Twisted Ring"
+          },
+          "min"  : 500.0,
+          "max"  : 2000.0,
+          "bonusMin" : 1500.0,
+          "bonusMax" : 1500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Socketed Twisted Ring",
+            "en" : "Gold Socketed Twisted Ring",
+            "ja" : "Gold Socketed Twisted Ring"
+          },
+          "min"  : 8000.0,
+          "max"  : 32000.0,
+          "bonusMin" : 31500.0,
+          "bonusMax" : 31500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Socketed Twisted Ring",
+            "en" : "Silver Socketed Twisted Ring",
+            "ja" : "Silver Socketed Twisted Ring"
+          },
+          "min"  : 2000.0,
+          "max"  : 8000.0,
+          "bonusMin" : 7500.0,
+          "bonusMax" : 7500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Socketed Twisted Ring",
+            "en" : "Lead Socketed Twisted Ring",
+            "ja" : "Lead Socketed Twisted Ring"
+          },
+          "min"  : 75.0,
+          "max"  : 300.0,
+          "bonusMin" : -200.0,
+          "bonusMax" : -200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -17671,6 +23123,50 @@
         {
           "min" : 50.0,
           "max" : 50.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "Ammo_Clay",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Ammo_Clay__CardImage",
+        "name"     : {
+          "zh" : "\u9676\u5F39",
+          "en" : "Clay Ammo",
+          "ja" : "Clay Ammo"
+        }
+      },
+      "base" : 5.0,
+      "variants" : [
+        {
+          "min" : 5.0,
+          "max" : 5.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "Ammo_Lead",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Ammo_Lead__CardImage",
+        "name"     : {
+          "zh" : "\u94C5\u5F39",
+          "en" : "Lead Ammo",
+          "ja" : "Lead Ammo"
+        }
+      },
+      "base" : 5.0,
+      "variants" : [
+        {
+          "min" : 5.0,
+          "max" : 5.0,
           "bonusMin" : 0.0,
           "bonusMax" : 0.0
         }
@@ -17717,6 +23213,44 @@
           "max" : 5.0,
           "bonusMin" : 0.0,
           "bonusMax" : 0.0
+        }
+      ]
+    },
+    {
+      "link" : {
+        "key" : "Sling",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_Sling__CardImage",
+        "name"     : {
+          "zh" : "Sling",
+          "en" : "Sling",
+          "ja" : "Sling"
+        }
+      },
+      "base" : 500.0,
+      "percentSlots" : [
+        {
+          "name" : {
+            "zh" : "\u54C1\u8D28",
+            "en" : "Quality",
+            "ja" : "Quality"
+          },
+          "max"  : 96.0
+        }
+      ],
+      "variants"     : [
+        {
+          "min" : 125.0,
+          "max" : 500.0,
+          "bonusMin" : 0.0,
+          "bonusMax" : 0.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ]
     },
@@ -17839,6 +23373,57 @@
           "max"  : 2000.0,
           "bonusMin" : 1500.0,
           "bonusMax" : 1500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Broadhead Arrow",
+            "en" : "Gold Broadhead Arrow",
+            "ja" : "Gold Broadhead Arrow"
+          },
+          "min"  : 8000.0,
+          "max"  : 32000.0,
+          "bonusMin" : 31500.0,
+          "bonusMax" : 31500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Broadhead Arrow",
+            "en" : "Silver Broadhead Arrow",
+            "ja" : "Silver Broadhead Arrow"
+          },
+          "min"  : 2000.0,
+          "max"  : 8000.0,
+          "bonusMin" : 7500.0,
+          "bonusMax" : 7500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Broadhead Arrow",
+            "en" : "Lead Broadhead Arrow",
+            "ja" : "Lead Broadhead Arrow"
+          },
+          "min"  : 75.0,
+          "max"  : 300.0,
+          "bonusMin" : -200.0,
+          "bonusMax" : -200.0,
           "pct"      : [
             [
               0.0,
@@ -17979,6 +23564,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Arrow",
+            "en" : "Gold Arrow",
+            "ja" : "Gold Arrow"
+          },
+          "min"  : 8000.0,
+          "max"  : 32000.0,
+          "bonusMin" : 31500.0,
+          "bonusMax" : 31500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Arrow",
+            "en" : "Silver Arrow",
+            "ja" : "Silver Arrow"
+          },
+          "min"  : 2000.0,
+          "max"  : 8000.0,
+          "bonusMin" : 7500.0,
+          "bonusMax" : 7500.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Arrow",
+            "en" : "Lead Arrow",
+            "ja" : "Lead Arrow"
+          },
+          "min"  : 75.0,
+          "max"  : 300.0,
+          "bonusMin" : -200.0,
+          "bonusMax" : -200.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -18113,6 +23749,57 @@
               1.0
             ]
           ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Hunting Spear",
+            "en" : "Gold Hunting Spear",
+            "ja" : "Gold Hunting Spear"
+          },
+          "min"  : 96000.0,
+          "max"  : 384000.0,
+          "bonusMin" : 378000.0,
+          "bonusMax" : 378000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Hunting Spear",
+            "en" : "Silver Hunting Spear",
+            "ja" : "Silver Hunting Spear"
+          },
+          "min"  : 24000.0,
+          "max"  : 96000.0,
+          "bonusMin" : 90000.0,
+          "bonusMax" : 90000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Hunting Spear",
+            "en" : "Lead Hunting Spear",
+            "ja" : "Lead Hunting Spear"
+          },
+          "min"  : 900.0,
+          "max"  : 3600.0,
+          "bonusMin" : -2400.0,
+          "bonusMax" : -2400.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
         }
       ],
       "interests"    : [
@@ -18241,6 +23928,57 @@
           "max"  : 12000.0,
           "bonusMin" : 9000.0,
           "bonusMax" : 9000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Gold Spear",
+            "en" : "Gold Spear",
+            "ja" : "Gold Spear"
+          },
+          "min"  : 48000.0,
+          "max"  : 192000.0,
+          "bonusMin" : 189000.0,
+          "bonusMax" : 189000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Silver Spear",
+            "en" : "Silver Spear",
+            "ja" : "Silver Spear"
+          },
+          "min"  : 12000.0,
+          "max"  : 48000.0,
+          "bonusMin" : 45000.0,
+          "bonusMax" : 45000.0,
+          "pct"      : [
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name" : {
+            "zh" : "Lead Spear",
+            "en" : "Lead Spear",
+            "ja" : "Lead Spear"
+          },
+          "min"  : 450.0,
+          "max"  : 1800.0,
+          "bonusMin" : -1200.0,
+          "bonusMax" : -1200.0,
           "pct"      : [
             [
               0.0,
@@ -18787,7 +24525,7 @@
           "target" : {
             "key" : "tag_TraderInterestX2Animal",
             "type" : "CardTag",
-            "count" : 35,
+            "count" : 44,
             "name"  : {
               "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u52A8\u7269)",
               "en" : "tag_MetalTraderInterest",
@@ -19410,7 +25148,7 @@
           "target" : {
             "key" : "tag_TraderInterestX4Grimbard",
             "type" : "CardTag",
-            "count" : 27,
+            "count" : 28,
             "name"  : {
               "zh" : "\u683C\u91CC\u59C6\u5DF4\u5FB7\u5174\u8DA3\u00D74",
               "en" : "tag_GrimbardTraderInterestX4",
@@ -19741,7 +25479,7 @@
           "target" : {
             "key" : "tag_TraderInterestX2Metal",
             "type" : "CardTag",
-            "count" : 93,
+            "count" : 100,
             "name"  : {
               "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u91D1\u5C5E)",
               "en" : "tag_MetalTraderInterest",

@@ -10,6 +10,8 @@
     "en" : "Increases your chances of completing magical rituals succesfully.",
     "ja" : "\u9B54\u6CD5\u306E\u5100\u5F0F\u306E\u6210\u529F\u7387\u304C\u4E0A\u304C\u308B\u3002"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -573,27 +575,6 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u51DD\u795E",
         "en" : "Action: Focus",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u30D5\u30A9\u30FC\u30AB\u30B9"
-      },
-      "value"       : {
-        "x" : 0.01,
-        "y" : 0.01
-      }
-    },
-    {
-      "source" : {
-        "key" : "GreenwardPouch",
-        "type" : "CardData",
-        "CardType" : 0,
-        "name"     : {
-          "zh" : "\u5E78\u8FD0\u62A4\u7B26",
-          "en" : "Lucky Charm",
-          "ja" : "\u30E9\u30C3\u30AD\u30FC\u30C1\u30E3\u30FC\u30E0"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u51DD\u795E",
-        "en" : "Action: Focus",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u96C6\u4E2D\u3059\u308B"
       },
       "value"       : {
         "x" : 0.01,
@@ -1542,6 +1523,28 @@
   "_modifierRates"              : [
     {
       "source" : {
+        "key" : "GemDawnglass",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GemDawnglass__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u539F\u6668\u5149\u73BB\u7483",
+          "en" : "Raw Dawnglass",
+          "ja" : "Raw Dawnglass"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADawnglass Insight Growth",
+        "en" : "Passive Effect: Dawnglass Insight Growth",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADawnglass Insight Growth"
+      },
+      "value"       : {
+        "x" : 0.001,
+        "y" : 0.001
+      }
+    },
+    {
+      "source" : {
         "key" : "AlteredMindstate",
         "type" : "GameStat",
         "icon" : "GameStat__AlteredMindstate__DefaultStatusIcon",
@@ -1549,13 +1552,13 @@
         "max"  : 300.0,
         "name" : {
           "zh" : "\u7CBE\u795E\u5931\u5E38",
-          "en" : "Altered Mindstate",
+          "en" : "Altered Mind State",
           "ja" : "\u5909\u308F\u3063\u305F\u7CBE\u795E\u72B6\u614B"
         }
       },
       "description" : {
         "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1A\u7CBE\u795E\u7565\u5FAE\u5931\u5E38",
-        "en" : "Status Stage: Slightly Altered Mindstate",
+        "en" : "Status Stage: Slightly Altered Mind State",
         "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1A\u7CBE\u795E\u72B6\u614B\u304C\u3044\u3064\u3082\u3068\u5C11\u3057\u9055\u3046"
       },
       "value"       : {
@@ -1572,13 +1575,13 @@
         "max"  : 300.0,
         "name" : {
           "zh" : "\u7CBE\u795E\u5931\u5E38",
-          "en" : "Altered Mindstate",
+          "en" : "Altered Mind State",
           "ja" : "\u5909\u308F\u3063\u305F\u7CBE\u795E\u72B6\u614B"
         }
       },
       "description" : {
         "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1A\u7CBE\u795E\u5931\u5E38",
-        "en" : "Status Stage: Altered Mindstate",
+        "en" : "Status Stage: Altered Mind State",
         "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1A\u7CBE\u795E\u72B6\u614B\u304C\u3044\u3064\u3082\u3068\u9055\u3046"
       },
       "value"       : {
@@ -1595,13 +1598,13 @@
         "max"  : 300.0,
         "name" : {
           "zh" : "\u7CBE\u795E\u5931\u5E38",
-          "en" : "Altered Mindstate",
+          "en" : "Altered Mind State",
           "ja" : "\u5909\u308F\u3063\u305F\u7CBE\u795E\u72B6\u614B"
         }
       },
       "description" : {
         "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1A\u7CBE\u795E\u5931\u5E38",
-        "en" : "Status Stage: Altered Mindstate",
+        "en" : "Status Stage: Altered Mind State",
         "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1A\u7CBE\u795E\u72B6\u614B\u304C\u3044\u3064\u3082\u3068\u9055\u3046"
       },
       "value"       : {
@@ -1618,13 +1621,13 @@
         "max"  : 300.0,
         "name" : {
           "zh" : "\u7CBE\u795E\u5931\u5E38",
-          "en" : "Altered Mindstate",
+          "en" : "Altered Mind State",
           "ja" : "\u5909\u308F\u3063\u305F\u7CBE\u795E\u72B6\u614B"
         }
       },
       "description" : {
         "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1A\u4E25\u91CD\u7CBE\u795E\u5931\u5E38",
-        "en" : "Status Stage: Strongly Altered Mindstate",
+        "en" : "Status Stage: Strongly Altered Mind State",
         "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1A\u7CBE\u795E\u72B6\u614B\u304C\u901A\u5E38\u3068\u306F\u5927\u304D\u304F\u7570\u306A\u308B"
       },
       "value"       : {
@@ -1641,13 +1644,13 @@
         "max"  : 300.0,
         "name" : {
           "zh" : "\u7CBE\u795E\u5931\u5E38",
-          "en" : "Altered Mindstate",
+          "en" : "Altered Mind State",
           "ja" : "\u5909\u308F\u3063\u305F\u7CBE\u795E\u72B6\u614B"
         }
       },
       "description" : {
         "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1A\u5B8C\u5168\u7CBE\u795E\u5931\u5E38",
-        "en" : "Status Stage: Deeply Altered Mindstate",
+        "en" : "Status Stage: Deeply Altered Mind State",
         "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1A\u7CBE\u795E\u72B6\u614B\u304C\u3044\u3064\u3082\u3068\u304B\u306A\u308A\u9055\u3046"
       },
       "value"       : {
@@ -1730,7 +1733,7 @@
         "CardType" : 7,
         "icon"     : "NPCAgent__Agent_Fox1__AgentImage",
         "name"     : {
-          "zh" : "Summoning Ritual",
+          "zh" : "\u53EC\u5524\u4EEA\u5F0F",
           "en" : "Summoning Ritual",
           "ja" : "Summoning Ritual"
         }
@@ -2058,7 +2061,7 @@
         "key" : "Bp_DuckEnchantment",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "NPCAgent__Agent_Partridge1__AgentImage",
+        "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
         "name"     : {
           "zh" : "\u9E2D\u5B50\u9644\u9B54",
           "en" : "Duck Enchantment",
@@ -3903,10 +3906,32 @@
     },
     {
       "source" : {
+        "key" : "SpiritShrine_Frost_FrostShrineIceCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_SpiritShrine_Frost_FrostShrine__CardImage",
+        "name"     : {
+          "zh" : "\u971C\u51BB\u796D\u575B",
+          "en" : "Frost Shrine",
+          "ja" : "\u6C37\u971C\u306E\u7960"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ABlessing",
+        "en" : "Action: Blessing",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABlessing"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1000000000.0
+      }
+    },
+    {
+      "source" : {
         "key" : "TreeLogPieceLocation",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLogPieceItem__CardImage",
+        "icon"     : "GuideEntry__GE_LogPiece__OverrideIllustration",
         "name"     : {
           "zh" : "\u539F\u6728\u58A9",
           "en" : "Log Stool",
@@ -3950,7 +3975,7 @@
         "key" : "HagPond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6C60\u5858",
           "en" : "Hag Pond",
@@ -3972,7 +3997,7 @@
         "key" : "HagPondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
           "en" : "Frozen Hag Pond",
@@ -3994,7 +4019,7 @@
         "key" : "IceHolePond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -4016,7 +4041,7 @@
         "key" : "IceHoleRiver",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -4060,7 +4085,7 @@
         "key" : "PondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Pond__SeasonsArt-WinterArt-CardImage",
+        "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
           "en" : "Frozen Pond",
@@ -4082,7 +4107,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -4104,7 +4129,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -4126,7 +4151,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -4148,7 +4173,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -4170,7 +4195,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -4192,7 +4217,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -4280,7 +4305,7 @@
         "key" : "SpiritShrine_Earth_SacredOak",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__GroveOak_SacredGrove__CardImage",
+        "icon"     : "GuideEntry__GE_SacredOak__OverrideIllustration",
         "name"     : {
           "zh" : "\u795E\u5723\u6A61\u6811",
           "en" : "Sacred Oak",
@@ -4390,7 +4415,7 @@
         "key" : "SpiritShrine_Willow_SacredWillow",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Willow_SacredWillow__CardImage",
+        "icon"     : "GuideEntry__GE_SacredWillow__OverrideIllustration",
         "name"     : {
           "zh" : "\u795E\u5723\u67F3\u6811",
           "en" : "Sacred Willow",
@@ -4412,7 +4437,7 @@
         "key" : "SpiritShrine_Wind_WindPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Wind_WindPine__CardImage",
+        "icon"     : "GuideEntry__GE_WindPine__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u4E4B\u677E",
           "en" : "Wind Pine",
@@ -4588,7 +4613,7 @@
         "key" : "LQ_SpiritEarth",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+        "icon"     : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
         "name"     : {
           "zh" : "\u5927\u5730\u7CBE\u9B44",
           "en" : "Earth Spirit",

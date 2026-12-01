@@ -6,18 +6,39 @@
     "ja" : "\u51FA\u308B"
   },
   "CanBeRenamed" : true,
-  "CardImage"    : {
-    "FileName" : "ConstructionCardGroup__Group_Exits__GroupImage"
-  },
-  "SeasonsArt"   : {
-    "WinterArt" : {
-      "CardImage" : {
-        "FileName" : "CardData__Imp_MudHutConstructionDoorExitEast__SeasonsArt-WinterArt-CardImage"
+  "AlternateNames" : [
+    {
+      "StatConditions" : [
+        {
+          "Stat" : {
+            "key" : "SnowInvisible",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 480.0,
+            "name" : {
+              "zh" : "\u96EA(\u4E0D\u53EF\u89C1)",
+              "en" : "Snow Invisible",
+              "ja" : "Snow Invisible"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 49.0,
+            "y" : 480.0
+          }
+        }
+      ],
+      "Art"            : {
+        "CardImage" : {
+          "FileName" : "CardData__Imp_MudHutConstructionDoorExitEast__AlternateNames-0-Art-CardImage"
+        }
       }
     }
+  ],
+  "CardImage"      : {
+    "FileName" : "ConstructionCardGroup__Group_Exits__GroupImage"
   },
-  "CardType"     : 2,
-  "ObjectWeight" : 0.0,
+  "CardType"       : 2,
+  "ObjectWeight"   : 0.0,
   "WeightReductionWhenEquipped" : 0.0,
   "TradingValue"                : 0.0,
   "MapStructureType"            : 0,
@@ -151,7 +172,7 @@
                 "key" : "NOT_USED_Event_FloodDamageFloodWaters",
                 "type" : "CardData",
                 "CardType" : 3,
-                "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+                "icon"     : "GuideEntry__GE_River__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6D2A\u6C34",
                   "en" : "Flood Waters",
@@ -243,7 +264,7 @@
           "Stat" : {
             "key" : "WaterLevel",
             "type" : "GameStat",
-            "icon" : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+            "icon" : "GuideEntry__GE_River__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 7665.0,
             "name" : {
@@ -380,7 +401,7 @@
         "key" : "NOT_USED_Event_FloodDamageFloodWaters",
         "type" : "CardData",
         "CardType" : 3,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6D2A\u6C34",
           "en" : "Flood Waters",

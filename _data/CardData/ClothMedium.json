@@ -106,17 +106,50 @@
   },
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
+    "CardStatName" : {
+      "zh" : "Insulation",
+      "en" : "Insulation",
+      "ja" : "Insulation"
+    },
     "RandomStartingOffset" : 0.0,
-    "MaxValue"             : 0.0,
+    "MaxValue"             : 100.0,
     "RatePerDaytimePoint"  : 0.0,
     "ExtraRateWhenEquipped" : 0.0,
-    "HidingOptions"         : 0,
+    "HidingOptions"         : 1,
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
+    "OverrideIcon"          : {
+      "FileName" : "CardData__ClothCoif__SpecialDurability1-OverrideIcon"
+    },
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
     "FloatValue"            : 0.0,
-    "durabilityKey"         : "SpecialDurability1"
+    "Active"                : true,
+    "durabilityKey"         : "SpecialDurability1",
+    "_valueModifications"   : [
+      {
+        "source" : {
+          "key" : "YarnFiber",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "ContentPage____PageIllustration",
+          "name"     : {
+            "zh" : "\u7EBF\u56E2",
+            "en" : "Yarn",
+            "ja" : "\u6BDB\u7CF8"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u6750\u6599",
+          "en" : "Blueprint Material",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8\u6750\u6599"
+        },
+        "value"       : {
+          "x" : 0.0,
+          "y" : 100.0
+        }
+      }
+    ]
   },
   "SpecialDurability2"          : {
     "CardStatName" : {
@@ -146,7 +179,7 @@
           "key" : "YarnFiber",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__Bp_Yarn__CardImage",
+          "icon"     : "ContentPage____PageIllustration",
           "name"     : {
             "zh" : "\u7EBF\u56E2",
             "en" : "Yarn",
@@ -204,7 +237,7 @@
             "key" : "Twigs",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__Twigs__CardImage",
+            "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
             "name"     : {
               "zh" : "\u6811\u679D",
               "en" : "Twigs",
@@ -395,7 +428,9 @@
               "ja" : "\u96E8\u8010\u6027"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.25,
             "y" : 0.25
           }
@@ -413,16 +448,34 @@
               "ja" : "\u4F53\u611F\u6E29\u5EA6"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
         }
       ],
       "OnBoardEffectCap" : 0,
-      "LiquidRateModifier" : 0.0,
-      "WeightCapacityModifier" : 0.0,
-      "_EffectNameI18n"        : {
+      "EffectScalesWithDurabilities" : {
+        "Active" : true,
+        "Inputs" : [
+          {
+            "Durability" : 32,
+            "Range"      : {
+              "x" : 0.0,
+              "y" : 100.0
+            }
+          }
+        ],
+        "EffectScalingOutput" : {
+          "x" : 1.0,
+          "y" : 2.4
+        }
+      },
+      "LiquidRateModifier"           : 0.0,
+      "WeightCapacityModifier"       : 0.0,
+      "_EffectNameI18n"              : {
         "zh" : "\u7761\u7720\u4FDD\u6696\u4E0E\u9632\u6C34",
         "en" : "Warmth and Waterproofing when Sleeping",
         "ja" : "Warmth and Waterproofing when Sleeping"
@@ -466,7 +519,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.25,
             "y" : 0.25
           }
@@ -1037,7 +1092,7 @@
           "key" : "Twigs",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__Twigs__CardImage",
+          "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
           "name"     : {
             "zh" : "\u6811\u679D",
             "en" : "Twigs",

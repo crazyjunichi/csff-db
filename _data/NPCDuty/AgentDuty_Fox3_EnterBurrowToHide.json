@@ -1,0 +1,99 @@
+
+{
+  "DutyName" : {
+    "zh" : "\u8FDB\u5165\u5DE2\u7A74\u9690\u85CF",
+    "en" : "Fox3 Enter Burrow to Hide",
+    "ja" : "Fox3 Enter Burrow to Hide"
+  },
+  "MaxPerformPerDay" : 0,
+  "DutyConditions"   : {
+    "PlayerUsesCard" : 0,
+    "RequiredCardsOnBoard" : [
+      {
+        "key" : "BurrowFox3",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_CharcoalMound__CardImage",
+        "name"     : {
+          "zh" : "\u72D0\u72F8\u6D1E",
+          "en" : "Fox Burrow",
+          "ja" : "\u30AD\u30C4\u30CD\u306E\u5DE3\u7A74"
+        }
+      }
+    ],
+    "RequiredNPCStatValues" : [
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentExists",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u5B58\u5728",
+            "en" : "AgentExists",
+            "ja" : "AgentExists"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      },
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentMorale",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6597\u5FD7",
+            "en" : "AgentMorale",
+            "ja" : "AgentMorale"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 0.0,
+          "y" : 99.0
+        }
+      }
+    ]
+  },
+  "DutyExecutionOptions" : 0,
+  "ActionSequence"       : [
+    {
+      "key" : "RepairFox3Burrow_Hide",
+      "type" : "AffectItemsDutyAction",
+      "name" : {
+        "zh" : "RepairFox3Burrow_Hide",
+        "en" : "RepairFox3Burrow_Hide",
+        "ja" : "RepairFox3Burrow_Hide"
+      }
+    },
+    {
+      "key" : "ResetFox3Home",
+      "type" : "SetHomeDutyAction",
+      "name" : {
+        "zh" : "ResetFox3Home",
+        "en" : "ResetFox3Home",
+        "ja" : "ResetFox3Home"
+      }
+    },
+    {
+      "key" : "Fox3HideInSpiritWorld",
+      "type" : "MoveDutyAction",
+      "name" : {
+        "zh" : "Fox3HideInSpiritWorld",
+        "en" : "Fox3HideInSpiritWorld",
+        "ja" : "Fox3HideInSpiritWorld"
+      }
+    }
+  ],
+  "GiveUpOptions"        : 0,
+  "GiveUpTicks"          : 0,
+  "type"                 : "NPCDuty",
+  "key"                  : "AgentDuty_Fox3_EnterBurrowToHide",
+  "name"                 : {
+    "zh" : "\u8FDB\u5165\u5DE2\u7A74\u9690\u85CF",
+    "en" : "Fox3 Enter Burrow to Hide",
+    "ja" : "Fox3 Enter Burrow to Hide"
+  },
+  "_uuid"                : "d3893cb520b34699a616f0914c3c2fb6"
+}

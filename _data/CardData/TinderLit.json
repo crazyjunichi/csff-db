@@ -21,7 +21,7 @@
     {
       "key" : "tag_FireSource",
       "type" : "CardTag",
-      "count" : 20,
+      "count" : 19,
       "name"  : {
         "zh" : "\u706B\u6E90",
         "en" : "Fire Source",
@@ -31,6 +31,7 @@
   ],
   "MapStructureType"            : 0,
   "FlavourFadeRate"             : 0.0,
+  "AlwaysUpdate"                : true,
   "CanBeTrashed"                : true,
   "DoesNotPinAutomatically"     : true,
   "LightSource"                 : {
@@ -199,6 +200,41 @@
     "FloatValue"            : 0.0,
     "durabilityKey"         : "SpecialDurability4"
   },
+  "PassiveEffects"              : [
+    {
+      "EffectName" : "Oxygen Consumption",
+      "StatModifiers" : [
+        {
+          "Stat" : {
+            "key" : "Oxygen",
+            "type" : "GameStat",
+            "icon" : "GameStat__Depth__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 16.0,
+            "name" : {
+              "zh" : "\u6C27\u6C14",
+              "en" : "Oxygen",
+              "ja" : "Oxygen"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "OnBoardEffectCap" : 0,
+      "LiquidRateModifier" : 0.0,
+      "WeightCapacityModifier" : 0.0,
+      "_EffectNameI18n"        : {
+        "zh" : "Oxygen Consumption",
+        "en" : "Oxygen Consumption",
+        "ja" : "Oxygen Consumption"
+      }
+    }
+  ],
   "MaxLiquidCapacity"           : 0.0,
   "MinQuantityLeftAfterATransfer" : 0.0,
   "OpenOnTab"                     : 0,
@@ -421,7 +457,7 @@
         "key" : "JuniperNeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u675C\u677E\u9488",
           "en" : "Dry Juniper Needles",
@@ -439,7 +475,7 @@
         "key" : "JuniperNeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u675C\u677E\u9488",
           "en" : "Dry Juniper Needles",
@@ -457,7 +493,7 @@
         "key" : "JuniperNeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u675C\u677E\u9488",
           "en" : "Dry Juniper Needles",
@@ -475,7 +511,7 @@
         "key" : "JuniperNeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u675C\u677E\u9488",
           "en" : "Dry Juniper Needles",
@@ -493,7 +529,7 @@
         "key" : "LeavesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryLeaves__OverrideIllustration",
         "name"     : {
           "zh" : "\u67AF\u53F6",
           "en" : "Dry Leaves",
@@ -511,7 +547,7 @@
         "key" : "LeavesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryLeaves__OverrideIllustration",
         "name"     : {
           "zh" : "\u67AF\u53F6",
           "en" : "Dry Leaves",
@@ -529,7 +565,7 @@
         "key" : "LeavesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryLeaves__OverrideIllustration",
         "name"     : {
           "zh" : "\u67AF\u53F6",
           "en" : "Dry Leaves",
@@ -547,7 +583,7 @@
         "key" : "LeavesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryLeaves__OverrideIllustration",
         "name"     : {
           "zh" : "\u67AF\u53F6",
           "en" : "Dry Leaves",
@@ -565,7 +601,7 @@
         "key" : "LeavesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryLeaves__OverrideIllustration",
         "name"     : {
           "zh" : "\u67AF\u53F6",
           "en" : "Dry Leaves",
@@ -583,7 +619,7 @@
         "key" : "MossDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82D4\u85D3",
           "en" : "Dry Moss",
@@ -601,7 +637,7 @@
         "key" : "MossDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82D4\u85D3",
           "en" : "Dry Moss",
@@ -619,7 +655,7 @@
         "key" : "MossDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82D4\u85D3",
           "en" : "Dry Moss",
@@ -637,7 +673,7 @@
         "key" : "MossDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82D4\u85D3",
           "en" : "Dry Moss",
@@ -655,7 +691,7 @@
         "key" : "MossDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82D4\u85D3",
           "en" : "Dry Moss",
@@ -673,7 +709,7 @@
         "key" : "NeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -691,7 +727,7 @@
         "key" : "NeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -709,7 +745,7 @@
         "key" : "NeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -727,7 +763,7 @@
         "key" : "NeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -745,7 +781,7 @@
         "key" : "NeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -781,7 +817,7 @@
         "key" : "TricksterFluff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TricksterFluff__CardImage",
+        "icon"     : "GuideEntry__GE_TricksterFluff__OverrideIllustration",
         "name"     : {
           "zh" : "\u8BE1\u672F\u7ED2\u6BDB",
           "en" : "Trickster Fluff",
@@ -799,7 +835,7 @@
         "key" : "TricksterFluff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TricksterFluff__CardImage",
+        "icon"     : "GuideEntry__GE_TricksterFluff__OverrideIllustration",
         "name"     : {
           "zh" : "\u8BE1\u672F\u7ED2\u6BDB",
           "en" : "Trickster Fluff",
@@ -817,7 +853,7 @@
         "key" : "TricksterFluff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TricksterFluff__CardImage",
+        "icon"     : "GuideEntry__GE_TricksterFluff__OverrideIllustration",
         "name"     : {
           "zh" : "\u8BE1\u672F\u7ED2\u6BDB",
           "en" : "Trickster Fluff",
@@ -835,7 +871,7 @@
         "key" : "TricksterFluff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TricksterFluff__CardImage",
+        "icon"     : "GuideEntry__GE_TricksterFluff__OverrideIllustration",
         "name"     : {
           "zh" : "\u8BE1\u672F\u7ED2\u6BDB",
           "en" : "Trickster Fluff",
@@ -979,7 +1015,7 @@
         "key" : "PineRoots",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__PineRoots__CardImage",
+        "icon"     : "GuideEntry__GE_PineRoots__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811\u6839",
           "en" : "Pine Roots",
@@ -997,7 +1033,7 @@
         "key" : "PineRoots",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__PineRoots__CardImage",
+        "icon"     : "GuideEntry__GE_PineRoots__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811\u6839",
           "en" : "Pine Roots",
@@ -1015,7 +1051,7 @@
         "key" : "PineRoots",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__PineRoots__CardImage",
+        "icon"     : "GuideEntry__GE_PineRoots__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811\u6839",
           "en" : "Pine Roots",
@@ -1033,7 +1069,7 @@
         "key" : "LQ_LeavesDry",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__LQ_LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_BeddingMaterial__OverrideIllustration",
         "name"     : {
           "zh" : "\u67AF\u53F6",
           "en" : "Dry Leaves",
@@ -1051,7 +1087,7 @@
         "key" : "LQ_NeedlesDried",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -1191,23 +1227,6 @@
     },
     {
       "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
-        "en" : "Action: Light Tinder",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u706B\u3092\u3064\u3051\u308B"
-      }
-    },
-    {
-      "source" : {
         "key" : "Kiln",
         "type" : "CardData",
         "CardType" : 2,
@@ -1317,6 +1336,24 @@
   "_useFor"                         : [
     {
       "source" : {
+        "key" : "Bp_Blackstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Blackstone__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3",
+          "en" : "Blackstone",
+          "ja" : "Blackstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_DestroyBadger1Burrow",
         "type" : "CardData",
         "CardType" : 7,
@@ -1389,6 +1426,42 @@
     },
     {
       "source" : {
+        "key" : "Bp_DestroyFox3Burrow",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_DestroyBadger1Burrow__CardImage",
+        "name"     : {
+          "zh" : "\u6467\u6BC1\u5DE2\u7A74",
+          "en" : "Destroy Burrow",
+          "ja" : "\u5DE3\u7A74\u3092\u58CA\u3059"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Goldstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Goldstone__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77F3",
+          "en" : "Goldstone",
+          "ja" : "Goldstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_GreenStone",
         "type" : "CardData",
         "CardType" : 7,
@@ -1397,6 +1470,42 @@
           "zh" : "\u7EFF\u77F3",
           "en" : "Greenstone",
           "ja" : "\u30B0\u30EA\u30FC\u30F3\u30B9\u30C8\u30FC\u30F3"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_RedStone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_RedStone__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3",
+          "en" : "Redstone",
+          "ja" : "Redstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Silverstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Silverstone__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3",
+          "en" : "Silverstone",
+          "ja" : "Silverstone"
         }
       },
       "description" : {
@@ -1518,7 +1627,7 @@
         "key" : "JuniperNeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u675C\u677E\u9488",
           "en" : "Dry Juniper Needles",
@@ -1536,7 +1645,7 @@
         "key" : "LeavesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryLeaves__OverrideIllustration",
         "name"     : {
           "zh" : "\u67AF\u53F6",
           "en" : "Dry Leaves",
@@ -1554,7 +1663,7 @@
         "key" : "MossDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82D4\u85D3",
           "en" : "Dry Moss",
@@ -1572,7 +1681,7 @@
         "key" : "NeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -1590,7 +1699,7 @@
         "key" : "SnowPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SnowPile__CardImage",
+        "icon"     : "GuideEntry__GE_SnowPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u96EA\u5806",
           "en" : "Snow Pile",
@@ -1608,7 +1717,7 @@
         "key" : "TricksterFluff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TricksterFluff__CardImage",
+        "icon"     : "GuideEntry__GE_TricksterFluff__OverrideIllustration",
         "name"     : {
           "zh" : "\u8BE1\u672F\u7ED2\u6BDB",
           "en" : "Trickster Fluff",
@@ -1662,7 +1771,7 @@
         "key" : "PineRoots",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__PineRoots__CardImage",
+        "icon"     : "GuideEntry__GE_PineRoots__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811\u6839",
           "en" : "Pine Roots",
@@ -1698,7 +1807,7 @@
         "key" : "TorchOff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TorchOff__CardImage",
+        "icon"     : "GuideEntry__GE_Torch__OverrideIllustration",
         "name"     : {
           "zh" : "\u706B\u70AC",
           "en" : "Torch",
@@ -1842,7 +1951,7 @@
         "key" : "KilnExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u7A91\u7089",
           "en" : "Kiln",
@@ -1860,7 +1969,7 @@
         "key" : "OvenExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u7BB1",
           "en" : "Oven",
@@ -1878,7 +1987,7 @@
         "key" : "SaunaStoveExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -1896,7 +2005,7 @@
         "key" : "W_Leech",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__HummingWidowLeechProtection__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_Leeches__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u86ED",
           "en" : "Leech",
@@ -1962,6 +2071,24 @@
     }
   ],
   "_transformTo"                    : [
+    {
+      "source" : {
+        "key" : "Bp_Blackstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Blackstone__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3",
+          "en" : "Blackstone",
+          "ja" : "Blackstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
     {
       "source" : {
         "key" : "Bp_DestroyBadger1Burrow",
@@ -2036,6 +2163,42 @@
     },
     {
       "source" : {
+        "key" : "Bp_DestroyFox3Burrow",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_DestroyBadger1Burrow__CardImage",
+        "name"     : {
+          "zh" : "\u6467\u6BC1\u5DE2\u7A74",
+          "en" : "Destroy Burrow",
+          "ja" : "\u5DE3\u7A74\u3092\u58CA\u3059"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Goldstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Goldstone__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77F3",
+          "en" : "Goldstone",
+          "ja" : "Goldstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_GreenStone",
         "type" : "CardData",
         "CardType" : 7,
@@ -2044,6 +2207,42 @@
           "zh" : "\u7EFF\u77F3",
           "en" : "Greenstone",
           "ja" : "\u30B0\u30EA\u30FC\u30F3\u30B9\u30C8\u30FC\u30F3"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_RedStone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_RedStone__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3",
+          "en" : "Redstone",
+          "ja" : "Redstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Silverstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Silverstone__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3",
+          "en" : "Silverstone",
+          "ja" : "Silverstone"
         }
       },
       "description" : {
@@ -2123,7 +2322,7 @@
           "key" : "TorchOff",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__TorchOff__CardImage",
+          "icon"     : "GuideEntry__GE_Torch__OverrideIllustration",
           "name"     : {
             "zh" : "\u706B\u70AC",
             "en" : "Torch",
@@ -2340,7 +2539,7 @@
           "key" : "KilnExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u7A91\u7089",
             "en" : "Kiln",
@@ -2371,7 +2570,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -2402,7 +2601,7 @@
           "key" : "SaunaStoveExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__Imp_SaunaStove__CardImage",
+          "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
           "name"     : {
             "zh" : "\u6851\u62FF\u7089",
             "en" : "Sauna Stove",

@@ -78,7 +78,7 @@
     }
   ],
   "CardImage"       : {
-    "FileName" : "CardData__TreeLogPieceItem__CardImage"
+    "FileName" : "GuideEntry__GE_LogPiece__OverrideIllustration"
   },
   "CardType"        : 0,
   "ObjectWeight"    : 937.0,
@@ -158,7 +158,7 @@
     {
       "key" : "tag_Large",
       "type" : "CardTag",
-      "count" : 126,
+      "count" : 165,
       "name"  : {
         "zh" : "\u5927\u7684",
         "en" : "Large",
@@ -168,7 +168,7 @@
     {
       "key" : "tag_Heavy",
       "type" : "CardTag",
-      "count" : 71,
+      "count" : 72,
       "name"  : {
         "zh" : "\u6C89\u91CD\u7684",
         "en" : "Heavy",
@@ -252,7 +252,7 @@
           "key" : "TreeLogPieceItem",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__TreeLogPieceItem__CardImage",
+          "icon"     : "GuideEntry__GE_LogPiece__OverrideIllustration",
           "name"     : {
             "zh" : "\u539F\u6728\u5757",
             "en" : "Log Piece",
@@ -276,7 +276,7 @@
           "key" : "TreeLogPieceItem",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__TreeLogPieceItem__CardImage",
+          "icon"     : "GuideEntry__GE_LogPiece__OverrideIllustration",
           "name"     : {
             "zh" : "\u539F\u6728\u5757",
             "en" : "Log Piece",
@@ -319,7 +319,7 @@
           "key" : "TreeLogPieceItem",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__TreeLogPieceItem__CardImage",
+          "icon"     : "GuideEntry__GE_LogPiece__OverrideIllustration",
           "name"     : {
             "zh" : "\u539F\u6728\u5757",
             "en" : "Log Piece",
@@ -392,7 +392,7 @@
           "key" : "TreeLogPieceItem",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__TreeLogPieceItem__CardImage",
+          "icon"     : "GuideEntry__GE_LogPiece__OverrideIllustration",
           "name"     : {
             "zh" : "\u539F\u6728\u5757",
             "en" : "Log Piece",
@@ -448,7 +448,7 @@
           "key" : "TreeLogPieceItem",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__TreeLogPieceItem__CardImage",
+          "icon"     : "GuideEntry__GE_LogPiece__OverrideIllustration",
           "name"     : {
             "zh" : "\u539F\u6728\u5757",
             "en" : "Log Piece",
@@ -575,7 +575,7 @@
           "Stat" : {
             "key" : "Skill_Woodworking",
             "type" : "GameStat",
-            "icon" : "NPCCharacterPerk__PartnerPerk_KnowledgeWoodworker__PerkIcon",
+            "icon" : "GuideEntry__GE_WolfFigure__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -584,7 +584,9 @@
               "ja" : "\u6728\u5DE5\u306E\u30B9\u30AD\u30EB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.5,
             "y" : 0.5
           }
@@ -602,7 +604,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 25.0,
             "y" : 25.0
           }
@@ -611,7 +615,6 @@
           "Stat" : {
             "key" : "Stat_StealthMalus",
             "type" : "GameStat",
-            "icon" : "GameStat__Stat_StealthMalus__Statuses-0-Icon",
             "min"  : 0.0,
             "max"  : 12.0,
             "name" : {
@@ -620,11 +623,13 @@
               "ja" : "Stealth Malus"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -639,17 +644,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -658,17 +665,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -12.0,
             "y" : -12.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -677,11 +686,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -183.0,
             "y" : -183.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges" : {
@@ -725,7 +736,7 @@
           "Stat" : {
             "key" : "Sheltered",
             "type" : "GameStat",
-            "icon" : "CardData__Antler__UsageDurability-OverrideIcon",
+            "icon" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon",
             "min"  : 0.0,
             "max"  : 1.0,
             "name" : {
@@ -743,30 +754,10 @@
       ],
       "RequiredCardsOnBoard"    : [
         {
-          "TriggerCard" : {
-            "key" : "StoolPlaced",
-            "type" : "CardData",
-            "CardType" : 2,
-            "name"     : {
-              "zh" : "\u7B80\u6613\u51F3\u5B50",
-              "en" : "Rustic Stool",
-              "ja" : "\u30B7\u30F3\u30D7\u30EB\u306A\u30B9\u30C4\u30FC\u30EB"
-            }
-          },
-          "Inverted"    : true
+          "Inverted" : true
         },
         {
-          "TriggerCard" : {
-            "key" : "Bp_RusticStool",
-            "type" : "CardData",
-            "CardType" : 7,
-            "name"     : {
-              "zh" : "\u7B80\u6613\u51F3\u5B50",
-              "en" : "Rustic Stool",
-              "ja" : "\u30B7\u30F3\u30D7\u30EB\u306A\u30B9\u30C4\u30FC\u30EB"
-            }
-          },
-          "Inverted"    : true
+          "Inverted" : true
         }
       ],
       "ReceivingCardChanges"    : {
@@ -775,7 +766,7 @@
           "key" : "TreeLogPieceLocation",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__TreeLogPieceItem__CardImage",
+          "icon"     : "GuideEntry__GE_LogPiece__OverrideIllustration",
           "name"     : {
             "zh" : "\u539F\u6728\u58A9",
             "en" : "Log Stool",
@@ -861,7 +852,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "TreeLogPieceItem",
-  "icon"                            : "CardData__TreeLogPieceItem__CardImage",
+  "icon"                            : "GuideEntry__GE_LogPiece__OverrideIllustration",
   "name"                            : {
     "zh" : "\u539F\u6728\u5757",
     "en" : "Log Piece",
@@ -873,7 +864,7 @@
         "key" : "TreeLog",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TreeLog__CardImage",
+        "icon"     : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
         "name"     : {
           "zh" : "\u6811\u5E72",
           "en" : "Tree Log",
@@ -891,7 +882,7 @@
         "key" : "TreeLogPieceLocation",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLogPieceItem__CardImage",
+        "icon"     : "GuideEntry__GE_LogPiece__OverrideIllustration",
         "name"     : {
           "zh" : "\u539F\u6728\u58A9",
           "en" : "Log Stool",
@@ -1092,7 +1083,7 @@
         "key" : "TreeLogPieceLocation",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLogPieceItem__CardImage",
+        "icon"     : "GuideEntry__GE_LogPiece__OverrideIllustration",
         "name"     : {
           "zh" : "\u539F\u6728\u58A9",
           "en" : "Log Stool",

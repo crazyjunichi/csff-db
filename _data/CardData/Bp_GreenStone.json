@@ -133,6 +133,27 @@
   "UnlockNotifications"           : 0,
   "BlueprintUnlockTicksCost"      : 96.0,
   "ResearchedNotification"        : 0,
+  "BlueprintStatConditions"       : [
+    {
+      "Stat" : {
+        "key" : "Obstruction",
+        "type" : "GameStat",
+        "icon" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+        "min"  : 0.0,
+        "max"  : 4.0,
+        "name" : {
+          "zh" : "\u963B\u788D",
+          "en" : "Obstruction",
+          "ja" : "Obstruction"
+        }
+      },
+      "TriggerRange" : {
+        "x" : 0.0,
+        "y" : 2.0
+      },
+      "NotifyWhenNotMet" : true
+    }
+  ],
   "BuildingStatConditions"        : [
     {
       "Stat" : {
@@ -157,7 +178,7 @@
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -169,6 +190,25 @@
       "TriggerRange" : {
         "x" : 26.0,
         "y" : 100.0
+      },
+      "NotifyWhenNotMet" : true
+    },
+    {
+      "Stat" : {
+        "key" : "Obstruction",
+        "type" : "GameStat",
+        "icon" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+        "min"  : 0.0,
+        "max"  : 4.0,
+        "name" : {
+          "zh" : "\u963B\u788D",
+          "en" : "Obstruction",
+          "ja" : "Obstruction"
+        }
+      },
+      "TriggerRange" : {
+        "x" : 0.0,
+        "y" : 2.0
       },
       "NotifyWhenNotMet" : true
     }
@@ -272,7 +312,7 @@
             "key" : "Wood",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__Huntsman2_WoodGathering_Completed_Event__CardImage",
+            "icon"     : "GuideEntry__GE_Wood__OverrideIllustration",
             "name"     : {
               "zh" : "\u6728\u6750",
               "en" : "Wood",
@@ -575,7 +615,9 @@
           "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 150.0,
         "y" : 150.0
       }
@@ -593,7 +635,9 @@
           "ja" : "\u6C5A\u308C"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
@@ -608,17 +652,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -627,17 +673,19 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -12.0,
         "y" : -12.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -646,11 +694,13 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -183.0,
         "y" : -183.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     }
   ],
   "BlueprintContainerCardChanges"         : {

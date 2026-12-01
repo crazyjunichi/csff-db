@@ -1,0 +1,78 @@
+
+{
+  "DutyName" : {
+    "zh" : "\u8FDB\u98DF",
+    "en" : "Hare Feed Field 2",
+    "ja" : "Hare Feed Field 2"
+  },
+  "MaxPerformPerDay" : 0,
+  "DutyConditions"   : {
+    "PlayerUsesCard" : 0,
+    "RequiredNPCStatValues" : [
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentSatiation",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u9971\u98DF",
+            "en" : "AgentSatiation",
+            "ja" : "AgentSatiation"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 0.0,
+          "y" : 95.0
+        }
+      },
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentExists",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u5B58\u5728",
+            "en" : "AgentExists",
+            "ja" : "AgentExists"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ]
+  },
+  "DifferentConditionsWhenPerformed" : true,
+  "DutyExecutionOptions"             : 2,
+  "ActionSequence"                   : [
+    {
+      "key" : "HareFeedField2",
+      "type" : "ChangeNPCStatDutyAction",
+      "name" : {
+        "zh" : "HareFeedField2",
+        "en" : "HareFeedField2",
+        "ja" : "HareFeedField2"
+      }
+    },
+    {
+      "key" : "HareDamageFeedField2",
+      "type" : "AffectItemsDutyAction",
+      "name" : {
+        "zh" : "HareDamageFeedField2",
+        "en" : "HareDamageFeedField2",
+        "ja" : "HareDamageFeedField2"
+      }
+    }
+  ],
+  "GiveUpOptions"                    : 0,
+  "GiveUpTicks"                      : 0,
+  "type"                             : "NPCDuty",
+  "key"                              : "AgentDuty_Hare_FeedField2",
+  "name"                             : {
+    "zh" : "\u8FDB\u98DF",
+    "en" : "Hare Feed Field 2",
+    "ja" : "Hare Feed Field 2"
+  },
+  "_uuid"                            : "498e2f1c60044b6fb7e1010c34311be0"
+}

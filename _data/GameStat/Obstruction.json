@@ -1,0 +1,3545 @@
+
+{
+  "GameName" : {
+    "zh" : "\u963B\u788D",
+    "en" : "Obstruction",
+    "ja" : "Obstruction"
+  },
+  "Description" : {
+    "zh" : "Obstruction caused by rubble in the current area.",
+    "en" : "Obstruction caused by rubble in the current area.",
+    "ja" : "Obstruction caused by rubble in the current area."
+  },
+  "IsRuntimeOnly" : true,
+  "Scope"         : 1,
+  "RestrictedEnvironments" : [
+    {
+      "Target" : {
+        "key" : "tag_EnvIndoors",
+        "type" : "CardTag",
+        "count" : 81,
+        "name"  : {
+          "zh" : "\u5BA4\u5185",
+          "en" : "Indoors",
+          "ja" : "\u5C4B\u5185"
+        }
+      }
+    }
+  ],
+  "LocalLoadOption"        : 0,
+  "DoesNotAffectPassiveEffects" : true,
+  "BaseValue"                   : 0.0,
+  "MinMaxValue"                 : {
+    "x" : 0.0,
+    "y" : 4.0
+  },
+  "BaseRatePerTick"             : 0.0,
+  "StatPriority"                : 0,
+  "Visibility"                  : 0,
+  "BarColor"                    : {
+    "r" : 1.0,
+    "g" : 0.7285,
+    "b" : 0.0,
+    "a" : 1.0
+  },
+  "BarHighlightColor"           : {
+    "r" : 1.0,
+    "g" : 0.7285,
+    "b" : 0.0,
+    "a" : 1.0
+  },
+  "DefaultStatusIcon"           : {
+    "FileName" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration"
+  },
+  "Statuses"                    : [
+    {
+      "GameName" : {
+        "zh" : "Obstruction",
+        "en" : "Obstruction",
+        "ja" : "Obstruction"
+      },
+      "Description" : {
+        "zh" : "Adds 1 Movement Penalty and 250 Discomfort.",
+        "en" : "Adds 1 Movement Penalty and 250 Discomfort.",
+        "ja" : "Adds 1 Movement Penalty and 250 Discomfort."
+      },
+      "Icon"        : {
+        "FileName" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration"
+      },
+      "ValueRange"  : {
+        "m_X" : 1,
+        "m_Y" : 1
+      },
+      "EffectsOnStats" : [
+        {
+          "Stat" : {
+            "key" : "MovementPenalty",
+            "type" : "GameStat",
+            "icon" : "GameStat__CallousesFeet__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 3.0,
+            "name" : {
+              "zh" : "\u79FB\u52A8\u60E9\u7F5A",
+              "en" : "Movement Penalty",
+              "ja" : "\u52D5\u304D\u30DA\u30CA\u30EB\u30C6\u30A3"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Discomfort",
+            "type" : "GameStat",
+            "icon" : "GameStat__Discomfort__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 2500.0,
+            "name" : {
+              "zh" : "\u4E0D\u9002",
+              "en" : "Discomfort",
+              "ja" : "\u6DF1\u3044"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 250.0,
+            "y" : 250.0
+          }
+        }
+      ],
+      "NotifyPlayer"   : 0,
+      "RepeatTextNotification" : 0,
+      "AlertLevel"             : 0,
+      "RepeatAlertSounds"      : 0,
+      "ActionsMaxTicks"        : 0,
+      "ConfidenceModifier"     : 0.0
+    },
+    {
+      "GameName" : {
+        "zh" : "Obstruction",
+        "en" : "Obstruction",
+        "ja" : "Obstruction"
+      },
+      "Description" : {
+        "zh" : "Adds 2 Movement Penalty and 500 Discomfort.",
+        "en" : "Adds 2 Movement Penalty and 500 Discomfort.",
+        "ja" : "Adds 2 Movement Penalty and 500 Discomfort."
+      },
+      "Icon"        : {
+        "FileName" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration"
+      },
+      "ValueRange"  : {
+        "m_X" : 2,
+        "m_Y" : 2
+      },
+      "EffectsOnStats" : [
+        {
+          "Stat" : {
+            "key" : "MovementPenalty",
+            "type" : "GameStat",
+            "icon" : "GameStat__CallousesFeet__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 3.0,
+            "name" : {
+              "zh" : "\u79FB\u52A8\u60E9\u7F5A",
+              "en" : "Movement Penalty",
+              "ja" : "\u52D5\u304D\u30DA\u30CA\u30EB\u30C6\u30A3"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 2.0,
+            "y" : 2.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Discomfort",
+            "type" : "GameStat",
+            "icon" : "GameStat__Discomfort__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 2500.0,
+            "name" : {
+              "zh" : "\u4E0D\u9002",
+              "en" : "Discomfort",
+              "ja" : "\u6DF1\u3044"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 500.0,
+            "y" : 500.0
+          }
+        }
+      ],
+      "NotifyPlayer"   : 0,
+      "RepeatTextNotification" : 0,
+      "AlertLevel"             : 0,
+      "RepeatAlertSounds"      : 0,
+      "ActionsMaxTicks"        : 0,
+      "ConfidenceModifier"     : 0.0
+    },
+    {
+      "GameName" : {
+        "zh" : "Obstruction",
+        "en" : "Obstruction",
+        "ja" : "Obstruction"
+      },
+      "Description" : {
+        "zh" : "Adds 3 Movement Penalty and 750 Discomfort.",
+        "en" : "Adds 3 Movement Penalty and 750 Discomfort.",
+        "ja" : "Adds 3 Movement Penalty and 750 Discomfort."
+      },
+      "Icon"        : {
+        "FileName" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration"
+      },
+      "ValueRange"  : {
+        "m_X" : 3,
+        "m_Y" : 3
+      },
+      "EffectsOnStats" : [
+        {
+          "Stat" : {
+            "key" : "MovementPenalty",
+            "type" : "GameStat",
+            "icon" : "GameStat__CallousesFeet__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 3.0,
+            "name" : {
+              "zh" : "\u79FB\u52A8\u60E9\u7F5A",
+              "en" : "Movement Penalty",
+              "ja" : "\u52D5\u304D\u30DA\u30CA\u30EB\u30C6\u30A3"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 3.0,
+            "y" : 3.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Discomfort",
+            "type" : "GameStat",
+            "icon" : "GameStat__Discomfort__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 2500.0,
+            "name" : {
+              "zh" : "\u4E0D\u9002",
+              "en" : "Discomfort",
+              "ja" : "\u6DF1\u3044"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 750.0,
+            "y" : 750.0
+          }
+        }
+      ],
+      "NotifyPlayer"   : 0,
+      "RepeatTextNotification" : 0,
+      "AlertLevel"             : 0,
+      "RepeatAlertSounds"      : 0,
+      "ActionsMaxTicks"        : 0,
+      "ConfidenceModifier"     : 0.0
+    },
+    {
+      "GameName" : {
+        "zh" : "Obstruction",
+        "en" : "Obstruction",
+        "ja" : "Obstruction"
+      },
+      "Description" : {
+        "zh" : "Adds 4 Movement Penalty and 1000 Discomfort.",
+        "en" : "Adds 4 Movement Penalty and 1000 Discomfort.",
+        "ja" : "Adds 4 Movement Penalty and 1000 Discomfort."
+      },
+      "Icon"        : {
+        "FileName" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration"
+      },
+      "ValueRange"  : {
+        "m_X" : 4,
+        "m_Y" : 4
+      },
+      "EffectsOnStats" : [
+        {
+          "Stat" : {
+            "key" : "MovementPenalty",
+            "type" : "GameStat",
+            "icon" : "GameStat__CallousesFeet__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 3.0,
+            "name" : {
+              "zh" : "\u79FB\u52A8\u60E9\u7F5A",
+              "en" : "Movement Penalty",
+              "ja" : "\u52D5\u304D\u30DA\u30CA\u30EB\u30C6\u30A3"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 4.0,
+            "y" : 4.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Discomfort",
+            "type" : "GameStat",
+            "icon" : "GameStat__Discomfort__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 2500.0,
+            "name" : {
+              "zh" : "\u4E0D\u9002",
+              "en" : "Discomfort",
+              "ja" : "\u6DF1\u3044"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 1000.0,
+            "y" : 1000.0
+          }
+        }
+      ],
+      "NotifyPlayer"   : 0,
+      "RepeatTextNotification" : 0,
+      "AlertLevel"             : 0,
+      "RepeatAlertSounds"      : 0,
+      "ActionsMaxTicks"        : 0,
+      "ConfidenceModifier"     : 0.0
+    }
+  ],
+  "NoveltyCooldownDuration"     : 0,
+  "StalenessMultiplier"         : 0.0,
+  "MaxStalenessStack"           : 0,
+  "FeedbackInfo"                : {
+    "StepValue" : 1.0
+  },
+  "NotEnoughText"               : {
+    "zh" : "Not enough obstruction.",
+    "en" : "Not enough obstruction.",
+    "ja" : "Not enough obstruction."
+  },
+  "TooMuchText"                 : {
+    "zh" : "Pick up or remove some rubble before continuing.",
+    "en" : "Pick up or remove some rubble before continuing.",
+    "ja" : "Pick up or remove some rubble before continuing."
+  },
+  "type"                        : "GameStat",
+  "key"                         : "Obstruction",
+  "icon"                        : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+  "name"                        : {
+    "zh" : "\u963B\u788D",
+    "en" : "Obstruction",
+    "ja" : "Obstruction"
+  },
+  "min"                         : 0.0,
+  "max"                         : 4.0,
+  "_modifierValues"             : [
+    {
+      "source" : {
+        "key" : "Rubble",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u788E\u77F3",
+          "en" : "Rubble",
+          "ja" : "Rubble"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AObstruction",
+        "en" : "Passive Effect: Obstruction",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AObstruction"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
+      }
+    }
+  ],
+  "_requires"                   : [
+    {
+      "source" : {
+        "key" : "Bp_Blackstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Blackstone__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3",
+          "en" : "Blackstone",
+          "ja" : "Blackstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Blackstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Blackstone__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3",
+          "en" : "Blackstone",
+          "ja" : "Blackstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_BlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3\u77FF",
+          "en" : "Blackstone Mine",
+          "ja" : "Blackstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_BlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3\u77FF",
+          "en" : "Blackstone Mine",
+          "ja" : "Blackstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_CopperMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94DC\u77FF\u4E95",
+          "en" : "Copper Mine",
+          "ja" : "\u9285\u306E\u9271\u5C71"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_CopperMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94DC\u77FF\u4E95",
+          "en" : "Copper Mine",
+          "ja" : "\u9285\u306E\u9271\u5C71"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_FlintMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u71E7\u77F3\u77FF\u4E95",
+          "en" : "Flint Mine",
+          "ja" : "\u706B\u6253\u77F3\u9271\u5C71"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_FlintMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u71E7\u77F3\u77FF\u4E95",
+          "en" : "Flint Mine",
+          "ja" : "\u706B\u6253\u77F3\u9271\u5C71"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_GoldMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77FF",
+          "en" : "Gold Mine",
+          "ja" : "Gold Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_GoldMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77FF",
+          "en" : "Gold Mine",
+          "ja" : "Gold Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Goldstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Goldstone__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77F3",
+          "en" : "Goldstone",
+          "ja" : "Goldstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Goldstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Goldstone__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77F3",
+          "en" : "Goldstone",
+          "ja" : "Goldstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_GreenStone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_GreenStone__CardImage",
+        "name"     : {
+          "zh" : "\u7EFF\u77F3",
+          "en" : "Greenstone",
+          "ja" : "\u30B0\u30EA\u30FC\u30F3\u30B9\u30C8\u30FC\u30F3"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_GreenStone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_GreenStone__CardImage",
+        "name"     : {
+          "zh" : "\u7EFF\u77F3",
+          "en" : "Greenstone",
+          "ja" : "\u30B0\u30EA\u30FC\u30F3\u30B9\u30C8\u30FC\u30F3"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_IronMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF",
+          "en" : "Iron Mine",
+          "ja" : "Iron Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_IronMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF",
+          "en" : "Iron Mine",
+          "ja" : "Iron Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_RedStone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_RedStone__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3",
+          "en" : "Redstone",
+          "ja" : "Redstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_RedStone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_RedStone__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3",
+          "en" : "Redstone",
+          "ja" : "Redstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Silverstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Silverstone__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3",
+          "en" : "Silverstone",
+          "ja" : "Silverstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Silverstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Silverstone__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3",
+          "en" : "Silverstone",
+          "ja" : "Silverstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_SilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3\u77FF",
+          "en" : "Silverstone Mine",
+          "ja" : "Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_SilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3\u77FF",
+          "en" : "Silverstone Mine",
+          "ja" : "Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_WitchStoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u5DEB\u77F3\u77FF\u4E95",
+          "en" : "Witchstone Mine",
+          "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_WitchStoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u5DEB\u77F3\u77FF\u4E95",
+          "en" : "Witchstone Mine",
+          "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Blackstone Mine (East)",
+          "ja" : "New Blackstone Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Blackstone Mine (East)",
+          "ja" : "New Blackstone Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5317\uFF09",
+          "en" : "New Blackstone Mine (North)",
+          "ja" : "New Blackstone Mine (North)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5317\uFF09",
+          "en" : "New Blackstone Mine (North)",
+          "ja" : "New Blackstone Mine (North)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5357\uFF09",
+          "en" : "New Blackstone Mine (South)",
+          "ja" : "New Blackstone Mine (South)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5357\uFF09",
+          "en" : "New Blackstone Mine (South)",
+          "ja" : "New Blackstone Mine (South)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u897F\uFF09",
+          "en" : "New Blackstone Mine (West)",
+          "ja" : "New Blackstone Mine (West)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u897F\uFF09",
+          "en" : "New Blackstone Mine (West)",
+          "ja" : "New Blackstone Mine (West)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationCopperMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u4E1C\uFF09",
+          "en" : "New Copper Mine (East)",
+          "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5357\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationCopperMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u4E1C\uFF09",
+          "en" : "New Copper Mine (East)",
+          "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5357\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationCopperMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5317\uFF09",
+          "en" : "New Copper Mine (North)",
+          "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5317\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationCopperMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5317\uFF09",
+          "en" : "New Copper Mine (North)",
+          "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5317\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationCopperMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5357\uFF09",
+          "en" : "New Copper Mine (South)",
+          "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5357\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationCopperMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5357\uFF09",
+          "en" : "New Copper Mine (South)",
+          "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5357\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationCopperMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u897F\uFF09",
+          "en" : "New Copper Mine (West)",
+          "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u897F\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationCopperMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u897F\uFF09",
+          "en" : "New Copper Mine (West)",
+          "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u897F\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationFlintMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
+          "en" : "New Flint Mine (East)",
+          "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u6771\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationFlintMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
+          "en" : "New Flint Mine (East)",
+          "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u6771\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationFlintMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
+          "en" : "New Flint Mine (North)",
+          "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u5317\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationFlintMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
+          "en" : "New Flint Mine (North)",
+          "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u5317\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationFlintMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
+          "en" : "New Flint Mine (South)",
+          "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u5357\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationFlintMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
+          "en" : "New Flint Mine (South)",
+          "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u5357\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationFlintMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
+          "en" : "New Flint Mine (West)",
+          "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u897F\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationFlintMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
+          "en" : "New Flint Mine (West)",
+          "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u897F\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Gold Mine (East)",
+          "ja" : "New Gold Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Gold Mine (East)",
+          "ja" : "New Gold Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u5317\uFF09",
+          "en" : "New Gold Mine (North)",
+          "ja" : "New Gold Mine (North)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u5317\uFF09",
+          "en" : "New Gold Mine (North)",
+          "ja" : "New Gold Mine (North)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u5357\uFF09",
+          "en" : "New Gold Mine (South)",
+          "ja" : "New Gold Mine (South)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u5357\uFF09",
+          "en" : "New Gold Mine (South)",
+          "ja" : "New Gold Mine (South)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u897F\uFF09",
+          "en" : "New Gold Mine (West)",
+          "ja" : "New Gold Mine (West)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u897F\uFF09",
+          "en" : "New Gold Mine (West)",
+          "ja" : "New Gold Mine (West)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationIronMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94C1\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Iron Mine (East)",
+          "ja" : "New Iron Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationIronMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94C1\u77FF\uFF08\u5317\uFF09",
+          "en" : "New Iron Mine (North)",
+          "ja" : "New Iron Mine (North)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationIronMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94C1\u77FF\uFF08\u5357\uFF09",
+          "en" : "New Iron Mine (South)",
+          "ja" : "New Iron Mine (South)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationIronMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94C1\u77FF\uFF08\u897F\uFF09",
+          "en" : "New Iron Mine (West)",
+          "ja" : "New Iron Mine (West)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Silverstone Mine (East)",
+          "ja" : "New Silverstone Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Silverstone Mine (East)",
+          "ja" : "New Silverstone Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5317\uFF09",
+          "en" : "New Silverstone Mine (North)",
+          "ja" : "New Silverstone Mine (North)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5317\uFF09",
+          "en" : "New Silverstone Mine (North)",
+          "ja" : "New Silverstone Mine (North)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5357\uFF09",
+          "en" : "New Silverstone Mine (South)",
+          "ja" : "New Silverstone Mine (South)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5357\uFF09",
+          "en" : "New Silverstone Mine (South)",
+          "ja" : "New Silverstone Mine (South)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u897F\uFF09",
+          "en" : "New Silverstone Mine (West)",
+          "ja" : "New Silverstone Mine (West)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u897F\uFF09",
+          "en" : "New Silverstone Mine (West)",
+          "ja" : "New Silverstone Mine (West)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationWitchstoneMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
+          "en" : "New Witchstone Mine (East)",
+          "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u6771\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationWitchstoneMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
+          "en" : "New Witchstone Mine (East)",
+          "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u6771\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationWitchstoneMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
+          "en" : "New Witchstone Mine (North)",
+          "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u5317\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationWitchstoneMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
+          "en" : "New Witchstone Mine (North)",
+          "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u5317\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationWitchstoneMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
+          "en" : "New Witchstone Mine (South)",
+          "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u5357\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationWitchstoneMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
+          "en" : "New Witchstone Mine (South)",
+          "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u5357\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationWitchstoneMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
+          "en" : "New Witchstone Mine (West)",
+          "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u897F\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationWitchstoneMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
+          "en" : "New Witchstone Mine (West)",
+          "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u897F\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionDoorConnectionEast",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u77FF\u4E95\uFF08\u4E1C\uFF09",
+          "en" : "Mine (East)",
+          "ja" : "\u9271\u5C71\uFF08\u6771\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u8FDB\u5165",
+        "en" : "Action: Enter",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5165\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionDoorConnectionNorth",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u77FF\u4E95\uFF08\u5317\uFF09",
+          "en" : "Mine (North)",
+          "ja" : "\u9271\u5C71\uFF08\u5317\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u8FDB\u5165",
+        "en" : "Action: Enter",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5165\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionDoorConnectionSouth",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u77FF\u4E95\uFF08\u5357\uFF09",
+          "en" : "Mine (South)",
+          "ja" : "\u9271\u5C71\uFF08\u5357\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u8FDB\u5165",
+        "en" : "Action: Enter",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5165\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionDoorConnectionWest",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u77FF\u4E95\uFF08\u897F\uFF09",
+          "en" : "Mine (West)",
+          "ja" : "\u9271\u5C71\uFF08\u897F\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u8FDB\u5165",
+        "en" : "Action: Enter",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5165\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionDoorExitMain",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3",
+          "en" : "Exit",
+          "ja" : "\u51FA\u53E3"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u51FA\u53E3",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u51FA\u53E3"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BleedingCave_InnerChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5185\u5385\u6D1E\u5BA4",
+          "en" : "Inner Chamber",
+          "ja" : "Inner Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AWest",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWest"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BleedingCave_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "Outer Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AEast",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AEast"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BleedingCave_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "Outer Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FlintSett",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u71E7\u77F3\u5DE2\u7A74",
+          "en" : "Flint Sett",
+          "ja" : "\u706B\u6253\u77F3\u306E\u5927\u9271\u8108"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmClearedTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5DF2\u6E05\u7406\u7684\u96A7\u9053",
+          "en" : "Cleared Tunnel",
+          "ja" : "\u5C4B\u6839\u5D29\u58CA\u30AB\u30A6\u30F3\u30BF\u30FC"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5317\u65B9",
+        "en" : "Action: North",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5317"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmClearedTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5DF2\u6E05\u7406\u7684\u96A7\u9053",
+          "en" : "Cleared Tunnel",
+          "ja" : "\u5C4B\u6839\u5D29\u58CA\u30AB\u30A6\u30F3\u30BF\u30FC"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
+        "en" : "Action: South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5357"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmCollapsedTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u574D\u584C\u7684\u96A7\u9053",
+          "en" : "Collapsed Tunnel",
+          "ja" : "\u5D29\u308C\u305F\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
+        "en" : "Action: South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5357"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelNorthEast",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelNorthEast",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelNorthEast",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
+        "en" : "Action: South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5357"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelNorthWest",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelNorthWest",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
+        "en" : "Action: South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5357"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelSouthEast",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelSouthEast",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelSouthEast",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5317\u65B9",
+        "en" : "Action: North",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5317"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelSouthWest",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelSouthWest",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5317\u65B9",
+        "en" : "Action: North",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5317"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelWest",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB\uFF08\u897F\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelWest",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB\uFF08\u897F\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5317\u65B9",
+        "en" : "Action: North",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5317"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmDarkTunnelWest",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u6697\u96A7\u9053",
+          "en" : "Dark Tunnel",
+          "ja" : "\u6697\u3044\u30C8\u30F3\u30CD\u30EB\uFF08\u897F\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
+        "en" : "Action: South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5357"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmFlintclawsChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u71E7\u722A\u7684\u5DE2\u7A74",
+          "en" : "Flintclaw's Chamber",
+          "ja" : "\u30D5\u30EA\u30F3\u30C8\u30AF\u30ED\u30FC\u306E\u9593"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmFlintclawsChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u71E7\u722A\u7684\u5DE2\u7A74",
+          "en" : "Flintclaw's Chamber",
+          "ja" : "\u30D5\u30EA\u30F3\u30C8\u30AF\u30ED\u30FC\u306E\u9593"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmFloodedTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_FmFloodedTunnel__CardImage",
+        "name"     : {
+          "zh" : "\u8986\u6EBA\u96A7\u9053",
+          "en" : "Flooded Tunnel",
+          "ja" : "\u6D78\u6C34\u3057\u305F\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmFloodedTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_FmFloodedTunnel__CardImage",
+        "name"     : {
+          "zh" : "\u8986\u6EBA\u96A7\u9053",
+          "en" : "Flooded Tunnel",
+          "ja" : "\u6D78\u6C34\u3057\u305F\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
+        "en" : "Action: South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5357"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmNorthernChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5317\u90E8\u6D1E\u7A74",
+          "en" : "Northern Chamber",
+          "ja" : "\u5317\u306E\u9593"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
+        "en" : "Action: South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5357"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmNorthernTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5317\u90E8\u96A7\u9053",
+          "en" : "Northern Tunnel",
+          "ja" : "\u5317\u306E\u6D1E\u7A9F"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5317\u65B9",
+        "en" : "Action: North",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5317"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmNorthernTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5317\u90E8\u96A7\u9053",
+          "en" : "Northern Tunnel",
+          "ja" : "\u5317\u306E\u6D1E\u7A9F"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
+        "en" : "Action: South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5357"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmOminousTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u4E0D\u7965\u96A7\u9053",
+          "en" : "Ominous Tunnel",
+          "ja" : "\u4E0D\u7A4F\u306A\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmOminousTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u4E0D\u7965\u96A7\u9053",
+          "en" : "Ominous Tunnel",
+          "ja" : "\u4E0D\u7A4F\u306A\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmOvergrownTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_FmOvergrownTunnel__CardImage",
+        "name"     : {
+          "zh" : "\u85E4\u8513\u8986\u76D6\u7684\u96A7\u9053",
+          "en" : "Overgrown Tunnel",
+          "ja" : "\u8349\u6728\u306B\u8986\u308F\u308C\u305F\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmOvergrownTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_FmOvergrownTunnel__CardImage",
+        "name"     : {
+          "zh" : "\u85E4\u8513\u8986\u76D6\u7684\u96A7\u9053",
+          "en" : "Overgrown Tunnel",
+          "ja" : "\u8349\u6728\u306B\u8986\u308F\u308C\u305F\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmOvergrownTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_FmOvergrownTunnel__CardImage",
+        "name"     : {
+          "zh" : "\u85E4\u8513\u8986\u76D6\u7684\u96A7\u9053",
+          "en" : "Overgrown Tunnel",
+          "ja" : "\u8349\u6728\u306B\u8986\u308F\u308C\u305F\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5317\u65B9",
+        "en" : "Action: North",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5317"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmSouthernTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5357\u90E8\u96A7\u9053",
+          "en" : "Southern Tunnel",
+          "ja" : "\u5357\u306E\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmSouthernTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5357\u90E8\u96A7\u9053",
+          "en" : "Southern Tunnel",
+          "ja" : "\u5357\u306E\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5317\u65B9",
+        "en" : "Action: North",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5317"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmTheShaft",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_FmTheShaft__CardImage",
+        "name"     : {
+          "zh" : "\u7AD6\u4E95",
+          "en" : "The Shaft",
+          "ja" : "\u30B7\u30E3\u30D5\u30C8"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u722C\u4E0A\u53BB",
+        "en" : "Action: Climb Up",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u767B\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmTheShaft",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_FmTheShaft__CardImage",
+        "name"     : {
+          "zh" : "\u7AD6\u4E95",
+          "en" : "The Shaft",
+          "ja" : "\u30B7\u30E3\u30D5\u30C8"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5317\u65B9",
+        "en" : "Action: North",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5317"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_FmTheShaft",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_FmTheShaft__CardImage",
+        "name"     : {
+          "zh" : "\u7AD6\u4E95",
+          "en" : "The Shaft",
+          "ja" : "\u30B7\u30E3\u30D5\u30C8"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
+        "en" : "Action: South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5357"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_IceCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_IceCave__CardImage",
+        "name"     : {
+          "zh" : "\u51B0\u5C01\u6D1E\u7A74",
+          "en" : "Ice Cave",
+          "ja" : "Ice Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AMine Ice",
+        "en" : "Action: Mine Ice",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AMine Ice"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "DeathCrack_DeathChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_FmOvergrownTunnel__CardImage",
+        "name"     : {
+          "zh" : "\u6B7B\u4EA1\u6D1E\u5BA4",
+          "en" : "Death Chamber",
+          "ja" : "\u6B7B\u306E\u9593"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "DeathCrack_EntranceTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_FmTheShaft__CardImage",
+        "name"     : {
+          "zh" : "\u5165\u53E3\u96A7\u6D1E",
+          "en" : "Entrance Tunnel",
+          "ja" : "\u5165\u53E3\u306E\u5751\u9053"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "DeathCrack_EntranceTunnel",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_FmTheShaft__CardImage",
+        "name"     : {
+          "zh" : "\u5165\u53E3\u96A7\u6D1E",
+          "en" : "Entrance Tunnel",
+          "ja" : "\u5165\u53E3\u306E\u5751\u9053"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u79BB\u5F00",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u51FA\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "DeathCrack_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "\u5916\u90ED\u533A\u753B"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
+        "en" : "Action: East",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "DeathCrack_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "\u5916\u90ED\u533A\u753B"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_RockyGroveFromFmTheShaft",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Caves_FmTheShaft__CardImage",
+        "name"     : {
+          "zh" : "\u4E71\u77F3\u6797\u5730",
+          "en" : "Rocky Grove",
+          "ja" : "\u5CA9\u3060\u3089\u3051\u306E\u6797"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u722C\u4E0A\u53BB",
+        "en" : "Action: Climb Up",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u767B\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_BirchEndFromShelterCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromIronCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromLongCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_CaveHollowFromStreamCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_DampHollowFromCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Caves_FmOvergrownTunnel__CardImage",
+        "name"     : {
+          "zh" : "\u72ED\u7A84\u96A7\u9053",
+          "en" : "Narrow Tunnel",
+          "ja" : "\u72ED\u3044\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u79BB\u5F00",
+        "en" : "Action: Enter",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AEnter"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_FangvaleFromWolfCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u51FA\u53E3",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u51FA\u53E3"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_GreenCleftFromBigCopperCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_GreenCleftFromSmallCopperCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_GreenfallsFromWaterfallCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Event_WaterfallCave__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u51FA\u53E3",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u51FA\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_IcewallFromIceCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_OldHollowFromCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u79BB\u5F00",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u51FA\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_PineSlopesFromCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u51FA\u53E3",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u51FA\u53E3"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_RedCliffsFromCliffCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_RiverPassFromCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u51FA\u53E3",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u51FA\u53E3"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_RockyPinesFromBearCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u79BB\u5F00",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u51FA\u53E3"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_SecretValeFromValeCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_ShadyThicketFromCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u79BB\u5F00",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u51FA\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_SnowyHighlandsFromLastCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_StaggeredRocksFromCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_StillHollowFromCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u79BB\u5F00",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u51FA\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_TreacherousCliffsFromSecretCliffCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_WindCanyonFromBlackCrack",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+        "name"     : {
+          "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+          "en" : "Exit (Open)",
+          "ja" : "Exit (Open)"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "en" : "Action: Exit",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_VentilationShaft",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "GuideEntry__GE_VentilationShaft__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u901A\u98CE\u4E95",
+          "en" : "Ventilation Shaft",
+          "ja" : "Ventilation Shaft"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_VentilationShaft",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "GuideEntry__GE_VentilationShaft__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u901A\u98CE\u4E95",
+          "en" : "Ventilation Shaft",
+          "ja" : "Ventilation Shaft"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "BlackstoneVein",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__BlackstoneVein__CardImage",
+        "name"     : {
+          "zh" : "Blackstone Vein",
+          "en" : "Blackstone Vein",
+          "ja" : "Blackstone Vein"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AMine",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AMine"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "CopperVein_",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__CopperVein___CardImage",
+        "name"     : {
+          "zh" : "\u94DC\u77FF\u8109",
+          "en" : "Copper Vein",
+          "ja" : "\u9285\u9271\u8108"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u91C7\u6398",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u63A1\u6398\u3059\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "FlintVein",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__FlintVein__CardImage",
+        "name"     : {
+          "zh" : "\u71E7\u77F3\u77FF\u8109",
+          "en" : "Flint Vein",
+          "ja" : "\u706B\u6253\u77F3\u306E\u8108"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u91C7\u6398",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u63A1\u6398"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoldstoneVein",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__GoldstoneVein__CardImage",
+        "name"     : {
+          "zh" : "Goldstone Vein",
+          "en" : "Goldstone Vein",
+          "ja" : "Goldstone Vein"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AMine",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AMine"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "IronVein",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "GuideEntry__GE_IronVein__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u94C1\u77FF\u8109",
+          "en" : "Iron Vein",
+          "ja" : "Iron Vein"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AMine",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AMine"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "SilverstoneVein",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__SilverstoneVein__CardImage",
+        "name"     : {
+          "zh" : "Silverstone Vein",
+          "en" : "Silverstone Vein",
+          "ja" : "Silverstone Vein"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AMine",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AMine"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "WitchstoneVein",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "GuideEntry__GE_WitchstoneVeins__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5DEB\u77F3\u77FF\u8109",
+          "en" : "Witchstone Vein",
+          "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u8108"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u91C7\u6398",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u63A1\u6398\u3059\u308B"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 2.0
+      }
+    }
+  ],
+  "_uuid"                       : "f45df365310546b58771ebf5f610b5af"
+}

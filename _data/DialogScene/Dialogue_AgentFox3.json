@@ -1,0 +1,58 @@
+
+{
+  "SceneImage" : {
+    "FileName" : "NPCAgent__Agent_Fox1__AgentImage"
+  },
+  "SceneTitle" : {
+    "zh" : "Fox",
+    "en" : "Fox",
+    "ja" : "Fox"
+  },
+  "SceneLines" : [
+    {
+      "Line" : {
+        "zh" : "You approach the Fox",
+        "en" : "You approach the Fox",
+        "ja" : "You approach the Fox"
+      },
+      "NextStep" : {
+        "NextStep" : 2
+      },
+      "ShowContinueButton" : 0,
+      "ActionToPerform"    : {
+        "StartCombatEncounter" : {
+          "key" : "Combat_EncounterFox",
+          "type" : "Encounter",
+          "icon" : "NPCAgent__Agent_Fox1__AgentImage",
+          "name" : {
+            "zh" : "\u72D0\u72F8",
+            "en" : "Fox",
+            "ja" : "\u30AD\u30C4\u30CD"
+          }
+        },
+        "OverrideEncounterNPC" : true,
+        "EncounterNPC"         : {
+          "key" : "Agent_Fox3",
+          "type" : "NPCAgent",
+          "icon" : "NPCAgent__Agent_Fox1__AgentImage",
+          "name" : {
+            "zh" : "\u72D0\u72F8",
+            "en" : "Fox",
+            "ja" : "Fox"
+          }
+        },
+        "Ticks"                : 0,
+        "Miniticks"            : 0
+      },
+      "key"                : "FoxIntro",
+      "type"               : "dialog"
+    }
+  ],
+  "key"        : "Dialogue_AgentFox3",
+  "type"       : "DialogScene",
+  "name"       : {
+    "zh" : "Dialogue_AgentFox3",
+    "en" : "Dialogue_AgentFox3",
+    "ja" : "Dialogue_AgentFox3"
+  }
+}

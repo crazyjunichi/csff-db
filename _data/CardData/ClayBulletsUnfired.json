@@ -1,0 +1,819 @@
+
+{
+  "CardName" : {
+    "zh" : "\u672A\u70E7\u5236\u7684\u9676\u5F39",
+    "en" : "Unfired Clay Bullet",
+    "ja" : "Unfired Clay Bullet"
+  },
+  "CardDescription" : {
+    "zh" : "A shaped clay bullet. Fire it before using it in a sling.",
+    "en" : "A shaped clay bullet. Fire it before using it in a sling.",
+    "ja" : "A shaped clay bullet. Fire it before using it in a sling."
+  },
+  "CardImage"       : {
+    "FileName" : "CardData__Ammo_Clay__CardImage"
+  },
+  "CardType"        : 0,
+  "ObjectWeight"    : 100.0,
+  "WeightReductionWhenEquipped" : 0.0,
+  "TradingValue"                : 0.0,
+  "CardTags"                    : [
+    {
+      "key" : "tag_FiresLow",
+      "type" : "CardTag",
+      "count" : 6,
+      "name"  : {
+        "zh" : "\u4F4E\u706B\u52A0\u70ED",
+        "en" : "Transforms under Heat",
+        "ja" : "Transforms under Heat"
+      }
+    },
+    {
+      "key" : "tag_Clay",
+      "type" : "CardTag",
+      "count" : 49,
+      "name"  : {
+        "zh" : "\u7C98\u571F",
+        "en" : "Clay",
+        "ja" : "\u7C98\u571F"
+      }
+    }
+  ],
+  "MapStructureType"            : 0,
+  "FlavourFadeRate"             : 0.0,
+  "CanBeTrashed"                : true,
+  "SpoilageTime"                : {
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 0.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 0,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OnZeroNotification"    : 0,
+    "OnFullNotification"    : 0,
+    "FloatValue"            : 0.0,
+    "durabilityKey"         : "SpoilageTime"
+  },
+  "UsageDurability"             : {
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 0.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 0,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "HasActionOnZero"       : true,
+    "OnZeroNotification"    : 0,
+    "OnZero"                : {
+      "DaytimeCost" : 0,
+      "UseMiniTicks" : 0,
+      "ReceivingCardChanges" : {
+        "ModType" : 3,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0
+      },
+      "FadeToBlack"          : 0,
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
+    },
+    "OnFullNotification"    : 0,
+    "FloatValue"            : 30.0,
+    "durabilityKey"         : "UsageDurability"
+  },
+  "FuelCapacity"                : {
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 0.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 0,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OnZeroNotification"    : 0,
+    "OnFullNotification"    : 0,
+    "FloatValue"            : 0.0,
+    "durabilityKey"         : "FuelCapacity",
+    "_rateModifications"    : [
+      {
+        "source" : {
+          "key" : "Campfire",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Bp_Campfire__CardImage",
+          "name"     : {
+            "zh" : "\u8425\u706B",
+            "en" : "Campfire",
+            "ja" : "\u30AD\u30E3\u30F3\u30D7\u30D5\u30A1\u30A4\u30E4\u30FC"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1AFires Low",
+          "en" : "Action: Fires Low",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFires Low"
+        },
+        "value"       : {
+          "x" : 200.0,
+          "y" : 200.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "FirePit",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Bp_Firepit___CardImage",
+          "name"     : {
+            "zh" : "\u706B\u5751",
+            "en" : "Fire Pit",
+            "ja" : "Fire Pit"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1AFires Low",
+          "en" : "Action: Fires Low",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFires Low"
+        },
+        "value"       : {
+          "x" : 200.0,
+          "y" : 200.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Fireplace",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Fireplace__CardImage",
+          "name"     : {
+            "zh" : "\u58C1\u7089",
+            "en" : "Fireplace",
+            "ja" : "\u6696\u7089"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u5C0F\u706B",
+          "en" : "Action: Fires Low",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5F31\u706B"
+        },
+        "value"       : {
+          "x" : 200.0,
+          "y" : 200.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Kiln",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Bp_Kiln__CardImage",
+          "name"     : {
+            "zh" : "\u7A91\u7089",
+            "en" : "Kiln",
+            "ja" : "\u7AAF"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1AFires Low",
+          "en" : "Action: Fires Low",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFires Low"
+        },
+        "value"       : {
+          "x" : 200.0,
+          "y" : 200.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "KilnExtinguished",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u7A91\u7089",
+            "en" : "Kiln",
+            "ja" : "\u7AAF"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1AFires Low, Heats up Cooking Containers",
+          "en" : "Action: Fires Low, Heats up Cooking Containers",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFires Low, Heats up Cooking Containers"
+        },
+        "value"       : {
+          "x" : 200.0,
+          "y" : 200.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Oven",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Bp_Kiln__CardImage",
+          "name"     : {
+            "zh" : "\u70E4\u7BB1",
+            "en" : "Oven",
+            "ja" : "\u30AA\u30FC\u30D6\u30F3"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u996A\u6E29\u5EA6\uFF1A\u5C0F\u706B\uFF08\u9002\u7528\u4E8E\u9676\u7897\u7B49...\uFF09",
+          "en" : "Action: Cooking Temp: Fires Low (ClayBowls etc...)",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u52A0\u71B1\u6E29\u5EA6\uFF1A\u5F31\u706B\uFF08\u7C98\u571F\u30DC\u30A6\u30EB\u7B49\u30FB\u30FB\u30FB\uFF09"
+        },
+        "value"       : {
+          "x" : 200.0,
+          "y" : 200.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "OvenExtinguished",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u70E4\u7BB1",
+            "en" : "Oven",
+            "ja" : "\u30AA\u30FC\u30D6\u30F3"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u996A\u6E29\u5EA6\uFF1A\u5C0F\u706B\uFF08\u9002\u7528\u4E8E\u9676\u7897\u7B49...\uFF09",
+          "en" : "Action: Cooking Temp: Fires Low (ClayBowls etc...)",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u52A0\u71B1\u6E29\u5EA6\uFF1A\u5F31\u706B\uFF08\u7C98\u571F\u30DC\u30A6\u30EB\u7B49\u30FB\u30FB\u30FB\uFF09"
+        },
+        "value"       : {
+          "x" : 200.0,
+          "y" : 200.0
+        }
+      }
+    ]
+  },
+  "Progress"                    : {
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 0.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 0,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OnZeroNotification"    : 0,
+    "OnFullNotification"    : 0,
+    "FloatValue"            : 0.0,
+    "durabilityKey"         : "Progress"
+  },
+  "LiquidEvaporationRate"       : 0.0,
+  "SpecialDurability1"          : {
+    "CardStatName" : {
+      "zh" : "Fired",
+      "en" : "Fired",
+      "ja" : "Fired"
+    },
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 12.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 3,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OverrideIcon"          : {
+      "FileName" : "CardData__AcornDoughRaw__SpecialDurability1-OverrideIcon"
+    },
+    "OnZeroNotification"    : 0,
+    "OnZero"                : {
+      "DaytimeCost" : 0,
+      "UseMiniTicks" : 0,
+      "ReceivingCardChanges" : {
+        "ModType" : 0,
+        "TransformToLiquidQuantity" : 0.0,
+        "TransferSpecial2"          : true,
+        "LiquidEffectScaling"       : 0
+      },
+      "FadeToBlack"          : 0,
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
+    },
+    "HasActionOnFull"       : true,
+    "OnFullNotification"    : 1,
+    "OnFull"                : {
+      "ActionDescription" : {
+        "zh" : "Clay Bullet fired.",
+        "en" : "Clay Bullet fired.",
+        "ja" : "Clay Bullet fired."
+      },
+      "DaytimeCost"       : 0,
+      "UseMiniTicks"      : 0,
+      "ReceivingCardChanges" : {
+        "ModType" : 2,
+        "TransformInto" : {
+          "key" : "Ammo_Clay",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Ammo_Clay__CardImage",
+          "name"     : {
+            "zh" : "\u9676\u5F39",
+            "en" : "Clay Ammo",
+            "ja" : "Clay Ammo"
+          }
+        },
+        "TransformToLiquidQuantity" : 0.0,
+        "TransferSpecial2"          : true,
+        "LiquidEffectScaling"       : 0
+      },
+      "FadeToBlack"          : 0,
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
+    },
+    "FloatValue"            : 0.0,
+    "Active"                : true,
+    "durabilityKey"         : "SpecialDurability1",
+    "_rateModifications"    : [
+      {
+        "source" : {
+          "key" : "Campfire",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Bp_Campfire__CardImage",
+          "name"     : {
+            "zh" : "\u8425\u706B",
+            "en" : "Campfire",
+            "ja" : "\u30AD\u30E3\u30F3\u30D7\u30D5\u30A1\u30A4\u30E4\u30FC"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1AFires Low",
+          "en" : "Action: Fires Low",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFires Low"
+        },
+        "value"       : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "FirePit",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Bp_Firepit___CardImage",
+          "name"     : {
+            "zh" : "\u706B\u5751",
+            "en" : "Fire Pit",
+            "ja" : "Fire Pit"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1AFires Low",
+          "en" : "Action: Fires Low",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFires Low"
+        },
+        "value"       : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Fireplace",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Fireplace__CardImage",
+          "name"     : {
+            "zh" : "\u58C1\u7089",
+            "en" : "Fireplace",
+            "ja" : "\u6696\u7089"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u5C0F\u706B",
+          "en" : "Action: Fires Low",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5F31\u706B"
+        },
+        "value"       : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Kiln",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Bp_Kiln__CardImage",
+          "name"     : {
+            "zh" : "\u7A91\u7089",
+            "en" : "Kiln",
+            "ja" : "\u7AAF"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1AFires Low",
+          "en" : "Action: Fires Low",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFires Low"
+        },
+        "value"       : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "KilnExtinguished",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u7A91\u7089",
+            "en" : "Kiln",
+            "ja" : "\u7AAF"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1AFires Low, Heats up Cooking Containers",
+          "en" : "Action: Fires Low, Heats up Cooking Containers",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFires Low, Heats up Cooking Containers"
+        },
+        "value"       : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Oven",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Bp_Kiln__CardImage",
+          "name"     : {
+            "zh" : "\u70E4\u7BB1",
+            "en" : "Oven",
+            "ja" : "\u30AA\u30FC\u30D6\u30F3"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u996A\u6E29\u5EA6\uFF1A\u5C0F\u706B\uFF08\u9002\u7528\u4E8E\u9676\u7897\u7B49...\uFF09",
+          "en" : "Action: Cooking Temp: Fires Low (ClayBowls etc...)",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u52A0\u71B1\u6E29\u5EA6\uFF1A\u5F31\u706B\uFF08\u7C98\u571F\u30DC\u30A6\u30EB\u7B49\u30FB\u30FB\u30FB\uFF09"
+        },
+        "value"       : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "OvenExtinguished",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
+          "name"     : {
+            "zh" : "\u70E4\u7BB1",
+            "en" : "Oven",
+            "ja" : "\u30AA\u30FC\u30D6\u30F3"
+          }
+        },
+        "description" : {
+          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u996A\u6E29\u5EA6\uFF1A\u5C0F\u706B\uFF08\u9002\u7528\u4E8E\u9676\u7897\u7B49...\uFF09",
+          "en" : "Action: Cooking Temp: Fires Low (ClayBowls etc...)",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u52A0\u71B1\u6E29\u5EA6\uFF1A\u5F31\u706B\uFF08\u7C98\u571F\u30DC\u30A6\u30EB\u7B49\u30FB\u30FB\u30FB\uFF09"
+        },
+        "value"       : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ]
+  },
+  "SpecialDurability2"          : {
+    "CardStatName" : {
+      "zh" : "\u54C1\u8D28",
+      "en" : "Quality",
+      "ja" : "Quality"
+    },
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 100.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 1,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OverrideIcon"          : {
+      "FileName" : "CardData__AcornDoughRaw__SpecialDurability2-OverrideIcon"
+    },
+    "OnZeroNotification"    : 0,
+    "OnFullNotification"    : 0,
+    "FloatValue"            : 0.0,
+    "Active"                : true,
+    "durabilityKey"         : "SpecialDurability2"
+  },
+  "SpecialDurability3"          : {
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 0.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 0,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OnZeroNotification"    : 0,
+    "OnFullNotification"    : 0,
+    "FloatValue"            : 0.0,
+    "durabilityKey"         : "SpecialDurability3"
+  },
+  "SpecialDurability4"          : {
+    "RandomStartingOffset" : 0.0,
+    "MaxValue"             : 0.0,
+    "RatePerDaytimePoint"  : 0.0,
+    "ExtraRateWhenEquipped" : 0.0,
+    "HidingOptions"         : 0,
+    "TextDisplay"           : 0,
+    "NumberPrecision"       : 0,
+    "OnZeroNotification"    : 0,
+    "OnFullNotification"    : 0,
+    "FloatValue"            : 0.0,
+    "durabilityKey"         : "SpecialDurability4"
+  },
+  "MaxLiquidCapacity"           : 0.0,
+  "MinQuantityLeftAfterATransfer" : 0.0,
+  "OpenOnTab"                     : 0,
+  "MaxWeightCapacity"             : 0.0,
+  "ContentWeightReduction"        : 0.0,
+  "UnlockNotifications"           : 0,
+  "BlueprintUnlockTicksCost"      : 0.0,
+  "ResearchedNotification"        : 0,
+  "BuildingDaytimeCost"           : 0,
+  "BuildingMiniTicks"             : 0,
+  "DeconstructDaytimeCost"        : 0,
+  "DeconstructMiniTicks"          : 0,
+  "RoadDirection"                 : 0,
+  "MainHandUse"                   : 0,
+  "OffHandUse"                    : 0,
+  "BothHandsUse"                  : 0,
+  "RequiredDistance"              : 0,
+  "RequiredWrestlingState"        : 0,
+  "RequiredAmbush"                : 0,
+  "RequiredSelfVulnerableState"   : 0,
+  "RequiredOpponentVulnerableState" : 0,
+  "ActionRange"                     : 0,
+  "AmmoUsageCost"                   : 0.0,
+  "WeaponReach"                     : 0.0,
+  "PlayerAddedCover"                : 0.0,
+  "EnemyAddedCover"                 : 0.0,
+  "PlayerAddedStealth"              : 0.0,
+  "EnemyAddedStealth"               : 0.0,
+  "type"                            : "CardData",
+  "key"                             : "ClayBulletsUnfired",
+  "icon"                            : "CardData__Ammo_Clay__CardImage",
+  "name"                            : {
+    "zh" : "\u672A\u70E7\u5236\u7684\u9676\u5F39",
+    "en" : "Unfired Clay Bullet",
+    "ja" : "Unfired Clay Bullet"
+  },
+  "_gotFrom"                        : [
+    {
+      "source" : {
+        "key" : "Bp_ClayBullets",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Ammo_Clay__CardImage",
+        "name"     : {
+          "zh" : "\u9676\u5F39",
+          "en" : "Clay Bullets",
+          "ja" : "Clay Bullets"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    }
+  ],
+  "_useFor"                         : [
+    {
+      "source" : {
+        "key" : "Campfire",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_Campfire__CardImage",
+        "name"     : {
+          "zh" : "\u8425\u706B",
+          "en" : "Campfire",
+          "ja" : "\u30AD\u30E3\u30F3\u30D7\u30D5\u30A1\u30A4\u30E4\u30FC"
+        }
+      },
+      "description" : {
+        "zh" : "\u653E\u7F6E\u4E8E\u5BB9\u5668",
+        "en" : "Put in container",
+        "ja" : "\u30B3\u30F3\u30C6\u30CA\u306B\u5165\u308C\u308B"
+      }
+    },
+    {
+      "source" : {
+        "key" : "FirePit",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_Firepit___CardImage",
+        "name"     : {
+          "zh" : "\u706B\u5751",
+          "en" : "Fire Pit",
+          "ja" : "Fire Pit"
+        }
+      },
+      "description" : {
+        "zh" : "\u653E\u7F6E\u4E8E\u5BB9\u5668",
+        "en" : "Put in container",
+        "ja" : "\u30B3\u30F3\u30C6\u30CA\u306B\u5165\u308C\u308B"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Fireplace",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Fireplace__CardImage",
+        "name"     : {
+          "zh" : "\u58C1\u7089",
+          "en" : "Fireplace",
+          "ja" : "\u6696\u7089"
+        }
+      },
+      "description" : {
+        "zh" : "\u653E\u7F6E\u4E8E\u5BB9\u5668",
+        "en" : "Put in container",
+        "ja" : "\u30B3\u30F3\u30C6\u30CA\u306B\u5165\u308C\u308B"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Hearth",
+        "type" : "CardData",
+        "CardType" : 2,
+        "name"     : {
+          "zh" : "\u706B\u7089",
+          "en" : "Hearth",
+          "ja" : "\u7089\u8FBA"
+        }
+      },
+      "description" : {
+        "zh" : "\u653E\u7F6E\u4E8E\u5BB9\u5668",
+        "en" : "Put in container",
+        "ja" : "\u30B3\u30F3\u30C6\u30CA\u306B\u5165\u308C\u308B"
+      }
+    }
+  ],
+  "_transformTo"                    : [
+    {
+      "source" : {
+        "key" : "Ammo_Clay",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Ammo_Clay__CardImage",
+        "name"     : {
+          "zh" : "\u9676\u5F39",
+          "en" : "Clay Ammo",
+          "ja" : "Clay Ammo"
+        }
+      },
+      "description" : {
+        "zh" : "Fired \u8FBE\u5230\u6700\u5927",
+        "en" : "Fired Full",
+        "ja" : "Fired \u30D5\u30EB"
+      }
+    }
+  ],
+  "_containers"                     : [
+    {
+      "key" : "Campfire",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "CardData__Bp_Campfire__CardImage",
+      "name"     : {
+        "zh" : "\u8425\u706B",
+        "en" : "Campfire",
+        "ja" : "\u30AD\u30E3\u30F3\u30D7\u30D5\u30A1\u30A4\u30E4\u30FC"
+      }
+    },
+    {
+      "key" : "CampfireExtinguished",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "CardData__CampfireExtinguished__CardImage",
+      "name"     : {
+        "zh" : "\u8425\u706B",
+        "en" : "Campfire",
+        "ja" : "\u30AD\u30E3\u30F3\u30D7\u30D5\u30A1\u30A4\u30E4\u30FC"
+      }
+    },
+    {
+      "key" : "FirePit",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "CardData__Bp_Firepit___CardImage",
+      "name"     : {
+        "zh" : "\u706B\u5751",
+        "en" : "Fire Pit",
+        "ja" : "Fire Pit"
+      }
+    },
+    {
+      "key" : "FirePitExtinguished",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "CardData__FirePitExtinguished__CardImage",
+      "name"     : {
+        "zh" : "\u706B\u5751",
+        "en" : "Fire Pit",
+        "ja" : "Fire Pit"
+      }
+    },
+    {
+      "key" : "Fireplace",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "CardData__Fireplace__CardImage",
+      "name"     : {
+        "zh" : "\u58C1\u7089",
+        "en" : "Fireplace",
+        "ja" : "\u6696\u7089"
+      }
+    },
+    {
+      "key" : "FireplaceExtinguished",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "CardData__FireplaceExtinguished__CardImage",
+      "name"     : {
+        "zh" : "\u58C1\u7089",
+        "en" : "Fireplace",
+        "ja" : "\u6696\u7089"
+      }
+    },
+    {
+      "key" : "FurnaceExtinguished",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "CardData__FurnaceExtinguished__CardImage",
+      "name"     : {
+        "zh" : "\u7194\u7089",
+        "en" : "Furnace",
+        "ja" : "\u6EB6\u9271\u7089"
+      }
+    },
+    {
+      "key" : "Hearth",
+      "type" : "CardData",
+      "CardType" : 2,
+      "name"     : {
+        "zh" : "\u706B\u7089",
+        "en" : "Hearth",
+        "ja" : "\u7089\u8FBA"
+      }
+    },
+    {
+      "key" : "Kiln",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "CardData__Bp_Kiln__CardImage",
+      "name"     : {
+        "zh" : "\u7A91\u7089",
+        "en" : "Kiln",
+        "ja" : "\u7AAF"
+      }
+    },
+    {
+      "key" : "KilnExtinguished",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
+      "name"     : {
+        "zh" : "\u7A91\u7089",
+        "en" : "Kiln",
+        "ja" : "\u7AAF"
+      }
+    },
+    {
+      "key" : "Oven",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "CardData__Bp_Kiln__CardImage",
+      "name"     : {
+        "zh" : "\u70E4\u7BB1",
+        "en" : "Oven",
+        "ja" : "\u30AA\u30FC\u30D6\u30F3"
+      }
+    },
+    {
+      "key" : "OvenExtinguished",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
+      "name"     : {
+        "zh" : "\u70E4\u7BB1",
+        "en" : "Oven",
+        "ja" : "\u30AA\u30FC\u30D6\u30F3"
+      }
+    }
+  ],
+  "_uuid"                           : "b1ccd6eb785e424d97ae44619ada778f"
+}

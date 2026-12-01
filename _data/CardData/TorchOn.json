@@ -21,7 +21,7 @@
     {
       "key" : "tag_FireSource",
       "type" : "CardTag",
-      "count" : 20,
+      "count" : 19,
       "name"  : {
         "zh" : "\u706B\u6E90",
         "en" : "Fire Source",
@@ -41,6 +41,7 @@
   ],
   "MapStructureType"            : 0,
   "FlavourFadeRate"             : 0.0,
+  "AlwaysUpdate"                : true,
   "CanBeTrashed"                : true,
   "DoesNotPinAutomatically"     : true,
   "LightSource"                 : {
@@ -230,7 +231,7 @@
           "key" : "Bp_DuckEnchantment",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "NPCAgent__Agent_Partridge1__AgentImage",
+          "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
           "name"     : {
             "zh" : "\u9E2D\u5B50\u9644\u9B54",
             "en" : "Duck Enchantment",
@@ -812,7 +813,7 @@
           "key" : "KilnExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u7A91\u7089",
             "en" : "Kiln",
@@ -834,7 +835,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -856,7 +857,7 @@
           "key" : "SaunaStoveExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__Imp_SaunaStove__CardImage",
+          "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
           "name"     : {
             "zh" : "\u6851\u62FF\u7089",
             "en" : "Sauna Stove",
@@ -919,7 +920,7 @@
           "key" : "TorchOff",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__TorchOff__CardImage",
+          "icon"     : "GuideEntry__GE_Torch__OverrideIllustration",
           "name"     : {
             "zh" : "\u706B\u70AC",
             "en" : "Torch",
@@ -954,7 +955,9 @@
           "ja" : "\u5149"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 20.0,
         "y" : 20.0
       }
@@ -972,9 +975,46 @@
           "ja" : "\u4F53\u611F\u6E29\u5EA6"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 5.0,
         "y" : 5.0
+      }
+    }
+  ],
+  "PassiveEffects"              : [
+    {
+      "EffectName" : "Oxygen Consumption",
+      "StatModifiers" : [
+        {
+          "Stat" : {
+            "key" : "Oxygen",
+            "type" : "GameStat",
+            "icon" : "GameStat__Depth__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 16.0,
+            "name" : {
+              "zh" : "\u6C27\u6C14",
+              "en" : "Oxygen",
+              "ja" : "Oxygen"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "OnBoardEffectCap" : 0,
+      "LiquidRateModifier" : 0.0,
+      "WeightCapacityModifier" : 0.0,
+      "_EffectNameI18n"        : {
+        "zh" : "Oxygen Consumption",
+        "en" : "Oxygen Consumption",
+        "ja" : "Oxygen Consumption"
       }
     }
   ],
@@ -1051,7 +1091,7 @@
         "max"  : 150.0,
         "name" : {
           "zh" : "\u68CD\u672F",
-          "en" : "ClubFighting",
+          "en" : "Club Fighting",
           "ja" : "\u91D1\u68D2\u4F7F\u3044"
         }
       },
@@ -1078,7 +1118,7 @@
       "type" : "DamageType",
       "name" : {
         "zh" : "\u706B\u4F24",
-        "en" : "Blunt",
+        "en" : "Fire",
         "ja" : "\u6253\u6483"
       }
     },
@@ -1105,7 +1145,7 @@
         "max"  : 150.0,
         "name" : {
           "zh" : "\u68CD\u672F",
-          "en" : "ClubFighting",
+          "en" : "Club Fighting",
           "ja" : "\u91D1\u68D2\u4F7F\u3044"
         }
       },
@@ -1135,11 +1175,13 @@
         "max"  : 150.0,
         "name" : {
           "zh" : "\u68CD\u672F",
-          "en" : "ClubFighting",
+          "en" : "Club Fighting",
           "ja" : "\u91D1\u68D2\u4F7F\u3044"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 0.5,
         "y" : 0.5
       }
@@ -1163,7 +1205,7 @@
         "key" : "TorchOff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TorchOff__CardImage",
+        "icon"     : "GuideEntry__GE_Torch__OverrideIllustration",
         "name"     : {
           "zh" : "\u706B\u70AC",
           "en" : "Torch",
@@ -1273,7 +1315,7 @@
         "key" : "Bp_DuckEnchantment",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "NPCAgent__Agent_Partridge1__AgentImage",
+        "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
         "name"     : {
           "zh" : "\u9E2D\u5B50\u9644\u9B54",
           "en" : "Duck Enchantment",
@@ -1707,7 +1749,7 @@
         "CardType" : 0,
         "icon"     : "CardData__Bees__CardImage",
         "name"     : {
-          "zh" : "Bees",
+          "zh" : "\u871C\u8702",
           "en" : "Bees",
           "ja" : "Bees"
         }
@@ -1777,7 +1819,7 @@
         "key" : "JuniperNeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u675C\u677E\u9488",
           "en" : "Dry Juniper Needles",
@@ -1795,7 +1837,7 @@
         "key" : "LeavesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryLeaves__OverrideIllustration",
         "name"     : {
           "zh" : "\u67AF\u53F6",
           "en" : "Dry Leaves",
@@ -1813,7 +1855,7 @@
         "key" : "MossDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82D4\u85D3",
           "en" : "Dry Moss",
@@ -1831,7 +1873,7 @@
         "key" : "NeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -1849,7 +1891,7 @@
         "key" : "SnowPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SnowPile__CardImage",
+        "icon"     : "GuideEntry__GE_SnowPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u96EA\u5806",
           "en" : "Snow Pile",
@@ -1867,7 +1909,7 @@
         "key" : "TricksterFluff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TricksterFluff__CardImage",
+        "icon"     : "GuideEntry__GE_TricksterFluff__OverrideIllustration",
         "name"     : {
           "zh" : "\u8BE1\u672F\u7ED2\u6BDB",
           "en" : "Trickster Fluff",
@@ -1921,7 +1963,7 @@
         "key" : "PineRoots",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__PineRoots__CardImage",
+        "icon"     : "GuideEntry__GE_PineRoots__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811\u6839",
           "en" : "Pine Roots",
@@ -1957,7 +1999,7 @@
         "key" : "TorchOff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TorchOff__CardImage",
+        "icon"     : "GuideEntry__GE_Torch__OverrideIllustration",
         "name"     : {
           "zh" : "\u706B\u70AC",
           "en" : "Torch",
@@ -2101,7 +2143,7 @@
         "key" : "KilnExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u7A91\u7089",
           "en" : "Kiln",
@@ -2119,7 +2161,7 @@
         "key" : "OvenExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u7BB1",
           "en" : "Oven",
@@ -2137,7 +2179,7 @@
         "key" : "SaunaStoveExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -2157,7 +2199,7 @@
         "CardType" : 2,
         "icon"     : "NPCAgent__Agent_Bee1__AgentImage",
         "name"     : {
-          "zh" : "Beehive",
+          "zh" : "\u8702\u5DE2",
           "en" : "Beehive",
           "ja" : "Beehive"
         }
@@ -2175,7 +2217,7 @@
         "CardType" : 2,
         "icon"     : "CardData__BeeSkep__CardImage",
         "name"     : {
-          "zh" : "Bee Skep",
+          "zh" : "\u8349\u7F16\u8702\u7BB1",
           "en" : "Bee Skep",
           "ja" : "Bee Skep"
         }
@@ -2191,7 +2233,7 @@
         "key" : "W_Leech",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__HummingWidowLeechProtection__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_Leeches__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u86ED",
           "en" : "Leech",
@@ -2245,7 +2287,7 @@
         "key" : "TorchOff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TorchOff__CardImage",
+        "icon"     : "GuideEntry__GE_Torch__OverrideIllustration",
         "name"     : {
           "zh" : "\u706B\u70AC",
           "en" : "Torch",

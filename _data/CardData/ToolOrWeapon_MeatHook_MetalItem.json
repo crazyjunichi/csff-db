@@ -118,10 +118,64 @@
           "FileName" : "CardData__ToolOrWeapon_MeatHook_MetalItem__AlternateNames-5-Art-CardImage"
         }
       }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 150.0,
+          "y" : 150.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Gold Meat Hook",
+        "en" : "Gold Meat Hook",
+        "ja" : "Gold Meat Hook"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeapon_MeatHook_MetalItem__AlternateNames-6-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 160.0,
+          "y" : 160.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Silver Meat Hook",
+        "en" : "Silver Meat Hook",
+        "ja" : "Silver Meat Hook"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeapon_MeatHook_MetalItem__AlternateNames-7-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 170.0,
+          "y" : 170.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Lead Meat Hook",
+        "en" : "Lead Meat Hook",
+        "ja" : "Lead Meat Hook"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeapon_MeatHook_MetalItem__AlternateNames-8-Art-CardImage"
+        }
+      }
     }
   ],
   "CardImage"       : {
-    "FileName" : "CardTabGroup__GpTag_SmallHeatedIronBlankOrShape__CustomBpCyclingImages-7"
+    "FileName" : "GuideEntry__GE_MetalMeatHook__OverrideIllustration"
   },
   "CardType"        : 0,
   "ObjectWeight"    : 100.0,
@@ -131,7 +185,7 @@
     {
       "key" : "tag_TraderInterestX2Metal",
       "type" : "CardTag",
-      "count" : 93,
+      "count" : 100,
       "name"  : {
         "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u91D1\u5C5E)",
         "en" : "tag_MetalTraderInterest",
@@ -174,7 +228,7 @@
           "key" : "ToolOrWeapon_MeatHook_MetalItem",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardTabGroup__GpTag_SmallHeatedIronBlankOrShape__CustomBpCyclingImages-7",
+          "icon"     : "GuideEntry__GE_MetalMeatHook__OverrideIllustration",
           "name"     : {
             "zh" : "\u91D1\u5C5E\u8089\u94A9",
             "en" : "Metal Meat Hook",
@@ -208,7 +262,7 @@
     "TextDisplay"           : 2,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__Antler__UsageDurability-OverrideIcon"
+      "FileName" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 0,
@@ -361,6 +415,9 @@
       120.0,
       130.0,
       140.0,
+      150.0,
+      160.0,
+      170.0,
       200.0
     ],
     "RatePerDaytimePoint"      : 0.0,
@@ -406,6 +463,27 @@
           "y" : 140.0
         },
         "Value" : 21000.0
+      },
+      {
+        "Range" : {
+          "x" : 150.0,
+          "y" : 150.0
+        },
+        "Value" : 189000.0
+      },
+      {
+        "Range" : {
+          "x" : 160.0,
+          "y" : 160.0
+        },
+        "Value" : 45000.0
+      },
+      {
+        "Range" : {
+          "x" : 170.0,
+          "y" : 170.0
+        },
+        "Value" : -1200.0
       },
       {
         "Range" : {
@@ -461,7 +539,7 @@
             "key" : "ToolOrWeapon_MeatHook_MetalLocation",
             "type" : "CardData",
             "CardType" : 2,
-            "icon"     : "CardTabGroup__GpTag_SmallHeatedIronBlankOrShape__CustomBpCyclingImages-7",
+            "icon"     : "GuideEntry__GE_MetalMeatHook__OverrideIllustration",
             "name"     : {
               "zh" : "\u91D1\u5C5E\u8089\u94A9",
               "en" : "Metal Meat Hook",
@@ -477,7 +555,7 @@
           "key" : "ToolOrWeapon_MeatHook_MetalLocation",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardTabGroup__GpTag_SmallHeatedIronBlankOrShape__CustomBpCyclingImages-7",
+          "icon"     : "GuideEntry__GE_MetalMeatHook__OverrideIllustration",
           "name"     : {
             "zh" : "\u91D1\u5C5E\u8089\u94A9",
             "en" : "Metal Meat Hook",
@@ -723,7 +801,9 @@
           "ja" : "\u30CA\u30A4\u30D5\u306E\u30B9\u30AD\u30EB"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 0.5,
         "y" : 0.5
       }
@@ -735,7 +815,7 @@
   "EnemyAddedStealth"                  : 0.0,
   "type"                               : "CardData",
   "key"                                : "ToolOrWeapon_MeatHook_MetalItem",
-  "icon"                               : "CardTabGroup__GpTag_SmallHeatedIronBlankOrShape__CustomBpCyclingImages-7",
+  "icon"                               : "GuideEntry__GE_MetalMeatHook__OverrideIllustration",
   "name"                               : {
     "zh" : "\u91D1\u5C5E\u8089\u94A9",
     "en" : "Metal Meat Hook",
@@ -769,7 +849,7 @@
         "key" : "ToolOrWeapon_MeatHook_MetalLocation",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardTabGroup__GpTag_SmallHeatedIronBlankOrShape__CustomBpCyclingImages-7",
+        "icon"     : "GuideEntry__GE_MetalMeatHook__OverrideIllustration",
         "name"     : {
           "zh" : "\u91D1\u5C5E\u8089\u94A9",
           "en" : "Metal Meat Hook",
@@ -789,7 +869,7 @@
         "key" : "ToolOrWeapon_MeatHook_MetalLocation",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardTabGroup__GpTag_SmallHeatedIronBlankOrShape__CustomBpCyclingImages-7",
+        "icon"     : "GuideEntry__GE_MetalMeatHook__OverrideIllustration",
         "name"     : {
           "zh" : "\u91D1\u5C5E\u8089\u94A9",
           "en" : "Metal Meat Hook",

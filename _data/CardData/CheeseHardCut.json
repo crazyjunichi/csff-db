@@ -21,7 +21,7 @@
     {
       "key" : "tag_Preservable",
       "type" : "CardTag",
-      "count" : 383,
+      "count" : 412,
       "name"  : {
         "zh" : "\u53EF\u50A8\u5B58\u7684",
         "en" : "Preservable",
@@ -31,7 +31,7 @@
     {
       "key" : "tag_Heatable",
       "type" : "CardTag",
-      "count" : 371,
+      "count" : 372,
       "name"  : {
         "zh" : "\u53EF\u52A0\u70ED\u7684",
         "en" : "Heatable",
@@ -41,7 +41,7 @@
     {
       "key" : "tag_Quality",
       "type" : "CardTag",
-      "count" : 272,
+      "count" : 271,
       "name"  : {
         "zh" : "\u542B\u54C1\u8D28\u7684",
         "en" : "Quality",
@@ -51,7 +51,7 @@
     {
       "key" : "tag_Feed",
       "type" : "CardTag",
-      "count" : 305,
+      "count" : 307,
       "name"  : {
         "zh" : "\u5582/\u6DFB\u52A0",
         "en" : "Feed",
@@ -81,7 +81,7 @@
     {
       "key" : "tag_TraderInterestX2Animal",
       "type" : "CardTag",
-      "count" : 35,
+      "count" : 44,
       "name"  : {
         "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u52A8\u7269)",
         "en" : "tag_MetalTraderInterest",
@@ -170,7 +170,7 @@
           "key" : "RottenRemains",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__RavagedCrop__CardImage",
+          "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
           "name"     : {
             "zh" : "\u8150\u70C2\u7269",
             "en" : "Rotten Remains",
@@ -200,7 +200,7 @@
           "key" : "RottenRemains",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__RavagedCrop__CardImage",
+          "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
           "name"     : {
             "zh" : "\u8150\u70C2\u7269",
             "en" : "Rotten Remains",
@@ -630,7 +630,7 @@
           "key" : "KilnExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u7A91\u7089",
             "en" : "Kiln",
@@ -674,7 +674,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -936,8 +936,8 @@
             "count" : 11,
             "name"  : {
               "zh" : "\u5207\u5272\u5DE5\u5177",
-              "en" : "Cutter",
-              "ja" : "Cutter"
+              "en" : "Cutting Tool",
+              "ja" : "Cutting Tool"
             }
           }
         ]
@@ -1035,11 +1035,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1054,17 +1056,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1073,7 +1077,9 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges" : {
@@ -1249,7 +1255,7 @@
             "Tag" : {
               "key" : "Spice_JuniperBerries",
               "type" : "SpiceTag",
-              "icon" : "CardData__JuniperberriesCrushed__CardImage",
+              "icon" : "GuideEntry__GE_CrushedJuniperBerries__OverrideIllustration",
               "name" : {
                 "zh" : "\u675C\u677E\u5B50",
                 "en" : "Juniper Berries",
@@ -1553,6 +1559,114 @@
     },
     {
       "source" : {
+        "key" : "GoatTiedCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u5C71\u7F8A\u5E7C\u5D3D",
+          "en" : "Tied up Goat Kid",
+          "ja" : "Tied up Goat Kid"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatTiedFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "Tied up Goat Doe",
+          "en" : "Tied up Goat Doe",
+          "ja" : "Tied up Goat Doe"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatTiedMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "Tied up Goat Buck",
+          "en" : "Tied up Goat Buck",
+          "ja" : "Tied up Goat Buck"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerTiedCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCalfCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u9A6F\u9E7F\u5E7C\u5D3D",
+          "en" : "Tied up Reindeer Calf",
+          "ja" : "Tied up Reindeer Calf"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerTiedFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u6BCD\u9A6F\u9E7F",
+          "en" : "Tied up Reindeer Cow",
+          "ja" : "Tied up Reindeer Cow"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerTiedMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u516C\u9A6F\u9E7F",
+          "en" : "Tied up Reindeer Bull",
+          "ja" : "Tied up Reindeer Bull"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
         "key" : "ChickenFreeChick",
         "type" : "CardData",
         "CardType" : 0,
@@ -1601,42 +1715,6 @@
       },
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
-        "en" : "Action: Feed",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u990C\u3092\u3042\u3052\u308B"
-      }
-    },
-    {
-      "source" : {
-        "key" : "PartridgeFeeder",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
-        "name"     : {
-          "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-          "en" : "Partridge Feeder",
-          "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u6DFB\u5165",
-        "en" : "Action: Feed",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u990C\u3092\u3042\u3052\u308B"
-      }
-    },
-    {
-      "source" : {
-        "key" : "PartridgeFeederEmpty",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
-        "name"     : {
-          "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-          "en" : "Partridge Feeder",
-          "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u6DFB\u5165",
         "en" : "Action: Feed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u990C\u3092\u3042\u3052\u308B"
       }
@@ -1859,7 +1937,7 @@
         "key" : "RottenRemains",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RavagedCrop__CardImage",
+        "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u8150\u70C2\u7269",
           "en" : "Rotten Remains",
@@ -2042,7 +2120,7 @@
       "key" : "SnareTrapTriggered",
       "type" : "CardData",
       "CardType" : 2,
-      "icon"     : "CardData__SnareTrapTriggered__CardImage",
+      "icon"     : "GuideEntry__GE_SnareTrap__OverrideIllustration",
       "name"     : {
         "zh" : "\u5957\u7D22\u9677\u9631",
         "en" : "Snare Trap",

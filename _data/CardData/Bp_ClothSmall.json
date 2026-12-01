@@ -226,7 +226,7 @@
             "key" : "YarnFiber",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__Bp_Yarn__CardImage",
+            "icon"     : "ContentPage____PageIllustration",
             "name"     : {
               "zh" : "\u7EBF\u56E2",
               "en" : "Yarn",
@@ -243,7 +243,7 @@
             "LiquidEffectScaling"       : 0
           },
           "AffectResultDurabilities" : {
-            "MaskValue" : 64
+            "MaskValue" : 96
           }
         }
       ]
@@ -273,7 +273,8 @@
       }
     }
   ],
-  "BlueprintResult"               : [
+  "IngredientDurabilityAveragesReplaceResultDurabilities" : true,
+  "BlueprintResult"                                       : [
     {
       "DroppedCard" : {
         "key" : "ClothSmall",
@@ -318,7 +319,7 @@
       }
     }
   ],
-  "ResultInterpolatedDurabilityModifiers" : [
+  "ResultInterpolatedDurabilityModifiers"                 : [
     {
       "InputStat" : {
         "key" : "Skill_Tailoring",
@@ -348,7 +349,7 @@
       }
     }
   ],
-  "BlueprintStatModifications"            : [
+  "BlueprintStatModifications"                            : [
     {
       "Stat" : {
         "key" : "Skill_Crafting",
@@ -362,7 +363,9 @@
           "ja" : "\u30AF\u30E9\u30D5\u30C6\u30A3\u30F3\u30B0"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 0.5,
         "y" : 0.5
       }
@@ -380,7 +383,9 @@
           "ja" : "\u7E54\u7269"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 0.5,
         "y" : 0.5
       }
@@ -398,7 +403,9 @@
           "ja" : "\u6C5A\u308C"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
@@ -413,17 +420,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -432,13 +441,15 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -447,38 +458,40 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -3.0,
         "y" : -3.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     }
   ],
-  "RoadDirection"                         : 0,
-  "MainHandUse"                           : 0,
-  "OffHandUse"                            : 0,
-  "BothHandsUse"                          : 0,
-  "RequiredDistance"                      : 0,
-  "RequiredWrestlingState"                : 0,
-  "RequiredAmbush"                        : 0,
-  "RequiredSelfVulnerableState"           : 0,
-  "RequiredOpponentVulnerableState"       : 0,
-  "ActionRange"                           : 0,
-  "AmmoUsageCost"                         : 0.0,
-  "WeaponReach"                           : 0.0,
-  "PlayerAddedCover"                      : 0.0,
-  "EnemyAddedCover"                       : 0.0,
-  "PlayerAddedStealth"                    : 0.0,
-  "EnemyAddedStealth"                     : 0.0,
-  "type"                                  : "CardData",
-  "key"                                   : "Bp_ClothSmall",
-  "icon"                                  : "CardData__Bp_ClothSmall__CardImage",
-  "name"                                  : {
+  "RoadDirection"                                         : 0,
+  "MainHandUse"                                           : 0,
+  "OffHandUse"                                            : 0,
+  "BothHandsUse"                                          : 0,
+  "RequiredDistance"                                      : 0,
+  "RequiredWrestlingState"                                : 0,
+  "RequiredAmbush"                                        : 0,
+  "RequiredSelfVulnerableState"                           : 0,
+  "RequiredOpponentVulnerableState"                       : 0,
+  "ActionRange"                                           : 0,
+  "AmmoUsageCost"                                         : 0.0,
+  "WeaponReach"                                           : 0.0,
+  "PlayerAddedCover"                                      : 0.0,
+  "EnemyAddedCover"                                       : 0.0,
+  "PlayerAddedStealth"                                    : 0.0,
+  "EnemyAddedStealth"                                     : 0.0,
+  "type"                                                  : "CardData",
+  "key"                                                   : "Bp_ClothSmall",
+  "icon"                                                  : "CardData__Bp_ClothSmall__CardImage",
+  "name"                                                  : {
     "zh" : "\u5E03\u7247",
     "en" : "Small Cloth",
     "ja" : "\u5C0F\u3055\u3044\u5E03"
   },
-  "_gotFrom"                              : [
+  "_gotFrom"                                              : [
     {
       "source" : {
         "key" : "WeightedLoom",
@@ -498,7 +511,7 @@
       }
     }
   ],
-  "_transformTo"                          : [
+  "_transformTo"                                          : [
     {
       "source" : {
         "key" : "ClothSmall",
@@ -518,7 +531,7 @@
       }
     }
   ],
-  "_blueprintContainers"                  : [
+  "_blueprintContainers"                                  : [
     {
       "key" : "WeightedLoom",
       "type" : "CardData",
@@ -531,5 +544,5 @@
       }
     }
   ],
-  "_uuid"                                 : "802d3960ba1e5fe40afb5d5f347bb9e1"
+  "_uuid"                                                 : "802d3960ba1e5fe40afb5d5f347bb9e1"
 }

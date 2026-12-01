@@ -11,7 +11,7 @@
     "ja" : "\u5C0F\u3055\u3044\u6728\u3002\u5207\u3063\u305F\u3089\u9577\u3044\u679D\u304C\u624B\u306B\u5165\u308B\u3002"
   },
   "CardImage"       : {
-    "FileName" : "CardData__TreeSmallAlder__CardImage"
+    "FileName" : "GuideEntry__GE_SmallAlderTree__OverrideIllustration"
   },
   "CardType"        : 2,
   "ObjectWeight"    : 0.0,
@@ -21,7 +21,7 @@
     {
       "key" : "tag_SmallTree",
       "type" : "CardTag",
-      "count" : 3,
+      "count" : 4,
       "name"  : {
         "zh" : "\u5C0F\u6811",
         "en" : "Small Tree",
@@ -31,7 +31,7 @@
     {
       "key" : "tag_WoodCutting",
       "type" : "CardTag",
-      "count" : 102,
+      "count" : 135,
       "name"  : {
         "zh" : "\u5207\u524A\u6728\u6750",
         "en" : "Wood Cutting",
@@ -64,7 +64,7 @@
           "key" : "TreeLargeOak",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__StickLong__SpecialDurability4-OverrideIcon",
+          "icon"     : "GuideEntry__GE_OakTree__OverrideIllustration",
           "name"     : {
             "zh" : "\u6A61\u6811",
             "en" : "Oak Tree",
@@ -112,7 +112,7 @@
           "key" : "TreeSmallOak",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__TreeSmallAlder__CardImage",
+          "icon"     : "GuideEntry__GE_SmallAlderTree__OverrideIllustration",
           "name"     : {
             "zh" : "\u5C0F\u6A61\u6811",
             "en" : "Small Oak Tree",
@@ -149,7 +149,7 @@
           "key" : "TreeSmallOak",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__TreeSmallAlder__CardImage",
+          "icon"     : "GuideEntry__GE_SmallAlderTree__OverrideIllustration",
           "name"     : {
             "zh" : "\u5C0F\u6A61\u6811",
             "en" : "Small Oak Tree",
@@ -222,7 +222,7 @@
           "key" : "TreeSmallOak",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__TreeSmallAlder__CardImage",
+          "icon"     : "GuideEntry__GE_SmallAlderTree__OverrideIllustration",
           "name"     : {
             "zh" : "\u5C0F\u6A61\u6811",
             "en" : "Small Oak Tree",
@@ -278,7 +278,7 @@
           "key" : "TreeSmallOak",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__TreeSmallAlder__CardImage",
+          "icon"     : "GuideEntry__GE_SmallAlderTree__OverrideIllustration",
           "name"     : {
             "zh" : "\u5C0F\u6A61\u6811",
             "en" : "Small Oak Tree",
@@ -377,7 +377,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -404,7 +404,7 @@
                 "key" : "Twigs",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__Twigs__CardImage",
+                "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u679D",
                   "en" : "Twigs",
@@ -421,7 +421,7 @@
                 "key" : "StickLong",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "GameStat__RoadTravelingAidEast__Statuses-0-Icon",
+                "icon"     : "GuideEntry__GE_LongStick__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u957F\u6728\u68CD",
                   "en" : "Long Stick",
@@ -464,7 +464,7 @@
                 "key" : "LeavesFresh",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__LQ_LeavesDry__CardImage",
+                "icon"     : "GuideEntry__GE_BeddingMaterial__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u53F6",
                   "en" : "Fresh Leaves",
@@ -493,11 +493,13 @@
               "ja" : "Beaver Urge"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -24.0,
             "y" : -24.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -512,7 +514,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 20.0,
             "y" : 20.0
           }
@@ -521,7 +525,6 @@
           "Stat" : {
             "key" : "Stat_StealthMalus",
             "type" : "GameStat",
-            "icon" : "GameStat__Stat_StealthMalus__Statuses-0-Icon",
             "min"  : 0.0,
             "max"  : 12.0,
             "name" : {
@@ -530,17 +533,19 @@
               "ja" : "Stealth Malus"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Skill_Woodworking",
             "type" : "GameStat",
-            "icon" : "NPCCharacterPerk__PartnerPerk_KnowledgeWoodworker__PerkIcon",
+            "icon" : "GuideEntry__GE_WolfFigure__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -549,7 +554,9 @@
               "ja" : "\u6728\u5DE5\u306E\u30B9\u30AD\u30EB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.25,
             "y" : 0.25
           }
@@ -567,11 +574,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -586,17 +595,19 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -605,17 +616,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -624,7 +637,9 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           }
@@ -717,7 +732,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -744,7 +759,7 @@
                 "key" : "Twigs",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__Twigs__CardImage",
+                "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u679D",
                   "en" : "Twigs",
@@ -761,7 +776,7 @@
                 "key" : "StickLong",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "GameStat__RoadTravelingAidEast__Statuses-0-Icon",
+                "icon"     : "GuideEntry__GE_LongStick__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u957F\u6728\u68CD",
                   "en" : "Long Stick",
@@ -804,7 +819,7 @@
                 "key" : "LeavesFresh",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__LQ_LeavesDry__CardImage",
+                "icon"     : "GuideEntry__GE_BeddingMaterial__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u53F6",
                   "en" : "Fresh Leaves",
@@ -833,11 +848,13 @@
               "ja" : "Beaver Urge"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -24.0,
             "y" : -24.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -852,7 +869,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 20.0,
             "y" : 20.0
           }
@@ -861,7 +880,6 @@
           "Stat" : {
             "key" : "Stat_StealthMalus",
             "type" : "GameStat",
-            "icon" : "GameStat__Stat_StealthMalus__Statuses-0-Icon",
             "min"  : 0.0,
             "max"  : 12.0,
             "name" : {
@@ -870,17 +888,19 @@
               "ja" : "Stealth Malus"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Skill_Woodworking",
             "type" : "GameStat",
-            "icon" : "NPCCharacterPerk__PartnerPerk_KnowledgeWoodworker__PerkIcon",
+            "icon" : "GuideEntry__GE_WolfFigure__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -889,7 +909,9 @@
               "ja" : "\u6728\u5DE5\u306E\u30B9\u30AD\u30EB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.25,
             "y" : 0.25
           }
@@ -907,11 +929,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -926,17 +950,19 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -945,17 +971,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -964,7 +992,9 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           }
@@ -1047,7 +1077,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "TreeSmallOak",
-  "icon"                            : "CardData__TreeSmallAlder__CardImage",
+  "icon"                            : "GuideEntry__GE_SmallAlderTree__OverrideIllustration",
   "name"                            : {
     "zh" : "\u5C0F\u6A61\u6811",
     "en" : "Small Oak Tree",
@@ -1167,7 +1197,7 @@
         "key" : "GroveOak_MossyGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u82D4\u7EFF\u6797\u5730",
           "en" : "Mossy Grove",
@@ -1185,7 +1215,7 @@
         "key" : "GroveOak_MuddyGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u6CDE\u6797\u5730",
           "en" : "Muddy Grove",
@@ -1275,7 +1305,7 @@
         "key" : "GroveOak_PrimevalWoods",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u539F\u521D\u68EE\u6797",
           "en" : "Primeval Woods",
@@ -1293,7 +1323,7 @@
         "key" : "GroveOak_SacredGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_SacredGrove__CardImage",
+        "icon"     : "GuideEntry__GE_SacredOak__OverrideIllustration",
         "name"     : {
           "zh" : "\u795E\u5723\u4E4B\u68EE",
           "en" : "Sacred Grove",
@@ -1491,7 +1521,7 @@
         "key" : "ThicketOak_LostWoods",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u8FF7\u6797\u5E7D\u5F84",
           "en" : "Lost Woods",
@@ -1527,7 +1557,7 @@
         "key" : "ThicketOak_MuddyWay",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u6CDE\u5C0F\u5F84",
           "en" : "Muddy Way",
@@ -1581,7 +1611,7 @@
         "key" : "ThicketOak_WhisperingThicket",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u7D6E\u8BED\u98CE\u6797",
           "en" : "Whispering Thicket",
@@ -1637,7 +1667,7 @@
         "key" : "Twigs",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Twigs__CardImage",
+        "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
         "name"     : {
           "zh" : "\u6811\u679D",
           "en" : "Twigs",
@@ -1655,7 +1685,7 @@
         "key" : "StickLong",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__RoadTravelingAidEast__Statuses-0-Icon",
+        "icon"     : "GuideEntry__GE_LongStick__OverrideIllustration",
         "name"     : {
           "zh" : "\u957F\u6728\u68CD",
           "en" : "Long Stick",
@@ -1673,7 +1703,7 @@
         "key" : "LeavesFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_BeddingMaterial__OverrideIllustration",
         "name"     : {
           "zh" : "\u6811\u53F6",
           "en" : "Fresh Leaves",
@@ -1815,7 +1845,7 @@
       "key" : "Env_GroveOak_PrimevalWoods",
       "type" : "CardData",
       "CardType" : 4,
-      "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+      "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
       "name"     : {
         "zh" : "\u539F\u521D\u68EE\u6797",
         "en" : "Primeval Woods",

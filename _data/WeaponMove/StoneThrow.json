@@ -38,6 +38,20 @@
     "Value" : 0.0,
     "Behavior" : 2
   },
+  "ClashRangedInaccuracy"           : {
+    "Value" : {
+      "x" : 300.0,
+      "y" : 300.0
+    },
+    "Behavior" : 0
+  },
+  "ClashStealthBonus"               : {
+    "Value" : {
+      "x" : 300.0,
+      "y" : 300.0
+    },
+    "Behavior" : 0
+  },
   "ClashStatInfluencesOverride"     : 1,
   "DamageTypeOverride"              : 0,
   "DamageStatInfluencesOverride"    : 1,
@@ -50,7 +64,7 @@
       "Stat" : {
         "key" : "Skill_RockThrowing",
         "type" : "GameStat",
-        "icon" : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_BurntStone__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 150.0,
         "name" : {
@@ -59,7 +73,9 @@
           "ja" : "\u77F3\u6295\u3052\u306E\u30B9\u30AD\u30EB"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 1.0,
         "y" : 1.0
       }
@@ -68,7 +84,7 @@
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -77,7 +93,9 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -0.25,
         "y" : -0.25
       }

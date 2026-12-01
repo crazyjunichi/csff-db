@@ -42,7 +42,7 @@
       "ja" : "Temperature"
     },
     "RandomStartingOffset" : 0.0,
-    "MaxValue"             : 1000.0,
+    "MaxValue"             : 1300.0,
     "RatePerDaytimePoint"  : -10.0,
     "ExtraRateWhenEquipped" : 0.0,
     "HidingOptions"         : 1,
@@ -195,16 +195,22 @@
   },
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
+    "CardStatName" : {
+      "zh" : "\u98CE\u529B",
+      "en" : "Windflow",
+      "ja" : "\u98A8\u901A\u3057"
+    },
     "RandomStartingOffset" : 0.0,
-    "MaxValue"             : 0.0,
-    "RatePerDaytimePoint"  : 0.0,
+    "MaxValue"             : 8.0,
+    "RatePerDaytimePoint"  : -4.0,
     "ExtraRateWhenEquipped" : 0.0,
-    "HidingOptions"         : 0,
+    "HidingOptions"         : 2,
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
     "FloatValue"            : 0.0,
+    "Active"                : true,
     "durabilityKey"         : "SpecialDurability1",
     "_valueModifications"   : [
       {
@@ -512,7 +518,7 @@
           "key" : "IronBloom",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__IronBloom__CardImage",
+          "icon"     : "GuideEntry__GE_IronBloom__OverrideIllustration",
           "name"     : {
             "zh" : "\u5757\u70BC\u94C1",
             "en" : "Iron Bloom",
@@ -534,7 +540,7 @@
           "key" : "MetalBarUnfinished",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+          "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
           "name"     : {
             "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
             "en" : "Unfinished Metal Bar",
@@ -545,7 +551,7 @@
           "key" : "MetalBarFinished",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+          "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
           "name"     : {
             "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u952D",
             "en" : "Heated Metal Bar",
@@ -579,7 +585,7 @@
         {
           "key" : "tag_ToolShape",
           "type" : "CardTag",
-          "count" : 23,
+          "count" : 24,
           "name"  : {
             "zh" : "\u5DE5\u5177\u5916\u5F62",
             "en" : "Copper Tool Shape",
@@ -589,7 +595,7 @@
         {
           "key" : "tag_ToolBlank",
           "type" : "CardTag",
-          "count" : 21,
+          "count" : 22,
           "name"  : {
             "zh" : "\u5DE5\u5177\u576F",
             "en" : "Copper Tool Shape",

@@ -9,6 +9,18 @@
   "ObjectWeight" : 0.0,
   "WeightReductionWhenEquipped" : 0.0,
   "TradingValue"                : 0.0,
+  "CardTags"                    : [
+    {
+      "key" : "tag_EnvDeepCaveOrMine",
+      "type" : "CardTag",
+      "count" : 52,
+      "name"  : {
+        "zh" : "\u6DF1\u6D1E\u6216\u77FF\u4E95",
+        "en" : "Deep Cave or Mine",
+        "ja" : "Deep Cave or Mine"
+      }
+    }
+  ],
   "MapStructureType"            : 0,
   "FlavourFadeRate"             : 0.0,
   "InstancedEnvironment"        : true,
@@ -137,7 +149,7 @@
         "key" : "MineConstructionLocationFlintMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u71E7\u77F3\u77FF\u4E95",
           "en" : "Flint Mine",
@@ -262,7 +274,7 @@
         "key" : "StoneSmall",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
         "name"     : {
           "zh" : "\u77F3\u5934",
           "en" : "Stone",
@@ -305,7 +317,7 @@
         "key" : "StoneHeavy",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__StoneHeavy__CardImage",
+        "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
         "name"     : {
           "zh" : "\u5927\u77F3\u5757",
           "en" : "Heavy Stone",
@@ -372,7 +384,7 @@
         "key" : "Imp_MineConstructionLocationFlintMineEast",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
           "en" : "New Flint Mine (East)",
@@ -390,7 +402,7 @@
         "key" : "Imp_MineConstructionLocationFlintMineNorth",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
           "en" : "New Flint Mine (North)",
@@ -408,7 +420,7 @@
         "key" : "Imp_MineConstructionLocationFlintMineSouth",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
           "en" : "New Flint Mine (South)",
@@ -426,11 +438,31 @@
         "key" : "Imp_MineConstructionLocationFlintMineWest",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
           "en" : "New Flint Mine (West)",
           "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u897F\uFF09"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    }
+  ],
+  "_useFor"                         : [
+    {
+      "source" : {
+        "key" : "Imp_VentilationDucts",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "GuideEntry__GE_VentilationDucts__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u901A\u98CE\u7BA1\u9053",
+          "en" : "Ventilation Ducts",
+          "ja" : "Ventilation Ducts"
         }
       },
       "description" : {

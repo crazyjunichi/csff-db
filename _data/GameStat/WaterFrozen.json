@@ -5,6 +5,8 @@
     "en" : "WaterFrozen",
     "ja" : "WaterFrozen"
   },
+  "Scope"    : 1,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -50,7 +52,9 @@
               "ja" : "SwampWaterLevelFrozenStatus"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -67,7 +71,9 @@
               "ja" : "SwampWaterLevelFloodedStatus"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -100.0,
             "y" : -100.0
           }
@@ -84,7 +90,9 @@
               "ja" : "Pop_Perch_Local"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           }
@@ -101,7 +109,9 @@
               "ja" : "Pop_Eel_Local"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           }
@@ -118,7 +128,9 @@
               "ja" : "Pop_Pike_Local"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           }
@@ -135,7 +147,9 @@
               "ja" : "Pop_Trout_Local"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -50.0,
             "y" : -50.0
           }
@@ -152,7 +166,9 @@
               "ja" : "Pop_Sturgeon_Local"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -100.0,
             "y" : -100.0
           }
@@ -186,7 +202,7 @@
       "source" : {
         "key" : "WaterLevel",
         "type" : "GameStat",
-        "icon" : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon" : "GuideEntry__GE_River__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 7665.0,
         "name" : {
@@ -209,7 +225,7 @@
       "source" : {
         "key" : "WaterLevel",
         "type" : "GameStat",
-        "icon" : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon" : "GuideEntry__GE_River__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 7665.0,
         "name" : {
@@ -232,7 +248,7 @@
       "source" : {
         "key" : "WaterLevel",
         "type" : "GameStat",
-        "icon" : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon" : "GuideEntry__GE_River__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 7665.0,
         "name" : {
@@ -451,9 +467,9 @@
         }
       },
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
         "en" : "Action: East",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5357"
       },
       "value"       : {
         "x" : 673.0,
@@ -531,7 +547,7 @@
         "key" : "StreamInvisibleQEE",
         "type" : "CardData",
         "CardType" : 13,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "Invisible Stream",
           "en" : "Invisible Stream",

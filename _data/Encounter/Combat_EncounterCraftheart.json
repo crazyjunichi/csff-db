@@ -38,7 +38,21 @@
       "ja" : "Combat_ BTCraftheart"
     }
   },
-  "MeleeSkill"        : {
+  "DamageTypeAddedDmg" : [
+    {
+      "DmgType" : {
+        "key" : "DMG_Spiritual",
+        "type" : "DamageType",
+        "name" : {
+          "zh" : "\u7CBE\u795E\u4F24",
+          "en" : "Spiritual",
+          "ja" : "\u970A\u7684"
+        }
+      },
+      "Modifier" : 50.0
+    }
+  ],
+  "MeleeSkill"         : {
     "Name" : "Melee Skill",
     "StartingValue" : {
       "x" : 75.0,
@@ -48,7 +62,7 @@
     "MaxValue"        : 0.0,
     "OnZeroEncounterResult" : 0
   },
-  "Blood"             : {
+  "Blood"              : {
     "Name" : "Blood",
     "StartingValue" : {
       "x" : 70.0,
@@ -67,7 +81,7 @@
     "MaxValue"          : 70.0,
     "OnZeroEncounterResult" : 1
   },
-  "Stamina"           : {
+  "Stamina"            : {
     "Name" : "Stamina",
     "StartingValue" : {
       "x" : 100.0,
@@ -86,7 +100,7 @@
     "MaxValue"          : 100.0,
     "OnZeroEncounterResult" : 0
   },
-  "Morale"            : {
+  "Morale"             : {
     "Name" : "Morale",
     "StartingValue" : {
       "x" : 150.0,
@@ -105,7 +119,7 @@
     "MaxValue"          : 0.0,
     "OnZeroEncounterResult" : 0
   },
-  "Value1"            : {
+  "Value1"             : {
     "Name" : "ChaseAtempts",
     "LoadedFromNPCStat" : {
       "key" : "ChaseAtempts",
@@ -120,7 +134,7 @@
     "MaxValue"          : 2.0,
     "OnZeroEncounterResult" : 0
   },
-  "Value4"            : {
+  "Value4"             : {
     "Name" : "PoisonResistance",
     "StartingValue" : {
       "x" : 24.0,
@@ -139,7 +153,7 @@
     "MaxValue"          : 24.0,
     "OnZeroEncounterResult" : 1
   },
-  "EnemyActions"      : [
+  "EnemyActions"       : [
     {
       "ActionLog" : {
         "LogText" : {
@@ -660,7 +674,9 @@
             "ja" : "\u6E80\u8DB3\u611F"
           }
         },
-        "ValueModifier" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
           "x" : 20.0,
           "y" : 20.0
         }
@@ -677,7 +693,9 @@
             "ja" : "\u6D41\u3057\u305F\u8840"
           }
         },
-        "ValueModifier" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
           "x" : 672.0,
           "y" : 672.0
         }
@@ -694,7 +712,9 @@
             "ja" : "Violence Tracker"
           }
         },
-        "ValueModifier" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
           "x" : 55.0,
           "y" : 55.0
         }
@@ -703,7 +723,9 @@
     "TransferValuesToStats" : [
       {
         "FromValue" : 2,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentBlood",
           "type" : "NPCStat",
           "name" : {
@@ -712,11 +734,13 @@
             "ja" : "AgentBlood"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 3,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentStamina",
           "type" : "NPCStat",
           "name" : {
@@ -725,11 +749,13 @@
             "ja" : "AgentStamina"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 4,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentMorale",
           "type" : "NPCStat",
           "name" : {
@@ -738,11 +764,13 @@
             "ja" : "AgentMorale"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 8,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentPoisonResistance",
           "type" : "NPCStat",
           "name" : {
@@ -751,7 +779,7 @@
             "ja" : "AgentPoisonResistance"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       }
     ],
     "AmmoRecovery"          : 0,
@@ -771,7 +799,9 @@
     "TransferValuesToStats" : [
       {
         "FromValue" : 2,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentBlood",
           "type" : "NPCStat",
           "name" : {
@@ -780,11 +810,13 @@
             "ja" : "AgentBlood"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 3,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentStamina",
           "type" : "NPCStat",
           "name" : {
@@ -793,11 +825,13 @@
             "ja" : "AgentStamina"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 4,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentMorale",
           "type" : "NPCStat",
           "name" : {
@@ -806,11 +840,13 @@
             "ja" : "AgentMorale"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 8,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentPoisonResistance",
           "type" : "NPCStat",
           "name" : {
@@ -819,7 +855,7 @@
             "ja" : "AgentPoisonResistance"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       }
     ],
     "AmmoRecovery"          : 0,
@@ -905,7 +941,9 @@
     "TransferValuesToStats" : [
       {
         "FromValue" : 2,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentBlood",
           "type" : "NPCStat",
           "name" : {
@@ -914,11 +952,13 @@
             "ja" : "AgentBlood"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 3,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentStamina",
           "type" : "NPCStat",
           "name" : {
@@ -927,11 +967,13 @@
             "ja" : "AgentStamina"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 4,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentMorale",
           "type" : "NPCStat",
           "name" : {
@@ -940,11 +982,13 @@
             "ja" : "AgentMorale"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 8,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentPoisonResistance",
           "type" : "NPCStat",
           "name" : {
@@ -953,7 +997,7 @@
             "ja" : "AgentPoisonResistance"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       }
     ],
     "AmmoRecovery"          : 3,
@@ -973,7 +1017,9 @@
     "TransferValuesToStats" : [
       {
         "FromValue" : 2,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentBlood",
           "type" : "NPCStat",
           "name" : {
@@ -982,11 +1028,13 @@
             "ja" : "AgentBlood"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 3,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentStamina",
           "type" : "NPCStat",
           "name" : {
@@ -995,11 +1043,13 @@
             "ja" : "AgentStamina"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 4,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentMorale",
           "type" : "NPCStat",
           "name" : {
@@ -1008,11 +1058,13 @@
             "ja" : "AgentMorale"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 8,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentPoisonResistance",
           "type" : "NPCStat",
           "name" : {
@@ -1021,7 +1073,7 @@
             "ja" : "AgentPoisonResistance"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       }
     ],
     "AmmoRecovery"          : 3,
@@ -1041,7 +1093,9 @@
     "TransferValuesToStats" : [
       {
         "FromValue" : 2,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentBlood",
           "type" : "NPCStat",
           "name" : {
@@ -1050,11 +1104,13 @@
             "ja" : "AgentBlood"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 3,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentStamina",
           "type" : "NPCStat",
           "name" : {
@@ -1063,11 +1119,13 @@
             "ja" : "AgentStamina"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 4,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentMorale",
           "type" : "NPCStat",
           "name" : {
@@ -1076,11 +1134,13 @@
             "ja" : "AgentMorale"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 8,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentPoisonResistance",
           "type" : "NPCStat",
           "name" : {
@@ -1089,7 +1149,7 @@
             "ja" : "AgentPoisonResistance"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       }
     ],
     "AmmoRecovery"          : 0,
@@ -1214,7 +1274,9 @@
             "ja" : "\u30B9\u30C6\u30EB\u30B9"
           }
         },
-        "ValueModifier" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
           "x" : 0.5,
           "y" : 0.5
         }
@@ -1223,7 +1285,6 @@
         "Stat" : {
           "key" : "Stat_StealthMalus",
           "type" : "GameStat",
-          "icon" : "GameStat__Stat_StealthMalus__Statuses-0-Icon",
           "min"  : 0.0,
           "max"  : 12.0,
           "name" : {
@@ -1231,7 +1292,9 @@
             "en" : "Stealth Malus",
             "ja" : "Stealth Malus"
           }
-        }
+        },
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0
       },
       {
         "Stat" : {
@@ -1246,7 +1309,9 @@
             "ja" : "\u7363\u306E\u89AA\u548C\u6027"
           }
         },
-        "ValueModifier" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
           "x" : 100.0,
           "y" : 100.0
         }
@@ -1264,7 +1329,9 @@
             "ja" : "\u30B9\u30C8\u30EC\u30B9"
           }
         },
-        "ValueModifier" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
           "x" : 4.0,
           "y" : 4.0
         }
@@ -1282,7 +1349,9 @@
             "ja" : "\u72FC\u306E\u6B32\u6C42"
           }
         },
-        "ValueModifier" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
           "x" : -96.0,
           "y" : -96.0
         }

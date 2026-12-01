@@ -13,7 +13,7 @@
     {
       "key" : "tag_Env_River",
       "type" : "CardTag",
-      "count" : 27,
+      "count" : 29,
       "name"  : {
         "zh" : "\u6CB3\u6D41\u5730\u5F62",
         "en" : "Used for the Flood System. It has to be on the Enviroment Card to be visible to nested Enviroments like Mud Hut. Do not move it to the location card. ",
@@ -23,7 +23,7 @@
     {
       "key" : "tag_Env_DrinkingArea",
       "type" : "CardTag",
-      "count" : 29,
+      "count" : 32,
       "name"  : {
         "zh" : "\u996E\u6C34\u533A",
         "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
@@ -33,7 +33,7 @@
     {
       "key" : "tag_Env_LakeArea",
       "type" : "CardTag",
-      "count" : 3,
+      "count" : 4,
       "name"  : {
         "zh" : "\u6E56\u6CCA\u533A",
         "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
@@ -43,7 +43,7 @@
     {
       "key" : "tag_Env_WolfDrinkingArea",
       "type" : "CardTag",
-      "count" : 19,
+      "count" : 22,
       "name"  : {
         "zh" : "\u72FC\u7FA4\u996E\u6C34\u533A",
         "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
@@ -53,11 +53,31 @@
     {
       "key" : "tag_Env_GrovePine",
       "type" : "CardTag",
-      "count" : 25,
+      "count" : 34,
       "name"  : {
         "zh" : "\u677E\u6811\u6797\u533A",
         "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
         "ja" : "Used for Agent Duties. Has to be on an Enviroment Card. "
+      }
+    },
+    {
+      "key" : "tag_Env_Altitude2",
+      "type" : "CardTag",
+      "count" : 42,
+      "name"  : {
+        "zh" : "Altitude2",
+        "en" : "Altitude2",
+        "ja" : "Altitude2"
+      }
+    },
+    {
+      "key" : "tag_Env_Outside",
+      "type" : "CardTag",
+      "count" : 149,
+      "name"  : {
+        "zh" : "\u5BA4\u5916",
+        "en" : "Outside",
+        "ja" : "Outside"
       }
     }
   ],
@@ -319,7 +339,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -405,7 +425,7 @@
         "key" : "WoodSorrelPatch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__WoodSorrelPatch__CardImage",
+        "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u9162\u6D46\u8349",
           "en" : "Wood Sorrel Patch",
@@ -448,7 +468,7 @@
         "key" : "TreeLargePine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLargePine__CardImage",
+        "icon"     : "GuideEntry__GE_PineTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811",
           "en" : "Pine Tree",
@@ -491,7 +511,7 @@
         "key" : "TreeLargeBirch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLargeBirch__CardImage",
+        "icon"     : "GuideEntry__GE_BirchTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u767D\u6866\u6811",
           "en" : "Birch Tree",
@@ -534,7 +554,7 @@
         "key" : "TreeSmallPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeSmallAlder__CardImage",
+        "icon"     : "GuideEntry__GE_SmallAlderTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u677E\u6811",
           "en" : "Small Pine Tree",
@@ -763,6 +783,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
         "en" : "Action: West",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      }
+    },
+    {
+      "source" : {
+        "key" : "River_GrovePine_NorthernRiver",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CharacterPerk__Pk_5_26_RiverClearingStart__PerkIcon",
+        "name"     : {
+          "zh" : "\u5317\u65B9\u6CB3\u6D41",
+          "en" : "Northern River",
+          "ja" : "Northern River"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASouth",
+        "en" : "Action: South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASouth"
       }
     },
     {

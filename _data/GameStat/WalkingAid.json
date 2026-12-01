@@ -5,6 +5,8 @@
     "en" : "Walking Aid",
     "ja" : "\u5F92\u6B69\u30A8\u30A4\u30C9"
   },
+  "Scope"    : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -41,7 +43,7 @@
         "ja" : "\u5F92\u6B69\u30A8\u30A4\u30C9"
       },
       "Icon"     : {
-        "FileName" : "GameStat__RoadTravelingAidEast__Statuses-0-Icon"
+        "FileName" : "GuideEntry__GE_LongStick__OverrideIllustration"
       },
       "ValueRange" : {
         "m_X" : 1,
@@ -66,7 +68,7 @@
               "Stat" : {
                 "key" : "Stamina",
                 "type" : "GameStat",
-                "icon" : "GameStat__Stamina__DefaultStatusIcon",
+                "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
                 "min"  : 0.0,
                 "max"  : 32.0,
                 "name" : {
@@ -75,7 +77,9 @@
                   "ja" : "\u30B9\u30BF\u30DF\u30CA"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : 2.0,
                 "y" : 2.0
               }
@@ -118,7 +122,7 @@
         "key" : "StickLong",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__RoadTravelingAidEast__Statuses-0-Icon",
+        "icon"     : "GuideEntry__GE_LongStick__OverrideIllustration",
         "name"     : {
           "zh" : "\u957F\u6728\u68CD",
           "en" : "Long Stick",

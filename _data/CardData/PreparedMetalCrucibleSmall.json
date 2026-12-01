@@ -75,6 +75,45 @@
         "en" : "Prepared White Bronze",
         "ja" : "\u52A0\u5DE5\u6E08\u307F\u767D\u9752\u9285"
       }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 150.0,
+          "y" : 150.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Prepared Gold",
+        "en" : "Prepared Gold",
+        "ja" : "Prepared Gold"
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 160.0,
+          "y" : 160.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Prepared Silver",
+        "en" : "Prepared Silver",
+        "ja" : "Prepared Silver"
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 170.0,
+          "y" : 170.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Prepared Lead",
+        "en" : "Prepared Lead",
+        "ja" : "Prepared Lead"
+      }
     }
   ],
   "CardImage"       : {
@@ -88,7 +127,7 @@
     {
       "key" : "tag_Large",
       "type" : "CardTag",
-      "count" : 126,
+      "count" : 165,
       "name"  : {
         "zh" : "\u5927\u7684",
         "en" : "Large",
@@ -98,7 +137,7 @@
     {
       "key" : "tag_Clay",
       "type" : "CardTag",
-      "count" : 48,
+      "count" : 49,
       "name"  : {
         "zh" : "\u7C98\u571F",
         "en" : "Clay",
@@ -108,7 +147,7 @@
     {
       "key" : "tag_Heavy",
       "type" : "CardTag",
-      "count" : 71,
+      "count" : 72,
       "name"  : {
         "zh" : "\u6C89\u91CD\u7684",
         "en" : "Heavy",
@@ -118,7 +157,7 @@
     {
       "key" : "tag_SmeltsAt1100",
       "type" : "CardTag",
-      "count" : 61,
+      "count" : 70,
       "name"  : {
         "zh" : "\u7194\u70B91100",
         "en" : "tag_SmeltsAt1100",
@@ -368,7 +407,7 @@
           "key" : "MoltenMetalCrucibleSmall",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__MoltenMetalCrucibleSmall__CardImage",
+          "icon"     : "GuideEntry__GE_MoltenRefinedCopper__OverrideIllustration",
           "name"     : {
             "zh" : "\u5C0F\u578B\u7194\u878D\u5769\u57DA",
             "en" : "Small Molten Crucible",
@@ -555,7 +594,10 @@
       110.0,
       120.0,
       130.0,
-      140.0
+      140.0,
+      150.0,
+      160.0,
+      170.0
     ],
     "RatePerDaytimePoint"      : 0.0,
     "ExtraRateWhenEquipped"    : 0.0,
@@ -625,7 +667,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -640,17 +684,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -659,13 +705,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -674,7 +722,9 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges"    : {
@@ -844,7 +894,7 @@
           {
             "key" : "tag_Env_Windy",
             "type" : "CardTag",
-            "count" : 5,
+            "count" : 30,
             "name"  : {
               "zh" : "\u5927\u98CE\u5730\u5F62",
               "en" : "Windy Enviroment",
@@ -879,7 +929,9 @@
               "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u4E2D\u6BD2"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 15.0,
             "y" : 15.0
           }
@@ -925,7 +977,7 @@
           {
             "key" : "tag_Env_Windy",
             "type" : "CardTag",
-            "count" : 5,
+            "count" : 30,
             "name"  : {
               "zh" : "\u5927\u98CE\u5730\u5F62",
               "en" : "Windy Enviroment",
@@ -960,7 +1012,9 @@
               "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u4E2D\u6BD2"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 10.0,
             "y" : 10.0
           }
@@ -1047,7 +1101,7 @@
         "key" : "MoltenMetalCrucibleSmall",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MoltenMetalCrucibleSmall__CardImage",
+        "icon"     : "GuideEntry__GE_MoltenRefinedCopper__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u578B\u7194\u878D\u5769\u57DA",
           "en" : "Small Molten Crucible",
@@ -1106,7 +1160,7 @@
       "key" : "KilnExtinguished",
       "type" : "CardData",
       "CardType" : 2,
-      "icon"     : "CardData__KilnExtinguished__CardImage",
+      "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
       "name"     : {
         "zh" : "\u7A91\u7089",
         "en" : "Kiln",
@@ -1128,7 +1182,7 @@
       "key" : "OvenExtinguished",
       "type" : "CardData",
       "CardType" : 2,
-      "icon"     : "CardData__KilnExtinguished__CardImage",
+      "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
       "name"     : {
         "zh" : "\u70E4\u7BB1",
         "en" : "Oven",

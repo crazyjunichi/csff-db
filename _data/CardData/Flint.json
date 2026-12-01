@@ -21,7 +21,7 @@
     {
       "key" : "tag_Heavy",
       "type" : "CardTag",
-      "count" : 71,
+      "count" : 72,
       "name"  : {
         "zh" : "\u6C89\u91CD\u7684",
         "en" : "Heavy",
@@ -31,7 +31,7 @@
     {
       "key" : "tag_Pretty",
       "type" : "CardTag",
-      "count" : 36,
+      "count" : 35,
       "name"  : {
         "zh" : "\u7F8E\u4E3D\u7684/\u597D\u770B\u7684",
         "en" : "Pretty",
@@ -41,7 +41,7 @@
     {
       "key" : "tag_TraderInterestX2Metal",
       "type" : "CardTag",
-      "count" : 93,
+      "count" : 100,
       "name"  : {
         "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u91D1\u5C5E)",
         "en" : "tag_MetalTraderInterest",
@@ -51,7 +51,7 @@
     {
       "key" : "tag_TraderInterestX4Grimbard",
       "type" : "CardTag",
-      "count" : 27,
+      "count" : 28,
       "name"  : {
         "zh" : "\u683C\u91CC\u59C6\u5DF4\u5FB7\u5174\u8DA3\u00D74",
         "en" : "tag_GrimbardTraderInterestX4",
@@ -118,7 +118,7 @@
                 "key" : "Twigs",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__Twigs__CardImage",
+                "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u679D",
                   "en" : "Twigs",
@@ -309,6 +309,314 @@
       },
       "RoomDirection"        : 0,
       "ExitDirection"        : 0
+    },
+    {
+      "CompatibleCards" : {
+        "TriggerTags" : [
+          {
+            "key" : "tag_HammeringToolGeneral",
+            "type" : "CardTag",
+            "count" : 39,
+            "name"  : {
+              "zh" : "\u9524",
+              "en" : "Hammering Tool",
+              "ja" : "\u30CF\u30F3\u30DE\u30FC"
+            }
+          }
+        ]
+      },
+      "ActionName"      : {
+        "zh" : "Crush",
+        "en" : "Crush",
+        "ja" : "Crush"
+      },
+      "DaytimeCost"     : 2,
+      "UseMiniTicks"    : 0,
+      "ActionTags"      : [
+        {
+          "key" : "HandAction",
+          "type" : "ActionTag",
+          "name" : {
+            "zh" : "\u624B\u90E8\u52A8\u4F5C",
+            "en" : "HandAction",
+            "ja" : "HandAction"
+          }
+        }
+      ],
+      "ProducedCards"   : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1
+        }
+      ],
+      "StatModifications" : [
+        {
+          "Stat" : {
+            "key" : "Filth",
+            "type" : "GameStat",
+            "icon" : "GameStat__Bruising__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 500.0,
+            "name" : {
+              "zh" : "\u6C61\u57A2",
+              "en" : "Filth",
+              "ja" : "\u6C5A\u308C"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 10.0,
+            "y" : 10.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Focus",
+            "type" : "GameStat",
+            "icon" : "GameStat__Focus__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 96.0,
+            "name" : {
+              "zh" : "\u4E13\u6CE8\u5EA6",
+              "en" : "Focus",
+              "ja" : "\u96C6\u4E2D\u529B"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 2.0,
+            "y" : 2.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Stamina",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
+            "min"  : 0.0,
+            "max"  : 32.0,
+            "name" : {
+              "zh" : "\u8010\u529B",
+              "en" : "Stamina",
+              "ja" : "\u30B9\u30BF\u30DF\u30CA"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
+        },
+        {
+          "Stat" : {
+            "key" : "Weight",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
+            "min"  : 293999.0,
+            "max"  : 1000000.0,
+            "name" : {
+              "zh" : "\u4F53\u91CD",
+              "en" : "Weight",
+              "ja" : "\u4F53\u91CD"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -3.0,
+            "y" : -3.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Gratification",
+            "type" : "GameStat",
+            "icon" : "CardData__BoarFreeFemale__UsageDurability-OverrideIcon",
+            "min"  : -100.0,
+            "max"  : 100.0,
+            "name" : {
+              "zh" : "\u6EE1\u8DB3\u611F",
+              "en" : "Gratification",
+              "ja" : "\u6E80\u8DB3\u611F"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
+        }
+      ],
+      "ReceivingCardChanges" : {
+        "ModType" : 2,
+        "TransformInto" : {
+          "key" : "PolishingPowder",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__BogIronCrushed__CardImage",
+          "name"     : {
+            "zh" : "\u629B\u5149\u7C89",
+            "en" : "Polishing Powder",
+            "ja" : "Polishing Powder"
+          }
+        },
+        "TransformToLiquidQuantity" : 0.0,
+        "TransferSpecial2"          : true,
+        "LiquidEffectScaling"       : 0
+      },
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
+    },
+    {
+      "CompatibleCards" : {
+        "TriggerCards" : [
+          {
+            "key" : "StoneMortarAndPestle",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_StoneMortarAndPestle__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u77F3\u81FC\u548C\u77F3\u6775",
+              "en" : "Stone Mortar and Pestle",
+              "ja" : "\u77F3\u306E\u4E73\u9262\u3068\u4E73\u68D2"
+            }
+          }
+        ]
+      },
+      "WorksInverted"   : true,
+      "ActionName"      : {
+        "zh" : "Crush",
+        "en" : "Crush",
+        "ja" : "Crush"
+      },
+      "DaytimeCost"     : 2,
+      "UseMiniTicks"    : 0,
+      "ActionTags"      : [
+        {
+          "key" : "HandAction",
+          "type" : "ActionTag",
+          "name" : {
+            "zh" : "\u624B\u90E8\u52A8\u4F5C",
+            "en" : "HandAction",
+            "ja" : "HandAction"
+          }
+        }
+      ],
+      "ProducedCards"   : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1
+        }
+      ],
+      "StatModifications" : [
+        {
+          "Stat" : {
+            "key" : "Filth",
+            "type" : "GameStat",
+            "icon" : "GameStat__Bruising__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 500.0,
+            "name" : {
+              "zh" : "\u6C61\u57A2",
+              "en" : "Filth",
+              "ja" : "\u6C5A\u308C"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 10.0,
+            "y" : 10.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Focus",
+            "type" : "GameStat",
+            "icon" : "GameStat__Focus__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 96.0,
+            "name" : {
+              "zh" : "\u4E13\u6CE8\u5EA6",
+              "en" : "Focus",
+              "ja" : "\u96C6\u4E2D\u529B"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 2.0,
+            "y" : 2.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Stamina",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
+            "min"  : 0.0,
+            "max"  : 32.0,
+            "name" : {
+              "zh" : "\u8010\u529B",
+              "en" : "Stamina",
+              "ja" : "\u30B9\u30BF\u30DF\u30CA"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
+        },
+        {
+          "Stat" : {
+            "key" : "Weight",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
+            "min"  : 293999.0,
+            "max"  : 1000000.0,
+            "name" : {
+              "zh" : "\u4F53\u91CD",
+              "en" : "Weight",
+              "ja" : "\u4F53\u91CD"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -3.0,
+            "y" : -3.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Gratification",
+            "type" : "GameStat",
+            "icon" : "CardData__BoarFreeFemale__UsageDurability-OverrideIcon",
+            "min"  : -100.0,
+            "max"  : 100.0,
+            "name" : {
+              "zh" : "\u6EE1\u8DB3\u611F",
+              "en" : "Gratification",
+              "ja" : "\u6E80\u8DB3\u611F"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
+        }
+      ],
+      "ReceivingCardChanges" : {
+        "ModType" : 2,
+        "TransformInto" : {
+          "key" : "PolishingPowder",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__BogIronCrushed__CardImage",
+          "name"     : {
+            "zh" : "\u629B\u5149\u7C89",
+            "en" : "Polishing Powder",
+            "ja" : "Polishing Powder"
+          }
+        },
+        "TransformToLiquidQuantity" : 0.0,
+        "TransferSpecial2"          : true,
+        "LiquidEffectScaling"       : 0
+      },
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
     }
   ],
   "MaxLiquidCapacity"           : 0.0,
@@ -447,7 +755,7 @@
         "key" : "GroveOak_MossyGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u82D4\u7EFF\u6797\u5730",
           "en" : "Mossy Grove",
@@ -519,7 +827,7 @@
         "key" : "GroveOak_PrimevalWoods",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u539F\u521D\u68EE\u6797",
           "en" : "Primeval Woods",
@@ -537,7 +845,7 @@
         "key" : "GroveOak_SacredGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_SacredGrove__CardImage",
+        "icon"     : "GuideEntry__GE_SacredOak__OverrideIllustration",
         "name"     : {
           "zh" : "\u795E\u5723\u4E4B\u68EE",
           "en" : "Sacred Grove",
@@ -627,7 +935,7 @@
         "key" : "GrovePine_RockyPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5CA9\u810A\u677E\u6797",
           "en" : "Rocky Pines",
@@ -645,7 +953,7 @@
         "key" : "GrovePine_SlopedGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5761\u9053\u6797\u5730",
           "en" : "Sloped Grove",
@@ -1005,7 +1313,7 @@
         "key" : "ThicketOak_LostWoods",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u8FF7\u6797\u5E7D\u5F84",
           "en" : "Lost Woods",
@@ -1041,7 +1349,7 @@
         "key" : "ThicketOak_WhisperingThicket",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u7D6E\u8BED\u98CE\u6797",
           "en" : "Whispering Thicket",
@@ -1095,7 +1403,7 @@
         "key" : "ThicketPine_PineSlopesQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u677E\u6797\u5761\u5730",
           "en" : "Pine Slopes",
@@ -1612,6 +1920,24 @@
     },
     {
       "source" : {
+        "key" : "PolishingPowder",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__BogIronCrushed__CardImage",
+        "name"     : {
+          "zh" : "\u629B\u5149\u7C89",
+          "en" : "Polishing Powder",
+          "ja" : "Polishing Powder"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "en" : "Action: Crush",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
+      }
+    },
+    {
+      "source" : {
         "key" : "ToolOrWeapon_FireStrikerWithFlint_Metal",
         "type" : "CardData",
         "CardType" : 0,
@@ -1668,7 +1994,7 @@
       "key" : "Env_DeathCrack_EntranceTunnel",
       "type" : "CardData",
       "CardType" : 4,
-      "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+      "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
       "name"     : {
         "zh" : "\u5165\u53E3\u96A7\u6D1E",
         "en" : "Entrance Tunnel",
@@ -1679,7 +2005,7 @@
       "key" : "Env_DeathCrack_OuterChamber",
       "type" : "CardData",
       "CardType" : 4,
-      "icon"     : "CardData__Caves_FlintSett__CardImage",
+      "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
       "name"     : {
         "zh" : "\u5916\u5385\u6D1E\u5BA4",
         "en" : "Outer Chamber",

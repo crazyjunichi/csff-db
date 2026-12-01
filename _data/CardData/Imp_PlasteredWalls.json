@@ -11,7 +11,7 @@
     "ja" : "\u5FEB\u9069\u3055\u304C\u5411\u4E0A\u3057\u3001\u4F53\u6E29\u304C\u4E0A\u304C\u308B\u3002"
   },
   "CardImage"       : {
-    "FileName" : "CardData__Imp_PlasteredWalls__CardImage"
+    "FileName" : "GuideEntry__GE_PlasteredWalls__OverrideIllustration"
   },
   "CardType"        : 10,
   "ObjectWeight"    : 0.0,
@@ -148,7 +148,9 @@
               "ja" : "\u5B89\u606F\u5EA6"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 100.0,
             "y" : 100.0
           }
@@ -184,7 +186,9 @@
               "ja" : "\u4F53\u611F\u6E29\u5EA6"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -443,7 +447,9 @@
           "ja" : "\u30AF\u30E9\u30D5\u30C6\u30A3\u30F3\u30B0"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 1.0,
         "y" : 1.0
       }
@@ -461,17 +467,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -480,17 +488,19 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -499,7 +509,9 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -43.0,
         "y" : -43.0
       }
@@ -517,7 +529,9 @@
           "ja" : "\u30B9\u30C8\u30EC\u30B9"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
       }
@@ -541,7 +555,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "Imp_PlasteredWalls",
-  "icon"                            : "CardData__Imp_PlasteredWalls__CardImage",
+  "icon"                            : "GuideEntry__GE_PlasteredWalls__OverrideIllustration",
   "name"                            : {
     "zh" : "\u62B9\u7070\u5899",
     "en" : "Plastered Walls",
@@ -561,9 +575,45 @@
         }
       },
       "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "MudHutConstructionLocationCellar",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_Cellar__CardImage",
+        "name"     : {
+          "zh" : "\u5730\u7A96",
+          "en" : "Cellar",
+          "ja" : "\u30BB\u30E9\u30FC"
+        }
+      },
+      "description" : {
         "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
         "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
         "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "MudHutConstructionLocationRoom",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__EnclosureExit__CardImage",
+        "name"     : {
+          "zh" : "\u623F\u95F4",
+          "en" : "Room",
+          "ja" : "\u90E8\u5C4B"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
       }
     },
     {
@@ -597,9 +647,45 @@
         }
       },
       "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "MudHutConstructionStartingPointCellar",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_Cellar__CardImage",
+        "name"     : {
+          "zh" : "\u5730\u7A96",
+          "en" : "Cellar",
+          "ja" : "\u30BB\u30E9\u30FC"
+        }
+      },
+      "description" : {
         "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
         "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
         "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "MudHutConstructionStartingPointMudHut",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_MudHut__CardImage",
+        "name"     : {
+          "zh" : "\u6CE5\u5C4B",
+          "en" : "Mud Hut",
+          "ja" : "\u6CE5\u5C0F\u5C4B"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
       }
     },
     {
@@ -633,9 +719,153 @@
         }
       },
       "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BearCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u718A\u6D1E",
+          "en" : "Bear Cave",
+          "ja" : "\u30AF\u30DE\u306E\u6D1E\u7A9F"
+        }
+      },
+      "description" : {
         "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
         "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
         "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BigCopperCave_InnerChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5185\u5385\u6D1E\u5BA4",
+          "en" : "Inner Chamber",
+          "ja" : "Inner Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BigCopperCave_InnerChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5185\u5385\u6D1E\u5BA4",
+          "en" : "Inner Chamber",
+          "ja" : "Inner Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BigCopperCave_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "Outer Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BigCopperCave_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "Outer Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BlackCrack",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5E7D\u9ED1\u88C2\u9699",
+          "en" : "Black Crack",
+          "ja" : "Black Crack"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BlackCrack",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5E7D\u9ED1\u88C2\u9699",
+          "en" : "Black Crack",
+          "ja" : "Black Crack"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_CaveOldHollow",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u5DE8\u5927\u6D1E\u7A74",
+          "en" : "Great Cave",
+          "ja" : "\u5927\u6D1E\u7A9F"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
       }
     },
     {
@@ -661,7 +891,25 @@
         "key" : "Caves_CavePineSlopes",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u6D1E\u7A74",
+          "en" : "Cave",
+          "ja" : "\u6D1E\u7A9F"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_CavePineSlopes",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
         "name"     : {
           "zh" : "\u6D1E\u7A74",
           "en" : "Cave",
@@ -679,7 +927,25 @@
         "key" : "Caves_CaveRiverPass",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u6D1E\u7A74",
+          "en" : "Cave",
+          "ja" : "\u6D1E\u7A9F"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_CaveRiverPass",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
         "name"     : {
           "zh" : "\u6D1E\u7A74",
           "en" : "Cave",
@@ -690,6 +956,24 @@
         "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
         "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
         "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_CaveShadyThicket",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u9690\u79D8\u6D1E\u7A74",
+          "en" : "Secret Cave",
+          "ja" : "\u79D8\u5BC6\u306E\u6D1E\u7A9F"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
       }
     },
     {
@@ -723,6 +1007,456 @@
         }
       },
       "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_CaveStillHollow",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u9759\u8C27\u6D1E\u7A74",
+          "en" : "Still Cave",
+          "ja" : "\u9759\u5BC2\u306E\u6D1E\u7A9F"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_CliffCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u60AC\u5D16\u6D1E\u7A74",
+          "en" : "Cliff Cave",
+          "ja" : "Cliff Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_CliffCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u60AC\u5D16\u6D1E\u7A74",
+          "en" : "Cliff Cave",
+          "ja" : "Cliff Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_IceCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_IceCave__CardImage",
+        "name"     : {
+          "zh" : "\u51B0\u5C01\u6D1E\u7A74",
+          "en" : "Ice Cave",
+          "ja" : "Ice Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_IceCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_IceCave__CardImage",
+        "name"     : {
+          "zh" : "\u51B0\u5C01\u6D1E\u7A74",
+          "en" : "Ice Cave",
+          "ja" : "Ice Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_IronCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF\u6D1E\u7A74",
+          "en" : "Iron Cave",
+          "ja" : "Iron Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_IronCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF\u6D1E\u7A74",
+          "en" : "Iron Cave",
+          "ja" : "Iron Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LastCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u5C3D\u5934\u6D1E\u7A74",
+          "en" : "Last Cave",
+          "ja" : "Last Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LastCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u5C3D\u5934\u6D1E\u7A74",
+          "en" : "Last Cave",
+          "ja" : "Last Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LongCave_InnerChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5185\u5385\u6D1E\u5BA4",
+          "en" : "Inner Chamber",
+          "ja" : "Inner Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LongCave_InnerChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5185\u5385\u6D1E\u5BA4",
+          "en" : "Inner Chamber",
+          "ja" : "Inner Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LongCave_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "Outer Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LongCave_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "Outer Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_SecretCliffCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u9690\u79D8\u5D16\u6D1E",
+          "en" : "Secret Cliff Cave",
+          "ja" : "Secret Cliff Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_SecretCliffCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u9690\u79D8\u5D16\u6D1E",
+          "en" : "Secret Cliff Cave",
+          "ja" : "Secret Cliff Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_ShelterCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5E87\u62A4\u6D1E\u7A74",
+          "en" : "Shelter Cave",
+          "ja" : "Shelter Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_ShelterCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5E87\u62A4\u6D1E\u7A74",
+          "en" : "Shelter Cave",
+          "ja" : "Shelter Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_SmallCopperCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u5C0F\u94DC\u77FF\u6D1E",
+          "en" : "Small Copper Cave",
+          "ja" : "Small Copper Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_SmallCopperCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u5C0F\u94DC\u77FF\u6D1E",
+          "en" : "Small Copper Cave",
+          "ja" : "Small Copper Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_StaggeredRocksCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5C42\u53E0\u6D1E\u7A74",
+          "en" : "Cave",
+          "ja" : "Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_StaggeredRocksCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5C42\u53E0\u6D1E\u7A74",
+          "en" : "Cave",
+          "ja" : "Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_StreamCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u6EAA\u7554\u6D1E\u7A74",
+          "en" : "Stream Cave",
+          "ja" : "Stream Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_StreamCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u6EAA\u7554\u6D1E\u7A74",
+          "en" : "Stream Cave",
+          "ja" : "Stream Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
+        "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_ValeCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u8C37\u6D1E\u7A74",
+          "en" : "Vale Cave",
+          "ja" : "Vale Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_ValeCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u8C37\u6D1E\u7A74",
+          "en" : "Vale Cave",
+          "ja" : "Vale Cave"
+        }
+      },
+      "description" : {
         "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
         "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
         "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
@@ -741,9 +1475,45 @@
         }
       },
       "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_WaterfallCaves",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_WaterfallCaves__CardImage",
+        "name"     : {
+          "zh" : "\u7011\u5E03\u6D1E\u7A74",
+          "en" : "Waterfall Caves",
+          "ja" : "\u6EDD\u306E\u6D1E\u7A9F"
+        }
+      },
+      "description" : {
         "zh" : "\u88AB\u52A8\u6548\u679C\uFF1APlastered Walls Reduce Mould by 0.15",
         "en" : "Passive Effect: Plastered Walls Reduce Mould by 0.15",
         "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1APlastered Walls Reduce Mould by 0.15"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_WolfCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u72FC\u7A74",
+          "en" : "Wolf Cave",
+          "ja" : "\u72FC\u306E\u6D1E\u7A9F"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+        "en" : "Action: Apply Limewash",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
       }
     },
     {

@@ -11,6 +11,8 @@
     "ja" : "Active when Wheelbarrow is equiped. Causes traveling actions on the path to be faster. This is done through RoadTravelingAidEast and other similar stats. "
   },
   "IsRuntimeOnly" : true,
+  "Scope"         : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -65,7 +67,7 @@
               "Stat" : {
                 "key" : "Stamina",
                 "type" : "GameStat",
-                "icon" : "GameStat__Stamina__DefaultStatusIcon",
+                "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
                 "min"  : 0.0,
                 "max"  : 32.0,
                 "name" : {
@@ -74,11 +76,13 @@
                   "ja" : "\u30B9\u30BF\u30DF\u30CA"
                 }
               },
-              "ValueModifier" : {
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
                 "x" : -1.0,
                 "y" : -1.0
               },
-              "ApplyEachTick" : true
+              "ApplyEachTick"      : true
             }
           ],
           "FadeToBlack"        : 0

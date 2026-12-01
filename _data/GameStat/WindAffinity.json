@@ -10,8 +10,10 @@
     "en" : "How much in common you have with the spirit of Wind.\n\nSpend time in windy or high places to increase it.",
     "ja" : "\u98A8\u306E\u7CBE\u970A\u3068\u306E\u5171\u9CF4\u306E\u6DF1\u3055\u3002\n\n\u98A8\u306E\u5F37\u3044\u5834\u6240\u3084\u9AD8\u6240\u3067\u904E\u3054\u3059\u3053\u3068\u3067\u9AD8\u307E\u308B\u3002"
   },
-  "BaseValue"   : 0.0,
-  "MinMaxValue" : {
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
+  "BaseValue"       : 0.0,
+  "MinMaxValue"     : {
     "x" : 0.0,
     "y" : 1000.0
   },
@@ -214,7 +216,7 @@
         "key" : "TreeLargeAlder",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLargeAlder__CardImage",
+        "icon"     : "GuideEntry__GE_AlderTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u6864\u6728",
           "en" : "Alder Tree",
@@ -236,7 +238,7 @@
         "key" : "TreeLargeOak",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__StickLong__SpecialDurability4-OverrideIcon",
+        "icon"     : "GuideEntry__GE_OakTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u6A61\u6811",
           "en" : "Oak Tree",
@@ -258,7 +260,7 @@
         "key" : "TreeLargePine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLargePine__CardImage",
+        "icon"     : "GuideEntry__GE_PineTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811",
           "en" : "Pine Tree",
@@ -302,7 +304,7 @@
         "key" : "SpiritShrine_Wind_WindPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Wind_WindPine__CardImage",
+        "icon"     : "GuideEntry__GE_WindPine__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u4E4B\u677E",
           "en" : "Wind Pine",
@@ -324,7 +326,7 @@
         "key" : "SpiritShrine_Wind_WindPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Wind_WindPine__CardImage",
+        "icon"     : "GuideEntry__GE_WindPine__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u4E4B\u677E",
           "en" : "Wind Pine",
@@ -433,10 +435,164 @@
   "_modifierRates"          : [
     {
       "source" : {
+        "key" : "BarrenPine_DeathCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_DeathCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u4EA1\u8005\u5CED\u58C1",
+          "en" : "Death Cliffs",
+          "ja" : "Death Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u98CE\u4E4B\u4EB2\u548C",
+        "en" : "Passive Effect: Wind Affinity",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AWind Affinity"
+      },
+      "value"       : {
+        "x" : 0.5,
+        "y" : 0.5
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_RockyRidge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_RockyRidge__CardImage",
+        "name"     : {
+          "zh" : "\u5D99\u5CCB\u5C71\u810A",
+          "en" : "Rocky Ridge",
+          "ja" : "Rocky Ridge"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u98CE\u4E4B\u4EB2\u548C",
+        "en" : "Passive Effect: Wind Affinity",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AWind Affinity"
+      },
+      "value"       : {
+        "x" : 0.5,
+        "y" : 0.5
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_SouthernRock",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
+        "name"     : {
+          "zh" : "\u5357\u5883\u5DE8\u5CA9",
+          "en" : "Southern Rock",
+          "ja" : "Southern Rock"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u98CE\u4E4B\u4EB2\u548C",
+        "en" : "Passive Effect: Wind Affinity",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AWind Affinity"
+      },
+      "value"       : {
+        "x" : 0.5,
+        "y" : 0.5
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_TreacherousCliffs",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_TreacherousCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u7EDD\u58C1\u9669\u5CF0",
+          "en" : "Treacherous Cliffs",
+          "ja" : "Treacherous Cliffs"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u98CE\u4E4B\u4EB2\u548C",
+        "en" : "Passive Effect: Wind Affinity",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AWind Affinity"
+      },
+      "value"       : {
+        "x" : 0.5,
+        "y" : 0.5
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_WildRidge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_RockyRidge__CardImage",
+        "name"     : {
+          "zh" : "\u8352\u91CE\u5C71\u810A",
+          "en" : "Wild Ridge",
+          "ja" : "Wild Ridge"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u98CE\u4E4B\u4EB2\u548C",
+        "en" : "Passive Effect: Wind Affinity",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AWind Affinity"
+      },
+      "value"       : {
+        "x" : 0.5,
+        "y" : 0.5
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_WindCanyon",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+        "name"     : {
+          "zh" : "\u98CE\u8680\u5CE1\u8C37",
+          "en" : "Wind Canyon",
+          "ja" : "Wind Canyon"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u98CE\u4E4B\u4EB2\u548C",
+        "en" : "Passive Effect: Wind Affinity",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AWind Affinity"
+      },
+      "value"       : {
+        "x" : 0.5,
+        "y" : 0.5
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_WindyPines",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
+        "name"     : {
+          "zh" : "\u98CE\u5578\u677E\u6797",
+          "en" : "Windy Pines",
+          "ja" : "Windy Pines"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u98CE\u4E4B\u4EB2\u548C",
+        "en" : "Passive Effect: Wind Affinity",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AWind Affinity"
+      },
+      "value"       : {
+        "x" : 0.5,
+        "y" : 0.5
+      }
+    },
+    {
+      "source" : {
         "key" : "ClearingPine_MoonHillsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u6708\u4E18",
           "en" : "Moon Hills",
@@ -458,7 +614,7 @@
         "key" : "GrovePine_HighGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u9AD8\u5730\u6797\u5730",
           "en" : "High Grove",
@@ -480,7 +636,7 @@
         "key" : "GrovePine_HighGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u9AD8\u5730\u6797\u5730",
           "en" : "High Grove",
@@ -499,10 +655,32 @@
     },
     {
       "source" : {
+        "key" : "GrovePine_HighWoods",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
+        "name"     : {
+          "zh" : "\u9AD8\u6728\u6797\u5730",
+          "en" : "High Woods",
+          "ja" : "High Woods"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u98CE\u4E4B\u4EB2\u548C",
+        "en" : "Passive Effect: Wind Affinity",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AWind Affinity"
+      },
+      "value"       : {
+        "x" : 0.5,
+        "y" : 0.5
+      }
+    },
+    {
+      "source" : {
         "key" : "GrovePine_SwayingPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u6447\u66F3\u677E\u6797",
           "en" : "Swaying Pines",
@@ -524,7 +702,7 @@
         "key" : "GrovePine_SwayingPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_HighGrove__CardImage",
+        "icon"     : "CardData__GrovePine_AntlerPass__CardImage",
         "name"     : {
           "zh" : "\u6447\u66F3\u677E\u6797",
           "en" : "Swaying Pines",
@@ -546,7 +724,7 @@
         "key" : "GrovePine_WindGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u8BED\u6797\u5730",
           "en" : "Wind Grove",
@@ -568,7 +746,7 @@
         "key" : "GrovePine_WindGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GrovePine_DeerGrove__CardImage",
+        "icon"     : "GuideEntry__GE_PineWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u8BED\u6797\u5730",
           "en" : "Wind Grove",
@@ -590,7 +768,7 @@
         "key" : "GrovePine_WindNeedlesQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u98CE\u9488\u677E\u6797",
           "en" : "Wind Needles",
@@ -612,7 +790,7 @@
         "key" : "SpiritShrine_Wind_WindPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Wind_WindPine__CardImage",
+        "icon"     : "GuideEntry__GE_WindPine__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u4E4B\u677E",
           "en" : "Wind Pine",
@@ -812,7 +990,7 @@
         "key" : "SpiritShrine_Wind_WindPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Wind_WindPine__CardImage",
+        "icon"     : "GuideEntry__GE_WindPine__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u4E4B\u677E",
           "en" : "Wind Pine",

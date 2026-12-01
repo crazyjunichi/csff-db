@@ -133,7 +133,7 @@
       },
       "Art"        : {
         "CardImage" : {
-          "FileName" : "CardTabGroup__GpTag_LeatherLarge__CustomBpCyclingImages-2"
+          "FileName" : "GuideEntry__GE_SkinsFurAndLeatherworking__OverrideIllustration"
         }
       }
     },
@@ -151,7 +151,7 @@
       },
       "Art"        : {
         "CardImage" : {
-          "FileName" : "CardTabGroup__GpTag_LeatherLarge__CustomBpCyclingImages-2"
+          "FileName" : "GuideEntry__GE_SkinsFurAndLeatherworking__OverrideIllustration"
         }
       }
     },
@@ -175,7 +175,7 @@
     }
   ],
   "CardImage"       : {
-    "FileName" : "CardData__OLD_SkinCured__CardImage"
+    "FileName" : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration"
   },
   "CardType"        : 0,
   "ObjectWeight"    : 0.0,
@@ -305,7 +305,7 @@
           "key" : "OLD_SkinCured",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u97A3\u5236\u517D\u76AE",
             "en" : "Cured Skin",
@@ -373,7 +373,7 @@
           "key" : "TanningPit",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__TanningPit__CardImage",
+          "icon"     : "GuideEntry__GE_TanningPit__OverrideIllustration",
           "name"     : {
             "zh" : "\u97A3\u5236\u5751",
             "en" : "Tanning Pit",
@@ -467,7 +467,7 @@
           "key" : "TanningPit",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__TanningPit__CardImage",
+          "icon"     : "GuideEntry__GE_TanningPit__OverrideIllustration",
           "name"     : {
             "zh" : "\u97A3\u5236\u5751",
             "en" : "Tanning Pit",
@@ -512,7 +512,7 @@
           "key" : "OLD_SkinCured",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u97A3\u5236\u517D\u76AE",
             "en" : "Cured Skin",
@@ -544,7 +544,7 @@
           "key" : "OLD_SkinCured",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u97A3\u5236\u517D\u76AE",
             "en" : "Cured Skin",
@@ -594,7 +594,7 @@
           "key" : "OLD_SkinLeather",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__UsageDurability-OverrideIcon",
+          "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
           "name"     : {
             "zh" : "\u76AE\u9769",
             "en" : "Leather",
@@ -665,7 +665,7 @@
           "key" : "TanningPit",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__TanningPit__CardImage",
+          "icon"     : "GuideEntry__GE_TanningPit__OverrideIllustration",
           "name"     : {
             "zh" : "\u97A3\u5236\u5751",
             "en" : "Tanning Pit",
@@ -794,7 +794,7 @@
           "key" : "TanningPit",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__TanningPit__CardImage",
+          "icon"     : "GuideEntry__GE_TanningPit__OverrideIllustration",
           "name"     : {
             "zh" : "\u97A3\u5236\u5751",
             "en" : "Tanning Pit",
@@ -873,7 +873,7 @@
             "key" : "MeatBrainMush",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__MeatBrainMush__CardImage",
+            "icon"     : "GuideEntry__GE_BrainMush__OverrideIllustration",
             "name"     : {
               "zh" : "\u8111\u6D46",
               "en" : "Brain Mush",
@@ -924,7 +924,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -954,11 +954,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -973,17 +975,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -992,17 +996,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1011,11 +1017,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges" : {
@@ -1024,7 +1032,7 @@
           "key" : "OLD_SkinTanningSoft",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u8F6F\u97A3\u5236\u76AE",
             "en" : "Soft Tanning Skin",
@@ -1135,7 +1143,7 @@
           "key" : "SkinFleshedScraps",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u522E\u51C0\u7684\u76AE\u788E\u6599",
             "en" : "Fleshed Skin Scraps",
@@ -1201,7 +1209,7 @@
           "key" : "SkinFleshedSmall",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u5C0F\u5757\u522E\u51C0\u7684\u76AE",
             "en" : "Small Fleshed Skin",
@@ -1267,7 +1275,7 @@
           "key" : "SkinFleshedSmall",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u5C0F\u5757\u522E\u51C0\u7684\u76AE",
             "en" : "Small Fleshed Skin",
@@ -1333,7 +1341,7 @@
           "key" : "SkinFleshedMedium",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u4E2D\u5757\u522E\u51C0\u7684\u76AE",
             "en" : "Medium Fleshed Skin",
@@ -1399,7 +1407,7 @@
           "key" : "SkinFleshedLarge",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u5927\u5757\u522E\u51C0\u7684\u76AE",
             "en" : "Large Fleshed Skin",
@@ -1465,7 +1473,7 @@
           "key" : "SkinFleshedLarge",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u5927\u5757\u522E\u51C0\u7684\u76AE",
             "en" : "Large Fleshed Skin",
@@ -1531,7 +1539,7 @@
           "key" : "SkinFleshedLarge",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u5927\u5757\u522E\u51C0\u7684\u76AE",
             "en" : "Large Fleshed Skin",
@@ -1597,7 +1605,7 @@
           "key" : "SkinFleshedVerylarge",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u7279\u5927\u5757\u522E\u51C0\u7684\u76AE",
             "en" : "Very Large Fleshed Skin",
@@ -1650,7 +1658,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "OLD_SkinFleshed",
-  "icon"                            : "CardData__OLD_SkinCured__CardImage",
+  "icon"                            : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
   "name"                            : {
     "zh" : "\u522E\u51C0\u7684\u76AE",
     "en" : "Fleshed Skin",
@@ -1681,7 +1689,7 @@
         "key" : "OLD_SkinCured",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u97A3\u5236\u517D\u76AE",
           "en" : "Cured Skin",
@@ -1699,7 +1707,7 @@
         "key" : "OLD_SkinLeather",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__UsageDurability-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
         "name"     : {
           "zh" : "\u76AE\u9769",
           "en" : "Leather",
@@ -1717,7 +1725,7 @@
         "key" : "OLD_SkinTanningSoft",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u8F6F\u97A3\u5236\u76AE",
           "en" : "Soft Tanning Skin",
@@ -1729,7 +1737,7 @@
           "key" : "MeatBrainMush",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__MeatBrainMush__CardImage",
+          "icon"     : "GuideEntry__GE_BrainMush__OverrideIllustration",
           "name"     : {
             "zh" : "\u8111\u6D46",
             "en" : "Brain Mush",
@@ -1748,7 +1756,7 @@
         "key" : "SkinFleshedScraps",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u522E\u51C0\u7684\u76AE\u788E\u6599",
           "en" : "Fleshed Skin Scraps",
@@ -1766,7 +1774,7 @@
         "key" : "SkinFleshedSmall",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u5757\u522E\u51C0\u7684\u76AE",
           "en" : "Small Fleshed Skin",
@@ -1784,7 +1792,7 @@
         "key" : "SkinFleshedMedium",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u4E2D\u5757\u522E\u51C0\u7684\u76AE",
           "en" : "Medium Fleshed Skin",
@@ -1802,7 +1810,7 @@
         "key" : "SkinFleshedLarge",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u5927\u5757\u522E\u51C0\u7684\u76AE",
           "en" : "Large Fleshed Skin",
@@ -1820,7 +1828,7 @@
         "key" : "SkinFleshedVerylarge",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u7279\u5927\u5757\u522E\u51C0\u7684\u76AE",
           "en" : "Very Large Fleshed Skin",
@@ -1878,7 +1886,7 @@
       "key" : "TanningPit",
       "type" : "CardData",
       "CardType" : 2,
-      "icon"     : "CardData__TanningPit__CardImage",
+      "icon"     : "GuideEntry__GE_TanningPit__OverrideIllustration",
       "name"     : {
         "zh" : "\u97A3\u5236\u5751",
         "en" : "Tanning Pit",

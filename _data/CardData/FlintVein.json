@@ -21,6 +21,15 @@
   "FlavourFadeRate"             : 0.0,
   "CompatibleDuties"            : [
     {
+      "key" : "PartnerDuty_Mining",
+      "type" : "NPCDuty",
+      "name" : {
+        "zh" : "Mining",
+        "en" : "Mining",
+        "ja" : "Mining"
+      }
+    },
+    {
       "key" : "PartnerDuty_MineFlint",
       "type" : "NPCDuty",
       "name" : {
@@ -34,6 +43,57 @@
   "CannotBeTrashed"             : true,
   "CanBeTrashed"                : true,
   "ToggleablePiling"            : true,
+  "DroppedOnDestroy"            : [
+    {
+      "CollectionName" : "Rubble",
+      "CollectionWeight" : 1,
+      "DroppedCards"     : [
+        {
+          "DroppedCard" : {
+            "key" : "Rubble",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u788E\u77F3",
+              "en" : "Rubble",
+              "ja" : "Rubble"
+            }
+          },
+          "Quantity"    : {
+            "m_X" : 1,
+            "m_Y" : 1
+          },
+          "TransferRules" : {
+            "Spoilage" : 0,
+            "Usage"    : 0,
+            "Fuel"     : 0,
+            "Progress" : 0,
+            "Special1" : 0,
+            "Special2" : 0,
+            "Special3" : 0,
+            "Special4" : 0,
+            "SpoilageValue" : 0.0,
+            "UsageValue"    : 0.0,
+            "FuelValue"     : 0.0,
+            "ProgressValue" : 0.0,
+            "Special1Value" : 0.0,
+            "Special2Value" : 0.0,
+            "Special3Value" : 0.0,
+            "Special4Value" : 0.0,
+            "SpoilageFrom"  : 1,
+            "UsageFrom"     : 1,
+            "FuelFrom"      : 1,
+            "ProgressFrom"  : 1,
+            "Special1From"  : 1,
+            "Special2From"  : 1,
+            "Special3From"  : 1,
+            "Special4From"  : 1
+          }
+        }
+      ]
+    }
+  ],
   "SpoilageTime"                : {
     "RandomStartingOffset" : 0.0,
     "MaxValue"             : 0.0,
@@ -56,7 +116,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__Antler__UsageDurability-OverrideIcon"
+      "FileName" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 0,
@@ -66,6 +126,7 @@
       "ReceivingCardChanges" : {
         "ModType" : 3,
         "TransformToLiquidQuantity" : 0.0,
+        "DropOnDestroyList"         : true,
         "LiquidEffectScaling"       : 0
       },
       "FadeToBlack"          : 0,
@@ -199,8 +260,8 @@
             "count" : 5,
             "name"  : {
               "zh" : "\u9524",
-              "en" : "Hammer",
-              "ja" : "Hammer"
+              "en" : "Mining Tool",
+              "ja" : "Mining Tool"
             }
           }
         ]
@@ -213,6 +274,17 @@
       "DaytimeCost"      : 4,
       "UseMiniTicks"     : 0,
       "CompatibleNPCDuties" : [
+        {
+          "Target" : {
+            "key" : "PartnerDuty_Mining",
+            "type" : "NPCDuty",
+            "name" : {
+              "zh" : "Mining",
+              "en" : "Mining",
+              "ja" : "Mining"
+            }
+          }
+        },
         {
           "Target" : {
             "key" : "PartnerDuty_MineFlint",
@@ -269,7 +341,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -281,6 +353,25 @@
           "TriggerRange" : {
             "x" : 24.0,
             "y" : 100.0
+          },
+          "NotifyWhenNotMet" : true
+        },
+        {
+          "Stat" : {
+            "key" : "Obstruction",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+            "min"  : 0.0,
+            "max"  : 4.0,
+            "name" : {
+              "zh" : "\u963B\u788D",
+              "en" : "Obstruction",
+              "ja" : "Obstruction"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 2.0
           },
           "NotifyWhenNotMet" : true
         }
@@ -344,7 +435,6 @@
                       }
                     },
                     "Value"     : {
-                      "Active" : true,
                       "InputValueRange" : {
                         "x" : 0.0,
                         "y" : 288.0
@@ -358,6 +448,27 @@
                     }
                   }
                 ]
+              }
+            },
+            {
+              "DroppedCard" : {
+                "key" : "GemCrystal",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Bp_FlintBlessing__CardImage",
+                "name"     : {
+                  "zh" : "\u539F\u6C34\u6676",
+                  "en" : "Raw Crystal",
+                  "ja" : "Raw Crystal"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              },
+              "DropChance"  : {
+                "Active" : true,
+                "BaseDropChance" : 1.0
               }
             }
           ]
@@ -377,7 +488,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 100.0,
             "y" : 100.0
           }
@@ -395,11 +508,13 @@
               "ja" : "\u706B\u6253\u3061\u306E\u89AA\u548C\u6027"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 5.0,
             "y" : 5.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -414,11 +529,13 @@
               "ja" : "\u706B\u6253\u77F3\u306E\u6B32\u6C42"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -12.0,
             "y" : -12.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -433,17 +550,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -452,11 +571,13 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -12.0,
             "y" : -12.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -471,11 +592,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -490,11 +613,35 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -2.0,
             "y" : -2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
+        },
+        {
+          "Stat" : {
+            "key" : "Oxygen",
+            "type" : "GameStat",
+            "icon" : "GameStat__Depth__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 16.0,
+            "name" : {
+              "zh" : "\u6C27\u6C14",
+              "en" : "Oxygen",
+              "ja" : "Oxygen"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1.0,
+            "y" : -1.0
+          },
+          "ApplyEachTick"      : true,
+          "IgnoreNovelty"      : true
         }
       ],
       "ReceivingCardChanges" : {
@@ -552,7 +699,7 @@
         "key" : "Caves_CaveRiverPass",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
         "name"     : {
           "zh" : "\u6D1E\u7A74",
           "en" : "Cave",
@@ -590,7 +737,7 @@
         "key" : "Caves_CaveRiverPass",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
         "name"     : {
           "zh" : "\u6D1E\u7A74",
           "en" : "Cave",
@@ -625,6 +772,24 @@
   "_transformTo"                    : [
     {
       "source" : {
+        "key" : "Rubble",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u788E\u77F3",
+          "en" : "Rubble",
+          "ja" : "Rubble"
+        }
+      },
+      "description" : {
+        "zh" : "\u9500\u6BC1\u6389\u843D",
+        "en" : "Dropped On Destroy",
+        "ja" : "\u7834\u58CA\u6642\u30C9\u30ED\u30C3\u30D7"
+      }
+    },
+    {
+      "source" : {
         "key" : "Flint",
         "type" : "CardData",
         "CardType" : 0,
@@ -633,6 +798,24 @@
           "zh" : "\u71E7\u77F3",
           "en" : "Flint",
           "ja" : "\u706B\u6253\u77F3"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u91C7\u6398",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u63A1\u6398"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GemCrystal",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_FlintBlessing__CardImage",
+        "name"     : {
+          "zh" : "\u539F\u6C34\u6676",
+          "en" : "Raw Crystal",
+          "ja" : "Raw Crystal"
         }
       },
       "description" : {

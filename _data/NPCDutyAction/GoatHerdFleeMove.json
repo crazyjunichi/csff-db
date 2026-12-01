@@ -1,0 +1,48 @@
+
+{
+  "MovementType" : 0,
+  "MoveDestination" : 3,
+  "DestinationSelection" : 0,
+  "MoveToTags"           : [
+    {
+      "key" : "tag_Env_GoatRefuge",
+      "type" : "CardTag",
+      "count" : 2,
+      "name"  : {
+        "zh" : "Goat refuge. Used for sleeping and retreating.",
+        "en" : "Goat refuge. Used for sleeping and retreating.",
+        "ja" : "Goat refuge. Used for sleeping and retreating."
+      }
+    }
+  ],
+  "IgnoreCurrentLocation" : true,
+  "LeaveTracks"           : true,
+  "CostRequirements"      : 2,
+  "MoveCosts"             : [
+    {
+      "TargetStat" : {
+        "key" : "AgentStamina",
+        "type" : "NPCStat",
+        "name" : {
+          "zh" : "\u8010\u529B",
+          "en" : "AgentStamina",
+          "ja" : "AgentStamina"
+        }
+      },
+      "UseAssociatedAgent" : true,
+      "ValueChange"        : {
+        "x" : -35.0,
+        "y" : -35.0
+      }
+    }
+  ],
+  "RequiredForSelectingDuty" : true,
+  "key"                      : "GoatHerdFleeMove",
+  "type"                     : "NPCDutyAction",
+  "name"                     : {
+    "zh" : "GoatHerdFleeMove",
+    "en" : "GoatHerdFleeMove",
+    "ja" : "GoatHerdFleeMove"
+  },
+  "actionType"               : "MoveDutyAction"
+}

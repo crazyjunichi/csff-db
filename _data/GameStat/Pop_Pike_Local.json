@@ -5,6 +5,9 @@
     "en" : "Pop_Pike_Local",
     "ja" : "Pop_Pike_Local"
   },
+  "IsRuntimeOnly" : true,
+  "Scope"         : 1,
+  "LocalLoadOption" : 1,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -32,7 +35,7 @@
         "key" : "River_ClearingAlder_ReedPool",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ReedPatch__CardImage",
+        "icon"     : "GuideEntry__GE_ReedPatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u82A6\u82C7\u6C60\u5858",
           "en" : "Reed Pool",
@@ -59,6 +62,28 @@
           "zh" : "\u77F3\u5357\u6CBC\u6CFD",
           "en" : "Heather Marshes",
           "ja" : "\u30D2\u30FC\u30B9\u306E\u6CBC"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : 100.0,
+        "y" : 100.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "River_ClearingPine_HiddenLake",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__River_ClearingPine_HiddenLake__CardImage",
+        "name"     : {
+          "zh" : "\u9690\u79D8\u6E56\u6CCA",
+          "en" : "Hidden Lake",
+          "ja" : "Hidden Lake"
         }
       },
       "description" : {
@@ -235,6 +260,50 @@
           "zh" : "\u6E56\u5FC3\u5C9B",
           "en" : "Lake Island",
           "ja" : "\u6E56\u5CF6"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : 100.0,
+        "y" : 100.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "River_GrovePine_NorthernRiver",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CharacterPerk__Pk_5_26_RiverClearingStart__PerkIcon",
+        "name"     : {
+          "zh" : "\u5317\u65B9\u6CB3\u6D41",
+          "en" : "Northern River",
+          "ja" : "Northern River"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : 100.0,
+        "y" : 100.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "River_GrovePine_RiverCanyon",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__River_GrovePine_RiverCanyon__CardImage",
+        "name"     : {
+          "zh" : "\u5E7D\u6DF1\u6CB3\u8C37",
+          "en" : "River Canyon",
+          "ja" : "River Canyon"
         }
       },
       "description" : {
@@ -430,7 +499,7 @@
         "key" : "IceHoleRiver",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -452,7 +521,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -474,7 +543,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -496,7 +565,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -518,7 +587,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -540,7 +609,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -562,7 +631,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -584,7 +653,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -606,7 +675,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -628,7 +697,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -650,7 +719,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -672,7 +741,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -694,7 +763,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",

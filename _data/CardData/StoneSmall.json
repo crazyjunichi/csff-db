@@ -11,7 +11,7 @@
     "ja" : "\u30CF\u30F3\u30DE\u30FC\u3068\u3057\u3066\u4F7F\u3063\u305F\u308A\u3001\u91CD\u3044\u3067\u7814\u3044\u3060\u308A\u3001\u91DC\u3067\u713C\u3044\u3066\u77F3\u7070\u3092\u4F5C\u3063\u305F\u308A\u3067\u304D\u308B\u3002"
   },
   "CardImage"       : {
-    "FileName" : "GameStat__Skill_RockThrowing__DefaultStatusIcon"
+    "FileName" : "GuideEntry__GE_BurntStone__OverrideIllustration"
   },
   "CardType"        : 0,
   "ObjectWeight"    : 100.0,
@@ -34,7 +34,7 @@
       "count" : 39,
       "name"  : {
         "zh" : "\u9524",
-        "en" : "Hammer",
+        "en" : "Hammering Tool",
         "ja" : "\u30CF\u30F3\u30DE\u30FC"
       }
     },
@@ -54,8 +54,8 @@
       "count" : 5,
       "name"  : {
         "zh" : "\u9524",
-        "en" : "Hammer",
-        "ja" : "Hammer"
+        "en" : "Mining Tool",
+        "ja" : "Mining Tool"
       }
     },
     {
@@ -88,6 +88,50 @@
     "_valueModifications"   : [
       {
         "source" : {
+          "key" : "Bp_Blackstone",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Blackstone__CardImage",
+          "name"     : {
+            "zh" : "\u9ED1\u77F3",
+            "en" : "Blackstone",
+            "ja" : "Blackstone"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -4.0,
+          "y" : -4.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_BlackstoneMine",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u9ED1\u77F3\u77FF",
+            "en" : "Blackstone Mine",
+            "ja" : "Blackstone Mine"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Bp_Cabin",
           "type" : "CardData",
           "CardType" : 7,
@@ -113,7 +157,7 @@
           "key" : "Bp_CopperMine",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u94DC\u77FF\u4E95",
             "en" : "Copper Mine",
@@ -135,7 +179,7 @@
           "key" : "Bp_FlintMine",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u71E7\u77F3\u77FF\u4E95",
             "en" : "Flint Mine",
@@ -150,6 +194,50 @@
         "value"       : {
           "x" : -1.0,
           "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_GoldMine",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u91D1\u77FF",
+            "en" : "Gold Mine",
+            "ja" : "Gold Mine"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_Goldstone",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_Goldstone__CardImage",
+          "name"     : {
+            "zh" : "\u91D1\u77F3",
+            "en" : "Goldstone",
+            "ja" : "Goldstone"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -4.0,
+          "y" : -4.0
         }
       },
       {
@@ -176,10 +264,98 @@
       },
       {
         "source" : {
+          "key" : "Bp_IronMine",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u94C1\u77FF",
+            "en" : "Iron Mine",
+            "ja" : "Iron Mine"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_RedStone",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_RedStone__CardImage",
+          "name"     : {
+            "zh" : "\u7EA2\u77F3",
+            "en" : "Redstone",
+            "ja" : "Redstone"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -4.0,
+          "y" : -4.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_Silverstone",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_Silverstone__CardImage",
+          "name"     : {
+            "zh" : "\u94F6\u77F3",
+            "en" : "Silverstone",
+            "ja" : "Silverstone"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -4.0,
+          "y" : -4.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_SilverstoneMine",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u94F6\u77F3\u77FF",
+            "en" : "Silverstone Mine",
+            "ja" : "Silverstone Mine"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Bp_WitchStoneMine",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u5DEB\u77F3\u77FF\u4E95",
             "en" : "Witchstone Mine",
@@ -1144,10 +1320,98 @@
       },
       {
         "source" : {
+          "key" : "Imp_MineConstructionLocationBlackstoneMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Blackstone Mine (East)",
+            "ja" : "New Blackstone Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationBlackstoneMineNorth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5317\uFF09",
+            "en" : "New Blackstone Mine (North)",
+            "ja" : "New Blackstone Mine (North)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationBlackstoneMineSouth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5357\uFF09",
+            "en" : "New Blackstone Mine (South)",
+            "ja" : "New Blackstone Mine (South)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationBlackstoneMineWest",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u897F\uFF09",
+            "en" : "New Blackstone Mine (West)",
+            "ja" : "New Blackstone Mine (West)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Imp_MineConstructionLocationCopperMineEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u4E1C\uFF09",
             "en" : "New Copper Mine (East)",
@@ -1169,7 +1433,7 @@
           "key" : "Imp_MineConstructionLocationCopperMineNorth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5317\uFF09",
             "en" : "New Copper Mine (North)",
@@ -1191,7 +1455,7 @@
           "key" : "Imp_MineConstructionLocationCopperMineSouth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5357\uFF09",
             "en" : "New Copper Mine (South)",
@@ -1213,7 +1477,7 @@
           "key" : "Imp_MineConstructionLocationCopperMineWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u897F\uFF09",
             "en" : "New Copper Mine (West)",
@@ -1235,7 +1499,7 @@
           "key" : "Imp_MineConstructionLocationFlintMineEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
             "en" : "New Flint Mine (East)",
@@ -1257,7 +1521,7 @@
           "key" : "Imp_MineConstructionLocationFlintMineNorth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
             "en" : "New Flint Mine (North)",
@@ -1279,7 +1543,7 @@
           "key" : "Imp_MineConstructionLocationFlintMineSouth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
             "en" : "New Flint Mine (South)",
@@ -1301,7 +1565,7 @@
           "key" : "Imp_MineConstructionLocationFlintMineWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
             "en" : "New Flint Mine (West)",
@@ -1320,10 +1584,274 @@
       },
       {
         "source" : {
+          "key" : "Imp_MineConstructionLocationGoldMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u91D1\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Gold Mine (East)",
+            "ja" : "New Gold Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationGoldMineNorth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u91D1\u77FF\uFF08\u5317\uFF09",
+            "en" : "New Gold Mine (North)",
+            "ja" : "New Gold Mine (North)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationGoldMineSouth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u91D1\u77FF\uFF08\u5357\uFF09",
+            "en" : "New Gold Mine (South)",
+            "ja" : "New Gold Mine (South)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationGoldMineWest",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u91D1\u77FF\uFF08\u897F\uFF09",
+            "en" : "New Gold Mine (West)",
+            "ja" : "New Gold Mine (West)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationIronMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94C1\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Iron Mine (East)",
+            "ja" : "New Iron Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationIronMineNorth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94C1\u77FF\uFF08\u5317\uFF09",
+            "en" : "New Iron Mine (North)",
+            "ja" : "New Iron Mine (North)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationIronMineSouth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94C1\u77FF\uFF08\u5357\uFF09",
+            "en" : "New Iron Mine (South)",
+            "ja" : "New Iron Mine (South)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationIronMineWest",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94C1\u77FF\uFF08\u897F\uFF09",
+            "en" : "New Iron Mine (West)",
+            "ja" : "New Iron Mine (West)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationSilverstoneMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Silverstone Mine (East)",
+            "ja" : "New Silverstone Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationSilverstoneMineNorth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5317\uFF09",
+            "en" : "New Silverstone Mine (North)",
+            "ja" : "New Silverstone Mine (North)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationSilverstoneMineSouth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5357\uFF09",
+            "en" : "New Silverstone Mine (South)",
+            "ja" : "New Silverstone Mine (South)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationSilverstoneMineWest",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u897F\uFF09",
+            "en" : "New Silverstone Mine (West)",
+            "ja" : "New Silverstone Mine (West)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Imp_MineConstructionLocationWitchstoneMineEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
             "en" : "New Witchstone Mine (East)",
@@ -1345,7 +1873,7 @@
           "key" : "Imp_MineConstructionLocationWitchstoneMineNorth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
             "en" : "New Witchstone Mine (North)",
@@ -1367,7 +1895,7 @@
           "key" : "Imp_MineConstructionLocationWitchstoneMineSouth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
             "en" : "New Witchstone Mine (South)",
@@ -1389,7 +1917,7 @@
           "key" : "Imp_MineConstructionLocationWitchstoneMineWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
             "en" : "New Witchstone Mine (West)",
@@ -1411,7 +1939,7 @@
           "key" : "Imp_Windows",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_Windows__CardImage",
+          "icon"     : "GuideEntry__GE_SanctuaryAndIndoorLife__OverrideIllustration",
           "name"     : {
             "zh" : "\u7A97\u6237",
             "en" : "Windows",
@@ -1655,7 +2183,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -1723,6 +2251,50 @@
     "_valueModifications"   : [
       {
         "source" : {
+          "key" : "Bp_Blackstone",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Blackstone__CardImage",
+          "name"     : {
+            "zh" : "\u9ED1\u77F3",
+            "en" : "Blackstone",
+            "ja" : "Blackstone"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -4.0,
+          "y" : -4.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_BlackstoneMine",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u9ED1\u77F3\u77FF",
+            "en" : "Blackstone Mine",
+            "ja" : "Blackstone Mine"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Bp_Cabin",
           "type" : "CardData",
           "CardType" : 7,
@@ -1748,7 +2320,7 @@
           "key" : "Bp_CopperMine",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u94DC\u77FF\u4E95",
             "en" : "Copper Mine",
@@ -1770,7 +2342,7 @@
           "key" : "Bp_FlintMine",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u71E7\u77F3\u77FF\u4E95",
             "en" : "Flint Mine",
@@ -1785,6 +2357,50 @@
         "value"       : {
           "x" : -1.0,
           "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_GoldMine",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u91D1\u77FF",
+            "en" : "Gold Mine",
+            "ja" : "Gold Mine"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_Goldstone",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_Goldstone__CardImage",
+          "name"     : {
+            "zh" : "\u91D1\u77F3",
+            "en" : "Goldstone",
+            "ja" : "Goldstone"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -4.0,
+          "y" : -4.0
         }
       },
       {
@@ -1819,6 +2435,28 @@
             "zh" : "\u91D1\u5C5E\u94A9",
             "en" : "Metal Hooks",
             "ja" : "\u91D1\u5C5E\u88FD\u306E\u91E3\u308A\u91DD"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_IronMine",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u94C1\u77FF",
+            "en" : "Iron Mine",
+            "ja" : "Iron Mine"
           }
         },
         "description" : {
@@ -1877,14 +2515,36 @@
       },
       {
         "source" : {
-          "key" : "Bp_ProcessIronSlag",
+          "key" : "Bp_RedStone",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "CardData__BogIronCrushed__CardImage",
+          "icon"     : "CardData__Bp_RedStone__CardImage",
           "name"     : {
-            "zh" : "\u5904\u7406\u94C1\u6E23",
-            "en" : "Process Iron Slag",
-            "ja" : "Process Iron Slag"
+            "zh" : "\u7EA2\u77F3",
+            "en" : "Redstone",
+            "ja" : "Redstone"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -4.0,
+          "y" : -4.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_RemakeIronBar",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_CommissionCopperBarMillKnowledge__CardImage",
+          "name"     : {
+            "zh" : "\u91CD\u5236\u94C1\u952D",
+            "en" : "Remake Iron Bar",
+            "ja" : "Remake Iron Bar"
           }
         },
         "description" : {
@@ -1899,14 +2559,36 @@
       },
       {
         "source" : {
-          "key" : "Bp_RemakeIronBar",
+          "key" : "Bp_Silverstone",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "CardData__Bp_CommissionCopperBarMillKnowledge__CardImage",
+          "icon"     : "CardData__Bp_Silverstone__CardImage",
           "name"     : {
-            "zh" : "\u91CD\u5236\u94C1\u952D",
-            "en" : "Remake Iron Bar",
-            "ja" : "Remake Iron Bar"
+            "zh" : "\u94F6\u77F3",
+            "en" : "Silverstone",
+            "ja" : "Silverstone"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -4.0,
+          "y" : -4.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Bp_SilverstoneMine",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u94F6\u77F3\u77FF",
+            "en" : "Silverstone Mine",
+            "ja" : "Silverstone Mine"
           }
         },
         "description" : {
@@ -2474,7 +3156,7 @@
           "key" : "Bp_WitchStoneMine",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u5DEB\u77F3\u77FF\u4E95",
             "en" : "Witchstone Mine",
@@ -2585,7 +3267,7 @@
           "type" : "CardData",
           "CardType" : 7,
           "name"     : {
-            "zh" : "Honey",
+            "zh" : "\u8702\u871C",
             "en" : "Honey",
             "ja" : "Honey"
           }
@@ -3108,6 +3790,28 @@
       },
       {
         "source" : {
+          "key" : "Bp_ToolOrWeapon_Pliers_Metal",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+          "name"     : {
+            "zh" : "\u94B3\u5B50",
+            "en" : "Pliers",
+            "ja" : "Pliers"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Bp_ToolOrWeapon_Shovel_Metal",
           "type" : "CardData",
           "CardType" : 7,
@@ -3548,10 +4252,98 @@
       },
       {
         "source" : {
+          "key" : "Imp_MineConstructionLocationBlackstoneMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Blackstone Mine (East)",
+            "ja" : "New Blackstone Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationBlackstoneMineNorth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5317\uFF09",
+            "en" : "New Blackstone Mine (North)",
+            "ja" : "New Blackstone Mine (North)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationBlackstoneMineSouth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5357\uFF09",
+            "en" : "New Blackstone Mine (South)",
+            "ja" : "New Blackstone Mine (South)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationBlackstoneMineWest",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u897F\uFF09",
+            "en" : "New Blackstone Mine (West)",
+            "ja" : "New Blackstone Mine (West)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Imp_MineConstructionLocationCopperMineEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u4E1C\uFF09",
             "en" : "New Copper Mine (East)",
@@ -3573,7 +4365,7 @@
           "key" : "Imp_MineConstructionLocationCopperMineNorth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5317\uFF09",
             "en" : "New Copper Mine (North)",
@@ -3595,7 +4387,7 @@
           "key" : "Imp_MineConstructionLocationCopperMineSouth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5357\uFF09",
             "en" : "New Copper Mine (South)",
@@ -3617,7 +4409,7 @@
           "key" : "Imp_MineConstructionLocationCopperMineWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u897F\uFF09",
             "en" : "New Copper Mine (West)",
@@ -3639,7 +4431,7 @@
           "key" : "Imp_MineConstructionLocationFlintMineEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
             "en" : "New Flint Mine (East)",
@@ -3661,7 +4453,7 @@
           "key" : "Imp_MineConstructionLocationFlintMineNorth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
             "en" : "New Flint Mine (North)",
@@ -3683,7 +4475,7 @@
           "key" : "Imp_MineConstructionLocationFlintMineSouth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
             "en" : "New Flint Mine (South)",
@@ -3705,7 +4497,7 @@
           "key" : "Imp_MineConstructionLocationFlintMineWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
             "en" : "New Flint Mine (West)",
@@ -3724,10 +4516,274 @@
       },
       {
         "source" : {
+          "key" : "Imp_MineConstructionLocationGoldMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u91D1\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Gold Mine (East)",
+            "ja" : "New Gold Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationGoldMineNorth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u91D1\u77FF\uFF08\u5317\uFF09",
+            "en" : "New Gold Mine (North)",
+            "ja" : "New Gold Mine (North)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationGoldMineSouth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u91D1\u77FF\uFF08\u5357\uFF09",
+            "en" : "New Gold Mine (South)",
+            "ja" : "New Gold Mine (South)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationGoldMineWest",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u91D1\u77FF\uFF08\u897F\uFF09",
+            "en" : "New Gold Mine (West)",
+            "ja" : "New Gold Mine (West)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationIronMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94C1\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Iron Mine (East)",
+            "ja" : "New Iron Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationIronMineNorth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94C1\u77FF\uFF08\u5317\uFF09",
+            "en" : "New Iron Mine (North)",
+            "ja" : "New Iron Mine (North)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationIronMineSouth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94C1\u77FF\uFF08\u5357\uFF09",
+            "en" : "New Iron Mine (South)",
+            "ja" : "New Iron Mine (South)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationIronMineWest",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94C1\u77FF\uFF08\u897F\uFF09",
+            "en" : "New Iron Mine (West)",
+            "ja" : "New Iron Mine (West)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationSilverstoneMineEast",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u4E1C\uFF09",
+            "en" : "New Silverstone Mine (East)",
+            "ja" : "New Silverstone Mine (East)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationSilverstoneMineNorth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5317\uFF09",
+            "en" : "New Silverstone Mine (North)",
+            "ja" : "New Silverstone Mine (North)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationSilverstoneMineSouth",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5357\uFF09",
+            "en" : "New Silverstone Mine (South)",
+            "ja" : "New Silverstone Mine (South)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Imp_MineConstructionLocationSilverstoneMineWest",
+          "type" : "CardData",
+          "CardType" : 10,
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+          "name"     : {
+            "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u897F\uFF09",
+            "en" : "New Silverstone Mine (West)",
+            "ja" : "New Silverstone Mine (West)"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Imp_MineConstructionLocationWitchstoneMineEast",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
             "en" : "New Witchstone Mine (East)",
@@ -3749,7 +4805,7 @@
           "key" : "Imp_MineConstructionLocationWitchstoneMineNorth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
             "en" : "New Witchstone Mine (North)",
@@ -3771,7 +4827,7 @@
           "key" : "Imp_MineConstructionLocationWitchstoneMineSouth",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
             "en" : "New Witchstone Mine (South)",
@@ -3793,7 +4849,7 @@
           "key" : "Imp_MineConstructionLocationWitchstoneMineWest",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Bp_CopperMine__CardImage",
+          "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
           "name"     : {
             "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
             "en" : "New Witchstone Mine (West)",
@@ -3815,7 +4871,7 @@
           "key" : "Imp_Windows",
           "type" : "CardData",
           "CardType" : 10,
-          "icon"     : "CardData__Imp_Windows__CardImage",
+          "icon"     : "GuideEntry__GE_SanctuaryAndIndoorLife__OverrideIllustration",
           "name"     : {
             "zh" : "\u7A97\u6237",
             "en" : "Windows",
@@ -4142,6 +5198,28 @@
       },
       {
         "source" : {
+          "key" : "Blank_MetalPliers",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+          "name"     : {
+            "zh" : "Metal Pliers Blank",
+            "en" : "Metal Pliers Blank",
+            "ja" : "Metal Pliers Blank"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ASmith",
+          "en" : "Action: Smith",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Blank_MetalRynd",
           "type" : "CardData",
           "CardType" : 0,
@@ -4332,27 +5410,6 @@
           "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
           "en" : "Action: Break",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u58CA\u3059"
-        },
-        "value"       : {
-          "x" : -1.0,
-          "y" : -1.0
-        }
-      },
-      {
-        "source" : {
-          "key" : "BoneSplinters",
-          "type" : "CardData",
-          "CardType" : 0,
-          "name"     : {
-            "zh" : "\u9AA8\u5934\u788E\u7247",
-            "en" : "Bone Splinters",
-            "ja" : "\u9AA8\u306E\u7834\u7247"
-          }
-        },
-        "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
-          "en" : "Action: Grind",
-          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u3059\u308A\u6F70\u3059"
         },
         "value"       : {
           "x" : -1.0,
@@ -4738,7 +5795,7 @@
           "key" : "IronBloom",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__IronBloom__CardImage",
+          "icon"     : "GuideEntry__GE_IronBloom__OverrideIllustration",
           "name"     : {
             "zh" : "\u5757\u70BC\u94C1",
             "en" : "Iron Bloom",
@@ -4760,7 +5817,7 @@
           "key" : "MetalBarFinished",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+          "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
           "name"     : {
             "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u952D",
             "en" : "Heated Metal Bar",
@@ -4782,7 +5839,7 @@
           "key" : "MetalBarUnfinished",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+          "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
           "name"     : {
             "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
             "en" : "Unfinished Metal Bar",
@@ -5310,7 +6367,7 @@
           "key" : "StoneHeavy",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__StoneHeavy__CardImage",
+          "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
           "name"     : {
             "zh" : "\u5927\u77F3\u5757",
             "en" : "Heavy Stone",
@@ -5321,6 +6378,50 @@
           "zh" : "\u52A8\u4F5C\uFF1A\u6253\u78E8\u77F3\u5934",
           "en" : "Action: Sharpen Stone",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u77F3\u3092\u7814\u3050"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "ToolOrWeapon_Pliers_Metal",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+          "name"     : {
+            "zh" : "\u94B3\u5B50",
+            "en" : "Pliers",
+            "ja" : "Pliers"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ASmith",
+          "en" : "Action: Smith",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Sling",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Bp_Sling__CardImage",
+          "name"     : {
+            "zh" : "Sling",
+            "en" : "Sling",
+            "ja" : "Sling"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ATrain",
+          "en" : "Action: Train",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATrain"
         },
         "value"       : {
           "x" : -1.0,
@@ -5420,7 +6521,7 @@
           "key" : "HagPondFrozen",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__HagPond__CardImage",
+          "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
           "name"     : {
             "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
             "en" : "Frozen Hag Pond",
@@ -5442,7 +6543,7 @@
           "key" : "IceHolePond",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__IceHolePond__CardImage",
+          "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
           "name"     : {
             "zh" : "\u51B0\u6D1E",
             "en" : "Ice Hole",
@@ -5464,7 +6565,7 @@
           "key" : "IceHoleRiver",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__IceHolePond__CardImage",
+          "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
           "name"     : {
             "zh" : "\u51B0\u6D1E",
             "en" : "Ice Hole",
@@ -5486,7 +6587,7 @@
           "key" : "PondFrozen",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__Pond__SeasonsArt-WinterArt-CardImage",
+          "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
           "name"     : {
             "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
             "en" : "Frozen Pond",
@@ -5552,7 +6653,7 @@
           "key" : "WitchstoneVein",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__WitchstoneVein__CardImage",
+          "icon"     : "GuideEntry__GE_WitchstoneVeins__OverrideIllustration",
           "name"     : {
             "zh" : "\u5DEB\u77F3\u77FF\u8109",
             "en" : "Witchstone Vein",
@@ -5574,7 +6675,7 @@
           "key" : "WitchstoneVeinInfinite",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__WitchstoneVein__CardImage",
+          "icon"     : "GuideEntry__GE_WitchstoneVeins__OverrideIllustration",
           "name"     : {
             "zh" : "\u5DEB\u77F3\u77FF\u8109",
             "en" : "Witchstone Vein",
@@ -5918,7 +7019,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -6171,27 +7272,6 @@
       },
       {
         "source" : {
-          "key" : "HearthAwakened",
-          "type" : "CardData",
-          "CardType" : 2,
-          "name"     : {
-            "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-            "en" : "Awakened Hearth",
-            "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-          }
-        },
-        "description" : {
-          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u996A",
-          "en" : "Action: Cook",
-          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6599\u7406\u3059\u308B"
-        },
-        "value"       : {
-          "x" : 200.0,
-          "y" : 200.0
-        }
-      },
-      {
-        "source" : {
           "key" : "Oven",
           "type" : "CardData",
           "CardType" : 2,
@@ -6217,7 +7297,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -6484,27 +7564,6 @@
       },
       {
         "source" : {
-          "key" : "HearthAwakened",
-          "type" : "CardData",
-          "CardType" : 2,
-          "name"     : {
-            "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-            "en" : "Awakened Hearth",
-            "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-          }
-        },
-        "description" : {
-          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u996A",
-          "en" : "Action: Cook",
-          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6599\u7406\u3059\u308B"
-        },
-        "value"       : {
-          "x" : 1.0,
-          "y" : 1.0
-        }
-      },
-      {
-        "source" : {
           "key" : "Oven",
           "type" : "CardData",
           "CardType" : 2,
@@ -6530,7 +7589,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -6724,7 +7783,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -6765,27 +7824,6 @@
             "zh" : "\u706B\u7089",
             "en" : "Hearth",
             "ja" : "\u7089\u8FBA"
-          }
-        },
-        "description" : {
-          "zh" : "\u8F6C\u5316\uFF1A\u70F9\u996A",
-          "en" : "Action: Cook",
-          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6599\u7406\u3059\u308B"
-        },
-        "value"       : {
-          "x" : 1.0,
-          "y" : 1.0
-        }
-      },
-      {
-        "source" : {
-          "key" : "HearthAwakened",
-          "type" : "CardData",
-          "CardType" : 2,
-          "name"     : {
-            "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-            "en" : "Awakened Hearth",
-            "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
           }
         },
         "description" : {
@@ -6865,7 +7903,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 40.0,
             "y" : 40.0
           }
@@ -6883,7 +7923,9 @@
               "ja" : "\u30AF\u30E9\u30D5\u30C6\u30A3\u30F3\u30B0"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -6901,11 +7943,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -6920,17 +7964,19 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -6939,17 +7985,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -6958,11 +8006,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges" : {
@@ -7034,7 +8084,7 @@
           "Stat" : {
             "key" : "Skill_RockThrowing",
             "type" : "GameStat",
-            "icon" : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_BurntStone__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -7043,7 +8093,9 @@
               "ja" : "\u77F3\u6295\u3052\u306E\u30B9\u30AD\u30EB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -7061,17 +8113,21 @@
               "ja" : "\u58EB\u6C17"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.25,
             "y" : 0.25
           }
         },
         {
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -5.0,
             "y" : -5.0
           },
-          "RateModifier"  : {
+          "RateModifier"       : {
             "x" : -1.0,
             "y" : -1.0
           }
@@ -7095,6 +8151,7 @@
   "DeconstructMiniTicks"          : 0,
   "RoadDirection"                 : 0,
   "IsWeapon"                      : true,
+  "IsAmmo"                        : true,
   "WeaponMoves"                   : [
     {
       "key" : "StoneThrow",
@@ -7117,49 +8174,6 @@
   "ActionRange"                     : 1,
   "AmmoUsageCost"                   : 0.0,
   "WeaponReach"                     : 0.0,
-  "BaseClashValue"                  : {
-    "x" : 0.0,
-    "y" : 100.0
-  },
-  "ClashRangedInaccuracy"           : {
-    "x" : 300.0,
-    "y" : 300.0
-  },
-  "ClashStealthBonus"               : {
-    "x" : 300.0,
-    "y" : 300.0
-  },
-  "WeaponClashStatInfluences"       : [
-    {
-      "Stat" : {
-        "key" : "Skill_RockThrowing",
-        "type" : "GameStat",
-        "icon" : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
-        "min"  : 0.0,
-        "max"  : 150.0,
-        "name" : {
-          "zh" : "\u6295\u77F3",
-          "en" : "Rock Throwing",
-          "ja" : "\u77F3\u6295\u3052\u306E\u30B9\u30AD\u30EB"
-        }
-      },
-      "AddedValue" : {
-        "InterpolatedAddedValue" : {
-          "Active" : true,
-          "InputValueRange" : {
-            "x" : 0.0,
-            "y" : 150.0
-          },
-          "OutputValueRange" : {
-            "x" : 0.0,
-            "y" : 1200.0
-          },
-          "WhenOutOfRange"   : 0,
-          "OutOfRangeCustomValue" : 0.0
-        }
-      }
-    }
-  ],
   "DamageTypes"                     : [
     {
       "key" : "DMG_Blunt",
@@ -7172,46 +8186,15 @@
     }
   ],
   "WeaponDamage"                    : {
-    "x" : 25.0,
-    "y" : 100.0
+    "x" : 0.0,
+    "y" : 20.0
   },
-  "WeaponDamageStatInfluences"      : [
-    {
-      "Stat" : {
-        "key" : "Skill_RockThrowing",
-        "type" : "GameStat",
-        "icon" : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
-        "min"  : 0.0,
-        "max"  : 150.0,
-        "name" : {
-          "zh" : "\u6295\u77F3",
-          "en" : "Rock Throwing",
-          "ja" : "\u77F3\u6295\u3052\u306E\u30B9\u30AD\u30EB"
-        }
-      },
-      "AddedValue" : {
-        "InterpolatedAddedValue" : {
-          "Active" : true,
-          "InputValueRange" : {
-            "x" : 0.0,
-            "y" : 150.0
-          },
-          "OutputValueRange" : {
-            "x" : 0.0,
-            "y" : 150.0
-          },
-          "WhenOutOfRange"   : 0,
-          "OutOfRangeCustomValue" : 0.0
-        }
-      }
-    }
-  ],
   "WeaponActionStatChanges"         : [
     {
       "Stat" : {
         "key" : "Skill_RockThrowing",
         "type" : "GameStat",
-        "icon" : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_BurntStone__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 150.0,
         "name" : {
@@ -7220,7 +8203,9 @@
           "ja" : "\u77F3\u6295\u3052\u306E\u30B9\u30AD\u30EB"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 0.5,
         "y" : 0.5
       }
@@ -7232,7 +8217,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "StoneSmall",
-  "icon"                            : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+  "icon"                            : "GuideEntry__GE_BurntStone__OverrideIllustration",
   "name"                            : {
     "zh" : "\u77F3\u5934",
     "en" : "Stone",
@@ -7241,10 +8226,100 @@
   "_gotFrom"                        : [
     {
       "source" : {
+        "key" : "BarrenBirch_GoatRavine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u7F8A\u6DF1\u8C37",
+          "en" : "Goat Ravine",
+          "ja" : "Goat Ravine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BarrenPine_RockyStreams",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+        "name"     : {
+          "zh" : "\u788E\u77F3\u6EAA\u6D41",
+          "en" : "Rocky Streams",
+          "ja" : "Rocky Streams"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_MountainGorge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_TreacherousCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u6DF1\u5C71\u5CE1\u8C37",
+          "en" : "Mountain Gorge",
+          "ja" : "Mountain Gorge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_StaggeredRocks",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+        "name"     : {
+          "zh" : "\u53E0\u77F3\u5CA9\u7FA4",
+          "en" : "Staggered Rocks",
+          "ja" : "Staggered Rocks"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Barren_WarmSprings",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Barren_WarmSprings__CardImage",
+        "name"     : {
+          "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+          "en" : "Warm Springs",
+          "ja" : "Warm Springs"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
         "key" : "Caves_FmCollapsedTunnel",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u574D\u584C\u7684\u96A7\u9053",
           "en" : "Collapsed Tunnel",
@@ -7271,6 +8346,24 @@
       },
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u7406",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingBirch_GreenCleft",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingBirch_GreenCleft__CardImage",
+        "name"     : {
+          "zh" : "\u7FE0\u8272\u88C2\u9699",
+          "en" : "Green Cleft",
+          "ja" : "Green Cleft"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
         "en" : "Action: Clear",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
       }
@@ -7349,6 +8442,60 @@
     },
     {
       "source" : {
+        "key" : "ClearingPine_GoatValley",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingBirch_GreenCleft__CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u7F8A\u5E7D\u8C37",
+          "en" : "Goat Valley",
+          "ja" : "Goat Valley"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_SecretVale",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingPine_SecretVale__CardImage",
+        "name"     : {
+          "zh" : "\u79D8\u5883\u5E7D\u8C37",
+          "en" : "Secret Vale",
+          "ja" : "Secret Vale"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_WoundedGorge",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_TreacherousCliffs__CardImage",
+        "name"     : {
+          "zh" : "\u4F24\u75D5\u5CE1\u8C37",
+          "en" : "Wounded Gorge",
+          "ja" : "Wounded Gorge"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
         "key" : "GroveAlder_AlderGrove",
         "type" : "CardData",
         "CardType" : 8,
@@ -7421,6 +8568,24 @@
     },
     {
       "source" : {
+        "key" : "GroveBirch_BirchRavine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "GuideEntry__GE_NorthernWoods__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u6866\u6797\u6DF1\u58D1",
+          "en" : "Birch Ravine",
+          "ja" : "Birch Ravine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
         "key" : "GroveOak_BoulderGrove",
         "type" : "CardData",
         "CardType" : 8,
@@ -7460,7 +8625,7 @@
         "key" : "GroveOak_MossyGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u82D4\u7EFF\u6797\u5730",
           "en" : "Mossy Grove",
@@ -7478,7 +8643,7 @@
         "key" : "GroveOak_MuddyGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u6CDE\u6797\u5730",
           "en" : "Muddy Grove",
@@ -7568,7 +8733,7 @@
         "key" : "GroveOak_PrimevalWoods",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u539F\u521D\u68EE\u6797",
           "en" : "Primeval Woods",
@@ -7586,7 +8751,7 @@
         "key" : "GroveOak_SacredGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_SacredGrove__CardImage",
+        "icon"     : "GuideEntry__GE_SacredOak__OverrideIllustration",
         "name"     : {
           "zh" : "\u795E\u5723\u4E4B\u68EE",
           "en" : "Sacred Grove",
@@ -7676,7 +8841,7 @@
         "key" : "GrovePine_RockyPines",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5CA9\u810A\u677E\u6797",
           "en" : "Rocky Pines",
@@ -7694,7 +8859,7 @@
         "key" : "GrovePine_SlopedGrove",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u5761\u9053\u6797\u5730",
           "en" : "Sloped Grove",
@@ -7705,6 +8870,42 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u7406",
         "en" : "Action: Clear",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u30AF\u30EA\u30A2"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Permasnow_Icewall",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Permasnow_Icewall__CardImage",
+        "name"     : {
+          "zh" : "\u51B0\u96EA\u9AD8\u5899",
+          "en" : "Icewall",
+          "ja" : "Icewall"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Permasnow_SnowyPass",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Permasnow_Snowfields__CardImage",
+        "name"     : {
+          "zh" : "\u96EA\u5CAD\u9698\u53E3",
+          "en" : "Snowy Pass",
+          "ja" : "Snowy Pass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
       }
     },
     {
@@ -7820,7 +9021,7 @@
         "key" : "River_ClearingAlder_ReedPool",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ReedPatch__CardImage",
+        "icon"     : "GuideEntry__GE_ReedPatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u82A6\u82C7\u6C60\u5858",
           "en" : "Reed Pool",
@@ -7849,6 +9050,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u7406",
         "en" : "Action: Clear",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u30AF\u30EA\u30A2"
+      }
+    },
+    {
+      "source" : {
+        "key" : "River_ClearingPine_HiddenLake",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__River_ClearingPine_HiddenLake__CardImage",
+        "name"     : {
+          "zh" : "\u9690\u79D8\u6E56\u6CCA",
+          "en" : "Hidden Lake",
+          "ja" : "Hidden Lake"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
       }
     },
     {
@@ -8015,6 +9234,24 @@
     },
     {
       "source" : {
+        "key" : "River_GrovePine_RiverCanyon",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__River_GrovePine_RiverCanyon__CardImage",
+        "name"     : {
+          "zh" : "\u5E7D\u6DF1\u6CB3\u8C37",
+          "en" : "River Canyon",
+          "ja" : "River Canyon"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
         "key" : "River_GrovePine_RiverPass",
         "type" : "CardData",
         "CardType" : 8,
@@ -8090,7 +9327,7 @@
         "key" : "River_ThicketAlder_HagSwamp",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CharacterPerk__Pk_5_26_SwampStart__PerkIcon",
+        "icon"     : "GuideEntry__GE_AlderWetlands__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6CBC\u6CFD",
           "en" : "Hag Swamp",
@@ -8234,7 +9471,7 @@
         "key" : "ThicketOak_LostWoods",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u8FF7\u6797\u5E7D\u5F84",
           "en" : "Lost Woods",
@@ -8270,7 +9507,7 @@
         "key" : "ThicketOak_MuddyWay",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u6CDE\u5C0F\u5F84",
           "en" : "Muddy Way",
@@ -8324,7 +9561,7 @@
         "key" : "ThicketOak_WhisperingThicket",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__GroveOak_MossyGrove__CardImage",
+        "icon"     : "GuideEntry__GE_OakWoods__OverrideIllustration",
         "name"     : {
           "zh" : "\u7D6E\u8BED\u98CE\u6797",
           "en" : "Whispering Thicket",
@@ -8378,7 +9615,7 @@
         "key" : "ThicketPine_PineSlopesQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u677E\u6797\u5761\u5730",
           "en" : "Pine Slopes",
@@ -8389,6 +9626,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u7406",
         "en" : "Action: Clear",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u53D6\u308A\u9664\u304F"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Rubble",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u788E\u77F3",
+          "en" : "Rubble",
+          "ja" : "Rubble"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASort",
+        "en" : "Action: Sort",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASort"
       }
     },
     {
@@ -8755,7 +10010,7 @@
       "source" : {
         "key" : "Pk_5_14_OldHollowStart",
         "type" : "CharacterPerk",
-        "icon" : "CardData__ClearingPine_DampHollow__CardImage",
+        "icon" : "CardData__ClearingBirch_CaveHollow__CardImage",
         "name" : {
           "zh" : "\u53E4\u65E7\u5BC2\u8C37\u5F00\u5C40",
           "en" : "Old Hollow Start",
@@ -8806,7 +10061,7 @@
       "source" : {
         "key" : "Pk_5_26_SwampStart",
         "type" : "CharacterPerk",
-        "icon" : "CharacterPerk__Pk_5_26_SwampStart__PerkIcon",
+        "icon" : "GuideEntry__GE_AlderWetlands__OverrideIllustration",
         "name" : {
           "zh" : "\u6CBC\u6CFD\u5F00\u5C40",
           "en" : "Swamp Start",
@@ -8821,6 +10076,42 @@
     }
   ],
   "_useFor"                         : [
+    {
+      "source" : {
+        "key" : "Bp_Blackstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Blackstone__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3",
+          "en" : "Blackstone",
+          "ja" : "Blackstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_BlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3\u77FF",
+          "en" : "Blackstone Mine",
+          "ja" : "Blackstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
     {
       "source" : {
         "key" : "Bp_Cabin",
@@ -8862,7 +10153,7 @@
         "key" : "Bp_CopperMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u94DC\u77FF\u4E95",
           "en" : "Copper Mine",
@@ -8880,11 +10171,47 @@
         "key" : "Bp_FlintMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u71E7\u77F3\u77FF\u4E95",
           "en" : "Flint Mine",
           "ja" : "\u706B\u6253\u77F3\u9271\u5C71"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_GoldMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77FF",
+          "en" : "Gold Mine",
+          "ja" : "Gold Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Goldstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Goldstone__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77F3",
+          "en" : "Goldstone",
+          "ja" : "Goldstone"
         }
       },
       "description" : {
@@ -8949,6 +10276,24 @@
     },
     {
       "source" : {
+        "key" : "Bp_IronMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF",
+          "en" : "Iron Mine",
+          "ja" : "Iron Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_MetalBar",
         "type" : "CardData",
         "CardType" : 7,
@@ -9003,14 +10348,14 @@
     },
     {
       "source" : {
-        "key" : "Bp_ProcessIronSlag",
+        "key" : "Bp_RedStone",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__BogIronCrushed__CardImage",
+        "icon"     : "CardData__Bp_RedStone__CardImage",
         "name"     : {
-          "zh" : "\u5904\u7406\u94C1\u6E23",
-          "en" : "Process Iron Slag",
-          "ja" : "Process Iron Slag"
+          "zh" : "\u7EA2\u77F3",
+          "en" : "Redstone",
+          "ja" : "Redstone"
         }
       },
       "description" : {
@@ -9047,6 +10392,42 @@
           "zh" : "\u5927\u77F3\u81FC",
           "en" : "Saddle Quern",
           "ja" : "\u30B5\u30C9\u30EB\u30AB\u30FC\u30F3"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Silverstone",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Silverstone__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3",
+          "en" : "Silverstone",
+          "ja" : "Silverstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_SilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3\u77FF",
+          "en" : "Silverstone Mine",
+          "ja" : "Silverstone Mine"
         }
       },
       "description" : {
@@ -9528,7 +10909,7 @@
         "key" : "Bp_WitchStoneMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u4E95",
           "en" : "Witchstone Mine",
@@ -9637,7 +11018,7 @@
         "type" : "CardData",
         "CardType" : 7,
         "name"     : {
-          "zh" : "Honey",
+          "zh" : "\u8702\u871C",
           "en" : "Honey",
           "ja" : "Honey"
         }
@@ -10154,6 +11535,24 @@
     },
     {
       "source" : {
+        "key" : "Bp_ToolOrWeapon_Pliers_Metal",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u94B3\u5B50",
+          "en" : "Pliers",
+          "ja" : "Pliers"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_ToolOrWeapon_Shovel_Metal",
         "type" : "CardData",
         "CardType" : 7,
@@ -10567,10 +11966,82 @@
     },
     {
       "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Blackstone Mine (East)",
+          "ja" : "New Blackstone Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5317\uFF09",
+          "en" : "New Blackstone Mine (North)",
+          "ja" : "New Blackstone Mine (North)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5357\uFF09",
+          "en" : "New Blackstone Mine (South)",
+          "ja" : "New Blackstone Mine (South)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationBlackstoneMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u897F\uFF09",
+          "en" : "New Blackstone Mine (West)",
+          "ja" : "New Blackstone Mine (West)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Imp_MineConstructionLocationCopperMineEast",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u4E1C\uFF09",
           "en" : "New Copper Mine (East)",
@@ -10588,7 +12059,7 @@
         "key" : "Imp_MineConstructionLocationCopperMineNorth",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5317\uFF09",
           "en" : "New Copper Mine (North)",
@@ -10606,7 +12077,7 @@
         "key" : "Imp_MineConstructionLocationCopperMineSouth",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5357\uFF09",
           "en" : "New Copper Mine (South)",
@@ -10624,7 +12095,7 @@
         "key" : "Imp_MineConstructionLocationCopperMineWest",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u897F\uFF09",
           "en" : "New Copper Mine (West)",
@@ -10642,7 +12113,7 @@
         "key" : "Imp_MineConstructionLocationFlintMineEast",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
           "en" : "New Flint Mine (East)",
@@ -10660,7 +12131,7 @@
         "key" : "Imp_MineConstructionLocationFlintMineNorth",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
           "en" : "New Flint Mine (North)",
@@ -10678,7 +12149,7 @@
         "key" : "Imp_MineConstructionLocationFlintMineSouth",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
           "en" : "New Flint Mine (South)",
@@ -10696,7 +12167,7 @@
         "key" : "Imp_MineConstructionLocationFlintMineWest",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
           "en" : "New Flint Mine (West)",
@@ -10711,10 +12182,226 @@
     },
     {
       "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Gold Mine (East)",
+          "ja" : "New Gold Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u5317\uFF09",
+          "en" : "New Gold Mine (North)",
+          "ja" : "New Gold Mine (North)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u5357\uFF09",
+          "en" : "New Gold Mine (South)",
+          "ja" : "New Gold Mine (South)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationGoldMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u91D1\u77FF\uFF08\u897F\uFF09",
+          "en" : "New Gold Mine (West)",
+          "ja" : "New Gold Mine (West)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationIronMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94C1\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Iron Mine (East)",
+          "ja" : "New Iron Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationIronMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94C1\u77FF\uFF08\u5317\uFF09",
+          "en" : "New Iron Mine (North)",
+          "ja" : "New Iron Mine (North)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationIronMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94C1\u77FF\uFF08\u5357\uFF09",
+          "en" : "New Iron Mine (South)",
+          "ja" : "New Iron Mine (South)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationIronMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94C1\u77FF\uFF08\u897F\uFF09",
+          "en" : "New Iron Mine (West)",
+          "ja" : "New Iron Mine (West)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineEast",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u4E1C\uFF09",
+          "en" : "New Silverstone Mine (East)",
+          "ja" : "New Silverstone Mine (East)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineNorth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5317\uFF09",
+          "en" : "New Silverstone Mine (North)",
+          "ja" : "New Silverstone Mine (North)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineSouth",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5357\uFF09",
+          "en" : "New Silverstone Mine (South)",
+          "ja" : "New Silverstone Mine (South)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Imp_MineConstructionLocationSilverstoneMineWest",
+        "type" : "CardData",
+        "CardType" : 10,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u897F\uFF09",
+          "en" : "New Silverstone Mine (West)",
+          "ja" : "New Silverstone Mine (West)"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Imp_MineConstructionLocationWitchstoneMineEast",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
           "en" : "New Witchstone Mine (East)",
@@ -10732,7 +12419,7 @@
         "key" : "Imp_MineConstructionLocationWitchstoneMineNorth",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
           "en" : "New Witchstone Mine (North)",
@@ -10750,7 +12437,7 @@
         "key" : "Imp_MineConstructionLocationWitchstoneMineSouth",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
           "en" : "New Witchstone Mine (South)",
@@ -10768,7 +12455,7 @@
         "key" : "Imp_MineConstructionLocationWitchstoneMineWest",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
           "en" : "New Witchstone Mine (West)",
@@ -10894,7 +12581,7 @@
         "key" : "Imp_SaunaStove",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -10912,7 +12599,7 @@
         "key" : "Imp_Windows",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_Windows__CardImage",
+        "icon"     : "GuideEntry__GE_SanctuaryAndIndoorLife__OverrideIllustration",
         "name"     : {
           "zh" : "\u7A97\u6237",
           "en" : "Windows",
@@ -10930,7 +12617,7 @@
         "key" : "NettleStemsDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettleStemsDried__CardImage",
+        "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u8368\u9EBB\u830E",
           "en" : "Dried Nettle Stems",
@@ -10948,7 +12635,7 @@
         "key" : "NettleStemsFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettleStemsDried__CardImage",
+        "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u8368\u9EBB\u830E",
           "en" : "Fresh Nettle Stems",
@@ -11002,7 +12689,7 @@
         "key" : "WheatGrainsRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_WheatGrains__CardImage",
+        "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u7C92",
           "en" : "Wheat Grains",
@@ -11020,7 +12707,7 @@
         "key" : "WheatMaltedWheat",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_WheatGrains__CardImage",
+        "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u9EA6\u82BD",
           "en" : "Malted Wheat",
@@ -11038,7 +12725,7 @@
         "key" : "NettleLeavesBlanchedBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u712F\u8368\u9EBB",
           "en" : "Blanched Nettles",
@@ -11056,7 +12743,7 @@
         "key" : "TurnrootBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "NPCCharacterPerk__PartnerPerk_KnowledgeFarmer__PerkIcon",
+        "icon"     : "GuideEntry__GE_MashedTurnroot__OverrideIllustration",
         "name"     : {
           "zh" : "\u716E\u7FFB\u6839",
           "en" : "Boiled Turnroot",
@@ -11071,10 +12758,28 @@
     },
     {
       "source" : {
+        "key" : "LichenDried",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Lichen__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5E72\u5730\u8863",
+          "en" : "Dried Lichen",
+          "ja" : "Dried Lichen"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
+      }
+    },
+    {
+      "source" : {
         "key" : "NettleLeavesRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u8368\u9EBB\u53F6",
           "en" : "Nettle Leaves",
@@ -11146,7 +12851,7 @@
         "key" : "JuniperberriesFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperBerriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_JuniperBerries__OverrideIllustration",
         "name"     : {
           "zh" : "\u675C\u677E\u5B50",
           "en" : "Juniper Berries",
@@ -11182,7 +12887,7 @@
         "key" : "SpringberriesFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpringberriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_Springberries__OverrideIllustration",
         "name"     : {
           "zh" : "\u6625\u8393",
           "en" : "Springberries",
@@ -11308,7 +13013,7 @@
         "key" : "HeatherFlowersDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HeatherFlowersDried__CardImage",
+        "icon"     : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u71E5\u7684\u5E1A\u77F3\u5357\u82B1",
           "en" : "Dry Heather Flowers",
@@ -11326,7 +13031,7 @@
         "key" : "JuniperberriesRoasted",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperBerriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_JuniperBerries__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u675C\u677E\u5B50",
           "en" : "Roasted Juniper Berries",
@@ -11344,7 +13049,7 @@
         "key" : "SpiritMushroomsDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpiritMushroomsDried__CardImage",
+        "icon"     : "GuideEntry__GE_MatureSpiritMushrooms__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u7075\u9B42\u83C7",
           "en" : "Dry Spirit Mushrooms",
@@ -11362,7 +13067,7 @@
         "key" : "WildGarlicDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Bp_Fungicide__CardImage",
+        "icon"     : "GuideEntry__GE_PreparedWildGarlic__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u91CE\u849C",
           "en" : "Dried Wild Garlic",
@@ -11398,7 +13103,7 @@
         "key" : "WolfsbaneDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "SpiceTag__Spice_WolfsbanePowder__CustomSpiceIcon",
+        "icon"     : "GuideEntry__GE_DryWolfsbane__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u4E4C\u5934",
           "en" : "Dry Wolfsbane",
@@ -11409,6 +13114,42 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u78E8\u308A\u6F70\u3059"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Blackstone",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Blackstone__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3",
+          "en" : "Blackstone",
+          "ja" : "Blackstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
+      }
+    },
+    {
+      "source" : {
+        "key" : "BlackstoneSlag",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__BlackstoneSlag__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3\u77FF\u6E23",
+          "en" : "Blackstone Slag",
+          "ja" : "Blackstone Slag"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
       }
     },
     {
@@ -11665,6 +13406,24 @@
     },
     {
       "source" : {
+        "key" : "Blank_MetalPliers",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "Metal Pliers Blank",
+          "en" : "Metal Pliers Blank",
+          "ja" : "Metal Pliers Blank"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASmith",
+        "en" : "Action: Smith",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
+      }
+    },
+    {
+      "source" : {
         "key" : "Blank_MetalRynd",
         "type" : "CardData",
         "CardType" : 0,
@@ -11877,23 +13636,6 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u58CA\u3059"
-      }
-    },
-    {
-      "source" : {
-        "key" : "BoneSplinters",
-        "type" : "CardData",
-        "CardType" : 0,
-        "name"     : {
-          "zh" : "\u9AA8\u5934\u788E\u7247",
-          "en" : "Bone Splinters",
-          "ja" : "\u9AA8\u306E\u7834\u7247"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
-        "en" : "Action: Grind",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u3059\u308A\u6F70\u3059"
       }
     },
     {
@@ -12258,6 +14000,42 @@
     },
     {
       "source" : {
+        "key" : "Flint",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_FlintBlessing__CardImage",
+        "name"     : {
+          "zh" : "\u71E7\u77F3",
+          "en" : "Flint",
+          "ja" : "\u706B\u6253\u77F3"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "en" : "Action: Crush",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Goldstone",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_Goldstone__CardImage",
+        "name"     : {
+          "zh" : "Goldstone",
+          "en" : "Goldstone",
+          "ja" : "Goldstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "en" : "Action: Crush",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
+      }
+    },
+    {
+      "source" : {
         "key" : "Greenstone",
         "type" : "CardData",
         "CardType" : 0,
@@ -12279,7 +14057,7 @@
         "key" : "GreenstoneSlag",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__GreenstoneSlag__CardImage",
+        "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
         "name"     : {
           "zh" : "\u7EFF\u7089\u77F3",
           "en" : "Greenstone Slag",
@@ -12297,7 +14075,7 @@
         "key" : "IronBloom",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__IronBloom__CardImage",
+        "icon"     : "GuideEntry__GE_IronBloom__OverrideIllustration",
         "name"     : {
           "zh" : "\u5757\u70BC\u94C1",
           "en" : "Iron Bloom",
@@ -12312,10 +14090,28 @@
     },
     {
       "source" : {
+        "key" : "IronSlag",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u94C1\u6E23",
+          "en" : "Iron Slag",
+          "ja" : "Iron Slag"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
+      }
+    },
+    {
+      "source" : {
         "key" : "MetalBarFinished",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+        "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
         "name"     : {
           "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u952D",
           "en" : "Heated Metal Bar",
@@ -12333,7 +14129,7 @@
         "key" : "MetalBarUnfinished",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+        "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
         "name"     : {
           "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
           "en" : "Unfinished Metal Bar",
@@ -12423,7 +14219,7 @@
         "key" : "MudPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MudPile__CardImage",
+        "icon"     : "GuideEntry__GE_MudPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u5806",
           "en" : "Mud Pile",
@@ -12434,6 +14230,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u5236\u4F5C\u7C98\u571F",
         "en" : "Action: Make Clay",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u7C98\u571F\u3092\u4F5C\u308B"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Redstone",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_RedStone__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3",
+          "en" : "Redstone",
+          "ja" : "Redstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "en" : "Action: Crush",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
       }
     },
     {
@@ -12798,10 +14612,46 @@
     },
     {
       "source" : {
+        "key" : "Silverstone",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_Silverstone__CardImage",
+        "name"     : {
+          "zh" : "Silverstone",
+          "en" : "Silverstone",
+          "ja" : "Silverstone"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "en" : "Action: Crush",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
+      }
+    },
+    {
+      "source" : {
+        "key" : "SilverstoneSlag",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__SilverstoneSlag__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3\u77FF\u6E23",
+          "en" : "Silverstone Slag",
+          "ja" : "Silverstone Slag"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "en" : "Action: Grind",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
+      }
+    },
+    {
+      "source" : {
         "key" : "Sinew",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Sinew__CardImage",
+        "icon"     : "GuideEntry__GE_PoundedSinew__OverrideIllustration",
         "name"     : {
           "zh" : "\u808C\u8171",
           "en" : "Sinew",
@@ -12819,7 +14669,7 @@
         "key" : "StoneHeavy",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__StoneHeavy__CardImage",
+        "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
         "name"     : {
           "zh" : "\u5927\u77F3\u5757",
           "en" : "Heavy Stone",
@@ -12837,7 +14687,7 @@
         "key" : "Witchstone",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Witchstone__CardImage",
+        "icon"     : "GuideEntry__GE_Witchstone__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DEB\u77F3",
           "en" : "Witchstone",
@@ -12855,7 +14705,7 @@
         "key" : "WitchstoneDead",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WitchstoneDead__CardImage",
+        "icon"     : "GuideEntry__GE_DeadWitchstone__OverrideIllustration",
         "name"     : {
           "zh" : "\u8870\u8D25\u5DEB\u77F3",
           "en" : "Dead Witchstone",
@@ -13302,6 +15152,24 @@
     },
     {
       "source" : {
+        "key" : "ToolOrWeapon_Pliers_Metal",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u94B3\u5B50",
+          "en" : "Pliers",
+          "ja" : "Pliers"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASmith",
+        "en" : "Action: Smith",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
+      }
+    },
+    {
+      "source" : {
         "key" : "ToolOrWeapon_Scythe_Metal",
         "type" : "CardData",
         "CardType" : 0,
@@ -13388,6 +15256,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u78E8\u5229",
         "en" : "Action: Sharpen",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u7814\u3050"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Sling",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_Sling__CardImage",
+        "name"     : {
+          "zh" : "Sling",
+          "en" : "Sling",
+          "ja" : "Sling"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ATrain",
+        "en" : "Action: Train",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATrain"
       }
     },
     {
@@ -13503,7 +15389,7 @@
         "key" : "LQ_BillberryWineFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51B0\u51BB\u8D8A\u6A58\u9152",
           "en" : "Frozen Billberry Wine",
@@ -13521,7 +15407,7 @@
         "key" : "LQ_BirchWineFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51BB\u7ED3\u7684\u767D\u6866\u9152",
           "en" : "Frozen Birch Wine",
@@ -13539,7 +15425,7 @@
         "key" : "LQ_HoneyMeadFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51B0\u51BB\u8702\u871C\u9152",
           "en" : "Frozen Mead",
@@ -13557,7 +15443,7 @@
         "key" : "LQ_RyeAleFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51B0\u51BB\u9ED1\u9EA6\u827E\u5C14\u5564\u9152",
           "en" : "Frozen Rye Ale",
@@ -13575,7 +15461,7 @@
         "key" : "LQ_SpringberryWineFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51B0\u51BB\u6625\u8393\u9152",
           "en" : "Frozen Springberry Wine",
@@ -13593,7 +15479,7 @@
         "key" : "LQ_WheatAleFrozen",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u51B0\u51BB\u5C0F\u9EA6\u827E\u5C14\u5564\u9152",
           "en" : "Frozen Wheat Ale",
@@ -13629,7 +15515,7 @@
         "key" : "KilnExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u7A91\u7089",
           "en" : "Kiln",
@@ -13647,7 +15533,7 @@
         "key" : "OvenExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u7BB1",
           "en" : "Oven",
@@ -13701,7 +15587,7 @@
         "key" : "HagPondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
           "en" : "Frozen Hag Pond",
@@ -13719,7 +15605,7 @@
         "key" : "IceHolePond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -13737,7 +15623,7 @@
         "key" : "IceHoleRiver",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -13755,7 +15641,7 @@
         "key" : "PondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Pond__SeasonsArt-WinterArt-CardImage",
+        "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
           "en" : "Frozen Pond",
@@ -13826,7 +15712,7 @@
         "key" : "WitchstoneVein",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__WitchstoneVein__CardImage",
+        "icon"     : "GuideEntry__GE_WitchstoneVeins__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u8109",
           "en" : "Witchstone Vein",
@@ -13844,7 +15730,7 @@
         "key" : "WitchstoneVeinInfinite",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__WitchstoneVein__CardImage",
+        "icon"     : "GuideEntry__GE_WitchstoneVeins__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u8109",
           "en" : "Witchstone Vein",
@@ -14585,7 +16471,7 @@
         "key" : "Imp_SaunaStove",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -14615,7 +16501,7 @@
           "key" : "StoneHeavy",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__StoneHeavy__CardImage",
+          "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
           "name"     : {
             "zh" : "\u5927\u77F3\u5757",
             "en" : "Heavy Stone",
@@ -14827,6 +16713,16 @@
   ],
   "_existInEnv"                     : [
     {
+      "key" : "Env_MineConstructionLocationBlackstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u9ED1\u77F3\u77FF",
+        "en" : "Blackstone Mine",
+        "ja" : "Blackstone Mine"
+      }
+    },
+    {
       "key" : "Env_MineConstructionLocationCopperMine",
       "type" : "CardData",
       "CardType" : 4,
@@ -14844,6 +16740,86 @@
         "zh" : "\u71E7\u77F3\u77FF\u4E95",
         "en" : "Flint Mine",
         "ja" : "\u706B\u6253\u77F3\u9271\u5C71"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionLocationGoldMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u91D1\u77FF",
+        "en" : "Gold Mine",
+        "ja" : "Gold Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionLocationGreenstoneBlackstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u7EFF\u77F3-\u9ED1\u77F3\u77FF",
+        "en" : "Greenstone-Blackstone Mine",
+        "ja" : "Greenstone-Blackstone Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionLocationGreenstoneSilverstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u7EFF\u77F3-\u94F6\u77F3\u77FF",
+        "en" : "Greenstone-Silverstone Mine",
+        "ja" : "Greenstone-Silverstone Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionLocationIronMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u94C1\u77FF",
+        "en" : "Iron Mine",
+        "ja" : "Iron Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionLocationRedstoneGreenstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u7EA2\u77F3-\u7EFF\u77F3\u77FF",
+        "en" : "Redstone-Greenstone Mine",
+        "ja" : "Redstone-Greenstone Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionLocationRedstoneSilverstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u7EA2\u77F3-\u94F6\u77F3\u77FF",
+        "en" : "Redstone-Silverstone Mine",
+        "ja" : "Redstone-Silverstone Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionLocationSilverstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u94F6\u77F3\u77FF",
+        "en" : "Silverstone Mine",
+        "ja" : "Silverstone Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionLocationWitchstoneGoldstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u5DEB\u77F3-\u91D1\u77F3\u77FF",
+        "en" : "Witchstone-Goldstone Mine",
+        "ja" : "Witchstone-Goldstone Mine"
       }
     },
     {
@@ -14874,6 +16850,66 @@
         "zh" : "\u71E7\u77F3\u77FF\u4E95",
         "en" : "Flint Mine",
         "ja" : "\u706B\u6253\u77F3\u9271\u5C71"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionStartingPointGreenstoneBlackstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u7EFF\u77F3-\u9ED1\u77F3\u77FF",
+        "en" : "Greenstone-Blackstone Mine",
+        "ja" : "Greenstone-Blackstone Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionStartingPointGreenstoneSilverstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u7EFF\u77F3-\u94F6\u77F3\u77FF",
+        "en" : "Greenstone-Silverstone Mine",
+        "ja" : "Greenstone-Silverstone Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionStartingPointIronMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u94C1\u77FF",
+        "en" : "Iron Mine",
+        "ja" : "Iron Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionStartingPointRedstoneGreenstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u7EA2\u77F3-\u7EFF\u77F3\u77FF",
+        "en" : "Redstone-Greenstone Mine",
+        "ja" : "Redstone-Greenstone Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionStartingPointRedstoneSilverstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u7EA2\u77F3-\u94F6\u77F3\u77FF",
+        "en" : "Redstone-Silverstone Mine",
+        "ja" : "Redstone-Silverstone Mine"
+      }
+    },
+    {
+      "key" : "Env_MineConstructionStartingPointWitchstoneGoldstoneMine",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u5DEB\u77F3-\u91D1\u77F3\u77FF",
+        "en" : "Witchstone-Goldstone Mine",
+        "ja" : "Witchstone-Goldstone Mine"
       }
     },
     {
@@ -14911,7 +16947,7 @@
       "key" : "Env_DeathCrack_EntranceTunnel",
       "type" : "CardData",
       "CardType" : 4,
-      "icon"     : "CardData__Env_DeathCrack_EntranceTunnel__CardImage",
+      "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
       "name"     : {
         "zh" : "\u5165\u53E3\u96A7\u6D1E",
         "en" : "Entrance Tunnel",
@@ -14922,7 +16958,7 @@
       "key" : "Env_DeathCrack_OuterChamber",
       "type" : "CardData",
       "CardType" : 4,
-      "icon"     : "CardData__Caves_FlintSett__CardImage",
+      "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
       "name"     : {
         "zh" : "\u5916\u5385\u6D1E\u5BA4",
         "en" : "Outer Chamber",
@@ -15243,34 +17279,14 @@
       }
     },
     {
-      "key" : "HearthAwakened",
-      "type" : "CardData",
-      "CardType" : 2,
-      "name"     : {
-        "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-        "en" : "Awakened Hearth",
-        "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-      }
-    },
-    {
       "key" : "KilnExtinguished",
       "type" : "CardData",
       "CardType" : 2,
-      "icon"     : "CardData__KilnExtinguished__CardImage",
+      "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
       "name"     : {
         "zh" : "\u7A91\u7089",
         "en" : "Kiln",
         "ja" : "\u7AAF"
-      }
-    },
-    {
-      "key" : "NOT_USED_HearthAwakenedExtinguished",
-      "type" : "CardData",
-      "CardType" : 2,
-      "name"     : {
-        "zh" : "\u5524\u9192\u7684\u706B\u7089",
-        "en" : "Awakened Hearth",
-        "ja" : "\u706B\u3092\u3064\u3051\u306A\u304A\u3057\u305F\u7089\u8FBA"
       }
     },
     {
@@ -15287,7 +17303,7 @@
       "key" : "OvenExtinguished",
       "type" : "CardData",
       "CardType" : 2,
-      "icon"     : "CardData__KilnExtinguished__CardImage",
+      "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
       "name"     : {
         "zh" : "\u70E4\u7BB1",
         "en" : "Oven",

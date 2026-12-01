@@ -10,6 +10,8 @@
     "en" : "Lowers wellbeing.",
     "ja" : "\u5E78\u798F\u5EA6\u3092\u4E0B\u3052\u308B"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -42,7 +44,7 @@
         "ja" : "\u8EFD\u5EA6\u306E\u7159\u66DD\u9732"
       },
       "Icon"     : {
-        "FileName" : "GameStat__LungCapacity__DefaultStatusIcon"
+        "FileName" : "GameStat__Depth__DefaultStatusIcon"
       },
       "ValueRange" : {
         "m_X" : 5,
@@ -53,7 +55,7 @@
           "Stat" : {
             "key" : "Wellbeing",
             "type" : "GameStat",
-            "icon" : "GameStat__Gratification__FeedbackInfo-Icon",
+            "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 3456.0,
             "name" : {
@@ -62,7 +64,9 @@
               "ja" : "\u5E78\u798F\u5EA6"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -1.0,
             "y" : -1.0
           }
@@ -82,7 +86,7 @@
         "ja" : "\u4E2D\u5EA6\u306E\u7159\u66DD\u9732"
       },
       "Icon"     : {
-        "FileName" : "GameStat__LungCapacity__DefaultStatusIcon"
+        "FileName" : "GameStat__Depth__DefaultStatusIcon"
       },
       "ValueRange" : {
         "m_X" : 9,
@@ -93,7 +97,7 @@
           "Stat" : {
             "key" : "Wellbeing",
             "type" : "GameStat",
-            "icon" : "GameStat__Gratification__FeedbackInfo-Icon",
+            "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 3456.0,
             "name" : {
@@ -102,7 +106,9 @@
               "ja" : "\u5E78\u798F\u5EA6"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -2.0,
             "y" : -2.0
           }
@@ -122,7 +128,7 @@
         "ja" : "\u91CD\u5EA6\u306E\u7159\u66DD\u9732"
       },
       "Icon"     : {
-        "FileName" : "GameStat__LungCapacity__DefaultStatusIcon"
+        "FileName" : "GameStat__Depth__DefaultStatusIcon"
       },
       "ValueRange" : {
         "m_X" : 13,
@@ -133,7 +139,7 @@
           "Stat" : {
             "key" : "Wellbeing",
             "type" : "GameStat",
-            "icon" : "GameStat__Gratification__FeedbackInfo-Icon",
+            "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 3456.0,
             "name" : {
@@ -142,7 +148,9 @@
               "ja" : "\u5E78\u798F\u5EA6"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -3.0,
             "y" : -3.0
           }
@@ -162,7 +170,7 @@
         "ja" : "\u6DF1\u523B\u306A\u7159\u66DD\u9732"
       },
       "Icon"     : {
-        "FileName" : "GameStat__LungCapacity__DefaultStatusIcon"
+        "FileName" : "GameStat__Depth__DefaultStatusIcon"
       },
       "ValueRange" : {
         "m_X" : 17,
@@ -173,7 +181,7 @@
           "Stat" : {
             "key" : "Wellbeing",
             "type" : "GameStat",
-            "icon" : "GameStat__Gratification__FeedbackInfo-Icon",
+            "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 3456.0,
             "name" : {
@@ -182,7 +190,9 @@
               "ja" : "\u5E78\u798F\u5EA6"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -6.0,
             "y" : -6.0
           }
@@ -263,10 +273,32 @@
     },
     {
       "source" : {
+        "key" : "MineConstructionLocationBlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3\u77FF",
+          "en" : "Blackstone Mine",
+          "ja" : "Blackstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
         "key" : "MineConstructionLocationCopperMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u94DC\u77FF\u4E95",
           "en" : "Copper Mine",
@@ -288,7 +320,7 @@
         "key" : "MineConstructionLocationFlintMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u71E7\u77F3\u77FF\u4E95",
           "en" : "Flint Mine",
@@ -307,10 +339,186 @@
     },
     {
       "source" : {
+        "key" : "MineConstructionLocationGoldMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77FF",
+          "en" : "Gold Mine",
+          "ja" : "Gold Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationGreenstoneBlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EFF\u77F3-\u9ED1\u77F3\u77FF",
+          "en" : "Greenstone-Blackstone Mine",
+          "ja" : "Greenstone-Blackstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationGreenstoneSilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EFF\u77F3-\u94F6\u77F3\u77FF",
+          "en" : "Greenstone-Silverstone Mine",
+          "ja" : "Greenstone-Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationIronMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF",
+          "en" : "Iron Mine",
+          "ja" : "Iron Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationRedstoneGreenstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3-\u7EFF\u77F3\u77FF",
+          "en" : "Redstone-Greenstone Mine",
+          "ja" : "Redstone-Greenstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationRedstoneSilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3-\u94F6\u77F3\u77FF",
+          "en" : "Redstone-Silverstone Mine",
+          "ja" : "Redstone-Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationSilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3\u77FF",
+          "en" : "Silverstone Mine",
+          "ja" : "Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationWitchstoneGoldstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u5DEB\u77F3-\u91D1\u77F3\u77FF",
+          "en" : "Witchstone-Goldstone Mine",
+          "ja" : "Witchstone-Goldstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
         "key" : "MineConstructionLocationWitchstoneMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u4E95",
           "en" : "Witchstone Mine",
@@ -332,7 +540,7 @@
         "key" : "MineConstructionStartingPointCopperMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u94DC\u77FF\u4E95",
           "en" : "Copper Mine",
@@ -354,7 +562,7 @@
         "key" : "MineConstructionStartingPointFlintMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u71E7\u77F3\u77FF\u4E95",
           "en" : "Flint Mine",
@@ -373,10 +581,142 @@
     },
     {
       "source" : {
+        "key" : "MineConstructionStartingPointGreenstoneBlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EFF\u77F3-\u9ED1\u77F3\u77FF",
+          "en" : "Greenstone-Blackstone Mine",
+          "ja" : "Greenstone-Blackstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionStartingPointGreenstoneSilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EFF\u77F3-\u94F6\u77F3\u77FF",
+          "en" : "Greenstone-Silverstone Mine",
+          "ja" : "Greenstone-Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionStartingPointIronMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF",
+          "en" : "Iron Mine",
+          "ja" : "Iron Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionStartingPointRedstoneGreenstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3-\u7EFF\u77F3\u77FF",
+          "en" : "Redstone-Greenstone Mine",
+          "ja" : "Redstone-Greenstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionStartingPointRedstoneSilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3-\u94F6\u77F3\u77FF",
+          "en" : "Redstone-Silverstone Mine",
+          "ja" : "Redstone-Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionStartingPointWitchstoneGoldstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u5DEB\u77F3-\u91D1\u77F3\u77FF",
+          "en" : "Witchstone-Goldstone Mine",
+          "ja" : "Witchstone-Goldstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
         "key" : "MineConstructionStartingPointWitchstoneMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u4E95",
           "en" : "Witchstone Mine",
@@ -505,6 +845,72 @@
     },
     {
       "source" : {
+        "key" : "Caves_BigCopperCave_InnerChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5185\u5385\u6D1E\u5BA4",
+          "en" : "Inner Chamber",
+          "ja" : "Inner Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BigCopperCave_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "Outer Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BlackCrack",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5E7D\u9ED1\u88C2\u9699",
+          "en" : "Black Crack",
+          "ja" : "Black Crack"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Caves_CaveOldHollow",
         "type" : "CardData",
         "CardType" : 8,
@@ -530,7 +936,7 @@
         "key" : "Caves_CavePineSlopes",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
         "name"     : {
           "zh" : "\u6D1E\u7A74",
           "en" : "Cave",
@@ -552,7 +958,7 @@
         "key" : "Caves_CaveRiverPass",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
         "name"     : {
           "zh" : "\u6D1E\u7A74",
           "en" : "Cave",
@@ -615,10 +1021,32 @@
     },
     {
       "source" : {
+        "key" : "Caves_CliffCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u60AC\u5D16\u6D1E\u7A74",
+          "en" : "Cliff Cave",
+          "ja" : "Cliff Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Caves_FlintSett",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u71E7\u77F3\u5DE2\u7A74",
           "en" : "Flint Sett",
@@ -640,7 +1068,7 @@
         "key" : "Caves_FmClearedTunnel",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u5DF2\u6E05\u7406\u7684\u96A7\u9053",
           "en" : "Cleared Tunnel",
@@ -662,7 +1090,7 @@
         "key" : "Caves_FmCollapsedTunnel",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u574D\u584C\u7684\u96A7\u9053",
           "en" : "Collapsed Tunnel",
@@ -684,7 +1112,7 @@
         "key" : "Caves_FmDarkTunnelNorthEast",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u9ED1\u6697\u96A7\u9053",
           "en" : "Dark Tunnel",
@@ -706,7 +1134,7 @@
         "key" : "Caves_FmDarkTunnelNorthWest",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u9ED1\u6697\u96A7\u9053",
           "en" : "Dark Tunnel",
@@ -728,7 +1156,7 @@
         "key" : "Caves_FmDarkTunnelSouthEast",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u9ED1\u6697\u96A7\u9053",
           "en" : "Dark Tunnel",
@@ -750,7 +1178,7 @@
         "key" : "Caves_FmDarkTunnelSouthWest",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u9ED1\u6697\u96A7\u9053",
           "en" : "Dark Tunnel",
@@ -772,7 +1200,7 @@
         "key" : "Caves_FmDarkTunnelWest",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u9ED1\u6697\u96A7\u9053",
           "en" : "Dark Tunnel",
@@ -794,7 +1222,7 @@
         "key" : "Caves_FmFlintclawsChamber",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u71E7\u722A\u7684\u5DE2\u7A74",
           "en" : "Flintclaw's Chamber",
@@ -838,7 +1266,7 @@
         "key" : "Caves_FmNorthernChamber",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u5317\u90E8\u6D1E\u7A74",
           "en" : "Northern Chamber",
@@ -860,7 +1288,7 @@
         "key" : "Caves_FmNorthernTunnel",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u5317\u90E8\u96A7\u9053",
           "en" : "Northern Tunnel",
@@ -882,7 +1310,7 @@
         "key" : "Caves_FmOminousTunnel",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u4E0D\u7965\u96A7\u9053",
           "en" : "Ominous Tunnel",
@@ -926,11 +1354,253 @@
         "key" : "Caves_FmSouthernTunnel",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u5357\u90E8\u96A7\u9053",
           "en" : "Southern Tunnel",
           "ja" : "\u5357\u306E\u30C8\u30F3\u30CD\u30EB"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_IceCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_IceCave__CardImage",
+        "name"     : {
+          "zh" : "\u51B0\u5C01\u6D1E\u7A74",
+          "en" : "Ice Cave",
+          "ja" : "Ice Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_IronCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF\u6D1E\u7A74",
+          "en" : "Iron Cave",
+          "ja" : "Iron Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LastCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u5C3D\u5934\u6D1E\u7A74",
+          "en" : "Last Cave",
+          "ja" : "Last Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LongCave_InnerChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5185\u5385\u6D1E\u5BA4",
+          "en" : "Inner Chamber",
+          "ja" : "Inner Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LongCave_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "Outer Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_SecretCliffCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u9690\u79D8\u5D16\u6D1E",
+          "en" : "Secret Cliff Cave",
+          "ja" : "Secret Cliff Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_ShelterCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5E87\u62A4\u6D1E\u7A74",
+          "en" : "Shelter Cave",
+          "ja" : "Shelter Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_SmallCopperCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u5C0F\u94DC\u77FF\u6D1E",
+          "en" : "Small Copper Cave",
+          "ja" : "Small Copper Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_StaggeredRocksCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5C42\u53E0\u6D1E\u7A74",
+          "en" : "Cave",
+          "ja" : "Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_StreamCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u6EAA\u7554\u6D1E\u7A74",
+          "en" : "Stream Cave",
+          "ja" : "Stream Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u589E\u52A0\u70DF\u718F\u503C",
+        "en" : "Passive Effect: Increase Smoke Stat",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIncrease Smoke Stat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_ValeCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u8C37\u6D1E\u7A74",
+          "en" : "Vale Cave",
+          "ja" : "Vale Cave"
         }
       },
       "description" : {

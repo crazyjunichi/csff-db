@@ -7,7 +7,7 @@
   },
   "CardDescription" : {
     "zh" : "\u7F13\u89E3\u708E\u75C7\u3001\u76AE\u75B9\u548C\u70E7\u4F24\u3002\u80FD\u591F\u9EBB\u75F9\u75BC\u75DB\uFF0C\u975E\u5E38\u9002\u7528\u4E8E\u6CBB\u7597\u624B\u811A\u635F\u4F24\u3002",
-    "en" : "Alleviates inflamation, rashes and burns. Numbs pain and is ideal for treating foot and hand damage.",
+    "en" : "Alleviates inflammation, rashes and burns. Numbs pain and is ideal for treating foot and hand damage.",
     "ja" : "\u708E\u75C7\u3001\u767A\u75B9\u3001\u706B\u50B7\u3001\u624B\u8DB3\u306E\u50B7\u306B\u52B9\u304D\u3001\u75DB\u307F\u3092\u548C\u3089\u3052\u308B\u3002"
   },
   "CardImage"       : {
@@ -21,7 +21,7 @@
     {
       "key" : "tag_Preservable",
       "type" : "CardTag",
-      "count" : 383,
+      "count" : 412,
       "name"  : {
         "zh" : "\u53EF\u50A8\u5B58\u7684",
         "en" : "Preservable",
@@ -642,7 +642,7 @@
           "Stat" : {
             "key" : "Courage",
             "type" : "GameStat",
-            "icon" : "CardData__Antler__UsageDurability-OverrideIcon",
+            "icon" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon",
             "min"  : 0.0,
             "max"  : 200.0,
             "name" : {
@@ -672,11 +672,13 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -691,17 +693,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -710,11 +714,13 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -4.0,
             "y" : -4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -729,11 +735,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -2.0,
             "y" : -2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -748,11 +756,13 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges" : {
@@ -818,7 +828,9 @@
               "ja" : "\u93AE\u75DB\u52B9\u679C"
             }
           },
-          "Value"           : {
+          "TargetMode"      : 0,
+          "AdjacentDirections" : 0,
+          "Value"              : {
             "Active" : true,
             "InputValueRange" : {
               "x" : 0.0,

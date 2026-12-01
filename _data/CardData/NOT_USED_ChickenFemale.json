@@ -14,7 +14,7 @@
     {
       "key" : "tag_Large",
       "type" : "CardTag",
-      "count" : 126,
+      "count" : 165,
       "name"  : {
         "zh" : "\u5927\u7684",
         "en" : "Large",
@@ -146,7 +146,7 @@
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "GameStat__Assertiveness__FeedbackInfo-Icon"
+      "FileName" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-Progress-OverrideIcon"
     },
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
@@ -535,7 +535,7 @@
           {
             "key" : "tag_SugarsMedium",
             "type" : "CardTag",
-            "count" : 121,
+            "count" : 122,
             "name"  : {
               "zh" : "\u4E2D\u7B49\u7CD6\u5206",
               "en" : "Medium Sugars",
@@ -668,8 +668,8 @@
             "count" : 11,
             "name"  : {
               "zh" : "\u5207\u5272\u5DE5\u5177",
-              "en" : "Cutter",
-              "ja" : "Cutter"
+              "en" : "Cutting Tool",
+              "ja" : "Cutting Tool"
             }
           }
         ]
@@ -785,7 +785,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 20.0,
             "y" : 20.0
           }
@@ -915,7 +917,9 @@
           "ja" : "\u9CE5\u306E\u89AA\u548C\u6027"
         }
       },
-      "RateModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "RateModifier"       : {
         "x" : 1.0,
         "y" : 1.0
       }
@@ -954,7 +958,7 @@
           {
             "key" : "tag_LargeAnimal",
             "type" : "CardTag",
-            "count" : 15,
+            "count" : 24,
             "name"  : {
               "zh" : "\u5927\u578B\u52A8\u7269",
               "en" : "Large Animal",
@@ -1065,22 +1069,7 @@
   ],
   "RemotePassiveEffects"        : [
     {
-      "AppliesTo" : [
-        {
-          "Target" : {
-            "key" : "Coop",
-            "type" : "CardData",
-            "CardType" : 8,
-            "icon"     : "CardData__Coop__CardImage",
-            "name"     : {
-              "zh" : "\u7B3C\u5B50",
-              "en" : "Coop",
-              "ja" : "\u9CE5\u5C0F\u5C4B"
-            }
-          }
-        }
-      ],
-      "Effect"    : {
+      "Effect" : {
         "EffectName" : "Generate Stress",
         "Conditions" : {
           "PlayerUsesCard" : 0,
@@ -1112,25 +1101,12 @@
       "Targets"    : [
         {
           "Target" : {
-            "key" : "PartridgeFeeder",
-            "type" : "CardData",
-            "CardType" : 2,
-            "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
-            "name"     : {
-              "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-              "en" : "Partridge Feeder",
-              "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
-            }
-          }
-        },
-        {
-          "Target" : {
             "key" : "tag_LushEnviroment",
             "type" : "CardTag",
             "count" : 27,
             "name"  : {
               "zh" : "\u90C1\u90C1\u8471\u8471\u7684\u73AF\u5883",
-              "en" : "Lush Enviroment",
+              "en" : "Lush Environment",
               "ja" : "\u7DD1\u8C4A\u304B\u306A\u74B0\u5883"
             }
           }
@@ -1360,7 +1336,7 @@
       "key" : "SnareTrapTriggered",
       "type" : "CardData",
       "CardType" : 2,
-      "icon"     : "CardData__SnareTrapTriggered__CardImage",
+      "icon"     : "GuideEntry__GE_SnareTrap__OverrideIllustration",
       "name"     : {
         "zh" : "\u5957\u7D22\u9677\u9631",
         "en" : "Snare Trap",

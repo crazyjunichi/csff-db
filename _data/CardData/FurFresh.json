@@ -212,6 +212,24 @@
     {
       "Conditions" : {
         "Special4Range" : {
+          "x" : 350.0,
+          "y" : 350.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Fresh Reindeer Calf Fur",
+        "en" : "Fresh Reindeer Calf Fur",
+        "ja" : "Fresh Reindeer Calf Fur"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__FurFresh__AlternateNames-11-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
           "x" : 400.0,
           "y" : 400.0
         }
@@ -223,7 +241,43 @@
       },
       "Art"        : {
         "CardImage" : {
-          "FileName" : "CardData__FurFresh__AlternateNames-11-Art-CardImage"
+          "FileName" : "CardData__FurFresh__AlternateNames-12-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 460.0,
+          "y" : 460.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Fresh Reindeer Cow Fur",
+        "en" : "Fresh Reindeer Cow Fur",
+        "ja" : "Fresh Reindeer Cow Fur"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__FurFresh__AlternateNames-13-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 470.0,
+          "y" : 470.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Fresh Reindeer Bull Fur",
+        "en" : "Fresh Reindeer Bull Fur",
+        "ja" : "Fresh Reindeer Bull Fur"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__FurFresh__AlternateNames-13-Art-CardImage"
         }
       }
     },
@@ -236,12 +290,12 @@
       },
       "Name"       : {
         "zh" : "\u7279\u5927\u5757\u65B0\u9C9C\u6BDB\u76AE",
-        "en" : "Very Large Fresh Very",
+        "en" : "Very Large Fresh Fur",
         "ja" : "\u7279\u5927\u306E\u751F\u6BDB\u76AE"
       },
       "Art"        : {
         "CardImage" : {
-          "FileName" : "CardData__FurFresh__AlternateNames-12-Art-CardImage"
+          "FileName" : "CardData__FurFresh__AlternateNames-11-Art-CardImage"
         }
       }
     },
@@ -259,7 +313,7 @@
       },
       "Art"        : {
         "CardImage" : {
-          "FileName" : "CardData__FurFresh__AlternateNames-13-Art-CardImage"
+          "FileName" : "CardData__FurFresh__AlternateNames-16-Art-CardImage"
         }
       }
     },
@@ -277,7 +331,7 @@
       },
       "Art"        : {
         "CardImage" : {
-          "FileName" : "CardData__FurFresh__AlternateNames-14-Art-CardImage"
+          "FileName" : "CardData__FurFresh__AlternateNames-17-Art-CardImage"
         }
       }
     }
@@ -426,7 +480,7 @@
           "key" : "RottenRemains",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__RavagedCrop__CardImage",
+          "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
           "name"     : {
             "zh" : "\u8150\u70C2\u7269",
             "en" : "Rotten Remains",
@@ -485,16 +539,22 @@
     "durabilityKey"         : "FuelCapacity"
   },
   "Progress"                    : {
+    "CardStatName" : {
+      "zh" : "Winter Coat",
+      "en" : "Winter Coat",
+      "ja" : "Winter Coat"
+    },
     "RandomStartingOffset" : 0.0,
-    "MaxValue"             : 0.0,
+    "MaxValue"             : 1.0,
     "RatePerDaytimePoint"  : 0.0,
     "ExtraRateWhenEquipped" : 0.0,
-    "HidingOptions"         : 0,
+    "HidingOptions"         : 2,
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
     "FloatValue"            : 0.0,
+    "Active"                : true,
     "durabilityKey"         : "Progress"
   },
   "LiquidEvaporationRate"       : 0.0,
@@ -581,11 +641,14 @@
       320.0,
       330.0,
       340.0,
+      350.0,
       400.0,
       410.0,
       420.0,
       430.0,
       440.0,
+      460.0,
+      470.0,
       500.0,
       510.0,
       520.0,
@@ -622,8 +685,8 @@
             "count" : 11,
             "name"  : {
               "zh" : "\u5207\u5272\u5DE5\u5177",
-              "en" : "Cutter",
-              "ja" : "Cutter"
+              "en" : "Cutting Tool",
+              "ja" : "Cutting Tool"
             }
           },
           {
@@ -711,7 +774,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -750,11 +813,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -769,17 +834,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -788,17 +855,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -807,11 +876,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges"          : {
@@ -820,7 +891,7 @@
           "key" : "SkinFleshedScraps",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u522E\u51C0\u7684\u76AE\u788E\u6599",
             "en" : "Fleshed Skin Scraps",
@@ -855,8 +926,8 @@
             "count" : 11,
             "name"  : {
               "zh" : "\u5207\u5272\u5DE5\u5177",
-              "en" : "Cutter",
-              "ja" : "Cutter"
+              "en" : "Cutting Tool",
+              "ja" : "Cutting Tool"
             }
           },
           {
@@ -944,7 +1015,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -983,11 +1054,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1002,17 +1075,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1021,17 +1096,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1040,11 +1117,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges"          : {
@@ -1053,7 +1132,7 @@
           "key" : "SkinFleshedSmall",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u5C0F\u5757\u522E\u51C0\u7684\u76AE",
             "en" : "Small Fleshed Skin",
@@ -1088,8 +1167,8 @@
             "count" : 11,
             "name"  : {
               "zh" : "\u5207\u5272\u5DE5\u5177",
-              "en" : "Cutter",
-              "ja" : "Cutter"
+              "en" : "Cutting Tool",
+              "ja" : "Cutting Tool"
             }
           },
           {
@@ -1177,7 +1256,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1216,11 +1295,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1235,17 +1316,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1254,17 +1337,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1273,11 +1358,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges"          : {
@@ -1286,7 +1373,7 @@
           "key" : "SkinFleshedMedium",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u4E2D\u5757\u522E\u51C0\u7684\u76AE",
             "en" : "Medium Fleshed Skin",
@@ -1321,8 +1408,8 @@
             "count" : 11,
             "name"  : {
               "zh" : "\u5207\u5272\u5DE5\u5177",
-              "en" : "Cutter",
-              "ja" : "Cutter"
+              "en" : "Cutting Tool",
+              "ja" : "Cutting Tool"
             }
           },
           {
@@ -1410,7 +1497,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1449,11 +1536,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1468,17 +1557,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1487,17 +1578,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1506,11 +1599,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges"          : {
@@ -1519,7 +1614,7 @@
           "key" : "SkinFleshedLarge",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u5927\u5757\u522E\u51C0\u7684\u76AE",
             "en" : "Large Fleshed Skin",
@@ -1554,8 +1649,8 @@
             "count" : 11,
             "name"  : {
               "zh" : "\u5207\u5272\u5DE5\u5177",
-              "en" : "Cutter",
-              "ja" : "Cutter"
+              "en" : "Cutting Tool",
+              "ja" : "Cutting Tool"
             }
           },
           {
@@ -1643,7 +1738,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1682,11 +1777,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1701,17 +1798,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1720,17 +1819,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1739,11 +1840,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges"          : {
@@ -1752,7 +1855,7 @@
           "key" : "SkinFleshedVerylarge",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__OLD_SkinCured__CardImage",
+          "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
           "name"     : {
             "zh" : "\u7279\u5927\u5757\u522E\u51C0\u7684\u76AE",
             "en" : "Very Large Fleshed Skin",
@@ -1771,6 +1874,56 @@
     }
   ],
   "OnStatsChangeActions"        : [
+    {
+      "RepeatOptions" : 1,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Only Once - Increase Fur by 15 if Winter Coat is 1",
+        "en" : "Only Once - Increase Fur by 15 if Winter Coat is 1",
+        "ja" : "Only Once - Increase Fur by 15 if Winter Coat is 1"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredProgressPercent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 0.0
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "Special1Change"            : {
+          "x" : 15.0,
+          "y" : 15.0
+        }
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
     {
       "RepeatOptions" : 1,
       "ActionCooldown" : 0,
@@ -2880,6 +3033,60 @@
     },
     {
       "source" : {
+        "key" : "Carcass_ReindeerBullCarcassBleeding",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u653E\u8840\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Bled Reindeer Bull Carcass",
+          "ja" : "Bled Reindeer Bull Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASkin",
+        "en" : "Action: Skin",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCalfCarcassBleeding",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCalfCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u653E\u8840\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+          "en" : "Bled Reindeer Calf Carcass",
+          "ja" : "Bled Reindeer Calf Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASkin",
+        "en" : "Action: Skin",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCowCarcassBleeding",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u653E\u8840\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Bled Reindeer Cow Carcass",
+          "ja" : "Bled Reindeer Cow Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASkin",
+        "en" : "Action: Skin",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+      }
+    },
+    {
+      "source" : {
         "key" : "Carcass_SquirrelCarcass",
         "type" : "CardData",
         "CardType" : 0,
@@ -2995,7 +3202,7 @@
         "key" : "RottenRemains",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RavagedCrop__CardImage",
+        "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u8150\u70C2\u7269",
           "en" : "Rotten Remains",
@@ -3013,7 +3220,7 @@
         "key" : "SkinFleshedScraps",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u522E\u51C0\u7684\u76AE\u788E\u6599",
           "en" : "Fleshed Skin Scraps",
@@ -3031,7 +3238,7 @@
         "key" : "SkinFleshedSmall",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u5757\u522E\u51C0\u7684\u76AE",
           "en" : "Small Fleshed Skin",
@@ -3049,7 +3256,7 @@
         "key" : "SkinFleshedMedium",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u4E2D\u5757\u522E\u51C0\u7684\u76AE",
           "en" : "Medium Fleshed Skin",
@@ -3067,7 +3274,7 @@
         "key" : "SkinFleshedLarge",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u5927\u5757\u522E\u51C0\u7684\u76AE",
           "en" : "Large Fleshed Skin",
@@ -3085,7 +3292,7 @@
         "key" : "SkinFleshedVerylarge",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u7279\u5927\u5757\u522E\u51C0\u7684\u76AE",
           "en" : "Very Large Fleshed Skin",

@@ -7,7 +7,7 @@
   },
   "CanBeRenamed" : true,
   "CardImage"    : {
-    "FileName" : "CardData__Bp_CopperMine__CardImage"
+    "FileName" : "CardData__Bp_BlackstoneMine__CardImage"
   },
   "TravelArts"   : [
     {
@@ -178,7 +178,6 @@
   "MapStructureType"            : 0,
   "FlavourFadeRate"             : 0.0,
   "CanBeTrashed"                : true,
-  "CanDragItemsToTravel"        : true,
   "SpoilageTime"                : {
     "RandomStartingOffset" : 0.0,
     "MaxValue"             : 0.0,
@@ -295,7 +294,48 @@
         "ja" : "\u5165\u308B"
       },
       "DaytimeCost"             : 0,
-      "UseMiniTicks"            : 2,
+      "UseMiniTicks"            : 0,
+      "ActionTags"              : [
+        {
+          "key" : "LegAction",
+          "type" : "ActionTag",
+          "name" : {
+            "zh" : "\u817F\u90E8\u52A8\u4F5C",
+            "en" : "LegAction",
+            "ja" : "LegAction"
+          }
+        },
+        {
+          "key" : "TravelAction",
+          "type" : "ActionTag",
+          "name" : {
+            "zh" : "\u65C5\u884C\u52A8\u4F5C",
+            "en" : "TravelAction",
+            "ja" : "TravelAction"
+          }
+        }
+      ],
+      "RequiredStatValues"      : [
+        {
+          "Stat" : {
+            "key" : "Obstruction",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+            "min"  : 0.0,
+            "max"  : 4.0,
+            "name" : {
+              "zh" : "\u963B\u788D",
+              "en" : "Obstruction",
+              "ja" : "Obstruction"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 3.0
+          },
+          "NotifyWhenNotMet" : true
+        }
+      ],
       "TravelToOtherRoom"       : true,
       "RoomDirection"           : 4,
       "ExitDirection"           : 0
@@ -331,7 +371,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "MineConstructionDoorConnectionEast",
-  "icon"                            : "CardData__Bp_CopperMine__CardImage",
+  "icon"                            : "CardData__Bp_BlackstoneMine__CardImage",
   "name"                            : {
     "zh" : "\u77FF\u4E95\uFF08\u4E1C\uFF09",
     "en" : "Mine (East)",

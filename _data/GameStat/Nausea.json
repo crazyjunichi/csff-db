@@ -10,6 +10,8 @@
     "en" : "Lowers your morale and makes you throw up if it gets too high.",
     "ja" : "\u58EB\u6C17\u3092\u4E0B\u3052\u3001\u60AA\u5316\u3059\u308B\u3068\u5410\u3044\u3066\u3057\u307E\u3046\u3002"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -71,7 +73,9 @@
               "ja" : "\u5FEB\u9069\u3055"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           }
@@ -116,7 +120,9 @@
               "ja" : "\u5FEB\u9069\u3055"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -20.0,
             "y" : -20.0
           }
@@ -161,7 +167,9 @@
               "ja" : "\u5FEB\u9069\u3055"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -30.0,
             "y" : -30.0
           }
@@ -216,10 +224,10 @@
     },
     {
       "source" : {
-        "key" : "TumourBoiled",
+        "key" : "StrangeGrowthBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u716E\u589E\u751F\u7624",
           "en" : "Boiled Growth",
@@ -241,7 +249,7 @@
         "key" : "KingcupRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u9A74\u8E44\u8349",
           "en" : "Raw Kingcup ",
@@ -263,7 +271,7 @@
         "key" : "HeatherFlowersFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HeatherFlowersDried__CardImage",
+        "icon"     : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u7684\u5E1A\u77F3\u5357\u82B1",
           "en" : "Fresh Heather Flowers",
@@ -282,10 +290,10 @@
     },
     {
       "source" : {
-        "key" : "TumourRaw",
+        "key" : "StrangeGrowthRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u589E\u751F\u7624",
           "en" : "Strange Growth",
@@ -307,7 +315,7 @@
         "key" : "HeatherFlowersDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HeatherFlowersDried__CardImage",
+        "icon"     : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u71E5\u7684\u5E1A\u77F3\u5357\u82B1",
           "en" : "Dry Heather Flowers",
@@ -326,10 +334,10 @@
     },
     {
       "source" : {
-        "key" : "TumourCooked",
+        "key" : "StrangeGrowthCooked",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u70F9\u5236\u589E\u751F\u7624",
           "en" : "Cooked Growth",
@@ -348,10 +356,10 @@
     },
     {
       "source" : {
-        "key" : "TumourDried",
+        "key" : "StrangeGrowthDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u589E\u751F\u7624\u5E72",
           "en" : "Dried Growth",
@@ -700,7 +708,7 @@
       "source" : {
         "key" : "Pk_2_8_Carnivore",
         "type" : "CharacterPerk",
-        "icon" : "CardData__LQ_MilkCurdled__SpecialDurability3-OverrideIcon",
+        "icon" : "GuideEntry__GE_Proteins__OverrideIllustration",
         "name" : {
           "zh" : "\u8089\u98DF\u4E3B\u4E49\u8005",
           "en" : "Carnivore",
@@ -1698,7 +1706,7 @@
       "source" : {
         "key" : "IbotenicAcid",
         "type" : "GameStat",
-        "icon" : "GameStat__Headache__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_IbotenicAcid__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 96.0,
         "name" : {
@@ -1721,7 +1729,7 @@
       "source" : {
         "key" : "IbotenicAcid",
         "type" : "GameStat",
-        "icon" : "GameStat__Headache__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_IbotenicAcid__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 96.0,
         "name" : {
@@ -2043,7 +2051,7 @@
       "source" : {
         "key" : "WoodSorrelEffect",
         "type" : "GameStat",
-        "icon" : "CardData__WoodSorrelDry__CardImage",
+        "icon" : "GuideEntry__GE_DryWoodSorrel__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 48.0,
         "name" : {
@@ -2158,7 +2166,7 @@
       "source" : {
         "key" : "SaturationFruits",
         "type" : "GameStat",
-        "icon" : "GameStat__BeaverBlessing__FeedbackInfo-Icon",
+        "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability3-OverrideIcon",
         "min"  : 0.0,
         "max"  : 288.0,
         "name" : {
@@ -2181,7 +2189,7 @@
       "source" : {
         "key" : "SaturationGrains",
         "type" : "GameStat",
-        "icon" : "CardData__RyeSheavesDry__CardImage",
+        "icon" : "GuideEntry__GE_DryRyeStalks__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 288.0,
         "name" : {
@@ -2204,7 +2212,7 @@
       "source" : {
         "key" : "SaturationMeat",
         "type" : "GameStat",
-        "icon" : "CardData__LQ_MilkCurdled__SpecialDurability3-OverrideIcon",
+        "icon" : "GuideEntry__GE_Proteins__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 288.0,
         "name" : {
@@ -2432,6 +2440,52 @@
     },
     {
       "source" : {
+        "key" : "BeeStings",
+        "type" : "GameStat",
+        "icon" : "GameStat__BeeStings__DefaultStatusIcon",
+        "min"  : 0.0,
+        "max"  : 192.0,
+        "name" : {
+          "zh" : "\u8702\u86F0",
+          "en" : "Bee Stings",
+          "ja" : "Bee Stings"
+        }
+      },
+      "description" : {
+        "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1ABee Stings",
+        "en" : "Status Stage: Bee Stings",
+        "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1ABee Stings"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "BeeStings",
+        "type" : "GameStat",
+        "icon" : "GameStat__BeeStings__DefaultStatusIcon",
+        "min"  : 0.0,
+        "max"  : 192.0,
+        "name" : {
+          "zh" : "\u8702\u86F0",
+          "en" : "Bee Stings",
+          "ja" : "Bee Stings"
+        }
+      },
+      "description" : {
+        "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1ABee Stings",
+        "en" : "Status Stage: Bee Stings",
+        "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1ABee Stings"
+      },
+      "value"       : {
+        "x" : 3.0,
+        "y" : 3.0
+      }
+    },
+    {
+      "source" : {
         "key" : "AlcoholEffect",
         "type" : "GameStat",
         "icon" : "GameStat__AlcoholEffect__DefaultStatusIcon",
@@ -2497,52 +2551,6 @@
       "value"       : {
         "x" : 1.25,
         "y" : 1.25
-      }
-    },
-    {
-      "source" : {
-        "key" : "BeeStings",
-        "type" : "GameStat",
-        "icon" : "GameStat__BeeStings__DefaultStatusIcon",
-        "min"  : 0.0,
-        "max"  : 192.0,
-        "name" : {
-          "zh" : "\u8702\u86F0",
-          "en" : "Bee Stings",
-          "ja" : "Bee Stings"
-        }
-      },
-      "description" : {
-        "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1ABee Stings",
-        "en" : "Status Stage: Bee Stings",
-        "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1ABee Stings"
-      },
-      "value"       : {
-        "x" : 2.0,
-        "y" : 2.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "BeeStings",
-        "type" : "GameStat",
-        "icon" : "GameStat__BeeStings__DefaultStatusIcon",
-        "min"  : 0.0,
-        "max"  : 192.0,
-        "name" : {
-          "zh" : "\u8702\u86F0",
-          "en" : "Bee Stings",
-          "ja" : "Bee Stings"
-        }
-      },
-      "description" : {
-        "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1ABee Stings",
-        "en" : "Status Stage: Bee Stings",
-        "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1ABee Stings"
-      },
-      "value"       : {
-        "x" : 3.0,
-        "y" : 3.0
       }
     }
   ],

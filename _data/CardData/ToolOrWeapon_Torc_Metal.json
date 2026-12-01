@@ -118,6 +118,60 @@
           "FileName" : "CardData__ToolOrWeapon_Torc_Metal__AlternateNames-5-Art-CardImage"
         }
       }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 150.0,
+          "y" : 150.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Gold Torc",
+        "en" : "Gold Torc",
+        "ja" : "Gold Torc"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeapon_Torc_Metal__AlternateNames-6-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 160.0,
+          "y" : 160.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Silver Torc",
+        "en" : "Silver Torc",
+        "ja" : "Silver Torc"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeapon_Torc_Metal__AlternateNames-7-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 170.0,
+          "y" : 170.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Lead Torc",
+        "en" : "Lead Torc",
+        "ja" : "Lead Torc"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeapon_Torc_Metal__AlternateNames-8-Art-CardImage"
+        }
+      }
     }
   ],
   "CardImage"       : {
@@ -131,7 +185,7 @@
     {
       "key" : "tag_SmeltsAt1100",
       "type" : "CardTag",
-      "count" : 61,
+      "count" : 70,
       "name"  : {
         "zh" : "\u7194\u70B91100",
         "en" : "tag_SmeltsAt1100",
@@ -141,7 +195,7 @@
     {
       "key" : "tag_SpiritEnchantable",
       "type" : "CardTag",
-      "count" : 96,
+      "count" : 98,
       "name"  : {
         "zh" : "\u7CBE\u9B44\u9644\u9B54",
         "en" : "Enchantable by Spirit",
@@ -151,7 +205,7 @@
     {
       "key" : "tag_TraderInterestX2Metal",
       "type" : "CardTag",
-      "count" : 93,
+      "count" : 100,
       "name"  : {
         "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u91D1\u5C5E)",
         "en" : "tag_MetalTraderInterest",
@@ -204,7 +258,7 @@
     "TextDisplay"           : 2,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__Antler__UsageDurability-OverrideIcon"
+      "FileName" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 0,
@@ -353,7 +407,7 @@
           "key" : "Bp_DuckEnchantment",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "NPCAgent__Agent_Partridge1__AgentImage",
+          "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
           "name"     : {
             "zh" : "\u9E2D\u5B50\u9644\u9B54",
             "en" : "Duck Enchantment",
@@ -1192,6 +1246,9 @@
       120.0,
       130.0,
       140.0,
+      150.0,
+      160.0,
+      170.0,
       200.0
     ],
     "RatePerDaytimePoint"      : 0.0,
@@ -1237,6 +1294,27 @@
           "y" : 140.0
         },
         "Value" : 14000.0
+      },
+      {
+        "Range" : {
+          "x" : 150.0,
+          "y" : 150.0
+        },
+        "Value" : 126000.0
+      },
+      {
+        "Range" : {
+          "x" : 160.0,
+          "y" : 160.0
+        },
+        "Value" : 30000.0
+      },
+      {
+        "Range" : {
+          "x" : 170.0,
+          "y" : 170.0
+        },
+        "Value" : -800.0
       },
       {
         "Range" : {
@@ -1778,6 +1856,228 @@
       },
       "RoomDirection"                 : 0,
       "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 0,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 150 (Gold) + Beauty is 0 = Calculate Beauty",
+        "en" : "Metal Type 150 (Gold) + Beauty is 0 = Calculate Beauty",
+        "ja" : "Metal Type 150 (Gold) + Beauty is 0 = Calculate Beauty"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredSpoilagePercent" : {
+          "MaxValue" : 0.0,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.15,
+          "FloatValue" : 0.15,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "DurabilityInterpolatedTransfers" : [
+          {
+            "InputDurability" : 128,
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 50.0,
+                "y" : 100.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 0,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 160 (Silver) + Beauty is 0 = Calculate Beauty",
+        "en" : "Metal Type 160 (Silver) + Beauty is 0 = Calculate Beauty",
+        "ja" : "Metal Type 160 (Silver) + Beauty is 0 = Calculate Beauty"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredSpoilagePercent" : {
+          "MaxValue" : 0.0,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.16,
+          "FloatValue" : 0.16,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "DurabilityInterpolatedTransfers" : [
+          {
+            "InputDurability" : 128,
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 40.0,
+                "y" : 80.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 0,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 170 (Lead) + Beauty is 0 = Calculate Beauty",
+        "en" : "Metal Type 170 (Lead) + Beauty is 0 = Calculate Beauty",
+        "ja" : "Metal Type 170 (Lead) + Beauty is 0 = Calculate Beauty"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredSpoilagePercent" : {
+          "MaxValue" : 0.0,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.17,
+          "FloatValue" : 0.17,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "DurabilityInterpolatedTransfers" : [
+          {
+            "InputDurability" : 128,
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 5.0,
+                "y" : 15.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
     }
   ],
   "AffectStatsOnlyWhenEquipped" : true,
@@ -1801,7 +2101,9 @@
               "ja" : "\u5B89\u606F\u5EA6"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 100.0,
             "y" : 100.0
           }
@@ -2255,7 +2557,7 @@
         "key" : "Bp_DuckEnchantment",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "NPCAgent__Agent_Partridge1__AgentImage",
+        "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
         "name"     : {
           "zh" : "\u9E2D\u5B50\u9644\u9B54",
           "en" : "Duck Enchantment",

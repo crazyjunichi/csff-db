@@ -21,7 +21,7 @@
     {
       "key" : "tag_Heavy",
       "type" : "CardTag",
-      "count" : 71,
+      "count" : 72,
       "name"  : {
         "zh" : "\u6C89\u91CD\u7684",
         "en" : "Heavy",
@@ -31,7 +31,7 @@
     {
       "key" : "tag_Powder",
       "type" : "CardTag",
-      "count" : 34,
+      "count" : 36,
       "name"  : {
         "zh" : "\u7C89\u672B",
         "en" : "Powder",
@@ -41,7 +41,7 @@
     {
       "key" : "tag_Millable",
       "type" : "CardTag",
-      "count" : 41,
+      "count" : 49,
       "name"  : {
         "zh" : "\u53EF\u78E8\u788E",
         "en" : "Quality",
@@ -444,6 +444,28 @@
           "x" : -1.0,
           "y" : -1.0
         }
+      },
+      {
+        "source" : {
+          "key" : "Bp_LeadBullets",
+          "type" : "CardData",
+          "CardType" : 7,
+          "icon"     : "CardData__Ammo_Lead__CardImage",
+          "name"     : {
+            "zh" : "\u94C5\u5F39",
+            "en" : "Lead Bullets",
+            "ja" : "Lead Bullets"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u5236\u4F5C",
+          "en" : "Blueprint",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+        },
+        "value"       : {
+          "x" : -1.0,
+          "y" : -1.0
+        }
       }
     ]
   },
@@ -514,7 +536,7 @@
           "key" : "MudPile",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__MudPile__CardImage",
+          "icon"     : "GuideEntry__GE_MudPile__OverrideIllustration",
           "name"     : {
             "zh" : "\u6CE5\u5806",
             "en" : "Mud Pile",
@@ -627,7 +649,7 @@
           "key" : "RotaryQuern",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__RotaryQuern__CardImage",
+          "icon"     : "GuideEntry__GE_RotaryQuern__OverrideIllustration",
           "name"     : {
             "zh" : "\u77F3\u78E8",
             "en" : "Rotary Quern",
@@ -741,7 +763,7 @@
             "count" : 39,
             "name"  : {
               "zh" : "\u9524",
-              "en" : "Hammer",
+              "en" : "Hammering Tool",
               "ja" : "\u30CF\u30F3\u30DE\u30FC"
             }
           }
@@ -787,7 +809,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           }
@@ -805,7 +829,9 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -814,7 +840,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -822,13 +848,15 @@
               "en" : "Stamina",
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
-          }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -837,7 +865,9 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           }
@@ -854,7 +884,9 @@
               "en" : "Gratification",
               "ja" : "\u6E80\u8DB3\u611F"
             }
-          }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
         }
       ],
       "ReceivingCardChanges"          : {
@@ -904,7 +936,7 @@
             "key" : "StoneMortarAndPestle",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__StoneMortarAndPestle__CardImage",
+            "icon"     : "GuideEntry__GE_StoneMortarAndPestle__OverrideIllustration",
             "name"     : {
               "zh" : "\u77F3\u81FC\u548C\u77F3\u6775",
               "en" : "Stone Mortar and Pestle",
@@ -954,7 +986,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           }
@@ -972,7 +1006,9 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -981,7 +1017,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -989,13 +1025,15 @@
               "en" : "Stamina",
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
-          }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1004,7 +1042,9 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           }
@@ -1021,7 +1061,9 @@
               "en" : "Gratification",
               "ja" : "\u6E80\u8DB3\u611F"
             }
-          }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
         }
       ],
       "ReceivingCardChanges"          : {
@@ -1109,7 +1151,9 @@
               "ja" : "\u9676\u82B8\u306E\u30B9\u30AD\u30EB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.5,
             "y" : 0.5
           }
@@ -1127,7 +1171,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           }
@@ -1145,7 +1191,9 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -1154,7 +1202,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1162,13 +1210,15 @@
               "en" : "Stamina",
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
-          }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1177,7 +1227,9 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           }
@@ -1195,7 +1247,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -1314,7 +1368,9 @@
               "ja" : "\u9676\u82B8\u306E\u30B9\u30AD\u30EB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.5,
             "y" : 0.5
           }
@@ -1332,7 +1388,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           }
@@ -1350,7 +1408,9 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -1359,7 +1419,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1367,13 +1427,15 @@
               "en" : "Stamina",
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
-          }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1382,7 +1444,9 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           }
@@ -1400,7 +1464,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -1660,7 +1726,7 @@
         "key" : "MudPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MudPile__CardImage",
+        "icon"     : "GuideEntry__GE_MudPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u5806",
           "en" : "Mud Pile",
@@ -1750,7 +1816,7 @@
         "key" : "HagPond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6C60\u5858",
           "en" : "Hag Pond",
@@ -1768,7 +1834,7 @@
         "key" : "HagPond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6C60\u5858",
           "en" : "Hag Pond",
@@ -1822,7 +1888,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -1840,7 +1906,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -1858,7 +1924,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1876,7 +1942,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1894,7 +1960,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -1912,7 +1978,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -1930,7 +1996,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1948,7 +2014,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1966,7 +2032,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1984,7 +2050,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -2002,7 +2068,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -2020,7 +2086,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -2074,7 +2140,7 @@
         "key" : "StreamQEE",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6EAA\u6D41",
           "en" : "Stream",
@@ -2092,7 +2158,7 @@
         "key" : "StreamQEE",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6EAA\u6D41",
           "en" : "Stream",
@@ -2103,6 +2169,42 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6316\u6CE5\u5DF4",
         "en" : "Action: Dig Up Mud",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6CE5\u3092\u3059\u304F\u3046"
+      }
+    },
+    {
+      "source" : {
+        "key" : "WarmSpring",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__WarmSpring__CardImage",
+        "name"     : {
+          "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+          "en" : "Warm Spring",
+          "ja" : "Warm Spring"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ADig up Mud",
+        "en" : "Action: Dig up Mud",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADig up Mud"
+      }
+    },
+    {
+      "source" : {
+        "key" : "WarmSpring",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__WarmSpring__CardImage",
+        "name"     : {
+          "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+          "en" : "Warm Spring",
+          "ja" : "Warm Spring"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ADig Up Mud",
+        "en" : "Action: Dig Up Mud",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADig Up Mud"
       }
     },
     {
@@ -2466,6 +2568,24 @@
     },
     {
       "source" : {
+        "key" : "Bp_LeadBullets",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Ammo_Lead__CardImage",
+        "name"     : {
+          "zh" : "\u94C5\u5F39",
+          "en" : "Lead Bullets",
+          "ja" : "Lead Bullets"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_RainCistern",
         "type" : "CardData",
         "CardType" : 7,
@@ -2592,6 +2712,24 @@
     },
     {
       "source" : {
+        "key" : "Bp_ClayBullets",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Ammo_Clay__CardImage",
+        "name"     : {
+          "zh" : "\u9676\u5F39",
+          "en" : "Clay Bullets",
+          "ja" : "Clay Bullets"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_ClayCauldron",
         "type" : "CardData",
         "CardType" : 7,
@@ -2649,7 +2787,7 @@
         "key" : "Bp_ClayPlate",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_ClayPlate__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneSlagPanning__CardImage",
         "name"     : {
           "zh" : "\u9676\u76D8",
           "en" : "Clay Plate",
@@ -2990,7 +3128,7 @@
         "key" : "Imp_EarthenFloors",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_EarthenFloors__CardImage",
+        "icon"     : "GuideEntry__GE_EarthenFloors__OverrideIllustration",
         "name"     : {
           "zh" : "\u592F\u571F\u5730\u9762",
           "en" : "Earthen Floors",
@@ -3026,7 +3164,7 @@
         "key" : "Imp_IcePit",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_IcePit__CardImage",
+        "icon"     : "GuideEntry__GE_IcePit__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u7A96",
           "en" : "Ice Pit",
@@ -3044,7 +3182,7 @@
         "key" : "Imp_SaunaStove",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -3471,6 +3609,24 @@
     },
     {
       "source" : {
+        "key" : "Bp_LeadBullets",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Ammo_Lead__CardImage",
+        "name"     : {
+          "zh" : "\u94C5\u5F39",
+          "en" : "Lead Bullets",
+          "ja" : "Lead Bullets"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_RainCistern",
         "type" : "CardData",
         "CardType" : 7,
@@ -3543,6 +3699,24 @@
     },
     {
       "source" : {
+        "key" : "Bp_ClayBullets",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Ammo_Clay__CardImage",
+        "name"     : {
+          "zh" : "\u9676\u5F39",
+          "en" : "Clay Bullets",
+          "ja" : "Clay Bullets"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_ClayCauldron",
         "type" : "CardData",
         "CardType" : 7,
@@ -3600,7 +3774,7 @@
         "key" : "Bp_ClayPlate",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_ClayPlate__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneSlagPanning__CardImage",
         "name"     : {
           "zh" : "\u9676\u76D8",
           "en" : "Clay Plate",
@@ -3941,7 +4115,7 @@
         "key" : "Imp_EarthenFloors",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_EarthenFloors__CardImage",
+        "icon"     : "GuideEntry__GE_EarthenFloors__OverrideIllustration",
         "name"     : {
           "zh" : "\u592F\u571F\u5730\u9762",
           "en" : "Earthen Floors",
@@ -3977,7 +4151,7 @@
         "key" : "Imp_IcePit",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_IcePit__CardImage",
+        "icon"     : "GuideEntry__GE_IcePit__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u7A96",
           "en" : "Ice Pit",
@@ -3995,7 +4169,7 @@
         "key" : "Imp_SaunaStove",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -4184,7 +4358,7 @@
       "key" : "RotaryQuern",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__RotaryQuern__CardImage",
+      "icon"     : "GuideEntry__GE_RotaryQuern__OverrideIllustration",
       "name"     : {
         "zh" : "\u77F3\u78E8",
         "en" : "Rotary Quern",

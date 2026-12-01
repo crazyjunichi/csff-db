@@ -46,6 +46,19 @@
           "FileName" : "CardTabGroup__GpTag_SinewCordage__TabIcon"
         }
       }
+    },
+    {
+      "Conditions" : {
+        "Special1Range" : {
+          "x" : 75.0,
+          "y" : 100.0
+        }
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__Twine__AlternateNames-2-Art-CardImage"
+        }
+      }
     }
   ],
   "CardImage"       : {
@@ -752,28 +765,6 @@
       },
       {
         "source" : {
-          "key" : "Bp_PartridgeFeeder",
-          "type" : "CardData",
-          "CardType" : 7,
-          "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
-          "name"     : {
-            "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-            "en" : "Partridge Feeder",
-            "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
-          }
-        },
-        "description" : {
-          "zh" : "\u84DD\u56FE\u5236\u4F5C",
-          "en" : "Blueprint",
-          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
-        },
-        "value"       : {
-          "x" : -1.0,
-          "y" : -1.0
-        }
-      },
-      {
-        "source" : {
           "key" : "Travois",
           "type" : "CardData",
           "CardType" : 0,
@@ -799,7 +790,7 @@
           "key" : "Twigs",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__Twigs__CardImage",
+          "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
           "name"     : {
             "zh" : "\u6811\u679D",
             "en" : "Twigs",
@@ -930,7 +921,6 @@
           "key" : "Bp_CopperShovel",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "CardData__Bp_CopperShovel__CardImage",
           "name"     : {
             "zh" : "Copper Shovel",
             "en" : "Copper Shovel",
@@ -999,18 +989,49 @@
   },
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
+    "CardStatName" : {
+      "zh" : "Insulation",
+      "en" : "Insulation",
+      "ja" : "Insulation"
+    },
     "RandomStartingOffset" : 0.0,
-    "MaxValue"             : 0.0,
+    "MaxValue"             : 100.0,
     "RatePerDaytimePoint"  : 0.0,
     "ExtraRateWhenEquipped" : 0.0,
-    "HidingOptions"         : 0,
+    "HidingOptions"         : 1,
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
+    "OverrideIcon"          : {
+      "FileName" : "CardData__ClothCoif__SpecialDurability1-OverrideIcon"
+    },
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
     "FloatValue"            : 0.0,
+    "Active"                : true,
     "durabilityKey"         : "SpecialDurability1",
     "_valueModifications"   : [
+      {
+        "source" : {
+          "key" : "Fibers",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Bp_ProcessFlaxFiber__CardImage",
+          "name"     : {
+            "zh" : "\u7EA4\u7EF4",
+            "en" : "Fibers",
+            "ja" : "\u7E4A\u7DAD"
+          }
+        },
+        "description" : {
+          "zh" : "\u84DD\u56FE\u6750\u6599",
+          "en" : "Blueprint Material",
+          "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8\u6750\u6599"
+        },
+        "value"       : {
+          "x" : 0.0,
+          "y" : 100.0
+        }
+      },
       {
         "source" : {
           "key" : "Travois",
@@ -1214,7 +1235,7 @@
         "key" : "ReedsDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__ReedsDry__CardImage",
+        "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82A6\u82C7",
           "en" : "Dry Reeds",
@@ -1225,42 +1246,6 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u5236\u4F5C\u7EC6\u7EBF",
         "en" : "Action: Make Twine",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AMake Twine"
-      }
-    },
-    {
-      "source" : {
-        "key" : "PartridgeFeeder",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
-        "name"     : {
-          "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-          "en" : "Partridge Feeder",
-          "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u62C6\u89E3",
-        "en" : "Action: Dismantle",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u89E3\u4F53"
-      }
-    },
-    {
-      "source" : {
-        "key" : "PartridgeFeederEmpty",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
-        "name"     : {
-          "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-          "en" : "Partridge Feeder",
-          "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u62C6\u89E3",
-        "en" : "Action: Dismantle",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u89E3\u4F53"
       }
     },
     {
@@ -1322,7 +1307,7 @@
         "key" : "SinewPounded",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Sinew__CardImage",
+        "icon"     : "GuideEntry__GE_PoundedSinew__OverrideIllustration",
         "name"     : {
           "zh" : "\u6376\u6253\u5B8C\u7684\u808C\u8171",
           "en" : "Pounded Sinew",
@@ -2114,7 +2099,7 @@
         "key" : "PineRoots",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__PineRoots__CardImage",
+        "icon"     : "GuideEntry__GE_PineRoots__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811\u6839",
           "en" : "Pine Roots",
@@ -2150,7 +2135,7 @@
         "key" : "YarnFiber",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Bp_Yarn__CardImage",
+        "icon"     : "ContentPage____PageIllustration",
         "name"     : {
           "zh" : "\u7EBF\u56E2",
           "en" : "Yarn",
@@ -3949,6 +3934,24 @@
     },
     {
       "source" : {
+        "key" : "Bp_Saddlebags",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Saddlebags__CardImage",
+        "name"     : {
+          "zh" : "\u9A6E\u888B",
+          "en" : "Saddlebags",
+          "ja" : "Saddlebags"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_SimpleArrows",
         "type" : "CardData",
         "CardType" : 7,
@@ -4204,7 +4207,7 @@
         "key" : "Bp_YarnFromTwine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_Yarn__CardImage",
+        "icon"     : "ContentPage____PageIllustration",
         "name"     : {
           "zh" : "\u7EBF\u56E2",
           "en" : "Yarn",
@@ -4389,6 +4392,24 @@
           "zh" : "\u7B80\u6613\u5F13",
           "en" : "Simple Bow",
           "ja" : "\u7C21\u5358\u306A\u5F13"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Sling",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Sling__CardImage",
+        "name"     : {
+          "zh" : "\u6295\u77F3\u7D22",
+          "en" : "Sling",
+          "ja" : "Sling"
         }
       },
       "description" : {
@@ -4865,23 +4886,6 @@
     },
     {
       "source" : {
-        "key" : "Bp_GreenwardPouch",
-        "type" : "CardData",
-        "CardType" : 7,
-        "name"     : {
-          "zh" : "\u7EFF\u6CD5\u6756\u888B",
-          "en" : "Green Ward Pouch",
-          "ja" : "\u7DD1\u8272\u306E\u9769\u5C0F\u888B"
-        }
-      },
-      "description" : {
-        "zh" : "\u84DD\u56FE\u5236\u4F5C",
-        "en" : "Blueprint",
-        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
-      }
-    },
-    {
-      "source" : {
         "key" : "Bp_LeatherBellows",
         "type" : "CardData",
         "CardType" : 7,
@@ -4918,14 +4922,14 @@
     },
     {
       "source" : {
-        "key" : "Bp_PartridgeFeeder",
+        "key" : "Bp_ForestBeastLure",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
+        "icon"     : "CardData__Bp_ForestBeastLure__CardImage",
         "name"     : {
-          "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-          "en" : "Partridge Feeder",
-          "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
+          "zh" : "\u68EE\u6797\u91CE\u517D\u8BF1\u9975",
+          "en" : "Forest Beast Lure",
+          "ja" : "Forest Beast Lure"
         }
       },
       "description" : {
@@ -5262,7 +5266,7 @@
         "key" : "Imp_Door",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_Door__CardImage",
+        "icon"     : "GuideEntry__GE_Door__OverrideIllustration",
         "name"     : {
           "zh" : "\u95E8",
           "en" : "Door",
@@ -5280,7 +5284,7 @@
         "key" : "Imp_SaunaStove",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -5316,7 +5320,7 @@
         "key" : "Twigs",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Twigs__CardImage",
+        "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
         "name"     : {
           "zh" : "\u6811\u679D",
           "en" : "Twigs",
@@ -5459,7 +5463,6 @@
         "key" : "Bp_CopperShovel",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperShovel__CardImage",
         "name"     : {
           "zh" : "Copper Shovel",
           "en" : "Copper Shovel",
@@ -5498,24 +5501,6 @@
           "zh" : "Fish Trap",
           "en" : "Fish Trap",
           "ja" : "Fish Trap"
-        }
-      },
-      "description" : {
-        "zh" : "\u84DD\u56FE\u5236\u4F5C",
-        "en" : "Blueprint",
-        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
-      }
-    },
-    {
-      "source" : {
-        "key" : "Bp_ForestBeastLure",
-        "type" : "CardData",
-        "CardType" : 7,
-        "icon"     : "CardData__Bp_ForestBeastLure__CardImage",
-        "name"     : {
-          "zh" : "Forest Beast Lure",
-          "en" : "Forest Beast Lure",
-          "ja" : "Forest Beast Lure"
         }
       },
       "description" : {
@@ -5602,24 +5587,6 @@
           "zh" : "Scarecrow",
           "en" : "Scarecrow",
           "ja" : "Scarecrow"
-        }
-      },
-      "description" : {
-        "zh" : "\u84DD\u56FE\u5236\u4F5C",
-        "en" : "Blueprint",
-        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
-      }
-    },
-    {
-      "source" : {
-        "key" : "Bp_Sling",
-        "type" : "CardData",
-        "CardType" : 7,
-        "icon"     : "CardData__Bp_Sling__CardImage",
-        "name"     : {
-          "zh" : "Sling",
-          "en" : "Sling",
-          "ja" : "Sling"
         }
       },
       "description" : {
@@ -6638,6 +6605,24 @@
     },
     {
       "source" : {
+        "key" : "Bp_Saddlebags",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Saddlebags__CardImage",
+        "name"     : {
+          "zh" : "\u9A6E\u888B",
+          "en" : "Saddlebags",
+          "ja" : "Saddlebags"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_SimpleArrows",
         "type" : "CardData",
         "CardType" : 7,
@@ -6857,7 +6842,7 @@
         "key" : "Bp_YarnFromTwine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_Yarn__CardImage",
+        "icon"     : "ContentPage____PageIllustration",
         "name"     : {
           "zh" : "\u7EBF\u56E2",
           "en" : "Yarn",
@@ -7042,6 +7027,24 @@
           "zh" : "\u7B80\u6613\u5F13",
           "en" : "Simple Bow",
           "ja" : "\u7C21\u5358\u306A\u5F13"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_Sling",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Sling__CardImage",
+        "name"     : {
+          "zh" : "\u6295\u77F3\u7D22",
+          "en" : "Sling",
+          "ja" : "Sling"
         }
       },
       "description" : {
@@ -7500,23 +7503,6 @@
     },
     {
       "source" : {
-        "key" : "Bp_GreenwardPouch",
-        "type" : "CardData",
-        "CardType" : 7,
-        "name"     : {
-          "zh" : "\u7EFF\u6CD5\u6756\u888B",
-          "en" : "Green Ward Pouch",
-          "ja" : "\u7DD1\u8272\u306E\u9769\u5C0F\u888B"
-        }
-      },
-      "description" : {
-        "zh" : "\u84DD\u56FE",
-        "en" : "Blueprint",
-        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
-      }
-    },
-    {
-      "source" : {
         "key" : "Bp_LeatherBellows",
         "type" : "CardData",
         "CardType" : 7,
@@ -7553,14 +7539,14 @@
     },
     {
       "source" : {
-        "key" : "Bp_PartridgeFeeder",
+        "key" : "Bp_ForestBeastLure",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
+        "icon"     : "CardData__Bp_ForestBeastLure__CardImage",
         "name"     : {
-          "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-          "en" : "Partridge Feeder",
-          "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
+          "zh" : "\u68EE\u6797\u91CE\u517D\u8BF1\u9975",
+          "en" : "Forest Beast Lure",
+          "ja" : "Forest Beast Lure"
         }
       },
       "description" : {
@@ -7897,7 +7883,7 @@
         "key" : "Imp_Door",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_Door__CardImage",
+        "icon"     : "GuideEntry__GE_Door__OverrideIllustration",
         "name"     : {
           "zh" : "\u95E8",
           "en" : "Door",
@@ -7915,7 +7901,7 @@
         "key" : "Imp_SaunaStove",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -7945,7 +7931,7 @@
           "key" : "Twigs",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__Twigs__CardImage",
+          "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
           "name"     : {
             "zh" : "\u6811\u679D",
             "en" : "Twigs",
@@ -8079,7 +8065,6 @@
         "key" : "Bp_CopperShovel",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperShovel__CardImage",
         "name"     : {
           "zh" : "Copper Shovel",
           "en" : "Copper Shovel",
@@ -8118,24 +8103,6 @@
           "zh" : "Fish Trap",
           "en" : "Fish Trap",
           "ja" : "Fish Trap"
-        }
-      },
-      "description" : {
-        "zh" : "\u84DD\u56FE",
-        "en" : "Blueprint",
-        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
-      }
-    },
-    {
-      "source" : {
-        "key" : "Bp_ForestBeastLure",
-        "type" : "CardData",
-        "CardType" : 7,
-        "icon"     : "CardData__Bp_ForestBeastLure__CardImage",
-        "name"     : {
-          "zh" : "Forest Beast Lure",
-          "en" : "Forest Beast Lure",
-          "ja" : "Forest Beast Lure"
         }
       },
       "description" : {
@@ -8222,24 +8189,6 @@
           "zh" : "Scarecrow",
           "en" : "Scarecrow",
           "ja" : "Scarecrow"
-        }
-      },
-      "description" : {
-        "zh" : "\u84DD\u56FE",
-        "en" : "Blueprint",
-        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
-      }
-    },
-    {
-      "source" : {
-        "key" : "Bp_Sling",
-        "type" : "CardData",
-        "CardType" : 7,
-        "icon"     : "CardData__Bp_Sling__CardImage",
-        "name"     : {
-          "zh" : "Sling",
-          "en" : "Sling",
-          "ja" : "Sling"
         }
       },
       "description" : {

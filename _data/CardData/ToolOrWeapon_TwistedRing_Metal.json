@@ -118,6 +118,60 @@
           "FileName" : "CardData__ToolOrWeapon_TwistedRing_Metal__AlternateNames-5-Art-CardImage"
         }
       }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 150.0,
+          "y" : 150.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Gold Twisted Ring",
+        "en" : "Gold Twisted Ring",
+        "ja" : "Gold Twisted Ring"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeapon_TwistedRing_Metal__AlternateNames-6-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 160.0,
+          "y" : 160.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Silver Twisted Ring",
+        "en" : "Silver Twisted Ring",
+        "ja" : "Silver Twisted Ring"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeapon_TwistedRing_Metal__AlternateNames-7-Art-CardImage"
+        }
+      }
+    },
+    {
+      "Conditions" : {
+        "Special4Range" : {
+          "x" : 170.0,
+          "y" : 170.0
+        }
+      },
+      "Name"       : {
+        "zh" : "Lead Twisted Ring",
+        "en" : "Lead Twisted Ring",
+        "ja" : "Lead Twisted Ring"
+      },
+      "Art"        : {
+        "CardImage" : {
+          "FileName" : "CardData__ToolOrWeapon_TwistedRing_Metal__AlternateNames-8-Art-CardImage"
+        }
+      }
     }
   ],
   "CardImage"       : {
@@ -131,7 +185,7 @@
     {
       "key" : "tag_SmeltsAt1100",
       "type" : "CardTag",
-      "count" : 61,
+      "count" : 70,
       "name"  : {
         "zh" : "\u7194\u70B91100",
         "en" : "tag_SmeltsAt1100",
@@ -141,7 +195,7 @@
     {
       "key" : "tag_SpiritEnchantable",
       "type" : "CardTag",
-      "count" : 96,
+      "count" : 98,
       "name"  : {
         "zh" : "\u7CBE\u9B44\u9644\u9B54",
         "en" : "Enchantable by Spirit",
@@ -151,7 +205,7 @@
     {
       "key" : "tag_TraderInterestX2Metal",
       "type" : "CardTag",
-      "count" : 93,
+      "count" : 100,
       "name"  : {
         "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u91D1\u5C5E)",
         "en" : "tag_MetalTraderInterest",
@@ -204,7 +258,7 @@
     "TextDisplay"           : 2,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__Antler__UsageDurability-OverrideIcon"
+      "FileName" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 0,
@@ -353,7 +407,7 @@
           "key" : "Bp_DuckEnchantment",
           "type" : "CardData",
           "CardType" : 7,
-          "icon"     : "NPCAgent__Agent_Partridge1__AgentImage",
+          "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
           "name"     : {
             "zh" : "\u9E2D\u5B50\u9644\u9B54",
             "en" : "Duck Enchantment",
@@ -1192,6 +1246,9 @@
       120.0,
       130.0,
       140.0,
+      150.0,
+      160.0,
+      170.0,
       200.0
     ],
     "RatePerDaytimePoint"      : 0.0,
@@ -1240,6 +1297,27 @@
       },
       {
         "Range" : {
+          "x" : 150.0,
+          "y" : 150.0
+        },
+        "Value" : 31500.0
+      },
+      {
+        "Range" : {
+          "x" : 160.0,
+          "y" : 160.0
+        },
+        "Value" : 7500.0
+      },
+      {
+        "Range" : {
+          "x" : 170.0,
+          "y" : 170.0
+        },
+        "Value" : -200.0
+      },
+      {
+        "Range" : {
           "x" : 200.0,
           "y" : 200.0
         },
@@ -1274,6 +1352,203 @@
       }
     ]
   },
+  "CardInteractions"            : [
+    {
+      "CompatibleCards" : {
+        "TriggerCards" : [
+          {
+            "key" : "ToolOrWeapon_Pliers_Metal",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u94B3\u5B50",
+              "en" : "Pliers",
+              "ja" : "Pliers"
+            }
+          }
+        ]
+      },
+      "ActionName"      : {
+        "zh" : "Create Setting",
+        "en" : "Create Setting",
+        "ja" : "Create Setting"
+      },
+      "DaytimeCost"     : 2,
+      "UseMiniTicks"    : 0,
+      "RequiredStatValues" : [
+        {
+          "Stat" : {
+            "key" : "Light",
+            "type" : "GameStat",
+            "icon" : "GameStat__AmbushAid__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 100.0,
+            "name" : {
+              "zh" : "\u5149\u4EAE",
+              "en" : "Light",
+              "ja" : "\u5149"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 10.0,
+            "y" : 100.0
+          },
+          "NotifyWhenNotMet" : true
+        }
+      ],
+      "LocksCardsForUse"   : true,
+      "StatModifications"  : [
+        {
+          "Stat" : {
+            "key" : "Skill_Herbalism",
+            "type" : "GameStat",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
+            "min"  : 0.0,
+            "max"  : 150.0,
+            "name" : {
+              "zh" : "\u836F\u8349\u5B66",
+              "en" : "Herbalism",
+              "ja" : "\u85AC\u8349\u5B66"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "HandDamage",
+            "type" : "GameStat",
+            "icon" : "GameStat__CallousesHands__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u624B\u638C\u635F\u4F24",
+              "en" : "Hand Damage",
+              "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 4.0,
+            "y" : 4.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Filth",
+            "type" : "GameStat",
+            "icon" : "GameStat__Bruising__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 500.0,
+            "name" : {
+              "zh" : "\u6C61\u57A2",
+              "en" : "Filth",
+              "ja" : "\u6C5A\u308C"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "ApplyEachTick"      : true
+        },
+        {
+          "Stat" : {
+            "key" : "Focus",
+            "type" : "GameStat",
+            "icon" : "GameStat__Focus__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 96.0,
+            "name" : {
+              "zh" : "\u4E13\u6CE8\u5EA6",
+              "en" : "Focus",
+              "ja" : "\u96C6\u4E2D\u529B"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 2.0,
+            "y" : 2.0
+          },
+          "ApplyEachTick"      : true
+        },
+        {
+          "Stat" : {
+            "key" : "Stamina",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
+            "min"  : 0.0,
+            "max"  : 32.0,
+            "name" : {
+              "zh" : "\u8010\u529B",
+              "en" : "Stamina",
+              "ja" : "\u30B9\u30BF\u30DF\u30CA"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
+        },
+        {
+          "Stat" : {
+            "key" : "Weight",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
+            "min"  : 293999.0,
+            "max"  : 1000000.0,
+            "name" : {
+              "zh" : "\u4F53\u91CD",
+              "en" : "Weight",
+              "ja" : "\u4F53\u91CD"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -3.0,
+            "y" : -3.0
+          },
+          "ApplyEachTick"      : true
+        }
+      ],
+      "ReceivingCardChanges" : {
+        "ModType" : 2,
+        "TransformInto" : {
+          "key" : "ToolOrWeapon_TwistedRing_MetalSocketed",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Bp_TwistedRing_Metal__CardImage",
+          "name"     : {
+            "zh" : "\u5E26\u9576\u5D4C\u69FD\u7684\u91D1\u5C5E\u626D\u73AF",
+            "en" : "Metal Socketed Twisted Ring",
+            "ja" : "Metal Socketed Twisted Ring"
+          }
+        },
+        "TransformToLiquidQuantity" : 0.0,
+        "TransferSpoilage"          : true,
+        "TransferUsage"             : true,
+        "TransferFuel"              : true,
+        "TransferCharges"           : true,
+        "TransferSpecial1"          : true,
+        "TransferSpecial2"          : true,
+        "TransferSpecial3"          : true,
+        "TransferSpecial4"          : true,
+        "TransferInventory"         : true,
+        "LiquidEffectScaling"       : 0
+      },
+      "RoomDirection"        : 0,
+      "ExitDirection"        : 0
+    }
+  ],
   "OnStatsChangeActions"        : [
     {
       "RepeatOptions" : 0,
@@ -1778,6 +2053,228 @@
       },
       "RoomDirection"                 : 0,
       "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 0,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 150 (Gold) + Beauty is 0 = Calculate Beauty",
+        "en" : "Metal Type 150 (Gold) + Beauty is 0 = Calculate Beauty",
+        "ja" : "Metal Type 150 (Gold) + Beauty is 0 = Calculate Beauty"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredSpoilagePercent" : {
+          "MaxValue" : 0.0,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.15,
+          "FloatValue" : 0.15,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "DurabilityInterpolatedTransfers" : [
+          {
+            "InputDurability" : 128,
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 50.0,
+                "y" : 100.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 0,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 160 (Silver) + Beauty is 0 = Calculate Beauty",
+        "en" : "Metal Type 160 (Silver) + Beauty is 0 = Calculate Beauty",
+        "ja" : "Metal Type 160 (Silver) + Beauty is 0 = Calculate Beauty"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredSpoilagePercent" : {
+          "MaxValue" : 0.0,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.16,
+          "FloatValue" : 0.16,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "DurabilityInterpolatedTransfers" : [
+          {
+            "InputDurability" : 128,
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 40.0,
+                "y" : 80.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
+    },
+    {
+      "RepeatOptions" : 0,
+      "ActionCooldown" : 0,
+      "PlayerUsesCardCondition" : 0,
+      "StatChangeTrigger"       : [
+        {
+          "Stat" : {
+            "key" : "Counter",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1000000000.0,
+            "name" : {
+              "zh" : "\u8BA1\u6570\u5668",
+              "en" : "Counter",
+              "ja" : "\u30AB\u30A6\u30F3\u30BF\u30FC"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 1000000000.0
+          }
+        }
+      ],
+      "ActionName"              : {
+        "zh" : "Metal Type 170 (Lead) + Beauty is 0 = Calculate Beauty",
+        "en" : "Metal Type 170 (Lead) + Beauty is 0 = Calculate Beauty",
+        "ja" : "Metal Type 170 (Lead) + Beauty is 0 = Calculate Beauty"
+      },
+      "DaytimeCost"             : 0,
+      "UseMiniTicks"            : 0,
+      "RequiredReceivingDurabilities" : {
+        "RequiredSpoilagePercent" : {
+          "MaxValue" : 0.0,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 0.0,
+        "RequiredSpecial3Percent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 1.0
+        },
+        "RequiredSpecial4Percent" : {
+          "MaxValue" : 0.17,
+          "FloatValue" : 0.17,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "DurabilityInterpolatedTransfers" : [
+          {
+            "InputDurability" : 128,
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 100.0
+              },
+              "OutputValueRange" : {
+                "x" : 5.0,
+                "y" : 15.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
     }
   ],
   "AffectStatsOnlyWhenEquipped" : true,
@@ -1801,7 +2298,9 @@
               "ja" : "\u5B89\u606F\u5EA6"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 25.0,
             "y" : 25.0
           }
@@ -2134,6 +2633,24 @@
   "_useFor"                            : [
     {
       "source" : {
+        "key" : "Bp_ToolOrWeapon_Pliers_Metal",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u94B3\u5B50",
+          "en" : "Pliers",
+          "ja" : "Pliers"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u76EE\u6807",
+        "en" : "Blueprint Objective",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8\u76EE\u6A19"
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_BadgerEnchantment",
         "type" : "CardData",
         "CardType" : 7,
@@ -2227,7 +2744,7 @@
         "key" : "Bp_DuckEnchantment",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "NPCAgent__Agent_Partridge1__AgentImage",
+        "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
         "name"     : {
           "zh" : "\u9E2D\u5B50\u9644\u9B54",
           "en" : "Duck Enchantment",
@@ -2672,6 +3189,37 @@
         "zh" : "\u7194\u70BC \u8FBE\u5230\u6700\u5927",
         "en" : "Smelted Full",
         "ja" : "\u7CBE\u932C\u6E08\u307F \u30D5\u30EB"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ToolOrWeapon_TwistedRing_MetalSocketed",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Bp_TwistedRing_Metal__CardImage",
+        "name"     : {
+          "zh" : "\u5E26\u9576\u5D4C\u69FD\u7684\u91D1\u5C5E\u626D\u73AF",
+          "en" : "Metal Socketed Twisted Ring",
+          "ja" : "Metal Socketed Twisted Ring"
+        }
+      },
+      "otherCards" : [
+        {
+          "key" : "ToolOrWeapon_Pliers_Metal",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+          "name"     : {
+            "zh" : "\u94B3\u5B50",
+            "en" : "Pliers",
+            "ja" : "Pliers"
+          }
+        }
+      ],
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ACreate Setting",
+        "en" : "Action: Create Setting",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACreate Setting"
       }
     }
   ],

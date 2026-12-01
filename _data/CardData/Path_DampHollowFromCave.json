@@ -29,6 +29,7 @@
   "FlavourFadeRate"             : 0.0,
   "UniqueOnBoard"               : true,
   "CanBeTrashed"                : true,
+  "CanDragItemsToTravel"        : true,
   "SpoilageTime"                : {
     "RandomStartingOffset" : 0.0,
     "MaxValue"             : 0.0,
@@ -146,6 +147,27 @@
       },
       "DaytimeCost"             : 1,
       "UseMiniTicks"            : 0,
+      "RequiredStatValues"      : [
+        {
+          "Stat" : {
+            "key" : "Obstruction",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+            "min"  : 0.0,
+            "max"  : 4.0,
+            "name" : {
+              "zh" : "\u963B\u788D",
+              "en" : "Obstruction",
+              "ja" : "Obstruction"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 3.0
+          },
+          "NotifyWhenNotMet" : true
+        }
+      ],
       "ProducedCards"           : [
         {
           "CollectionName" : "Enter",
@@ -173,7 +195,7 @@
                 "key" : "Path_CaveFromDampHollow",
                 "type" : "CardData",
                 "CardType" : 2,
-                "icon"     : "CardData__NOT_USED_Path_GreatCaveFromDampHollow__CardImage",
+                "icon"     : "GuideEntry__GE_DeathCrack__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u9690\u79D8\u6D1E\u7A74",
                   "en" : "Secret Cave",
@@ -252,7 +274,7 @@
         "key" : "Path_CaveFromDampHollow",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Path_GreatCaveFromDampHollow__CardImage",
+        "icon"     : "GuideEntry__GE_DeathCrack__OverrideIllustration",
         "name"     : {
           "zh" : "\u9690\u79D8\u6D1E\u7A74",
           "en" : "Secret Cave",

@@ -10,6 +10,8 @@
     "en" : "Raises your stress levels if not satisfied. Can be satisfied by eating vegetables and travelling through the forest.",
     "ja" : "\u6E80\u305F\u3055\u308C\u306A\u3044\u3068\u30B9\u30C8\u30EC\u30B9\u5024\u304C\u4E0A\u6607\u3059\u308B\u3002\u91CE\u83DC\u3092\u98DF\u3079\u3001\u68EE\u3092\u6B69\u304D\u56DE\u308B\u3053\u3068\u3067\u6E80\u305F\u305B\u308B\u3002"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -62,7 +64,9 @@
               "ja" : "\u30CE\u30A6\u30B5\u30AE\u306E\u885D\u52D5"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.25,
             "y" : 0.25
           }
@@ -102,7 +106,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.5,
             "y" : 0.5
           }
@@ -142,7 +148,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.75,
             "y" : 0.75
           }
@@ -288,7 +296,7 @@
         "key" : "HealersMossBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u716E\u5730\u8863",
           "en" : "Boiled Moss",
@@ -310,7 +318,7 @@
         "key" : "KingcupBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u716E\u719F\u7684\u9A74\u8E44\u8349",
           "en" : "Boiled Kingcup ",
@@ -329,10 +337,32 @@
     },
     {
       "source" : {
+        "key" : "LichenMash",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_Lichen__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u5730\u8863\u7CCA",
+          "en" : "Lichen Mash",
+          "ja" : "Lichen Mash"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AEat",
+        "en" : "Action: Eat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AEat"
+      },
+      "value"       : {
+        "x" : -96.0,
+        "y" : -96.0
+      }
+    },
+    {
+      "source" : {
         "key" : "NettleLeavesBlanchedBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u712F\u8368\u9EBB",
           "en" : "Blanched Nettles",
@@ -354,7 +384,7 @@
         "key" : "TurnrootBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "NPCCharacterPerk__PartnerPerk_KnowledgeFarmer__PerkIcon",
+        "icon"     : "GuideEntry__GE_MashedTurnroot__OverrideIllustration",
         "name"     : {
           "zh" : "\u716E\u7FFB\u6839",
           "en" : "Boiled Turnroot",
@@ -376,7 +406,7 @@
         "key" : "TurnrootMashedBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "NPCCharacterPerk__PartnerPerk_KnowledgeFarmer__PerkIcon",
+        "icon"     : "GuideEntry__GE_MashedTurnroot__OverrideIllustration",
         "name"     : {
           "zh" : "\u6363\u788E\u7684\u7FFB\u6839",
           "en" : "Mashed Turnroot",
@@ -464,7 +494,7 @@
         "key" : "KingcupRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u9A74\u8E44\u8349",
           "en" : "Raw Kingcup ",
@@ -486,7 +516,7 @@
         "key" : "NettleLeavesRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u8368\u9EBB\u53F6",
           "en" : "Nettle Leaves",
@@ -508,7 +538,7 @@
         "key" : "WoodSorrelDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WoodSorrelDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryWoodSorrel__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u9162\u6D46\u8349",
           "en" : "Dry Wood Sorrel",
@@ -530,7 +560,7 @@
         "key" : "WoodSorrelRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WoodSorrelDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryWoodSorrel__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u9162\u6D46\u8349",
           "en" : "Fresh Wood Sorrel",
@@ -640,7 +670,7 @@
         "key" : "HealersMoss",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u7597\u4F24\u5730\u8863",
           "en" : "Healer's Moss",
@@ -662,7 +692,7 @@
         "key" : "HeatherFlowersFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HeatherFlowersDried__CardImage",
+        "icon"     : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u7684\u5E1A\u77F3\u5357\u82B1",
           "en" : "Fresh Heather Flowers",
@@ -706,7 +736,7 @@
         "key" : "TurnrootFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "NPCCharacterPerk__PartnerPerk_KnowledgeFarmer__PerkIcon",
+        "icon"     : "GuideEntry__GE_MashedTurnroot__OverrideIllustration",
         "name"     : {
           "zh" : "\u7FFB\u6839",
           "en" : "Turnroot",
@@ -860,7 +890,7 @@
         "key" : "HeatherFlowersDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HeatherFlowersDried__CardImage",
+        "icon"     : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u71E5\u7684\u5E1A\u77F3\u5357\u82B1",
           "en" : "Dry Heather Flowers",
@@ -882,7 +912,7 @@
         "key" : "NettleLeavesDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u8368\u9EBB\u53F6",
           "en" : "Dried Nettle Leaves",
@@ -948,7 +978,7 @@
         "key" : "TurnrootDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "NPCCharacterPerk__PartnerPerk_KnowledgeFarmer__PerkIcon",
+        "icon"     : "GuideEntry__GE_MashedTurnroot__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u7FFB\u6839",
           "en" : "Dried Turnroot",
@@ -970,7 +1000,7 @@
         "key" : "TurnrootRoasted",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "NPCCharacterPerk__PartnerPerk_KnowledgeFarmer__PerkIcon",
+        "icon"     : "GuideEntry__GE_MashedTurnroot__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u7FFB\u6839",
           "en" : "Roasted Turnroot",
@@ -991,7 +1021,7 @@
       "source" : {
         "key" : "tag_OpenSky",
         "type" : "CardTag",
-        "count" : 102,
+        "count" : 153,
         "name"  : {
           "zh" : "\u5F00\u9614\u7684\u5929\u7A7A",
           "en" : "Open Sky",
@@ -1031,6 +1061,28 @@
     }
   ],
   "_modifierRates"              : [
+    {
+      "source" : {
+        "key" : "GemSapphire",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GemSapphire__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u539F\u84DD\u5B9D\u77F3",
+          "en" : "Raw Sapphire",
+          "ja" : "Raw Sapphire"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ASapphire Focus Noise and Spirit Urges",
+        "en" : "Passive Effect: Sapphire Focus Noise and Spirit Urges",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ASapphire Focus Noise and Spirit Urges"
+      },
+      "value"       : {
+        "x" : -0.25,
+        "y" : -0.25
+      }
+    },
     {
       "source" : {
         "key" : "LQ_SpiritHare",

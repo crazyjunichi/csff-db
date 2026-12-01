@@ -10,6 +10,8 @@
     "en" : "Increases when killing animals and not paying your respects by releasing their spirits.\n\nIncreases nightmares and void affinity but reduces most other affinities considerably making it a lot harder to do magic.",
     "ja" : "Increases when killing animals and not paying your respects by releasing their spirits.\n\nIncreases nightmares and void affinity but reduces most other affinities considerably making it a lot harder to do magic."
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -59,7 +61,9 @@
               "ja" : "Hollowness Status"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           }
@@ -98,7 +102,9 @@
               "ja" : "Hollowness Status"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 8.0,
             "y" : 8.0
           }
@@ -131,10 +137,10 @@
   "_modifierValues"             : [
     {
       "source" : {
-        "key" : "TumourBoiled",
+        "key" : "StrangeGrowthBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u716E\u589E\u751F\u7624",
           "en" : "Boiled Growth",
@@ -307,6 +313,28 @@
     },
     {
       "source" : {
+        "key" : "Carcass_EweCarcass",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u7F8A\u5C38\u4F53",
+          "en" : "Ewe Carcass",
+          "ja" : "Ewe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ABleed",
+        "en" : "Action: Bleed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABleed"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 672.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Carcass_ForestBeastCarcass",
         "type" : "CardData",
         "CardType" : 0,
@@ -347,6 +375,50 @@
       "value"       : {
         "x" : 0.0,
         "y" : 192.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatBuckCarcass",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "\u516C\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Goat Buck Carcass",
+          "ja" : "Goat Buck Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ABleed",
+        "en" : "Action: Bleed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABleed"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 672.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatDoeCarcass",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Goat Doe Carcass",
+          "ja" : "Goat Doe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ABleed",
+        "en" : "Action: Bleed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABleed"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 672.0
       }
     },
     {
@@ -457,6 +529,28 @@
       "value"       : {
         "x" : 0.0,
         "y" : 1344.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_RamCarcass",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u516C\u7F8A\u5C38\u4F53",
+          "en" : "Ram Carcass",
+          "ja" : "Ram Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ABleed",
+        "en" : "Action: Bleed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABleed"
+      },
+      "value"       : {
+        "x" : 0.0,
+        "y" : 672.0
       }
     },
     {
@@ -615,10 +709,10 @@
     },
     {
       "source" : {
-        "key" : "TumourRaw",
+        "key" : "StrangeGrowthRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u589E\u751F\u7624",
           "en" : "Strange Growth",
@@ -637,10 +731,10 @@
     },
     {
       "source" : {
-        "key" : "TumourCooked",
+        "key" : "StrangeGrowthCooked",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u70F9\u5236\u589E\u751F\u7624",
           "en" : "Cooked Growth",
@@ -659,10 +753,10 @@
     },
     {
       "source" : {
-        "key" : "TumourDried",
+        "key" : "StrangeGrowthDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u589E\u751F\u7624\u5E72",
           "en" : "Dried Growth",

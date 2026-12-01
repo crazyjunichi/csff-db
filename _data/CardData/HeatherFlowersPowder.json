@@ -26,7 +26,7 @@
     {
       "key" : "tag_Preservable",
       "type" : "CardTag",
-      "count" : 383,
+      "count" : 412,
       "name"  : {
         "zh" : "\u53EF\u50A8\u5B58\u7684",
         "en" : "Preservable",
@@ -36,7 +36,7 @@
     {
       "key" : "tag_Powder",
       "type" : "CardTag",
-      "count" : 34,
+      "count" : 36,
       "name"  : {
         "zh" : "\u7C89\u672B",
         "en" : "Powder",
@@ -469,7 +469,7 @@
           "key" : "LQ_Water",
           "type" : "CardData",
           "CardType" : 9,
-          "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+          "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
           "name"     : {
             "zh" : "\u6C34",
             "en" : "Water",
@@ -768,7 +768,7 @@
             "key" : "LQ_Water",
             "type" : "CardData",
             "CardType" : 9,
-            "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
             "name"     : {
               "zh" : "\u6C34",
               "en" : "Water",
@@ -1188,7 +1188,7 @@
             "Tag" : {
               "key" : "Spice_JuniperBerries",
               "type" : "SpiceTag",
-              "icon" : "CardData__JuniperberriesCrushed__CardImage",
+              "icon" : "GuideEntry__GE_CrushedJuniperBerries__OverrideIllustration",
               "name" : {
                 "zh" : "\u675C\u677E\u5B50",
                 "en" : "Juniper Berries",
@@ -1295,7 +1295,7 @@
         "key" : "HeatherFlowersDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HeatherFlowersDried__CardImage",
+        "icon"     : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u71E5\u7684\u5E1A\u77F3\u5357\u82B1",
           "en" : "Dry Heather Flowers",
@@ -1313,7 +1313,7 @@
         "key" : "HeatherFlowersDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HeatherFlowersDried__CardImage",
+        "icon"     : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u71E5\u7684\u5E1A\u77F3\u5357\u82B1",
           "en" : "Dry Heather Flowers",
@@ -1364,6 +1364,24 @@
     }
   ],
   "_useFor"                         : [
+    {
+      "source" : {
+        "key" : "Bp_ForestBeastLure",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_ForestBeastLure__CardImage",
+        "name"     : {
+          "zh" : "\u68EE\u6797\u91CE\u517D\u8BF1\u9975",
+          "en" : "Forest Beast Lure",
+          "ja" : "Forest Beast Lure"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
     {
       "source" : {
         "key" : "Bp_MaidenCharm",
@@ -1435,7 +1453,9 @@
         "en" : "Action: Lower Spoilage",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u8150\u6557\u901F\u5EA6\u3092\u4E0B\u3052\u308B"
       }
-    },
+    }
+  ],
+  "_transformTo"                    : [
     {
       "source" : {
         "key" : "Bp_ForestBeastLure",
@@ -1443,19 +1463,17 @@
         "CardType" : 7,
         "icon"     : "CardData__Bp_ForestBeastLure__CardImage",
         "name"     : {
-          "zh" : "Forest Beast Lure",
+          "zh" : "\u68EE\u6797\u91CE\u517D\u8BF1\u9975",
           "en" : "Forest Beast Lure",
           "ja" : "Forest Beast Lure"
         }
       },
       "description" : {
-        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
         "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
       }
-    }
-  ],
-  "_transformTo"                    : [
+    },
     {
       "source" : {
         "key" : "Bp_MaidenCharm",
@@ -1525,24 +1543,6 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6D78\u6CE1",
         "en" : "Action: Soak",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6D78\u3059"
-      }
-    },
-    {
-      "source" : {
-        "key" : "Bp_ForestBeastLure",
-        "type" : "CardData",
-        "CardType" : 7,
-        "icon"     : "CardData__Bp_ForestBeastLure__CardImage",
-        "name"     : {
-          "zh" : "Forest Beast Lure",
-          "en" : "Forest Beast Lure",
-          "ja" : "Forest Beast Lure"
-        }
-      },
-      "description" : {
-        "zh" : "\u84DD\u56FE",
-        "en" : "Blueprint",
-        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
       }
     }
   ],

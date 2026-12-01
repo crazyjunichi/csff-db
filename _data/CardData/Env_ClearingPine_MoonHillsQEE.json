@@ -13,7 +13,7 @@
     {
       "key" : "NOT_USED_tag_FloodSafe",
       "type" : "CardTag",
-      "count" : 140,
+      "count" : 192,
       "name"  : {
         "zh" : "\u4E0D\u6015\u6D2A\u6C34",
         "en" : "Safe from Floods",
@@ -23,7 +23,7 @@
     {
       "key" : "tag_Env_Windy",
       "type" : "CardTag",
-      "count" : 5,
+      "count" : 30,
       "name"  : {
         "zh" : "\u5927\u98CE\u5730\u5F62",
         "en" : "Windy Enviroment",
@@ -33,7 +33,7 @@
     {
       "key" : "tag_Env_GrazingArea",
       "type" : "CardTag",
-      "count" : 15,
+      "count" : 25,
       "name"  : {
         "zh" : "\u7267\u8349\u533A",
         "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
@@ -48,6 +48,26 @@
         "zh" : "\u6708\u517D\u5174\u8DA3\u533A",
         "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
         "ja" : "Used for Agent Duties. Has to be on an Enviroment Card. "
+      }
+    },
+    {
+      "key" : "tag_Env_Altitude2",
+      "type" : "CardTag",
+      "count" : 42,
+      "name"  : {
+        "zh" : "Altitude2",
+        "en" : "Altitude2",
+        "ja" : "Altitude2"
+      }
+    },
+    {
+      "key" : "tag_Env_Outside",
+      "type" : "CardTag",
+      "count" : 149,
+      "name"  : {
+        "zh" : "\u5BA4\u5916",
+        "en" : "Outside",
+        "ja" : "Outside"
       }
     }
   ],
@@ -208,7 +228,7 @@
         "key" : "ClearingPine_MoonHillsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u6708\u4E18",
           "en" : "Moon Hills",
@@ -294,7 +314,7 @@
         "key" : "TreeLargePine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLargePine__CardImage",
+        "icon"     : "GuideEntry__GE_PineTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811",
           "en" : "Pine Tree",
@@ -337,7 +357,7 @@
         "key" : "TreeLargeBirch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLargeBirch__CardImage",
+        "icon"     : "GuideEntry__GE_BirchTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u767D\u6866\u6811",
           "en" : "Birch Tree",
@@ -380,7 +400,7 @@
         "key" : "TreeSmallPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeSmallAlder__CardImage",
+        "icon"     : "GuideEntry__GE_SmallAlderTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u677E\u6811",
           "en" : "Small Pine Tree",
@@ -544,7 +564,7 @@
         "key" : "ClearingPine_MoonHillsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u6708\u4E18",
           "en" : "Moon Hills",
@@ -553,7 +573,7 @@
       },
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u4E1C\u65B9",
-        "en" : "Action: East",
+        "en" : "Action: North",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6771"
       }
     },
@@ -562,7 +582,7 @@
         "key" : "ClearingPine_MoonHillsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u6708\u4E18",
           "en" : "Moon Hills",
@@ -571,7 +591,7 @@
       },
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
-        "en" : "Action: South",
+        "en" : "Action: East",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5357"
       }
     },
@@ -580,7 +600,7 @@
         "key" : "ClearingPine_MoonHillsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__ClearingPine_MoonHillsQEE__CardImage",
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
         "name"     : {
           "zh" : "\u6708\u4E18",
           "en" : "Moon Hills",
@@ -589,8 +609,26 @@
       },
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
-        "en" : "Action: West",
+        "en" : "Action: South",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u897F"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingPine_MoonHillsQEE",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
+        "name"     : {
+          "zh" : "\u6708\u4E18",
+          "en" : "Moon Hills",
+          "ja" : "\u6708\u306E\u4E18"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AWest",
+        "en" : "Action: West",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWest"
       }
     },
     {
@@ -667,10 +705,46 @@
     },
     {
       "source" : {
+        "key" : "GrovePine_ClimbingWoods",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__GroveOak_BoulderGrove__CardImage",
+        "name"     : {
+          "zh" : "\u6500\u884C\u6797\u5730",
+          "en" : "Climbing Woods",
+          "ja" : "Climbing Woods"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASouth",
+        "en" : "Action: South",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASouth"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GrovePine_ClimbingWoods",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__GroveOak_BoulderGrove__CardImage",
+        "name"     : {
+          "zh" : "\u6500\u884C\u6797\u5730",
+          "en" : "Climbing Woods",
+          "ja" : "Climbing Woods"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ANorth",
+        "en" : "Action: North",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ANorth"
+      }
+    },
+    {
+      "source" : {
         "key" : "GrovePine_HowlingWoodsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u72FC\u568E\u5E7D\u5F84",
           "en" : "Howling Woods",
@@ -688,7 +762,7 @@
         "key" : "GrovePine_HowlingWoodsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u72FC\u568E\u5E7D\u5F84",
           "en" : "Howling Woods",
@@ -706,7 +780,7 @@
         "key" : "GrovePine_HowlingWoodsQEE",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Env_GroveOak_PrimevalWoods__CardImage",
+        "icon"     : "CardData__BarrenPine_SouthernRock__CardImage",
         "name"     : {
           "zh" : "\u72FC\u568E\u5E7D\u5F84",
           "en" : "Howling Woods",

@@ -1,0 +1,67 @@
+
+{
+  "ItemSelection" : {
+    "ItemPool" : [
+      {
+        "Target" : {
+          "Target" : {
+            "key" : "Imp_MineConstructionLocationGoldMineSouth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u91D1\u77FF\uFF08\u5357\uFF09",
+              "en" : "New Gold Mine (South)",
+              "ja" : "New Gold Mine (South)"
+            }
+          }
+        },
+        "Quantity" : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ],
+    "SearchPriority" : 1,
+    "OwnershipPriority" : 0,
+    "DutyPriority"      : 2,
+    "Containers"        : {
+      "CanLookInContainers" : true
+    },
+    "DebugItemSelection" : true
+  },
+  "AffectType"    : 4,
+  "SimpleAffectDuration" : 0,
+  "BpIngredientsSelection" : {
+    "SearchPriority" : 0,
+    "OwnershipPriority" : 1,
+    "DutyPriority"      : 0,
+    "Containers"        : {
+      "CanLookInContainers" : true,
+      "NOTAllowedContainers" : [
+        {
+          "Target" : {
+            "key" : "Imp_MineConstructionLocationGoldMineSouth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u91D1\u77FF\uFF08\u5357\uFF09",
+              "en" : "New Gold Mine (South)",
+              "ja" : "New Gold Mine (South)"
+            }
+          }
+        }
+      ]
+    },
+    "DebugItemSelection" : true
+  },
+  "key"                    : "Work on Imp_MineConstructionLocationGoldMineSouth (CardData)",
+  "type"                   : "NPCDutyAction",
+  "name"                   : {
+    "zh" : "\u65BD\u5DE5\uFF1ANew Gold Mine (South)",
+    "en" : "Work on New Gold Mine (South)",
+    "ja" : "Work on Imp_MineConstructionLocationGoldMineSouth (CardData)"
+  },
+  "actionType"             : "AffectItemsDutyAction"
+}

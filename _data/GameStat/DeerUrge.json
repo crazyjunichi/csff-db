@@ -7,9 +7,11 @@
   },
   "Description" : {
     "zh" : "\u5982\u679C\u5F97\u4E0D\u5230\u6EE1\u8DB3\uFF0C\u5C06\u589E\u52A0\u4F60\u7684\u538B\u529B\u6C34\u5E73\u3002\n\u53EF\u4EE5\u901A\u8FC7\u9047\u5230\u9E7F\u3001\u7A7F\u8D8A\u68EE\u6797\u3001\u5403\u852C\u83DC\u5F97\u5230\u6EE1\u8DB3\u3002",
-    "en" : "Raises your stress levels if not satisfied.\nCan be satisfied by meeting deers, traveling through the forest and eating vegetables.",
+    "en" : "Raises your stress levels if not satisfied.\nCan be satisfied by meeting deer, traveling through the forest and eating vegetables.",
     "ja" : "\u6B32\u3092\u6E80\u305F\u3059\u307E\u3067\u30B9\u30C8\u30EC\u30B9\u304C\u6E9C\u307E\u308B\u3002\n\u9E7F\u3068\u63A5\u89E6\u3057\u305F\u308A\u3001\u68EE\u306E\u4E2D\u306B\u884C\u3063\u305F\u308A\u3001\u91CE\u83DC\u3092\u98DF\u3079\u305F\u308A\u3057\u305F\u3089\u6E80\u305F\u305B\u308B\u3002"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -62,7 +64,9 @@
               "ja" : "\u9E7F\u306E\u6B32\u6C42"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.25,
             "y" : 0.25
           }
@@ -102,7 +106,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.5,
             "y" : 0.5
           }
@@ -142,7 +148,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.75,
             "y" : 0.75
           }
@@ -461,7 +469,7 @@
       "source" : {
         "key" : "tag_DoeHabitat",
         "type" : "CardTag",
-        "count" : 13,
+        "count" : 48,
         "name"  : {
           "zh" : "\u6BCD\u9E7F\u6816\u606F\u5730",
           "en" : "Doe Habitat",
@@ -482,7 +490,7 @@
       "source" : {
         "key" : "tag_Millable",
         "type" : "CardTag",
-        "count" : 41,
+        "count" : 49,
         "name"  : {
           "zh" : "\u53EF\u78E8\u788E",
           "en" : "Quality",
@@ -503,7 +511,7 @@
       "source" : {
         "key" : "tag_Quality",
         "type" : "CardTag",
-        "count" : 272,
+        "count" : 271,
         "name"  : {
           "zh" : "\u542B\u54C1\u8D28\u7684",
           "en" : "Quality",
@@ -564,6 +572,48 @@
     },
     {
       "source" : {
+        "key" : "Combat_EncounterGoat",
+        "type" : "Encounter",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "Goat Herd",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "\u906D\u9047\u6218\u9009\u9879",
+        "en" : "Encounter Option",
+        "ja" : "\u30A8\u30F3\u30AB\u30A6\u30F3\u30BF\u30FC\u9078\u629E"
+      },
+      "value"       : {
+        "x" : -24.0,
+        "y" : -24.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Combat_EncounterGoat",
+        "type" : "Encounter",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "Goat Herd",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "\u906D\u9047\u6218\u9009\u9879",
+        "en" : "Encounter Option",
+        "ja" : "\u30A8\u30F3\u30AB\u30A6\u30F3\u30BF\u30FC\u9078\u629E"
+      },
+      "value"       : {
+        "x" : 96.0,
+        "y" : 96.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Combat_EncounterHollow",
         "type" : "Encounter",
         "icon" : "NPCAgent__Agent_Hollow__AgentImage",
@@ -592,6 +642,48 @@
           "zh" : "\u7A7A\u58F3",
           "en" : "Hollow",
           "ja" : "Hollow"
+        }
+      },
+      "description" : {
+        "zh" : "\u906D\u9047\u6218\u9009\u9879",
+        "en" : "Encounter Option",
+        "ja" : "\u30A8\u30F3\u30AB\u30A6\u30F3\u30BF\u30FC\u9078\u629E"
+      },
+      "value"       : {
+        "x" : 96.0,
+        "y" : 96.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Combat_EncounterReindeer",
+        "type" : "Encounter",
+        "icon" : "NPCAgent__Agent_ReindeerHerd__AgentImage",
+        "name" : {
+          "zh" : "Reindeer",
+          "en" : "Reindeer",
+          "ja" : "Reindeer"
+        }
+      },
+      "description" : {
+        "zh" : "\u906D\u9047\u6218\u9009\u9879",
+        "en" : "Encounter Option",
+        "ja" : "\u30A8\u30F3\u30AB\u30A6\u30F3\u30BF\u30FC\u9078\u629E"
+      },
+      "value"       : {
+        "x" : -24.0,
+        "y" : -24.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Combat_EncounterReindeer",
+        "type" : "Encounter",
+        "icon" : "NPCAgent__Agent_ReindeerHerd__AgentImage",
+        "name" : {
+          "zh" : "Reindeer",
+          "en" : "Reindeer",
+          "ja" : "Reindeer"
         }
       },
       "description" : {
@@ -690,6 +782,28 @@
     }
   ],
   "_modifierRates"              : [
+    {
+      "source" : {
+        "key" : "GemSapphire",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GemSapphire__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u539F\u84DD\u5B9D\u77F3",
+          "en" : "Raw Sapphire",
+          "ja" : "Raw Sapphire"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ASapphire Focus Noise and Spirit Urges",
+        "en" : "Passive Effect: Sapphire Focus Noise and Spirit Urges",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ASapphire Focus Noise and Spirit Urges"
+      },
+      "value"       : {
+        "x" : -0.25,
+        "y" : -0.25
+      }
+    },
     {
       "source" : {
         "key" : "DeerCoat",

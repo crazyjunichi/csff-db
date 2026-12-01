@@ -28,7 +28,7 @@
         "key" : "Wood",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Huntsman2_WoodGathering_Completed_Event__CardImage",
+        "icon"     : "GuideEntry__GE_Wood__OverrideIllustration",
         "name"     : {
           "zh" : "\u6728\u6750",
           "en" : "Wood",
@@ -193,7 +193,7 @@
         "key" : "SkinFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SkinFresh__CardImage",
+        "icon"     : "GuideEntry__GE_FreshSkin__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u517D\u76AE",
           "en" : "Fresh Skin",
@@ -208,7 +208,7 @@
         "key" : "SkinFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SkinFresh__CardImage",
+        "icon"     : "GuideEntry__GE_FreshSkin__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u517D\u76AE",
           "en" : "Fresh Skin",
@@ -223,7 +223,7 @@
         "key" : "SkinFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SkinFresh__CardImage",
+        "icon"     : "GuideEntry__GE_FreshSkin__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u517D\u76AE",
           "en" : "Fresh Skin",
@@ -238,7 +238,7 @@
         "key" : "SkinFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SkinFresh__CardImage",
+        "icon"     : "GuideEntry__GE_FreshSkin__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u517D\u76AE",
           "en" : "Fresh Skin",
@@ -253,7 +253,7 @@
         "key" : "SkinFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SkinFresh__CardImage",
+        "icon"     : "GuideEntry__GE_FreshSkin__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u517D\u76AE",
           "en" : "Fresh Skin",
@@ -328,7 +328,7 @@
         "key" : "SkinLeatherVeryLarge",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__UsageDurability-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
         "name"     : {
           "zh" : "\u7279\u5927\u5757\u76AE\u9769",
           "en" : "Very Large Leather",
@@ -377,7 +377,7 @@
             "Stat" : {
               "key" : "Stamina",
               "type" : "GameStat",
-              "icon" : "GameStat__Stamina__DefaultStatusIcon",
+              "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
               "min"  : 0.0,
               "max"  : 32.0,
               "name" : {
@@ -386,7 +386,9 @@
                 "ja" : "\u30B9\u30BF\u30DF\u30CA"
               }
             },
-            "ValueModifier" : {
+            "TargetMode" : 0,
+            "AdjacentDirections" : 0,
+            "ValueModifier"      : {
               "x" : 2.0,
               "y" : 2.0
             }
@@ -403,7 +405,7 @@
             "Stat" : {
               "key" : "Skill_Woodworking",
               "type" : "GameStat",
-              "icon" : "NPCCharacterPerk__PartnerPerk_KnowledgeWoodworker__PerkIcon",
+              "icon" : "GuideEntry__GE_WolfFigure__OverrideIllustration",
               "min"  : 0.0,
               "max"  : 150.0,
               "name" : {
@@ -412,7 +414,9 @@
                 "ja" : "\u6728\u5DE5\u306E\u30B9\u30AD\u30EB"
               }
             },
-            "ValueModifier" : {
+            "TargetMode" : 0,
+            "AdjacentDirections" : 0,
+            "ValueModifier"      : {
               "x" : 15.0,
               "y" : 15.0
             }
@@ -430,7 +434,9 @@
                 "ja" : "\u9769\u52A0\u5DE5\u306E\u30B9\u30AD\u30EB"
               }
             },
-            "ValueModifier" : {
+            "TargetMode" : 0,
+            "AdjacentDirections" : 0,
+            "ValueModifier"      : {
               "x" : 15.0,
               "y" : 15.0
             }
@@ -448,7 +454,9 @@
                 "ja" : "Shaving Aid"
               }
             },
-            "ValueModifier" : {
+            "TargetMode" : 0,
+            "AdjacentDirections" : 0,
+            "ValueModifier"      : {
               "x" : 1.0,
               "y" : 1.0
             }
@@ -510,6 +518,16 @@
         "FileName" : "CardData__BarkSandals__UsageDurability-OverrideIcon"
       }
     },
+    "Progress"           : {
+      "Active" : true,
+      "MaxValue" : 1.0,
+      "durabilityKey" : "Progress",
+      "CardStatName"  : {
+        "zh" : "Winter Coat",
+        "en" : "Winter Coat",
+        "ja" : "Winter Coat"
+      }
+    },
     "SpecialDurability1" : {
       "Active" : true,
       "MaxValue" : 100.0,
@@ -521,19 +539,6 @@
       },
       "OverrideIcon"  : {
         "FileName" : "CardData__BearCoat__SpecialDurability1-OverrideIcon"
-      }
-    },
-    "Progress"           : {
-      "Active" : true,
-      "MaxValue" : 8.0,
-      "durabilityKey" : "Progress",
-      "CardStatName"  : {
-        "zh" : "\u62A4\u7406",
-        "en" : "Treatment",
-        "ja" : "\u52A0\u5DE5"
-      },
-      "OverrideIcon"  : {
-        "FileName" : "CardData__Fat__CardImage"
       }
     },
     "SpecialDurability3" : {

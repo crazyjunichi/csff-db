@@ -1,0 +1,67 @@
+
+{
+  "ItemSelection" : {
+    "ItemPool" : [
+      {
+        "Target" : {
+          "Target" : {
+            "key" : "Bp_GoldstonePanning",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneSlagPanning__CardImage",
+            "name"     : {
+              "zh" : "\u6DD8\u91D1\u77F3",
+              "en" : "Goldstone Panning",
+              "ja" : "Goldstone Panning"
+            }
+          }
+        },
+        "Quantity" : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ],
+    "SearchPriority" : 1,
+    "OwnershipPriority" : 0,
+    "DutyPriority"      : 2,
+    "Containers"        : {
+      "CanLookInContainers" : true
+    },
+    "DebugItemSelection" : true
+  },
+  "AffectType"    : 4,
+  "SimpleAffectDuration" : 0,
+  "BpIngredientsSelection" : {
+    "SearchPriority" : 0,
+    "OwnershipPriority" : 1,
+    "DutyPriority"      : 0,
+    "Containers"        : {
+      "CanLookInContainers" : true,
+      "NOTAllowedContainers" : [
+        {
+          "Target" : {
+            "key" : "Bp_GoldstonePanning",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneSlagPanning__CardImage",
+            "name"     : {
+              "zh" : "\u6DD8\u91D1\u77F3",
+              "en" : "Goldstone Panning",
+              "ja" : "Goldstone Panning"
+            }
+          }
+        }
+      ]
+    },
+    "DebugItemSelection" : true
+  },
+  "key"                    : "Work on Bp_GoldstonePanning (CardData)",
+  "type"                   : "NPCDutyAction",
+  "name"                   : {
+    "zh" : "\u5236\u4F5C\uFF1AGoldstone Panning",
+    "en" : "Work on Goldstone Panning",
+    "ja" : "Work on Bp_GoldstonePanning (CardData)"
+  },
+  "actionType"             : "AffectItemsDutyAction"
+}

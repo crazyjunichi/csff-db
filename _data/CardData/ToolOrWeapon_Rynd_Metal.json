@@ -16,7 +16,7 @@
     {
       "key" : "tag_Heatable",
       "type" : "CardTag",
-      "count" : 371,
+      "count" : 372,
       "name"  : {
         "zh" : "\u53EF\u52A0\u70ED\u7684",
         "en" : "Heatable",
@@ -26,7 +26,7 @@
     {
       "key" : "tag_ToolShape",
       "type" : "CardTag",
-      "count" : 23,
+      "count" : 24,
       "name"  : {
         "zh" : "\u5DE5\u5177\u5916\u5F62",
         "en" : "Copper Tool Shape",
@@ -36,7 +36,7 @@
     {
       "key" : "tag_SmeltsAt1100",
       "type" : "CardTag",
-      "count" : 61,
+      "count" : 70,
       "name"  : {
         "zh" : "\u7194\u70B91100",
         "en" : "tag_SmeltsAt1100",
@@ -46,7 +46,7 @@
     {
       "key" : "tag_TraderInterestX2Metal",
       "type" : "CardTag",
-      "count" : 93,
+      "count" : 100,
       "name"  : {
         "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u91D1\u5C5E)",
         "en" : "tag_MetalTraderInterest",
@@ -85,7 +85,7 @@
     "TextDisplay"           : 2,
     "NumberPrecision"       : 0,
     "OverrideIcon"          : {
-      "FileName" : "CardData__Antler__UsageDurability-OverrideIcon"
+      "FileName" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon"
     },
     "HasActionOnZero"       : true,
     "OnZeroNotification"    : 0,
@@ -499,7 +499,7 @@
           "key" : "KilnExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u7A91\u7089",
             "en" : "Kiln",
@@ -543,7 +543,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -599,7 +599,7 @@
                 "key" : "MetalBarUnfinished",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+                "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
                   "en" : "Unfinished Metal Bar",
@@ -909,11 +909,13 @@
               "ja" : "Quality Bonus"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -100.0,
             "y" : -100.0
           },
-          "InstantModifier" : true
+          "InstantModifier"    : true
         }
       ],
       "InterpolatedStatModifications" : [
@@ -930,7 +932,9 @@
               "ja" : "Quality Bonus"
             }
           },
-          "Value"           : {
+          "TargetMode"      : 0,
+          "AdjacentDirections" : 0,
+          "Value"              : {
             "Active" : true,
             "InputValueRange" : {
               "x" : 0.0,
@@ -1284,7 +1288,7 @@
         "key" : "MetalBarUnfinished",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+        "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
         "name"     : {
           "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
           "en" : "Unfinished Metal Bar",

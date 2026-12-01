@@ -1,0 +1,86 @@
+
+{
+  "Line" : {
+    "zh" : "You approach the Goat Herd. ",
+    "en" : "You approach the Goat Herd. ",
+    "ja" : "You approach the Goat Herd. "
+  },
+  "ShowContinueButton" : 0,
+  "PossibleAnswers"    : [
+    {
+      "Answer" : {
+        "zh" : "Leave the Goat Herd alone. ",
+        "en" : "Leave the Goat Herd alone. ",
+        "ja" : "Leave the Goat Herd alone. "
+      },
+      "NewNextLine" : {
+        "NextStep" : 2
+      }
+    },
+    {
+      "Answer" : {
+        "zh" : "Attack the Goat Herd",
+        "en" : "Attack the Goat Herd",
+        "ja" : "Attack the Goat Herd"
+      },
+      "NewNextLine" : {
+        "NextStep" : 2
+      },
+      "ActionToPerform" : {
+        "StatModifications" : [
+          {
+            "Stat" : {
+              "key" : "AwarenessTempBonus",
+              "type" : "GameStat",
+              "icon" : "GameStat__AlertnessAid__DefaultStatusIcon",
+              "min"  : 0.0,
+              "max"  : 1000.0,
+              "name" : {
+                "zh" : "\u611F\u77E5\u4E34\u65F6\u52A0\u6210",
+                "en" : "Awareness Temp Bonus",
+                "ja" : "Awareness Temp Bonus"
+              }
+            },
+            "TargetMode" : 0,
+            "AdjacentDirections" : 0,
+            "ValueModifier"      : {
+              "x" : 1000.0,
+              "y" : 1000.0
+            }
+          }
+        ],
+        "StartCombatEncounter" : {
+          "key" : "Combat_EncounterGoat",
+          "type" : "Encounter",
+          "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+          "name" : {
+            "zh" : "Goat Herd",
+            "en" : "Goat Herd",
+            "ja" : "Goat Herd"
+          }
+        },
+        "SkipEncounterEvent"   : true,
+        "OverrideEncounterNPC" : true,
+        "EncounterNPC"         : {
+          "key" : "Agent_GoatHerd",
+          "type" : "NPCAgent",
+          "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+          "name" : {
+            "zh" : "\u5C71\u7F8A\u7FA4",
+            "en" : "Goat Herd",
+            "ja" : "Goat Herd"
+          }
+        },
+        "Ticks"                : 0,
+        "Miniticks"            : 0
+      }
+    }
+  ],
+  "type"               : "DialogLine",
+  "key"                : "GoatIntro",
+  "name"               : {
+    "zh" : "You approach the Goat Herd. ",
+    "en" : "You approach the Goat Herd. ",
+    "ja" : "You approach the Goat Herd. "
+  }
+}

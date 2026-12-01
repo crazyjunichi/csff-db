@@ -5,25 +5,46 @@
     "en" : "Mud Hut",
     "ja" : "\u6CE5\u5C0F\u5C4B"
   },
-  "CardImage" : {
-    "FileName" : "CardData__Bp_MudHut__CardImage"
-  },
-  "SeasonsArt" : {
-    "WinterArt" : {
-      "CardImage" : {
-        "FileName" : "CardData__MudHut__SeasonsArt-WinterArt-CardImage"
+  "AlternateNames" : [
+    {
+      "StatConditions" : [
+        {
+          "Stat" : {
+            "key" : "SnowInvisible",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 480.0,
+            "name" : {
+              "zh" : "\u96EA(\u4E0D\u53EF\u89C1)",
+              "en" : "Snow Invisible",
+              "ja" : "Snow Invisible"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 49.0,
+            "y" : 480.0
+          }
+        }
+      ],
+      "Art"            : {
+        "CardImage" : {
+          "FileName" : "CardData__MudHut__AlternateNames-0-Art-CardImage"
+        }
       }
     }
+  ],
+  "CardImage"      : {
+    "FileName" : "CardData__Bp_MudHut__CardImage"
   },
-  "CardType"   : 8,
-  "ObjectWeight" : 0.0,
+  "CardType"       : 8,
+  "ObjectWeight"   : 0.0,
   "WeightReductionWhenEquipped" : 0.0,
   "TradingValue"                : 0.0,
   "CardTags"                    : [
     {
       "key" : "tag_EnvIndoors",
       "type" : "CardTag",
-      "count" : 50,
+      "count" : 81,
       "name"  : {
         "zh" : "\u5BA4\u5185",
         "en" : "Indoors",
@@ -973,6 +994,116 @@
       },
       {
         "source" : {
+          "key" : "Carcass_EweCarcassBleeding",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_EweCarcass__CardImage",
+          "name"     : {
+            "zh" : "\u653E\u8840\u7684\u6BCD\u7F8A\u5C38\u4F53",
+            "en" : "Bled Ewe Carcass",
+            "ja" : "Bled Ewe Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ASkin",
+          "en" : "Action: Skin",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+        },
+        "value"       : {
+          "x" : 10.0,
+          "y" : 10.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_EweCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Ewe Carcass",
+            "ja" : "Skinned Ewe Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+          "en" : "Action: Disembowel",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_EweCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Ewe Carcass",
+            "ja" : "Skinned Ewe Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+          "en" : "Action: Harvest Haunch Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 100.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_EweCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Ewe Carcass",
+            "ja" : "Skinned Ewe Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+          "en" : "Action: Harvest Loin Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_EweCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Ewe Carcass",
+            "ja" : "Skinned Ewe Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+          "en" : "Action: Harvest Shoulder Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Carcass_ForestBeastCarcass",
           "type" : "CardData",
           "CardType" : 0,
@@ -1127,6 +1258,248 @@
       },
       {
         "source" : {
+          "key" : "Carcass_GoatBuckCarcassBleeding",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+          "name"     : {
+            "zh" : "\u653E\u8840\u7684\u516C\u5C71\u7F8A\u5C38\u4F53",
+            "en" : "Bled Goat Buck Carcass",
+            "ja" : "Bled Goat Buck Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ASkin",
+          "en" : "Action: Skin",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+        },
+        "value"       : {
+          "x" : 10.0,
+          "y" : 10.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_GoatBuckCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u5C71\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Goat Buck Carcass",
+            "ja" : "Skinned Goat Buck Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+          "en" : "Action: Disembowel",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_GoatBuckCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u5C71\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Goat Buck Carcass",
+            "ja" : "Skinned Goat Buck Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+          "en" : "Action: Harvest Haunch Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 100.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_GoatBuckCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u5C71\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Goat Buck Carcass",
+            "ja" : "Skinned Goat Buck Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+          "en" : "Action: Harvest Loin Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_GoatBuckCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u5C71\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Goat Buck Carcass",
+            "ja" : "Skinned Goat Buck Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+          "en" : "Action: Harvest Shoulder Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_GoatDoeCarcassBleeding",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+          "name"     : {
+            "zh" : "\u653E\u8840\u7684\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+            "en" : "Bled Goat Doe Carcass",
+            "ja" : "Bled Goat Doe Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ASkin",
+          "en" : "Action: Skin",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+        },
+        "value"       : {
+          "x" : 10.0,
+          "y" : 10.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_GoatDoeCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Goat Doe Carcass",
+            "ja" : "Skinned Goat Doe Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+          "en" : "Action: Disembowel",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_GoatDoeCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Goat Doe Carcass",
+            "ja" : "Skinned Goat Doe Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+          "en" : "Action: Harvest Haunch Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 100.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_GoatDoeCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Goat Doe Carcass",
+            "ja" : "Skinned Goat Doe Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+          "en" : "Action: Harvest Loin Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_GoatDoeCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Goat Doe Carcass",
+            "ja" : "Skinned Goat Doe Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+          "en" : "Action: Harvest Shoulder Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_GoatKidCarcass",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+          "name"     : {
+            "zh" : "\u5C71\u7F8A\u5E7C\u5D3D\u5C38\u4F53",
+            "en" : "Goat Kid Carcass",
+            "ja" : "Goat Kid Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AButcher",
+          "en" : "Action: Butcher",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AButcher"
+        },
+        "value"       : {
+          "x" : 50.0,
+          "y" : 50.0
+        }
+      },
+      {
+        "source" : {
           "key" : "Carcass_HareCarcass",
           "type" : "CardData",
           "CardType" : 0,
@@ -1255,6 +1628,28 @@
         "value"       : {
           "x" : 40.0,
           "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_LambCarcass",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_LambCarcass__CardImage",
+          "name"     : {
+            "zh" : "\u7F8A\u7F94\u5C38\u4F53",
+            "en" : "Lamb Carcass",
+            "ja" : "Lamb Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AButcher",
+          "en" : "Action: Butcher",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AButcher"
+        },
+        "value"       : {
+          "x" : 50.0,
+          "y" : 50.0
         }
       },
       {
@@ -1497,6 +1892,446 @@
         "value"       : {
           "x" : 20.0,
           "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_RamCarcassBleeding",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_EweCarcass__CardImage",
+          "name"     : {
+            "zh" : "\u653E\u8840\u7684\u516C\u7F8A\u5C38\u4F53",
+            "en" : "Bled Ram Carcass",
+            "ja" : "Bled Ram Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ASkin",
+          "en" : "Action: Skin",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+        },
+        "value"       : {
+          "x" : 10.0,
+          "y" : 10.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_RamCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Ram Carcass",
+            "ja" : "Skinned Ram Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+          "en" : "Action: Disembowel",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_RamCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Ram Carcass",
+            "ja" : "Skinned Ram Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+          "en" : "Action: Harvest Haunch Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 100.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_RamCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Ram Carcass",
+            "ja" : "Skinned Ram Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+          "en" : "Action: Harvest Loin Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_RamCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u7F8A\u5C38\u4F53",
+            "en" : "Skinned Ram Carcass",
+            "ja" : "Skinned Ram Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+          "en" : "Action: Harvest Shoulder Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerBullCarcassBleeding",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+          "name"     : {
+            "zh" : "\u653E\u8840\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+            "en" : "Bled Reindeer Bull Carcass",
+            "ja" : "Bled Reindeer Bull Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ASkin",
+          "en" : "Action: Skin",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerBullCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerBullCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+            "en" : "Skinned Reindeer Bull Carcass",
+            "ja" : "Skinned Reindeer Bull Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+          "en" : "Action: Disembowel",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerBullCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerBullCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+            "en" : "Skinned Reindeer Bull Carcass",
+            "ja" : "Skinned Reindeer Bull Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+          "en" : "Action: Harvest Haunch Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerBullCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerBullCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+            "en" : "Skinned Reindeer Bull Carcass",
+            "ja" : "Skinned Reindeer Bull Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+          "en" : "Action: Harvest Loin Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerBullCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerBullCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+            "en" : "Skinned Reindeer Bull Carcass",
+            "ja" : "Skinned Reindeer Bull Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+          "en" : "Action: Harvest Shoulder Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerCalfCarcassBleeding",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerCalfCarcass__CardImage",
+          "name"     : {
+            "zh" : "\u653E\u8840\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+            "en" : "Bled Reindeer Calf Carcass",
+            "ja" : "Bled Reindeer Calf Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ASkin",
+          "en" : "Action: Skin",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerCalfCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerCalfCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+            "en" : "Skinned Reindeer Calf Carcass",
+            "ja" : "Skinned Reindeer Calf Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+          "en" : "Action: Disembowel",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerCalfCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerCalfCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+            "en" : "Skinned Reindeer Calf Carcass",
+            "ja" : "Skinned Reindeer Calf Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+          "en" : "Action: Harvest Haunch Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerCalfCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerCalfCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+            "en" : "Skinned Reindeer Calf Carcass",
+            "ja" : "Skinned Reindeer Calf Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+          "en" : "Action: Harvest Loin Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerCalfCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerCalfCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+            "en" : "Skinned Reindeer Calf Carcass",
+            "ja" : "Skinned Reindeer Calf Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+          "en" : "Action: Harvest Shoulder Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerCowCarcassBleeding",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+          "name"     : {
+            "zh" : "\u653E\u8840\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+            "en" : "Bled Reindeer Cow Carcass",
+            "ja" : "Bled Reindeer Cow Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ASkin",
+          "en" : "Action: Skin",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+        },
+        "value"       : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerCowCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerCowCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+            "en" : "Skinned Reindeer Cow Carcass",
+            "ja" : "Skinned Reindeer Cow Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+          "en" : "Action: Disembowel",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerCowCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerCowCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+            "en" : "Skinned Reindeer Cow Carcass",
+            "ja" : "Skinned Reindeer Cow Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+          "en" : "Action: Harvest Haunch Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerCowCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerCowCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+            "en" : "Skinned Reindeer Cow Carcass",
+            "ja" : "Skinned Reindeer Cow Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+          "en" : "Action: Harvest Loin Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Carcass_ReindeerCowCarcassSkinned",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Carcass_ReindeerCowCarcassSkinned__CardImage",
+          "name"     : {
+            "zh" : "\u5265\u76AE\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+            "en" : "Skinned Reindeer Cow Carcass",
+            "ja" : "Skinned Reindeer Cow Carcass"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+          "en" : "Action: Harvest Shoulder Meat",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+        },
+        "value"       : {
+          "x" : 40.0,
+          "y" : 40.0
         }
       },
       {
@@ -1923,7 +2758,7 @@
   },
   "UsageDurability"             : {
     "CardStatName" : {
-      "zh" : "Mould",
+      "zh" : "\u9709\u83CC",
       "en" : "Mould",
       "ja" : "Mould"
     },
@@ -2092,17 +2927,47 @@
     ]
   },
   "FuelCapacity"                : {
+    "CardStatName" : {
+      "zh" : "Limewashing",
+      "en" : "Limewashing",
+      "ja" : "Limewashing"
+    },
     "RandomStartingOffset" : 0.0,
-    "MaxValue"             : 1.0,
-    "RatePerDaytimePoint"  : 0.0,
+    "MaxValue"             : 2880.0,
+    "RatePerDaytimePoint"  : -1.0,
     "ExtraRateWhenEquipped" : 0.0,
-    "HidingOptions"         : 2,
+    "HidingOptions"         : 3,
     "TextDisplay"           : 0,
     "NumberPrecision"       : 0,
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
     "FloatValue"            : 0.0,
-    "durabilityKey"         : "FuelCapacity"
+    "Active"                : true,
+    "durabilityKey"         : "FuelCapacity",
+    "_valueModifications"   : [
+      {
+        "source" : {
+          "key" : "MudHutConstructionStartingPointMudHut",
+          "type" : "CardData",
+          "CardType" : 8,
+          "icon"     : "CardData__Bp_MudHut__CardImage",
+          "name"     : {
+            "zh" : "\u6CE5\u5C4B",
+            "en" : "Mud Hut",
+            "ja" : "\u6CE5\u5C0F\u5C4B"
+          }
+        },
+        "description" : {
+          "zh" : "\u52A8\u4F5C\uFF1AApply Limewash",
+          "en" : "Action: Apply Limewash",
+          "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AApply Limewash"
+        },
+        "value"       : {
+          "x" : 2880.0,
+          "y" : 2880.0
+        }
+      }
+    ]
   },
   "Progress"                    : {
     "CardStatName" : {
@@ -2641,7 +3506,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           }
@@ -2659,7 +3526,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 5.0,
             "y" : 5.0
           }
@@ -2738,6 +3607,160 @@
       },
       "RoomDirection"            : 0,
       "ExitDirection"            : 0
+    },
+    {
+      "RequiredGivenDurabilities" : {
+        "RequiredProgressPercent" : {
+          "MaxValue" : 1.0,
+          "FloatValue" : 0.76,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 250.0
+      },
+      "GivenCardChanges"          : {
+        "ModType" : 0,
+        "TransformToLiquidQuantity" : 0.0,
+        "ModifyLiquid"              : true,
+        "LiquidEffectScaling"       : 0,
+        "LiquidQuantityChange"      : {
+          "x" : -300.0,
+          "y" : -300.0
+        }
+      },
+      "CreatedLiquidInGivenCard"  : {
+        "Durabilities" : {
+          "Spoilage" : 0,
+          "Usage"    : 0,
+          "Fuel"     : 0,
+          "Progress" : 0,
+          "Special1" : 0,
+          "Special2" : 0,
+          "Special3" : 0,
+          "Special4" : 0,
+          "SpoilageValue" : 0.0,
+          "UsageValue"    : 0.0,
+          "FuelValue"     : 0.0,
+          "ProgressValue" : 0.0,
+          "Special1Value" : 0.0,
+          "Special2Value" : 0.0,
+          "Special3Value" : 0.0,
+          "Special4Value" : 0.0,
+          "SpoilageFrom"  : 1,
+          "UsageFrom"     : 1,
+          "FuelFrom"      : 1,
+          "ProgressFrom"  : 1,
+          "Special1From"  : 1,
+          "Special2From"  : 1,
+          "Special3From"  : 1,
+          "Special4From"  : 1
+        }
+      },
+      "CompatibleCards"           : {
+        "TriggerCards" : [
+          {
+            "key" : "LQ_Limewater",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u77F3\u7070\u6C34",
+              "en" : "Limewater",
+              "ja" : "\u77F3\u7070\u6C34"
+            }
+          }
+        ]
+      },
+      "ActionName"                : {
+        "zh" : "Apply Limewash",
+        "en" : "Apply Limewash",
+        "ja" : "Apply Limewash"
+      },
+      "DaytimeCost"               : 2,
+      "UseMiniTicks"              : 0,
+      "RequiredCardsOnBoard"      : [
+        {
+          "TriggerCard" : {
+            "key" : "Imp_PlasteredWalls",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "GuideEntry__GE_PlasteredWalls__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u62B9\u7070\u5899",
+              "en" : "Plastered Walls",
+              "ja" : "\u5857\u308A\u58C1"
+            }
+          }
+        }
+      ],
+      "ReceivingCardChanges"      : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "FuelChange"                : {
+          "x" : 2880.0,
+          "y" : 2880.0
+        },
+        "StatInterpolatedDurabilityChanges" : [
+          {
+            "InputStat" : {
+              "key" : "CleanAid",
+              "type" : "GameStat",
+              "icon" : "CardData__Bp_SturgeonEnchantment__CardImage",
+              "min"  : 0.0,
+              "max"  : 288.0,
+              "name" : {
+                "zh" : "\u6E05\u6D01\u63F4\u52A9",
+                "en" : "Cleaning Aid",
+                "ja" : "\u6E05\u6383\u88DC\u52A9"
+              }
+            },
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 0.0,
+                "y" : 288.0
+              },
+              "OutputValueRange" : {
+                "x" : 0.0,
+                "y" : -250.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          },
+          {
+            "InputStat" : {
+              "key" : "FilthRemoval",
+              "type" : "GameStat",
+              "icon" : "CardData__Bp_Broom__CardImage",
+              "min"  : 0.0,
+              "max"  : 192.0,
+              "name" : {
+                "zh" : "\u6C61\u57A2\u6E05\u9664",
+                "en" : "Filth Removal",
+                "ja" : "\u6C5A\u308C\u9664\u53BB"
+              }
+            },
+            "OutputDurability" : 1,
+            "Value"            : {
+              "Active" : true,
+              "InputValueRange" : {
+                "x" : 1.0,
+                "y" : 288.0
+              },
+              "OutputValueRange" : {
+                "x" : -250.0,
+                "y" : -250.0
+              },
+              "WhenOutOfRange"   : 0,
+              "OutOfRangeCustomValue" : 0.0
+            }
+          }
+        ]
+      },
+      "RoomDirection"             : 0,
+      "ExitDirection"             : 0
     }
   ],
   "AffectStatsOnlyWhenNotInBackground" : true,
@@ -2755,7 +3778,9 @@
           "ja" : "\u96E8\u8010\u6027"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 5.0,
         "y" : 5.0
       }
@@ -2773,7 +3798,9 @@
           "ja" : "\u65E5\u713C\u3051\u6B62\u3081\u306E\u30EC\u30D9\u30EB"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 6.0,
         "y" : 6.0
       }
@@ -2782,7 +3809,7 @@
       "Stat" : {
         "key" : "Sheltered",
         "type" : "GameStat",
-        "icon" : "CardData__Antler__UsageDurability-OverrideIcon",
+        "icon" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon",
         "min"  : 0.0,
         "max"  : 1.0,
         "name" : {
@@ -2791,7 +3818,9 @@
           "ja" : "\u4FDD\u8B77\u3055\u308C\u3066\u308B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 1.0,
         "y" : 1.0
       }
@@ -2809,7 +3838,9 @@
           "ja" : "\u96EA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -480.0,
         "y" : -480.0
       }
@@ -2843,7 +3874,9 @@
               "ja" : "\u4F53\u6E29"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 20.0,
             "y" : 20.0
           }
@@ -2861,7 +3894,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.1,
             "y" : -0.1
           }
@@ -2879,7 +3914,9 @@
               "ja" : "\u6C34\u5206"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.25,
             "y" : -0.25
           }
@@ -2897,7 +3934,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -2915,7 +3954,9 @@
               "ja" : "\u514D\u75AB\u7CFB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 25.0,
             "y" : 25.0
           }
@@ -2933,7 +3974,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -20.0,
             "y" : -20.0
           }
@@ -3003,7 +4046,9 @@
               "ja" : "\u4F53\u6E29"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 30.0,
             "y" : 30.0
           }
@@ -3021,7 +4066,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.25,
             "y" : -0.25
           }
@@ -3039,7 +4086,9 @@
               "ja" : "\u6C34\u5206"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.5,
             "y" : -0.5
           }
@@ -3057,7 +4106,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -3075,7 +4126,9 @@
               "ja" : "\u514D\u75AB\u7CFB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 50.0,
             "y" : 50.0
           }
@@ -3093,7 +4146,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -50.0,
             "y" : -50.0
           }
@@ -3163,7 +4218,9 @@
               "ja" : "\u4F53\u6E29"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 45.0,
             "y" : 45.0
           }
@@ -3181,7 +4238,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.5,
             "y" : -0.5
           }
@@ -3199,7 +4258,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -1.0,
             "y" : -1.0
           }
@@ -3217,7 +4278,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 3.0,
             "y" : 3.0
           }
@@ -3235,7 +4298,9 @@
               "ja" : "\u514D\u75AB\u7CFB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 100.0,
             "y" : 100.0
           }
@@ -3253,7 +4318,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -100.0,
             "y" : -100.0
           }
@@ -3323,7 +4390,9 @@
               "ja" : "\u7159"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -3341,7 +4410,9 @@
               "ja" : "\u7159\u74B0\u5883"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -3493,7 +4564,9 @@
               "ja" : "\u6DF1\u3044"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 175.0,
             "y" : 175.0
           }
@@ -3534,7 +4607,9 @@
               "ja" : "\u6DF1\u3044"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 375.0,
             "y" : 375.0
           }
@@ -3575,7 +4650,9 @@
               "ja" : "\u6DF1\u3044"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 625.0,
             "y" : 625.0
           }
@@ -3616,7 +4693,9 @@
               "ja" : "\u6DF1\u3044"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 875.0,
             "y" : 875.0
           }
@@ -3675,7 +4754,9 @@
               "ja" : "High Home Affinity"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -3714,7 +4795,9 @@
               "ja" : "\u4F53\u611F\u6E29\u5EA6"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -3749,7 +4832,9 @@
               "ja" : "\u30AD\u30E3\u30D3\u30F3\u30D5\u30A3\u30FC\u30D0\u30FC"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 6.0,
             "y" : 6.0
           }
@@ -3803,7 +4888,9 @@
               "ja" : "\u30AD\u30E3\u30D3\u30F3\u30D5\u30A3\u30FC\u30D0\u30FC"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -3857,7 +4944,9 @@
               "ja" : "\u30AD\u30E3\u30D3\u30F3\u30D5\u30A3\u30FC\u30D0\u30FC"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -1.0,
             "y" : -1.0
           }
@@ -3882,7 +4971,7 @@
           {
             "key" : "NOT_USED_tag_FloodSafe",
             "type" : "CardTag",
-            "count" : 140,
+            "count" : 192,
             "name"  : {
               "zh" : "\u4E0D\u6015\u6D2A\u6C34",
               "en" : "Safe from Floods",
@@ -3896,7 +4985,7 @@
           "Stat" : {
             "key" : "WaterLevelVisible",
             "type" : "GameStat",
-            "icon" : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+            "icon" : "GuideEntry__GE_River__OverrideIllustration",
             "min"  : -7665.0,
             "max"  : 7665.0,
             "name" : {
@@ -3905,7 +4994,9 @@
               "ja" : "\u6C34\u4F4D"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -7665.0,
             "y" : -7665.0
           }
@@ -3925,7 +5016,13 @@
       "OnlyWhenNOTInBG" : true,
       "Conditions"      : {
         "NotInBackground" : true,
-        "PlayerUsesCard"  : 0
+        "PlayerUsesCard"  : 0,
+        "ReceivingRequiredDurabilityRanges" : {
+          "FuelRange" : {
+            "x" : 0.0,
+            "y" : 0.001
+          }
+        }
       },
       "OnBoardEffectCap" : 0,
       "UsageRateModifier" : {
@@ -3978,6 +5075,10 @@
           "SpoilageRange" : {
             "x" : 200.0,
             "y" : 1000.0
+          },
+          "FuelRange"     : {
+            "x" : 0.0,
+            "y" : 0.001
           }
         }
       },
@@ -4083,7 +5184,7 @@
             "key" : "Imp_PlasteredWalls",
             "type" : "CardData",
             "CardType" : 10,
-            "icon"     : "CardData__Imp_PlasteredWalls__CardImage",
+            "icon"     : "GuideEntry__GE_PlasteredWalls__OverrideIllustration",
             "name"     : {
               "zh" : "\u62B9\u7070\u5899",
               "en" : "Plastered Walls",
@@ -4160,7 +5261,9 @@
               "ja" : "\u6DF1\u3044"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 125.0,
             "y" : 125.0
           }
@@ -4230,7 +5333,9 @@
               "ja" : "\u6DF1\u3044"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 250.0,
             "y" : 250.0
           }
@@ -4239,16 +5344,18 @@
           "Stat" : {
             "key" : "LungRot",
             "type" : "GameStat",
-            "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+            "icon" : "GameStat__Depth__DefaultStatusIcon",
             "min"  : 0.0,
             "max"  : 2880.0,
             "name" : {
-              "zh" : "Lung Rot",
+              "zh" : "\u80BA\u8150\u75C5",
               "en" : "Lung Rot",
               "ja" : "Lung Rot"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 1.25,
             "y" : 1.25
           }
@@ -4318,7 +5425,9 @@
               "ja" : "\u6DF1\u3044"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 375.0,
             "y" : 375.0
           }
@@ -4327,16 +5436,18 @@
           "Stat" : {
             "key" : "LungRot",
             "type" : "GameStat",
-            "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+            "icon" : "GameStat__Depth__DefaultStatusIcon",
             "min"  : 0.0,
             "max"  : 2880.0,
             "name" : {
-              "zh" : "Lung Rot",
+              "zh" : "\u80BA\u8150\u75C5",
               "en" : "Lung Rot",
               "ja" : "Lung Rot"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 1.5,
             "y" : 1.5
           }
@@ -4406,7 +5517,9 @@
               "ja" : "\u6DF1\u3044"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 500.0,
             "y" : 500.0
           }
@@ -4415,16 +5528,18 @@
           "Stat" : {
             "key" : "LungRot",
             "type" : "GameStat",
-            "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+            "icon" : "GameStat__Depth__DefaultStatusIcon",
             "min"  : 0.0,
             "max"  : 2880.0,
             "name" : {
-              "zh" : "Lung Rot",
+              "zh" : "\u80BA\u8150\u75C5",
               "en" : "Lung Rot",
               "ja" : "Lung Rot"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -4504,7 +5619,7 @@
         "key" : "Imp_Door",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_Door__CardImage",
+        "icon"     : "GuideEntry__GE_Door__OverrideIllustration",
         "name"     : {
           "zh" : "\u95E8",
           "en" : "Door",
@@ -4517,7 +5632,7 @@
         "key" : "Imp_EarthenFloors",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_EarthenFloors__CardImage",
+        "icon"     : "GuideEntry__GE_EarthenFloors__OverrideIllustration",
         "name"     : {
           "zh" : "\u592F\u571F\u5730\u9762",
           "en" : "Earthen Floors",
@@ -4543,7 +5658,7 @@
         "key" : "Imp_SaunaStove",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -4556,7 +5671,7 @@
         "key" : "Imp_PlasteredWalls",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_PlasteredWalls__CardImage",
+        "icon"     : "GuideEntry__GE_PlasteredWalls__OverrideIllustration",
         "name"     : {
           "zh" : "\u62B9\u7070\u5899",
           "en" : "Plastered Walls",
@@ -4673,7 +5788,7 @@
         "key" : "Imp_MudHutConstructionDoorConnectionEast",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u65B0\u95E8\uFF08\u4E1C\uFF09",
           "en" : "New Door (East)",
@@ -4944,7 +6059,7 @@
         "key" : "Imp_PlasteredWalls",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_PlasteredWalls__CardImage",
+        "icon"     : "GuideEntry__GE_PlasteredWalls__OverrideIllustration",
         "name"     : {
           "zh" : "\u62B9\u7070\u5899",
           "en" : "Plastered Walls",
@@ -4962,7 +6077,7 @@
         "key" : "Imp_SaunaStove",
         "type" : "CardData",
         "CardType" : 10,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -4980,7 +6095,7 @@
         "key" : "SnowPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SnowPile__CardImage",
+        "icon"     : "GuideEntry__GE_SnowPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u96EA\u5806",
           "en" : "Snow Pile",

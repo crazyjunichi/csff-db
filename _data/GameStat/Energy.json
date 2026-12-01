@@ -7,9 +7,11 @@
   },
   "Description" : {
     "zh" : "\u5F71\u54CD\u4F60\u7684\u8010\u529B\u6062\u590D\u901F\u5EA6\u3002\u901A\u8FC7\u6D88\u8017\u8010\u529B\u6765\u83B7\u5F97\uFF0C\u5E76\u901A\u8FC7\u957F\u65F6\u95F4\u4F11\u606F\u6765\u6062\u590D\u3002",
-    "en" : "Affects your stamina recovery rate. Gained by spending stamina and recovered through prolongued resting.",
+    "en" : "Affects your stamina recovery rate. Spent by spending stamina and recovered through prolongued resting.",
     "ja" : "\u30B9\u30BF\u30DF\u30CA\u306E\u56DE\u5FA9\u306B\u5F71\u97FF\u3059\u308B\u3002\u30B9\u30BF\u30DF\u30CA\u3092\u6D88\u8017\u3059\u308B\u307B\u3069\u30A8\u30CD\u30EB\u30AE\u30FC\u304C\u5897\u3048\u3001\u4F11\u3081\u3070\u56DE\u5FA9\u3059\u308B\u3002"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 96.0,
   "MinMaxValue"                 : {
@@ -55,7 +57,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -64,7 +66,9 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 4.0,
             "y" : 4.0
           }
@@ -82,7 +86,9 @@
               "ja" : "\u7720\u3055"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.5,
             "y" : -0.5
           }
@@ -115,7 +121,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -124,7 +130,9 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 4.5,
             "y" : 4.5
           }
@@ -142,7 +150,9 @@
               "ja" : "\u7720\u3055"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.25,
             "y" : -0.25
           }
@@ -175,7 +185,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -184,7 +194,9 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 5.0,
             "y" : 5.0
           }
@@ -217,7 +229,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -226,7 +238,9 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 5.5,
             "y" : 5.5
           }
@@ -259,7 +273,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -268,7 +282,9 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 6.0,
             "y" : 6.0
           }
@@ -783,7 +799,7 @@
       "source" : {
         "key" : "LungCapacity",
         "type" : "GameStat",
-        "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+        "icon" : "GameStat__Depth__DefaultStatusIcon",
         "min"  : 0.0,
         "max"  : 1000.0,
         "name" : {
@@ -806,7 +822,7 @@
       "source" : {
         "key" : "LungCapacity",
         "type" : "GameStat",
-        "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+        "icon" : "GameStat__Depth__DefaultStatusIcon",
         "min"  : 0.0,
         "max"  : 1000.0,
         "name" : {
@@ -829,7 +845,7 @@
       "source" : {
         "key" : "LungCapacity",
         "type" : "GameStat",
-        "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+        "icon" : "GameStat__Depth__DefaultStatusIcon",
         "min"  : 0.0,
         "max"  : 1000.0,
         "name" : {
@@ -852,7 +868,7 @@
       "source" : {
         "key" : "LungDamage",
         "type" : "GameStat",
-        "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+        "icon" : "GameStat__Depth__DefaultStatusIcon",
         "min"  : 0.0,
         "max"  : 1000.0,
         "name" : {
@@ -875,7 +891,7 @@
       "source" : {
         "key" : "LungDamage",
         "type" : "GameStat",
-        "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+        "icon" : "GameStat__Depth__DefaultStatusIcon",
         "min"  : 0.0,
         "max"  : 1000.0,
         "name" : {
@@ -898,7 +914,7 @@
       "source" : {
         "key" : "LungDamage",
         "type" : "GameStat",
-        "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+        "icon" : "GameStat__Depth__DefaultStatusIcon",
         "min"  : 0.0,
         "max"  : 1000.0,
         "name" : {
@@ -921,7 +937,7 @@
       "source" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -944,7 +960,7 @@
       "source" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -967,7 +983,7 @@
       "source" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -1151,7 +1167,7 @@
       "source" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -1174,7 +1190,7 @@
       "source" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -1197,7 +1213,7 @@
       "source" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -1220,7 +1236,7 @@
       "source" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {

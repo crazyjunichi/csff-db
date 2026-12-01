@@ -5,25 +5,46 @@
     "en" : "Stream",
     "ja" : "\u5C0F\u5DDD"
   },
-  "CardImage" : {
-    "FileName" : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage"
-  },
-  "SeasonsArt" : {
-    "WinterArt" : {
-      "CardImage" : {
-        "FileName" : "CardData__FrozenRiver__CardImage"
+  "AlternateNames" : [
+    {
+      "StatConditions" : [
+        {
+          "Stat" : {
+            "key" : "SnowInvisible",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 480.0,
+            "name" : {
+              "zh" : "\u96EA(\u4E0D\u53EF\u89C1)",
+              "en" : "Snow Invisible",
+              "ja" : "Snow Invisible"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 49.0,
+            "y" : 480.0
+          }
+        }
+      ],
+      "Art"            : {
+        "CardImage" : {
+          "FileName" : "CardData__FrozenRiver__CardImage"
+        }
       }
     }
+  ],
+  "CardImage"      : {
+    "FileName" : "GuideEntry__GE_River__OverrideIllustration"
   },
-  "CardType"   : 2,
-  "ObjectWeight" : 0.0,
+  "CardType"       : 2,
+  "ObjectWeight"   : 0.0,
   "WeightReductionWhenEquipped" : 0.0,
   "TradingValue"                : 0.0,
   "CardTags"                    : [
     {
       "key" : "tag_ShallowWater",
       "type" : "CardTag",
-      "count" : 17,
+      "count" : 18,
       "name"  : {
         "zh" : "\u6D45\u6C34\u57DF",
         "en" : "Shallow Water",
@@ -33,7 +54,7 @@
     {
       "key" : "tag_WoundCleaningLocation",
       "type" : "CardTag",
-      "count" : 15,
+      "count" : 16,
       "name"  : {
         "zh" : "\u6CB3\u6D41",
         "en" : "River",
@@ -64,7 +85,7 @@
           "key" : "StreamQEE",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "\u6EAA\u6D41",
             "en" : "Stream",
@@ -101,7 +122,7 @@
           "key" : "StreamQEE",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "\u6EAA\u6D41",
             "en" : "Stream",
@@ -138,7 +159,7 @@
           "key" : "StreamQEE",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "\u6EAA\u6D41",
             "en" : "Stream",
@@ -275,7 +296,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -317,7 +338,7 @@
                 "key" : "MudPile",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__MudPile__CardImage",
+                "icon"     : "GuideEntry__GE_MudPile__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6CE5\u5806",
                   "en" : "Mud Pile",
@@ -386,11 +407,13 @@
               "ja" : "\u7363\u306E\u89AA\u548C\u6027"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -405,11 +428,13 @@
               "ja" : "\u30A2\u30CA\u30B0\u30DE\u306E\u6B32\u6C42"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -24.0,
             "y" : -24.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -424,11 +449,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 5.0,
             "y" : 5.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -443,17 +470,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -462,17 +491,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -481,11 +512,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges"           : {
@@ -519,7 +552,7 @@
           "key" : "LQ_WaterRiver",
           "type" : "CardData",
           "CardType" : 9,
-          "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+          "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
           "name"     : {
             "zh" : "\u6CB3\u6C34",
             "en" : "River Water",
@@ -537,7 +570,7 @@
             "key" : "TanningPit",
             "type" : "CardData",
             "CardType" : 2,
-            "icon"     : "CardData__TanningPit__CardImage",
+            "icon"     : "GuideEntry__GE_TanningPit__OverrideIllustration",
             "name"     : {
               "zh" : "\u97A3\u5236\u5751",
               "en" : "Tanning Pit",
@@ -559,7 +592,7 @@
           {
             "key" : "tag_SpiritEnchantable",
             "type" : "CardTag",
-            "count" : 96,
+            "count" : 98,
             "name"  : {
               "zh" : "\u7CBE\u9B44\u9644\u9B54",
               "en" : "Enchantable by Spirit",
@@ -569,7 +602,7 @@
           {
             "key" : "tag_SpiritWeapon",
             "type" : "CardTag",
-            "count" : 44,
+            "count" : 45,
             "name"  : {
               "zh" : "\u53EF\u7CBE\u9B44\u9644\u9B54\u6B66\u5668",
               "en" : "Enchantable by Spirit",
@@ -596,7 +629,7 @@
           "key" : "NettleStemsLocation",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__NettleStemsDried__CardImage",
+          "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
           "name"     : {
             "zh" : "\u6CE1\u6C34\u8368\u9EBB\u830E",
             "en" : "Soaking Nettle Stems",
@@ -615,7 +648,7 @@
             "key" : "NettleStemsFresh",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__NettleStemsDried__CardImage",
+            "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
             "name"     : {
               "zh" : "\u65B0\u9C9C\u8368\u9EBB\u830E",
               "en" : "Fresh Nettle Stems",
@@ -645,7 +678,9 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.4,
             "y" : 0.4
           }
@@ -663,7 +698,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -672,7 +709,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -681,13 +718,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -696,7 +735,9 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -0.75,
             "y" : -0.75
           }
@@ -761,7 +802,9 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.4,
             "y" : 0.4
           }
@@ -779,7 +822,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -788,7 +833,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -797,13 +842,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -812,7 +859,9 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -0.75,
             "y" : -0.75
           }
@@ -828,7 +877,7 @@
           "key" : "ReedsFreshLocation",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__ReedsDry__CardImage",
+          "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
           "name"     : {
             "zh" : "\u6CE1\u6C34\u82A6\u82C7",
             "en" : "Soaking Reeds",
@@ -846,7 +895,7 @@
             "key" : "ReedsFresh",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__ReedsDry__CardImage",
+            "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
             "name"     : {
               "zh" : "\u9752\u82A6\u82C7",
               "en" : "Fresh Reeds",
@@ -876,7 +925,9 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.4,
             "y" : 0.4
           }
@@ -894,17 +945,19 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -912,13 +965,15 @@
               "en" : "Stamina",
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
-          }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -927,7 +982,9 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -0.75,
             "y" : -0.75
           }
@@ -943,7 +1000,7 @@
           "key" : "ReedsFreshLocation",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__ReedsDry__CardImage",
+          "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
           "name"     : {
             "zh" : "\u6CE1\u6C34\u82A6\u82C7",
             "en" : "Soaking Reeds",
@@ -993,17 +1050,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1012,17 +1071,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -4.0,
             "y" : -4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1031,11 +1092,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "RoomDirection"     : 0,
@@ -1048,7 +1111,7 @@
           "key" : "ReedsFreshLocation",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__ReedsDry__CardImage",
+          "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
           "name"     : {
             "zh" : "\u6CE1\u6C34\u82A6\u82C7",
             "en" : "Soaking Reeds",
@@ -1098,17 +1161,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1117,17 +1182,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -4.0,
             "y" : -4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1136,11 +1203,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "RoomDirection"     : 0,
@@ -1153,7 +1222,7 @@
           "key" : "ReedsFreshLocation",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__ReedsDry__CardImage",
+          "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
           "name"     : {
             "zh" : "\u6CE1\u6C34\u82A6\u82C7",
             "en" : "Soaking Reeds",
@@ -1207,17 +1276,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1226,13 +1297,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1241,11 +1314,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "RoomDirection"     : 0,
@@ -1295,6 +1370,114 @@
       },
       "RoomDirection"        : 0,
       "ExitDirection"        : 0
+    },
+    {
+      "GivenCardChanges" : {
+        "ModType" : 2,
+        "TransformInto" : {
+          "key" : "WoolClean",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__Fibers__AlternateNames-0-Art-CardImage",
+          "name"     : {
+            "zh" : "\u5E72\u51C0\u7F8A\u6BDB",
+            "en" : "Clean Wool",
+            "ja" : "Clean Wool"
+          }
+        },
+        "TransformToLiquidQuantity" : 0.0,
+        "TransferSpecial2"          : true,
+        "LiquidEffectScaling"       : 0
+      },
+      "CompatibleCards"  : {
+        "TriggerCards" : [
+          {
+            "key" : "WoolRaw",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Fibers__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u751F\u7F8A\u6BDB",
+              "en" : "Raw Wool",
+              "ja" : "Raw Wool"
+            }
+          }
+        ]
+      },
+      "ActionName"       : {
+        "zh" : "Wash Raw Wool",
+        "en" : "Wash Raw Wool",
+        "ja" : "Wash Raw Wool"
+      },
+      "DaytimeCost"      : 2,
+      "UseMiniTicks"     : 0,
+      "StatModifications" : [
+        {
+          "Stat" : {
+            "key" : "Focus",
+            "type" : "GameStat",
+            "icon" : "GameStat__Focus__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 96.0,
+            "name" : {
+              "zh" : "\u4E13\u6CE8\u5EA6",
+              "en" : "Focus",
+              "ja" : "\u96C6\u4E2D\u529B"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 2.0,
+            "y" : 2.0
+          },
+          "ApplyEachTick"      : true
+        },
+        {
+          "Stat" : {
+            "key" : "Stamina",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
+            "min"  : 0.0,
+            "max"  : 32.0,
+            "name" : {
+              "zh" : "\u8010\u529B",
+              "en" : "Stamina",
+              "ja" : "\u30B9\u30BF\u30DF\u30CA"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -4.0,
+            "y" : -4.0
+          },
+          "ApplyEachTick"      : true
+        },
+        {
+          "Stat" : {
+            "key" : "Weight",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
+            "min"  : 293999.0,
+            "max"  : 1000000.0,
+            "name" : {
+              "zh" : "\u4F53\u91CD",
+              "en" : "Weight",
+              "ja" : "\u4F53\u91CD"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -43.0,
+            "y" : -43.0
+          },
+          "ApplyEachTick"      : true
+        }
+      ],
+      "RoomDirection"     : 0,
+      "ExitDirection"     : 0
     }
   ],
   "OnStatsChangeActions"        : [
@@ -1334,7 +1517,7 @@
           "key" : "StreamInvisibleQEE",
           "type" : "CardData",
           "CardType" : 13,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "Invisible Stream",
             "en" : "Invisible Stream",
@@ -1361,7 +1544,7 @@
           "Stat" : {
             "key" : "WaterLevel",
             "type" : "GameStat",
-            "icon" : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+            "icon" : "GuideEntry__GE_River__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 7665.0,
             "name" : {
@@ -1385,7 +1568,7 @@
           "key" : "StreamInvisibleQEE",
           "type" : "CardData",
           "CardType" : 13,
-          "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+          "icon"     : "GuideEntry__GE_River__OverrideIllustration",
           "name"     : {
             "zh" : "Invisible Stream",
             "en" : "Invisible Stream",
@@ -1430,7 +1613,9 @@
               "ja" : "\u5589\u306E\u6E07\u304D"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 288.0,
             "y" : 288.0
           }
@@ -1448,11 +1633,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1467,17 +1654,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.4,
             "y" : 0.4
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1486,13 +1675,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1501,11 +1692,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1520,7 +1713,9 @@
               "ja" : "\u80C3\u8178\u611F\u67D3"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 5.0,
             "y" : 50.0
           }
@@ -1538,7 +1733,9 @@
               "ja" : "\u8178\u306E\u5BC4\u751F\u866B\u611F\u67D3"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.0,
             "y" : 20.0
           }
@@ -1593,7 +1790,9 @@
               "ja" : "\u6CE5\u3092\u5857\u3063\u305F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -50.0,
             "y" : -50.0
           }
@@ -1611,11 +1810,13 @@
               "ja" : "\u6FE1\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 100.0,
             "y" : 100.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1630,17 +1831,19 @@
               "ja" : "\u93AE\u75DB\u52B9\u679C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -50.0,
             "y" : -50.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Rash",
             "type" : "GameStat",
-            "icon" : "GameStat__Rash__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_BugBites__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 384.0,
             "name" : {
@@ -1649,7 +1852,9 @@
               "ja" : "\u767A\u75B9"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -100.0,
             "y" : -100.0
           }
@@ -1658,7 +1863,7 @@
           "Stat" : {
             "key" : "WolfsbaneExposure",
             "type" : "GameStat",
-            "icon" : "GameStat__WolfsbaneExposure__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_PoisonsAndHazardousHandling__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 384.0,
             "name" : {
@@ -1667,7 +1872,9 @@
               "ja" : "\u30C8\u30EA\u30AB\u30D6\u30C8\u4E2D\u6BD2"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -100.0,
             "y" : -100.0
           }
@@ -1685,11 +1892,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1704,7 +1913,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -500.0,
             "y" : -500.0
           }
@@ -1713,7 +1924,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1722,13 +1933,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1737,11 +1950,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1756,7 +1971,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -1804,7 +2021,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1846,7 +2063,7 @@
                 "key" : "MudPile",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__MudPile__CardImage",
+                "icon"     : "GuideEntry__GE_MudPile__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6CE5\u5806",
                   "en" : "Mud Pile",
@@ -1915,11 +2132,13 @@
               "ja" : "\u6FE1\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 20.0,
             "y" : 20.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1934,11 +2153,13 @@
               "ja" : "\u7363\u306E\u89AA\u548C\u6027"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1953,11 +2174,13 @@
               "ja" : "\u30A2\u30CA\u30B0\u30DE\u306E\u6B32\u6C42"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -24.0,
             "y" : -24.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1972,11 +2195,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1991,17 +2216,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -2010,17 +2237,19 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -2029,11 +2258,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -43.0,
             "y" : -43.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges"           : {
@@ -2079,7 +2310,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "StreamQEE",
-  "icon"                            : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+  "icon"                            : "GuideEntry__GE_River__OverrideIllustration",
   "name"                            : {
     "zh" : "\u6EAA\u6D41",
     "en" : "Stream",
@@ -2091,7 +2322,7 @@
         "key" : "StreamInvisibleQEE",
         "type" : "CardData",
         "CardType" : 13,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "Invisible Stream",
           "en" : "Invisible Stream",
@@ -2149,7 +2380,7 @@
         "key" : "MudPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MudPile__CardImage",
+        "icon"     : "GuideEntry__GE_MudPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u5806",
           "en" : "Mud Pile",
@@ -2185,7 +2416,7 @@
         "key" : "MudPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MudPile__CardImage",
+        "icon"     : "GuideEntry__GE_MudPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE5\u5806",
           "en" : "Mud Pile",
@@ -2221,7 +2452,7 @@
         "key" : "LQ_WaterRiver",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6CB3\u6C34",
           "en" : "River Water",
@@ -2239,7 +2470,7 @@
         "key" : "NettleStemsLocation",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NettleStemsDried__CardImage",
+        "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE1\u6C34\u8368\u9EBB\u830E",
           "en" : "Soaking Nettle Stems",
@@ -2275,7 +2506,7 @@
         "key" : "ReedsFreshLocation",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__ReedsDry__CardImage",
+        "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE1\u6C34\u82A6\u82C7",
           "en" : "Soaking Reeds",
@@ -2290,10 +2521,28 @@
     },
     {
       "source" : {
+        "key" : "WoolClean",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Fibers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u5E72\u51C0\u7F8A\u6BDB",
+          "en" : "Clean Wool",
+          "ja" : "Clean Wool"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AWash Raw Wool",
+        "en" : "Action: Wash Raw Wool",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWash Raw Wool"
+      }
+    },
+    {
+      "source" : {
         "key" : "StreamInvisibleQEE",
         "type" : "CardData",
         "CardType" : 13,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "Invisible Stream",
           "en" : "Invisible Stream",

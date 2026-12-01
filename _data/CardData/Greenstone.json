@@ -21,7 +21,7 @@
     {
       "key" : "tag_Millable",
       "type" : "CardTag",
-      "count" : 41,
+      "count" : 49,
       "name"  : {
         "zh" : "\u53EF\u78E8\u788E",
         "en" : "Quality",
@@ -31,7 +31,7 @@
     {
       "key" : "tag_SmeltsAt1100",
       "type" : "CardTag",
-      "count" : 61,
+      "count" : 70,
       "name"  : {
         "zh" : "\u7194\u70B91100",
         "en" : "tag_SmeltsAt1100",
@@ -41,7 +41,7 @@
     {
       "key" : "tag_TraderInterestX2Metal",
       "type" : "CardTag",
-      "count" : 93,
+      "count" : 100,
       "name"  : {
         "zh" : "\u5546\u4EBA\u5174\u8DA3\u00D72(\u91D1\u5C5E)",
         "en" : "tag_MetalTraderInterest",
@@ -51,7 +51,7 @@
     {
       "key" : "tag_TraderInterestX4Grimbard",
       "type" : "CardTag",
-      "count" : 27,
+      "count" : 28,
       "name"  : {
         "zh" : "\u683C\u91CC\u59C6\u5DF4\u5FB7\u5174\u8DA3\u00D74",
         "en" : "tag_GrimbardTraderInterestX4",
@@ -120,7 +120,7 @@
                 "key" : "Twigs",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__Twigs__CardImage",
+                "icon"     : "GuideEntry__GE_Twigs__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u6811\u679D",
                   "en" : "Twigs",
@@ -288,7 +288,7 @@
                 "key" : "GreenstoneSlag",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__GreenstoneSlag__CardImage",
+                "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u7EFF\u7089\u77F3",
                   "en" : "Greenstone Slag",
@@ -617,7 +617,7 @@
           "key" : "RotaryQuern",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__RotaryQuern__CardImage",
+          "icon"     : "GuideEntry__GE_RotaryQuern__OverrideIllustration",
           "name"     : {
             "zh" : "\u77F3\u78E8",
             "en" : "Rotary Quern",
@@ -707,7 +707,7 @@
                 "key" : "GreenstoneSlag",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__GreenstoneSlag__CardImage",
+                "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u7EFF\u7089\u77F3",
                   "en" : "Greenstone Slag",
@@ -785,7 +785,7 @@
             "key" : "StoneMortarAndPestle",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__StoneMortarAndPestle__CardImage",
+            "icon"     : "GuideEntry__GE_StoneMortarAndPestle__OverrideIllustration",
             "name"     : {
               "zh" : "\u77F3\u81FC\u548C\u77F3\u6775",
               "en" : "Stone Mortar and Pestle",
@@ -862,7 +862,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           }
@@ -880,11 +882,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -899,17 +903,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -918,13 +924,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -933,11 +941,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges" : {
@@ -974,7 +984,7 @@
             "count" : 39,
             "name"  : {
               "zh" : "\u9524",
-              "en" : "Hammer",
+              "en" : "Hammering Tool",
               "ja" : "\u30CF\u30F3\u30DE\u30FC"
             }
           }
@@ -1047,7 +1057,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 20.0,
             "y" : 20.0
           }
@@ -1065,11 +1077,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1084,17 +1098,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1103,13 +1119,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1118,11 +1136,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges" : {
@@ -1348,6 +1368,60 @@
     },
     {
       "source" : {
+        "key" : "BarrenPine_RockyStreams",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__BarrenBirch_GoatRavine__CardImage",
+        "name"     : {
+          "zh" : "\u788E\u77F3\u6EAA\u6D41",
+          "en" : "Rocky Streams",
+          "ja" : "Rocky Streams"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ClearingBirch_GreenCleft",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__ClearingBirch_GreenCleft__CardImage",
+        "name"     : {
+          "zh" : "\u7FE0\u8272\u88C2\u9699",
+          "en" : "Green Cleft",
+          "ja" : "Green Cleft"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
+        "key" : "River_ClearingPine_HiddenLake",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__River_ClearingPine_HiddenLake__CardImage",
+        "name"     : {
+          "zh" : "\u9690\u79D8\u6E56\u6CCA",
+          "en" : "Hidden Lake",
+          "ja" : "Hidden Lake"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
+      }
+    },
+    {
+      "source" : {
         "key" : "River_GrovePine_NorthernRapids",
         "type" : "CardData",
         "CardType" : 8,
@@ -1362,6 +1436,24 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u7406",
         "en" : "Action: Clear",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u30AF\u30EA\u30A2"
+      }
+    },
+    {
+      "source" : {
+        "key" : "River_GrovePine_RiverCanyon",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__River_GrovePine_RiverCanyon__CardImage",
+        "name"     : {
+          "zh" : "\u5E7D\u6DF1\u6CB3\u8C37",
+          "en" : "River Canyon",
+          "ja" : "River Canyon"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClear",
+        "en" : "Action: Clear",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClear"
       }
     },
     {
@@ -1480,7 +1572,7 @@
         "key" : "GreenstoneSlag",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__GreenstoneSlag__CardImage",
+        "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
         "name"     : {
           "zh" : "\u7EFF\u7089\u77F3",
           "en" : "Greenstone Slag",
@@ -1588,6 +1680,16 @@
       }
     },
     {
+      "key" : "Env_CaveSmallCopperCave",
+      "type" : "CardData",
+      "CardType" : 4,
+      "name"     : {
+        "zh" : "\u5C0F\u94DC\u77FF\u6D1E",
+        "en" : "Small Copper Cave",
+        "ja" : "Small Copper Cave"
+      }
+    },
+    {
       "key" : "Env_River_GrovePine_NorthernRapids",
       "type" : "CardData",
       "CardType" : 4,
@@ -1614,7 +1716,7 @@
       "key" : "RotaryQuern",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__RotaryQuern__CardImage",
+      "icon"     : "GuideEntry__GE_RotaryQuern__OverrideIllustration",
       "name"     : {
         "zh" : "\u77F3\u78E8",
         "en" : "Rotary Quern",

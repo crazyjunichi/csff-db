@@ -1,0 +1,99 @@
+
+{
+  "DutyName" : {
+    "zh" : "\u8FDB\u98DF",
+    "en" : "Reindeer Herd Feed Nature Summer",
+    "ja" : "Reindeer Herd Feed Nature Summer"
+  },
+  "MaxPerformPerDay" : 0,
+  "DutyConditions"   : {
+    "PlayerUsesCard" : 0,
+    "RequiredEnvironmentTags" : [
+      {
+        "key" : "tag_Env_ReindeerHerdGrazingAreaSummer",
+        "type" : "CardTag",
+        "count" : 3,
+        "name"  : {
+          "zh" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
+          "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
+          "ja" : "Used for Agent Duties. Has to be on an Enviroment Card. "
+        }
+      }
+    ],
+    "RequiredStatValues"      : [
+      {
+        "Stat" : {
+          "key" : "SeasonCounter_Summer",
+          "type" : "GameStat",
+          "min"  : 0.0,
+          "max"  : 2880.0,
+          "name" : {
+            "zh" : "\u590F\u5B63",
+            "en" : "Summer Counter",
+            "ja" : "Summer Counter"
+          }
+        },
+        "TriggerRange" : {
+          "x" : 1.0,
+          "y" : 2880.0
+        }
+      }
+    ],
+    "RequiredNPCStatValues"   : [
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentSatiation",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u9971\u98DF",
+            "en" : "AgentSatiation",
+            "ja" : "AgentSatiation"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 0.0,
+          "y" : 75.0
+        }
+      },
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentExists",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u5B58\u5728",
+            "en" : "AgentExists",
+            "ja" : "AgentExists"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ]
+  },
+  "DutyExecutionOptions" : 0,
+  "ActionSequence"       : [
+    {
+      "key" : "RaindeerHerdFeedNature",
+      "type" : "ChangeNPCStatDutyAction",
+      "name" : {
+        "zh" : "RaindeerHerdFeedNature",
+        "en" : "RaindeerHerdFeedNature",
+        "ja" : "RaindeerHerdFeedNature"
+      }
+    }
+  ],
+  "GiveUpOptions"        : 0,
+  "GiveUpTicks"          : 0,
+  "type"                 : "NPCDuty",
+  "key"                  : "AgentDuty_ReindeerHerd_FeedNatureSummer",
+  "name"                 : {
+    "zh" : "\u8FDB\u98DF",
+    "en" : "Reindeer Herd Feed Nature Summer",
+    "ja" : "Reindeer Herd Feed Nature Summer"
+  },
+  "_uuid"                : "9b17cbc629b4bc14abdd00154a4e7eac"
+}

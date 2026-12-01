@@ -10,6 +10,8 @@
     "en" : "Caused by interacting with bees, they can cause nausea and headaches when in high numbers.",
     "ja" : "Caused by interacting with bees, they can cause nausea and headaches when in high numbers."
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -67,7 +69,9 @@
               "ja" : "\u75DB\u307F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 50.0,
             "y" : 50.0
           }
@@ -112,7 +116,9 @@
               "ja" : "\u75DB\u307F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 75.0,
             "y" : 75.0
           }
@@ -157,7 +163,9 @@
               "ja" : "\u75DB\u307F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 100.0,
             "y" : 100.0
           }
@@ -166,7 +174,7 @@
           "Stat" : {
             "key" : "SkinIntegrity",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : -20.0,
             "max"  : 5.0,
             "name" : {
@@ -175,7 +183,9 @@
               "ja" : "\u808C\u306E\u9811\u4E08\u3055"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -1.0,
             "y" : -1.0
           }
@@ -193,7 +203,9 @@
               "ja" : "\u5410\u304D\u6C17"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -202,7 +214,7 @@
           "Stat" : {
             "key" : "Headache",
             "type" : "GameStat",
-            "icon" : "GameStat__Headache__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_IbotenicAcid__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 48.0,
             "name" : {
@@ -211,7 +223,9 @@
               "ja" : "\u982D\u75DB"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 1.5,
             "y" : 1.5
           }
@@ -256,7 +270,9 @@
               "ja" : "\u75DB\u307F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 100.0,
             "y" : 100.0
           }
@@ -265,7 +281,7 @@
           "Stat" : {
             "key" : "SkinIntegrity",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : -20.0,
             "max"  : 5.0,
             "name" : {
@@ -274,7 +290,9 @@
               "ja" : "\u808C\u306E\u9811\u4E08\u3055"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -2.0,
             "y" : -2.0
           }
@@ -292,7 +310,9 @@
               "ja" : "\u5410\u304D\u6C17"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 3.0,
             "y" : 3.0
           }
@@ -301,7 +321,7 @@
           "Stat" : {
             "key" : "Headache",
             "type" : "GameStat",
-            "icon" : "GameStat__Headache__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_IbotenicAcid__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 48.0,
             "name" : {
@@ -310,7 +330,9 @@
               "ja" : "\u982D\u75DB"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -343,100 +365,12 @@
   "_modifierValues"             : [
     {
       "source" : {
-        "key" : "Beehive",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "NPCAgent__Agent_Bee1__AgentImage",
-        "name"     : {
-          "zh" : "Beehive",
-          "en" : "Beehive",
-          "ja" : "Beehive"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
-        "en" : "Action: Harvest",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
-      },
-      "value"       : {
-        "x" : 4.0,
-        "y" : 16.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "Beehive",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "NPCAgent__Agent_Bee1__AgentImage",
-        "name"     : {
-          "zh" : "Beehive",
-          "en" : "Beehive",
-          "ja" : "Beehive"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
-        "en" : "Action: Harvest",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
-      },
-      "value"       : {
-        "x" : 2.0,
-        "y" : 8.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "BeeSkep",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "CardData__BeeSkep__CardImage",
-        "name"     : {
-          "zh" : "Bee Skep",
-          "en" : "Bee Skep",
-          "ja" : "Bee Skep"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
-        "en" : "Action: Harvest",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
-      },
-      "value"       : {
-        "x" : 4.0,
-        "y" : 16.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "BeeSkep",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "CardData__BeeSkep__CardImage",
-        "name"     : {
-          "zh" : "Bee Skep",
-          "en" : "Bee Skep",
-          "ja" : "Bee Skep"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
-        "en" : "Action: Harvest",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
-      },
-      "value"       : {
-        "x" : 2.0,
-        "y" : 8.0
-      }
-    },
-    {
-      "source" : {
         "key" : "Event_BeesSwarming",
         "type" : "CardData",
         "CardType" : 3,
         "icon"     : "CardData__Bees__CardImage",
         "name"     : {
-          "zh" : "A Bee Swarm!",
+          "zh" : "\u8702\u7FA4\u6765\u88AD\uFF01",
           "en" : "A Bee Swarm!",
           "ja" : "A Bee Swarm!"
         }
@@ -458,7 +392,7 @@
         "CardType" : 3,
         "icon"     : "CardData__Bees__CardImage",
         "name"     : {
-          "zh" : "A Bee Swarm!",
+          "zh" : "\u8702\u7FA4\u6765\u88AD\uFF01",
           "en" : "A Bee Swarm!",
           "ja" : "A Bee Swarm!"
         }
@@ -480,7 +414,7 @@
         "CardType" : 3,
         "icon"     : "CardData__Bees__CardImage",
         "name"     : {
-          "zh" : "A Bee Swarm!",
+          "zh" : "\u8702\u7FA4\u6765\u88AD\uFF01",
           "en" : "A Bee Swarm!",
           "ja" : "A Bee Swarm!"
         }
@@ -493,6 +427,94 @@
       "value"       : {
         "x" : 96.0,
         "y" : 192.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Beehive",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "NPCAgent__Agent_Bee1__AgentImage",
+        "name"     : {
+          "zh" : "\u8702\u5DE2",
+          "en" : "Beehive",
+          "ja" : "Beehive"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
+        "en" : "Action: Harvest",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
+      },
+      "value"       : {
+        "x" : 4.0,
+        "y" : 16.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Beehive",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "NPCAgent__Agent_Bee1__AgentImage",
+        "name"     : {
+          "zh" : "\u8702\u5DE2",
+          "en" : "Beehive",
+          "ja" : "Beehive"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
+        "en" : "Action: Harvest",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 8.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "BeeSkep",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__BeeSkep__CardImage",
+        "name"     : {
+          "zh" : "\u8349\u7F16\u8702\u7BB1",
+          "en" : "Bee Skep",
+          "ja" : "Bee Skep"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
+        "en" : "Action: Harvest",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
+      },
+      "value"       : {
+        "x" : 4.0,
+        "y" : 16.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "BeeSkep",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__BeeSkep__CardImage",
+        "name"     : {
+          "zh" : "\u8349\u7F16\u8702\u7BB1",
+          "en" : "Bee Skep",
+          "ja" : "Bee Skep"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
+        "en" : "Action: Harvest",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 8.0
       }
     }
   ],

@@ -1,0 +1,97 @@
+
+{
+  "DutyName" : {
+    "zh" : "\u79BB\u5F00\u5DE2\u7A74",
+    "en" : "Fox3 Exit Burrow",
+    "ja" : "Fox3 Exit Burrow"
+  },
+  "ValidTimesOfDay" : [
+    {
+      "TimeType" : 0,
+      "CompareType" : 0,
+      "StartValue"  : 20,
+      "EndValue"    : 5
+    }
+  ],
+  "MaxPerformPerDay" : 0,
+  "DutyConditions"   : {
+    "PlayerUsesCard" : 0,
+    "RequiredEnvironmentTags" : [
+      {
+        "key" : "tag_Env_SpiritWorld",
+        "type" : "CardTag",
+        "count" : 3,
+        "name"  : {
+          "zh" : "\u7CBE\u9B44\u754C",
+          "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
+          "ja" : "Used for Agent Duties. Has to be on an Enviroment Card. "
+        }
+      }
+    ],
+    "RequiredNPCStatValues"   : [
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentExists",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u5B58\u5728",
+            "en" : "AgentExists",
+            "ja" : "AgentExists"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      },
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentMorale",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6597\u5FD7",
+            "en" : "AgentMorale",
+            "ja" : "AgentMorale"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 100.0,
+          "y" : 100.0
+        }
+      }
+    ]
+  },
+  "DutyExecutionOptions" : 0,
+  "ActionSequence"       : [
+    {
+      "key" : "ExitFox3Burrow",
+      "type" : "MoveDutyAction",
+      "name" : {
+        "zh" : "ExitFox3Burrow",
+        "en" : "ExitFox3Burrow",
+        "ja" : "ExitFox3Burrow"
+      }
+    },
+    {
+      "key" : "RepairFox3Burrow_Exit",
+      "type" : "AffectItemsDutyAction",
+      "name" : {
+        "zh" : "RepairFox3Burrow_Exit",
+        "en" : "RepairFox3Burrow_Exit",
+        "ja" : "RepairFox3Burrow_Exit"
+      }
+    }
+  ],
+  "GiveUpOptions"        : 0,
+  "GiveUpTicks"          : 0,
+  "type"                 : "NPCDuty",
+  "key"                  : "AgentDuty_Fox3_ExitBurrow",
+  "name"                 : {
+    "zh" : "\u79BB\u5F00\u5DE2\u7A74",
+    "en" : "Fox3 Exit Burrow",
+    "ja" : "Fox3 Exit Burrow"
+  },
+  "_uuid"                : "1480cdc5268f43aab0846eb20c649260"
+}

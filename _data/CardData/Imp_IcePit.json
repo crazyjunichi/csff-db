@@ -11,7 +11,7 @@
     "ja" : "\u98DF\u6599\u3092\u9577\u6301\u3061\u3055\u305B\u3001\u5468\u56F2\u3092\u51B7\u3084\u3059\u3002\u6EB6\u3051\u6C34\u3092\u5B9A\u671F\u7684\u306B\u629C\u304D\u3001\u6C37\u3092\u88DC\u5145\u3059\u308B\u5FC5\u8981\u304C\u3042\u308B\u3002"
   },
   "CardImage"       : {
-    "FileName" : "CardData__Imp_IcePit__CardImage"
+    "FileName" : "GuideEntry__GE_IcePit__OverrideIllustration"
   },
   "CardType"        : 10,
   "ObjectWeight"    : 0.0,
@@ -137,7 +137,7 @@
         "key" : "SnowPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SnowPile__CardImage",
+        "icon"     : "GuideEntry__GE_SnowPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u96EA\u5806",
           "en" : "Snow Pile",
@@ -215,7 +215,7 @@
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -305,11 +305,11 @@
       "RequiredElements" : [
         {
           "RequiredTabGroup" : {
-            "key" : "GpTag_Shovel",
+            "key" : "GpTag_StrongDiggingTool",
             "type" : "CardTabGroup",
             "name" : {
               "zh" : "\u94F2\u5B50",
-              "en" : "Shovel",
+              "en" : "Strong Digging Tool",
               "ja" : "\u30B7\u30E7\u30D9\u30EB"
             }
           },
@@ -336,11 +336,11 @@
       "RequiredElements" : [
         {
           "RequiredTabGroup" : {
-            "key" : "GpTag_Shovel",
+            "key" : "GpTag_StrongDiggingTool",
             "type" : "CardTabGroup",
             "name" : {
               "zh" : "\u94F2\u5B50",
-              "en" : "Shovel",
+              "en" : "Strong Digging Tool",
               "ja" : "\u30B7\u30E7\u30D9\u30EB"
             }
           },
@@ -367,11 +367,11 @@
       "RequiredElements" : [
         {
           "RequiredTabGroup" : {
-            "key" : "GpTag_Shovel",
+            "key" : "GpTag_StrongDiggingTool",
             "type" : "CardTabGroup",
             "name" : {
               "zh" : "\u94F2\u5B50",
-              "en" : "Shovel",
+              "en" : "Strong Digging Tool",
               "ja" : "\u30B7\u30E7\u30D9\u30EB"
             }
           },
@@ -485,7 +485,7 @@
       "Stat" : {
         "key" : "Skill_Woodworking",
         "type" : "GameStat",
-        "icon" : "NPCCharacterPerk__PartnerPerk_KnowledgeWoodworker__PerkIcon",
+        "icon" : "GuideEntry__GE_WolfFigure__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 150.0,
         "name" : {
@@ -494,7 +494,9 @@
           "ja" : "\u6728\u5DE5\u306E\u30B9\u30AD\u30EB"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 1.0,
         "y" : 1.0
       }
@@ -512,17 +514,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -531,17 +535,19 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -12.0,
         "y" : -12.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -550,7 +556,9 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -183.0,
         "y" : -183.0
       }
@@ -568,7 +576,9 @@
           "ja" : "\u30B9\u30C8\u30EC\u30B9"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
       }
@@ -592,7 +602,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "Imp_IcePit",
-  "icon"                            : "CardData__Imp_IcePit__CardImage",
+  "icon"                            : "GuideEntry__GE_IcePit__OverrideIllustration",
   "name"                            : {
     "zh" : "\u51B0\u7A96",
     "en" : "Ice Pit",

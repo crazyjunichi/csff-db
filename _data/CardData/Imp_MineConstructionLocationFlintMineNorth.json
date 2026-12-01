@@ -11,7 +11,7 @@
     "ja" : "\u65B0\u305F\u306A\u5751\u9053\u3092\u8FFD\u52A0\u3059\u308B\u3002"
   },
   "CardImage"       : {
-    "FileName" : "CardData__Bp_CopperMine__CardImage"
+    "FileName" : "CardData__Bp_BlackstoneMine__CardImage"
   },
   "CardType"        : 10,
   "ObjectWeight"    : 0.0,
@@ -157,6 +157,23 @@
   "UnlockNotifications"           : 0,
   "BlueprintUnlockTicksCost"      : 0.0,
   "ResearchedNotification"        : 0,
+  "BlueprintStatConditions"       : [
+    {
+      "Stat" : {
+        "key" : "Obstruction",
+        "type" : "GameStat",
+        "icon" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+        "min"  : 0.0,
+        "max"  : 4.0,
+        "name" : {
+          "zh" : "\u963B\u788D",
+          "en" : "Obstruction",
+          "ja" : "Obstruction"
+        }
+      },
+      "NotifyWhenNotMet" : true
+    }
+  ],
   "BuildingStatConditions"        : [
     {
       "Stat" : {
@@ -181,7 +198,7 @@
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -193,6 +210,21 @@
       "TriggerRange" : {
         "x" : 24.0,
         "y" : 100000.0
+      },
+      "NotifyWhenNotMet" : true
+    },
+    {
+      "Stat" : {
+        "key" : "Obstruction",
+        "type" : "GameStat",
+        "icon" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+        "min"  : 0.0,
+        "max"  : 4.0,
+        "name" : {
+          "zh" : "\u963B\u788D",
+          "en" : "Obstruction",
+          "ja" : "Obstruction"
+        }
       },
       "NotifyWhenNotMet" : true
     }
@@ -584,7 +616,7 @@
             "key" : "TreeLog",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__TreeLog__CardImage",
+            "icon"     : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
             "name"     : {
               "zh" : "\u6811\u5E72",
               "en" : "Tree Log",
@@ -636,7 +668,7 @@
             "key" : "TreeLog",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__TreeLog__CardImage",
+            "icon"     : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
             "name"     : {
               "zh" : "\u6811\u5E72",
               "en" : "Tree Log",
@@ -757,6 +789,49 @@
         "Special3From"  : 1,
         "Special4From"  : 1
       }
+    },
+    {
+      "DroppedCard" : {
+        "key" : "Rubble",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u788E\u77F3",
+          "en" : "Rubble",
+          "ja" : "Rubble"
+        }
+      },
+      "Quantity"    : {
+        "m_X" : 3,
+        "m_Y" : 3
+      },
+      "TransferRules" : {
+        "Spoilage" : 0,
+        "Usage"    : 0,
+        "Fuel"     : 0,
+        "Progress" : 0,
+        "Special1" : 0,
+        "Special2" : 0,
+        "Special3" : 0,
+        "Special4" : 0,
+        "SpoilageValue" : 0.0,
+        "UsageValue"    : 0.0,
+        "FuelValue"     : 0.0,
+        "ProgressValue" : 0.0,
+        "Special1Value" : 0.0,
+        "Special2Value" : 0.0,
+        "Special3Value" : 0.0,
+        "Special4Value" : 0.0,
+        "SpoilageFrom"  : 1,
+        "UsageFrom"     : 1,
+        "FuelFrom"      : 1,
+        "ProgressFrom"  : 1,
+        "Special1From"  : 1,
+        "Special2From"  : 1,
+        "Special3From"  : 1,
+        "Special4From"  : 1
+      }
     }
   ],
   "BlueprintStatModifications"    : [
@@ -773,17 +848,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -792,17 +869,19 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -12.0,
         "y" : -12.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -811,10 +890,13 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -183.0,
         "y" : -183.0
-      }
+      },
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
@@ -829,10 +911,35 @@
           "ja" : "\u30B9\u30C8\u30EC\u30B9"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
-      }
+      },
+      "ApplyEachTick"      : true
+    },
+    {
+      "Stat" : {
+        "key" : "Oxygen",
+        "type" : "GameStat",
+        "icon" : "GameStat__Depth__DefaultStatusIcon",
+        "min"  : 0.0,
+        "max"  : 16.0,
+        "name" : {
+          "zh" : "\u6C27\u6C14",
+          "en" : "Oxygen",
+          "ja" : "Oxygen"
+        }
+      },
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
+        "x" : -1.0,
+        "y" : -1.0
+      },
+      "ApplyEachTick"      : true,
+      "IgnoreNovelty"      : true
     }
   ],
   "UseCoordinates"                : true,
@@ -840,7 +947,7 @@
     "key" : "MineConstructionDoorConnectionNorth",
     "type" : "CardData",
     "CardType" : 2,
-    "icon"     : "CardData__Bp_CopperMine__CardImage",
+    "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
     "name"     : {
       "zh" : "\u77FF\u4E95\uFF08\u5317\uFF09",
       "en" : "Mine (North)",
@@ -851,7 +958,7 @@
     "key" : "MineConstructionDoorConnectionSouth",
     "type" : "CardData",
     "CardType" : 2,
-    "icon"     : "CardData__Bp_CopperMine__CardImage",
+    "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
     "name"     : {
       "zh" : "\u77FF\u4E95\uFF08\u5357\uFF09",
       "en" : "Mine (South)",
@@ -876,7 +983,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "Imp_MineConstructionLocationFlintMineNorth",
-  "icon"                            : "CardData__Bp_CopperMine__CardImage",
+  "icon"                            : "CardData__Bp_BlackstoneMine__CardImage",
   "name"                            : {
     "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
     "en" : "New Flint Mine (North)",
@@ -888,7 +995,7 @@
         "key" : "Bp_FlintMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u71E7\u77F3\u77FF\u4E95",
           "en" : "Flint Mine",
@@ -912,6 +1019,24 @@
           "zh" : "\u71E7\u77F3\u77FF\u4E95",
           "en" : "Flint Mine",
           "ja" : "\u706B\u6253\u77F3\u9271\u5C71"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Rubble",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u788E\u77F3",
+          "en" : "Rubble",
+          "ja" : "Rubble"
         }
       },
       "description" : {

@@ -1,0 +1,91 @@
+
+{
+  "DutyName" : {
+    "zh" : "\u8FDB\u5165\u5DE2\u7A74\u7761\u89C9",
+    "en" : "Fox3 Enter Burrow to Sleep",
+    "ja" : "Fox3 Enter Burrow to Sleep"
+  },
+  "ValidTimesOfDay" : [
+    {
+      "TimeType" : 0,
+      "CompareType" : 0,
+      "StartValue"  : 6,
+      "EndValue"    : 20
+    }
+  ],
+  "MaxPerformPerDay" : 0,
+  "DutyConditions"   : {
+    "PlayerUsesCard" : 0,
+    "RequiredCardsOnBoard" : [
+      {
+        "key" : "BurrowFox3",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_CharcoalMound__CardImage",
+        "name"     : {
+          "zh" : "\u72D0\u72F8\u6D1E",
+          "en" : "Fox Burrow",
+          "ja" : "\u30AD\u30C4\u30CD\u306E\u5DE3\u7A74"
+        }
+      }
+    ],
+    "RequiredNPCStatValues" : [
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentExists",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u5B58\u5728",
+            "en" : "AgentExists",
+            "ja" : "AgentExists"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ]
+  },
+  "DutyExecutionOptions" : 0,
+  "ActionSequence"       : [
+    {
+      "key" : "RepairFox3Burrow_Sleep",
+      "type" : "AffectItemsDutyAction",
+      "name" : {
+        "zh" : "RepairFox3Burrow_Sleep",
+        "en" : "RepairFox3Burrow_Sleep",
+        "ja" : "RepairFox3Burrow_Sleep"
+      }
+    },
+    {
+      "key" : "SetFox3Home",
+      "type" : "SetHomeDutyAction",
+      "name" : {
+        "zh" : "SetFox3Home",
+        "en" : "SetFox3Home",
+        "ja" : "SetFox3Home"
+      }
+    },
+    {
+      "key" : "Fox3EnterBurrow",
+      "type" : "MoveDutyAction",
+      "name" : {
+        "zh" : "Fox3EnterBurrow",
+        "en" : "Fox3EnterBurrow",
+        "ja" : "Fox3EnterBurrow"
+      }
+    }
+  ],
+  "GiveUpOptions"        : 0,
+  "GiveUpTicks"          : 0,
+  "type"                 : "NPCDuty",
+  "key"                  : "AgentDuty_Fox3_EnterBurrowToSleep",
+  "name"                 : {
+    "zh" : "\u8FDB\u5165\u5DE2\u7A74\u7761\u89C9",
+    "en" : "Fox3 Enter Burrow to Sleep",
+    "ja" : "Fox3 Enter Burrow to Sleep"
+  },
+  "_uuid"                : "87e09990f6954d29b27a3e9ef20ca38c"
+}

@@ -10,6 +10,8 @@
     "en" : "How happy and entertained you feel. Lowers stress and increases wellbeing.\n\nEat good food, have fun and keep a high level of focus to increase it.",
     "ja" : "\u3069\u308C\u307B\u3069\u5E78\u798F\u3067\u697D\u3057\u3081\u3066\u3044\u308B\u304B\u3002\u30B9\u30C8\u30EC\u30B9\u3092\u4E0B\u3052\u3001\u5E78\u798F\u5EA6\u3092\u9AD8\u3081\u308B\u3002\n\n\u826F\u3044\u98DF\u4E8B\u3092\u53D6\u308A\u3001\u697D\u3057\u307F\u3001\u9AD8\u3044\u96C6\u4E2D\u529B\u3092\u4FDD\u3064\u3053\u3068\u3067\u4E0A\u6607\u3059\u308B\u3002"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -54,7 +56,7 @@
           "Stat" : {
             "key" : "Wellbeing",
             "type" : "GameStat",
-            "icon" : "GameStat__Gratification__FeedbackInfo-Icon",
+            "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 3456.0,
             "name" : {
@@ -63,7 +65,9 @@
               "ja" : "\u5E78\u798F\u5EA6"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 3.0,
             "y" : 3.0
           }
@@ -81,7 +85,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -1.0,
             "y" : -1.0
           }
@@ -109,7 +115,7 @@
           "Stat" : {
             "key" : "Wellbeing",
             "type" : "GameStat",
-            "icon" : "GameStat__Gratification__FeedbackInfo-Icon",
+            "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 3456.0,
             "name" : {
@@ -118,7 +124,9 @@
               "ja" : "\u5E78\u798F\u5EA6"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 1.5,
             "y" : 1.5
           }
@@ -149,7 +157,7 @@
           "Stat" : {
             "key" : "Wellbeing",
             "type" : "GameStat",
-            "icon" : "GameStat__Gratification__FeedbackInfo-Icon",
+            "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 3456.0,
             "name" : {
@@ -158,7 +166,9 @@
               "ja" : "\u5E78\u798F\u5EA6"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -1.0,
             "y" : -1.0
           }
@@ -189,7 +199,7 @@
           "Stat" : {
             "key" : "Wellbeing",
             "type" : "GameStat",
-            "icon" : "GameStat__Gratification__FeedbackInfo-Icon",
+            "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 3456.0,
             "name" : {
@@ -198,7 +208,9 @@
               "ja" : "\u5E78\u798F\u5EA6"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -2.0,
             "y" : -2.0
           }
@@ -229,7 +241,7 @@
           "Stat" : {
             "key" : "Wellbeing",
             "type" : "GameStat",
-            "icon" : "GameStat__Gratification__FeedbackInfo-Icon",
+            "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 3456.0,
             "name" : {
@@ -238,7 +250,9 @@
               "ja" : "\u5E78\u798F\u5EA6"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -3.0,
             "y" : -3.0
           }
@@ -259,7 +273,7 @@
   "ShowActionEffects"           : true,
   "FeedbackInfo"                : {
     "Icon" : {
-      "FileName" : "GameStat__Gratification__FeedbackInfo-Icon"
+      "FileName" : "GuideEntry__GE_Wellbeing__OverrideIllustration"
     },
     "StepValue" : 50.0
   },
@@ -274,6 +288,28 @@
   "min"                         : -100.0,
   "max"                         : 100.0,
   "_modifierValues"             : [
+    {
+      "source" : {
+        "key" : "Bp_BlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3\u77FF",
+          "en" : "Blackstone Mine",
+          "ja" : "Blackstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 20.0,
+        "y" : 20.0
+      }
+    },
     {
       "source" : {
         "key" : "Bp_Cabin",
@@ -301,7 +337,7 @@
         "key" : "Bp_CopperMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u94DC\u77FF\u4E95",
           "en" : "Copper Mine",
@@ -323,11 +359,55 @@
         "key" : "Bp_FlintMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u71E7\u77F3\u77FF\u4E95",
           "en" : "Flint Mine",
           "ja" : "\u706B\u6253\u77F3\u9271\u5C71"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 20.0,
+        "y" : 20.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_GoldMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77FF",
+          "en" : "Gold Mine",
+          "ja" : "Gold Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 20.0,
+        "y" : 20.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_IronMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF",
+          "en" : "Iron Mine",
+          "ja" : "Iron Mine"
         }
       },
       "description" : {
@@ -386,6 +466,28 @@
     },
     {
       "source" : {
+        "key" : "Bp_SilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3\u77FF",
+          "en" : "Silverstone Mine",
+          "ja" : "Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 20.0,
+        "y" : 20.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_TanningPit",
         "type" : "CardData",
         "CardType" : 7,
@@ -411,7 +513,7 @@
         "key" : "Bp_WitchStoneMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u4E95",
           "en" : "Witchstone Mine",
@@ -523,7 +625,7 @@
         "CardType" : 7,
         "icon"     : "CardData__BeeSkep__CardImage",
         "name"     : {
-          "zh" : "Bee Skep",
+          "zh" : "\u8349\u7F16\u8702\u7BB1",
           "en" : "Bee Skep",
           "ja" : "Bee Skep"
         }
@@ -545,7 +647,7 @@
         "CardType" : 7,
         "icon"     : "CardData__BeeSkep__CardImage",
         "name"     : {
-          "zh" : "Empty Skep",
+          "zh" : "\u7A7A\u8702\u7BB1",
           "en" : "Empty Skep",
           "ja" : "Empty Skep"
         }
@@ -697,7 +799,7 @@
         "key" : "Bp_ClayPlate",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_ClayPlate__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneSlagPanning__CardImage",
         "name"     : {
           "zh" : "\u9676\u76D8",
           "en" : "Clay Plate",
@@ -1640,6 +1742,28 @@
     },
     {
       "source" : {
+        "key" : "Bp_Saddlebags",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_Saddlebags__CardImage",
+        "name"     : {
+          "zh" : "\u9A6E\u888B",
+          "en" : "Saddlebags",
+          "ja" : "Saddlebags"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_Skis",
         "type" : "CardData",
         "CardType" : 7,
@@ -2388,28 +2512,6 @@
     },
     {
       "source" : {
-        "key" : "Bp_Treenails",
-        "type" : "CardData",
-        "CardType" : 7,
-        "icon"     : "CardData__Bp_Treenails__CardImage",
-        "name"     : {
-          "zh" : "\u6728\u9489",
-          "en" : "Treenails",
-          "ja" : "\u6728\u306E\u91D8"
-        }
-      },
-      "description" : {
-        "zh" : "\u84DD\u56FE\u5236\u4F5C",
-        "en" : "Blueprint",
-        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
-      },
-      "value"       : {
-        "x" : 5.0,
-        "y" : 5.0
-      }
-    },
-    {
-      "source" : {
         "key" : "Bp_WeightedLoom",
         "type" : "CardData",
         "CardType" : 7,
@@ -2505,27 +2607,6 @@
           "zh" : "\u7761\u888B",
           "en" : "Bedroll",
           "ja" : "\u5BDD\u888B"
-        }
-      },
-      "description" : {
-        "zh" : "\u84DD\u56FE\u5236\u4F5C",
-        "en" : "Blueprint",
-        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
-      },
-      "value"       : {
-        "x" : 10.0,
-        "y" : 10.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "Bp_GreenwardPouch",
-        "type" : "CardData",
-        "CardType" : 7,
-        "name"     : {
-          "zh" : "\u7EFF\u6CD5\u6756\u888B",
-          "en" : "Green Ward Pouch",
-          "ja" : "\u7DD1\u8272\u306E\u9769\u5C0F\u888B"
         }
       },
       "description" : {
@@ -2648,27 +2729,6 @@
     },
     {
       "source" : {
-        "key" : "Bp_RusticStool",
-        "type" : "CardData",
-        "CardType" : 7,
-        "name"     : {
-          "zh" : "\u7B80\u6613\u51F3\u5B50",
-          "en" : "Rustic Stool",
-          "ja" : "\u30B7\u30F3\u30D7\u30EB\u306A\u30B9\u30C4\u30FC\u30EB"
-        }
-      },
-      "description" : {
-        "zh" : "\u84DD\u56FE\u5236\u4F5C",
-        "en" : "Blueprint",
-        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
-      },
-      "value"       : {
-        "x" : 25.0,
-        "y" : 25.0
-      }
-    },
-    {
-      "source" : {
         "key" : "Bp_SnowShelter",
         "type" : "CardData",
         "CardType" : 7,
@@ -2687,6 +2747,28 @@
       "value"       : {
         "x" : 2.0,
         "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_ForestBeastLure",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_ForestBeastLure__CardImage",
+        "name"     : {
+          "zh" : "\u68EE\u6797\u91CE\u517D\u8BF1\u9975",
+          "en" : "Forest Beast Lure",
+          "ja" : "Forest Beast Lure"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
       }
     },
     {
@@ -2779,10 +2861,32 @@
     },
     {
       "source" : {
+        "key" : "MineConstructionLocationBlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u9ED1\u77F3\u77FF",
+          "en" : "Blackstone Mine",
+          "ja" : "Blackstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
         "key" : "MineConstructionLocationCopperMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u94DC\u77FF\u4E95",
           "en" : "Copper Mine",
@@ -2804,7 +2908,7 @@
         "key" : "MineConstructionLocationFlintMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u71E7\u77F3\u77FF\u4E95",
           "en" : "Flint Mine",
@@ -2823,10 +2927,186 @@
     },
     {
       "source" : {
+        "key" : "MineConstructionLocationGoldMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u91D1\u77FF",
+          "en" : "Gold Mine",
+          "ja" : "Gold Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationGreenstoneBlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EFF\u77F3-\u9ED1\u77F3\u77FF",
+          "en" : "Greenstone-Blackstone Mine",
+          "ja" : "Greenstone-Blackstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationGreenstoneSilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EFF\u77F3-\u94F6\u77F3\u77FF",
+          "en" : "Greenstone-Silverstone Mine",
+          "ja" : "Greenstone-Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationIronMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF",
+          "en" : "Iron Mine",
+          "ja" : "Iron Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationRedstoneGreenstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3-\u7EFF\u77F3\u77FF",
+          "en" : "Redstone-Greenstone Mine",
+          "ja" : "Redstone-Greenstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationRedstoneSilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3-\u94F6\u77F3\u77FF",
+          "en" : "Redstone-Silverstone Mine",
+          "ja" : "Redstone-Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationSilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94F6\u77F3\u77FF",
+          "en" : "Silverstone Mine",
+          "ja" : "Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionLocationWitchstoneGoldstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u5DEB\u77F3-\u91D1\u77F3\u77FF",
+          "en" : "Witchstone-Goldstone Mine",
+          "ja" : "Witchstone-Goldstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
         "key" : "MineConstructionLocationWitchstoneMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u4E95",
           "en" : "Witchstone Mine",
@@ -2848,7 +3128,7 @@
         "key" : "MineConstructionStartingPointCopperMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u94DC\u77FF\u4E95",
           "en" : "Copper Mine",
@@ -2870,7 +3150,7 @@
         "key" : "MineConstructionStartingPointFlintMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u71E7\u77F3\u77FF\u4E95",
           "en" : "Flint Mine",
@@ -2889,10 +3169,142 @@
     },
     {
       "source" : {
+        "key" : "MineConstructionStartingPointGreenstoneBlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EFF\u77F3-\u9ED1\u77F3\u77FF",
+          "en" : "Greenstone-Blackstone Mine",
+          "ja" : "Greenstone-Blackstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionStartingPointGreenstoneSilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EFF\u77F3-\u94F6\u77F3\u77FF",
+          "en" : "Greenstone-Silverstone Mine",
+          "ja" : "Greenstone-Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionStartingPointIronMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF",
+          "en" : "Iron Mine",
+          "ja" : "Iron Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionStartingPointRedstoneGreenstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3-\u7EFF\u77F3\u77FF",
+          "en" : "Redstone-Greenstone Mine",
+          "ja" : "Redstone-Greenstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionStartingPointRedstoneSilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u7EA2\u77F3-\u94F6\u77F3\u77FF",
+          "en" : "Redstone-Silverstone Mine",
+          "ja" : "Redstone-Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "MineConstructionStartingPointWitchstoneGoldstoneMine",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u5DEB\u77F3-\u91D1\u77F3\u77FF",
+          "en" : "Witchstone-Goldstone Mine",
+          "ja" : "Witchstone-Goldstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
         "key" : "MineConstructionStartingPointWitchstoneMine",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u4E95",
           "en" : "Witchstone Mine",
@@ -3065,6 +3477,116 @@
     },
     {
       "source" : {
+        "key" : "Caves_BigCopperCave_InnerChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5185\u5385\u6D1E\u5BA4",
+          "en" : "Inner Chamber",
+          "ja" : "Inner Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BigCopperCave_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "Outer Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BlackCrack",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5E7D\u9ED1\u88C2\u9699",
+          "en" : "Black Crack",
+          "ja" : "Black Crack"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BleedingCave_InnerChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5185\u5385\u6D1E\u5BA4",
+          "en" : "Inner Chamber",
+          "ja" : "Inner Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_BleedingCave_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "Outer Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Caves_CaveOldHollow",
         "type" : "CardData",
         "CardType" : 8,
@@ -3090,7 +3612,7 @@
         "key" : "Caves_CavePineSlopes",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
         "name"     : {
           "zh" : "\u6D1E\u7A74",
           "en" : "Cave",
@@ -3112,7 +3634,7 @@
         "key" : "Caves_CaveRiverPass",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
         "name"     : {
           "zh" : "\u6D1E\u7A74",
           "en" : "Cave",
@@ -3175,10 +3697,32 @@
     },
     {
       "source" : {
+        "key" : "Caves_CliffCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u60AC\u5D16\u6D1E\u7A74",
+          "en" : "Cliff Cave",
+          "ja" : "Cliff Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Caves_FlintSett",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u71E7\u77F3\u5DE2\u7A74",
           "en" : "Flint Sett",
@@ -3200,7 +3744,7 @@
         "key" : "Caves_FmClearedTunnel",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u5DF2\u6E05\u7406\u7684\u96A7\u9053",
           "en" : "Cleared Tunnel",
@@ -3222,7 +3766,7 @@
         "key" : "Caves_FmCollapsedTunnel",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u574D\u584C\u7684\u96A7\u9053",
           "en" : "Collapsed Tunnel",
@@ -3244,7 +3788,7 @@
         "key" : "Caves_FmDarkTunnelNorthEast",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u9ED1\u6697\u96A7\u9053",
           "en" : "Dark Tunnel",
@@ -3266,7 +3810,7 @@
         "key" : "Caves_FmDarkTunnelNorthWest",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u9ED1\u6697\u96A7\u9053",
           "en" : "Dark Tunnel",
@@ -3288,7 +3832,7 @@
         "key" : "Caves_FmDarkTunnelSouthEast",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u9ED1\u6697\u96A7\u9053",
           "en" : "Dark Tunnel",
@@ -3310,7 +3854,7 @@
         "key" : "Caves_FmDarkTunnelSouthWest",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u9ED1\u6697\u96A7\u9053",
           "en" : "Dark Tunnel",
@@ -3332,7 +3876,7 @@
         "key" : "Caves_FmDarkTunnelWest",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u9ED1\u6697\u96A7\u9053",
           "en" : "Dark Tunnel",
@@ -3354,7 +3898,7 @@
         "key" : "Caves_FmFlintclawsChamber",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u71E7\u722A\u7684\u5DE2\u7A74",
           "en" : "Flintclaw's Chamber",
@@ -3398,7 +3942,7 @@
         "key" : "Caves_FmNorthernChamber",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u5317\u90E8\u6D1E\u7A74",
           "en" : "Northern Chamber",
@@ -3420,7 +3964,7 @@
         "key" : "Caves_FmNorthernTunnel",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u5317\u90E8\u96A7\u9053",
           "en" : "Northern Tunnel",
@@ -3442,7 +3986,7 @@
         "key" : "Caves_FmOminousTunnel",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u4E0D\u7965\u96A7\u9053",
           "en" : "Ominous Tunnel",
@@ -3486,7 +4030,7 @@
         "key" : "Caves_FmSouthernTunnel",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u5357\u90E8\u96A7\u9053",
           "en" : "Southern Tunnel",
@@ -3519,6 +4063,270 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u626B",
         "en" : "Action: Clean",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u7DBA\u9E97"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_IceCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_IceCave__CardImage",
+        "name"     : {
+          "zh" : "\u51B0\u5C01\u6D1E\u7A74",
+          "en" : "Ice Cave",
+          "ja" : "Ice Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AMine Ice",
+        "en" : "Action: Mine Ice",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AMine Ice"
+      },
+      "value"       : {
+        "x" : -2.0,
+        "y" : -2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_IceCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_IceCave__CardImage",
+        "name"     : {
+          "zh" : "\u51B0\u5C01\u6D1E\u7A74",
+          "en" : "Ice Cave",
+          "ja" : "Ice Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_IronCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF\u6D1E\u7A74",
+          "en" : "Iron Cave",
+          "ja" : "Iron Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LastCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u5C3D\u5934\u6D1E\u7A74",
+          "en" : "Last Cave",
+          "ja" : "Last Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LongCave_InnerChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5185\u5385\u6D1E\u5BA4",
+          "en" : "Inner Chamber",
+          "ja" : "Inner Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_LongCave_OuterChamber",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
+        "name"     : {
+          "zh" : "\u5916\u5385\u6D1E\u5BA4",
+          "en" : "Outer Chamber",
+          "ja" : "Outer Chamber"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_SecretCliffCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u9690\u79D8\u5D16\u6D1E",
+          "en" : "Secret Cliff Cave",
+          "ja" : "Secret Cliff Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_ShelterCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5E87\u62A4\u6D1E\u7A74",
+          "en" : "Shelter Cave",
+          "ja" : "Shelter Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_SmallCopperCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u5C0F\u94DC\u77FF\u6D1E",
+          "en" : "Small Copper Cave",
+          "ja" : "Small Copper Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_StaggeredRocksCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BlackCrack__CardImage",
+        "name"     : {
+          "zh" : "\u5C42\u53E0\u6D1E\u7A74",
+          "en" : "Cave",
+          "ja" : "Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_StreamCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u6EAA\u7554\u6D1E\u7A74",
+          "en" : "Stream Cave",
+          "ja" : "Stream Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Caves_ValeCave",
+        "type" : "CardData",
+        "CardType" : 8,
+        "icon"     : "CardData__Caves_BearCave__CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u8C37\u6D1E\u7A74",
+          "en" : "Vale Cave",
+          "ja" : "Vale Cave"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AClean",
+        "en" : "Action: Clean",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClean"
       },
       "value"       : {
         "x" : 5.0,
@@ -3618,7 +4426,7 @@
         "key" : "DeathCrack_OuterChamber",
         "type" : "CardData",
         "CardType" : 8,
-        "icon"     : "CardData__Caves_FlintSett__CardImage",
+        "icon"     : "CardData__Caves_BigCopperCave_InnerChamber__CardImage",
         "name"     : {
           "zh" : "\u5916\u5385\u6D1E\u5BA4",
           "en" : "Outer Chamber",
@@ -3717,6 +4525,28 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6FA1",
         "en" : "Action: Take a Shower",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u30B7\u30E3\u30EF\u30FC\u3092\u6D74\u3073\u308B"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Path_WaterfallCavesFromGreenFallsHidden 1",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Event_WaterfallCave__CardImage",
+        "name"     : {
+          "zh" : "\u98DE\u7011\u6DF1\u6F6D",
+          "en" : "Waterfall",
+          "ja" : "Waterfall"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ATake a Shower",
+        "en" : "Action: Take a Shower",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATake a Shower"
       },
       "value"       : {
         "x" : 1.0,
@@ -5268,7 +6098,7 @@
         "key" : "RyeFieldGrowing",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u957F\u4E2D\u7684\u9ED1\u9EA6",
           "en" : "Growing Rye Field",
@@ -5290,7 +6120,7 @@
         "key" : "RyeFieldGrowing",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u957F\u4E2D\u7684\u9ED1\u9EA6",
           "en" : "Growing Rye Field",
@@ -5312,7 +6142,7 @@
         "key" : "RyeFieldMature",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u6210\u719F\u7684\u9ED1\u9EA6\u7530",
           "en" : "Mature Rye Field",
@@ -5334,7 +6164,7 @@
         "key" : "RyeFieldMature",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u6210\u719F\u7684\u9ED1\u9EA6\u7530",
           "en" : "Mature Rye Field",
@@ -5356,7 +6186,7 @@
         "key" : "RyeFieldMature",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u6210\u719F\u7684\u9ED1\u9EA6\u7530",
           "en" : "Mature Rye Field",
@@ -5378,7 +6208,7 @@
         "key" : "RyeFieldMature",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u6210\u719F\u7684\u9ED1\u9EA6\u7530",
           "en" : "Mature Rye Field",
@@ -5400,7 +6230,7 @@
         "key" : "RyeFieldMature",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u6210\u719F\u7684\u9ED1\u9EA6\u7530",
           "en" : "Mature Rye Field",
@@ -6654,7 +7484,7 @@
         "key" : "JuniperBerriesPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperBerriesPlantedDormant__CardImage",
+        "icon"     : "GuideEntry__GE_JuniperBerryBush__OverrideIllustration",
         "name"     : {
           "zh" : "\u675C\u677E\u4E1B",
           "en" : "Juniper Berry Bush",
@@ -6676,7 +7506,7 @@
         "key" : "JuniperBerriesPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperBerriesPlantedDormant__CardImage",
+        "icon"     : "GuideEntry__GE_JuniperBerryBush__OverrideIllustration",
         "name"     : {
           "zh" : "\u675C\u677E\u4E1B",
           "en" : "Juniper Berry Bush",
@@ -6698,7 +7528,7 @@
         "key" : "JuniperBerriesPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperBerriesPlantedDormant__CardImage",
+        "icon"     : "GuideEntry__GE_JuniperBerryBush__OverrideIllustration",
         "name"     : {
           "zh" : "\u675C\u677E\u4E1B",
           "en" : "Juniper Berry Bush",
@@ -6720,7 +7550,7 @@
         "key" : "KingcupPatchWild",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KingcupPatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_Kingcup__OverrideIllustration",
         "name"     : {
           "zh" : "\u9A74\u8E44\u8349\u4E1B",
           "en" : "Kingcup Patch",
@@ -6742,7 +7572,7 @@
         "key" : "KingcupPatchWild",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KingcupPatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_Kingcup__OverrideIllustration",
         "name"     : {
           "zh" : "\u9A74\u8E44\u8349\u4E1B",
           "en" : "Kingcup Patch",
@@ -6764,7 +7594,7 @@
         "key" : "KingcupPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupPatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_Kingcup__OverrideIllustration",
         "name"     : {
           "zh" : "\u9A74\u8E44\u8349",
           "en" : "Kingcup",
@@ -6984,7 +7814,7 @@
         "key" : "NettlePatchWild",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u8368\u9EBB",
           "en" : "Nettle Patch",
@@ -7006,7 +7836,7 @@
         "key" : "NettlePatchWild",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u8368\u9EBB",
           "en" : "Nettle Patch",
@@ -7028,7 +7858,7 @@
         "key" : "NettlePatchWild",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u8368\u9EBB",
           "en" : "Nettle Patch",
@@ -7050,7 +7880,7 @@
         "key" : "NettlePatchWild",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u8368\u9EBB",
           "en" : "Nettle Patch",
@@ -7072,7 +7902,7 @@
         "key" : "NettleStemsPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u8368\u9EBB\u830E",
           "en" : "Nettle Stems",
@@ -7094,7 +7924,7 @@
         "key" : "NettleStemsPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u8368\u9EBB\u830E",
           "en" : "Nettle Stems",
@@ -7116,7 +7946,7 @@
         "key" : "NettleStemsPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u8368\u9EBB\u830E",
           "en" : "Nettle Stems",
@@ -7226,7 +8056,7 @@
         "key" : "ReedPatch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__ReedPatch__CardImage",
+        "icon"     : "GuideEntry__GE_ReedPatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u82A6\u82C7",
           "en" : "Reed Patch",
@@ -7248,7 +8078,7 @@
         "key" : "ReedPatch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__ReedPatch__CardImage",
+        "icon"     : "GuideEntry__GE_ReedPatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u82A6\u82C7",
           "en" : "Reed Patch",
@@ -7270,7 +8100,7 @@
         "key" : "ReedPatch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__ReedPatch__CardImage",
+        "icon"     : "GuideEntry__GE_ReedPatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u82A6\u82C7",
           "en" : "Reed Patch",
@@ -7292,7 +8122,7 @@
         "key" : "ReedPatch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__ReedPatch__CardImage",
+        "icon"     : "GuideEntry__GE_ReedPatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u82A6\u82C7",
           "en" : "Reed Patch",
@@ -7314,7 +8144,7 @@
         "key" : "ReedPatch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__ReedPatch__CardImage",
+        "icon"     : "GuideEntry__GE_ReedPatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u82A6\u82C7",
           "en" : "Reed Patch",
@@ -7336,7 +8166,7 @@
         "key" : "ReedsDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__ReedsDry__CardImage",
+        "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82A6\u82C7",
           "en" : "Dry Reeds",
@@ -7358,7 +8188,7 @@
         "key" : "ReedsDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__ReedsDry__CardImage",
+        "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82A6\u82C7",
           "en" : "Dry Reeds",
@@ -7380,7 +8210,7 @@
         "key" : "ReedsFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__ReedsDry__CardImage",
+        "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
         "name"     : {
           "zh" : "\u9752\u82A6\u82C7",
           "en" : "Fresh Reeds",
@@ -7402,7 +8232,7 @@
         "key" : "ReedsFreshLocation",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__ReedsDry__CardImage",
+        "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CE1\u6C34\u82A6\u82C7",
           "en" : "Soaking Reeds",
@@ -7424,7 +8254,7 @@
         "key" : "RyePlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u6210\u719F\u7684\u9ED1\u9EA6",
           "en" : "Grown Rye",
@@ -7446,7 +8276,7 @@
         "key" : "RyePlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u6210\u719F\u7684\u9ED1\u9EA6",
           "en" : "Grown Rye",
@@ -7468,7 +8298,7 @@
         "key" : "RyePlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u6210\u719F\u7684\u9ED1\u9EA6",
           "en" : "Grown Rye",
@@ -7490,7 +8320,7 @@
         "key" : "SpiritMushroomsOldTreeMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpiritMushroomsDried__CardImage",
+        "icon"     : "GuideEntry__GE_MatureSpiritMushrooms__OverrideIllustration",
         "name"     : {
           "zh" : "\u6210\u719F\u7684\u7075\u9B42\u83C7",
           "en" : "Mature Spirit Mushrooms",
@@ -7512,7 +8342,7 @@
         "key" : "SpiritMushroomsPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpiritMushroomsPlantedDormant__CardImage",
+        "icon"     : "GuideEntry__GE_SpiritMushrooms__OverrideIllustration",
         "name"     : {
           "zh" : "\u7075\u9B42\u83C7",
           "en" : "Spirit Mushrooms",
@@ -7534,7 +8364,7 @@
         "key" : "SpiritMushroomsPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpiritMushroomsPlantedDormant__CardImage",
+        "icon"     : "GuideEntry__GE_SpiritMushrooms__OverrideIllustration",
         "name"     : {
           "zh" : "\u7075\u9B42\u83C7",
           "en" : "Spirit Mushrooms",
@@ -7622,7 +8452,7 @@
         "key" : "TurnrootPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TurnrootPlantedDormant__CardImage",
+        "icon"     : "GuideEntry__GE_TurnrootCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u7FFB\u6839",
           "en" : "Turnroot",
@@ -7644,7 +8474,7 @@
         "key" : "TurnrootPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TurnrootPlantedDormant__CardImage",
+        "icon"     : "GuideEntry__GE_TurnrootCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u7FFB\u6839",
           "en" : "Turnroot",
@@ -7666,7 +8496,7 @@
         "key" : "WheatPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u957F\u4E2D\u7684\u5C0F\u9EA6",
           "en" : "Grown Wheat",
@@ -7688,7 +8518,7 @@
         "key" : "WheatPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u957F\u4E2D\u7684\u5C0F\u9EA6",
           "en" : "Grown Wheat",
@@ -7710,7 +8540,7 @@
         "key" : "WheatPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeFieldGrowing__CardImage",
+        "icon"     : "GuideEntry__GE_RyeCrop__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u957F\u4E2D\u7684\u5C0F\u9EA6",
           "en" : "Grown Wheat",
@@ -7732,7 +8562,7 @@
         "key" : "WildGarlicPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WildGarlicPlantedDormant__CardImage",
+        "icon"     : "GuideEntry__GE_WildGarlic__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u849C",
           "en" : "Wild Garlic",
@@ -7754,7 +8584,7 @@
         "key" : "WildGarlicPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WildGarlicPlantedDormant__CardImage",
+        "icon"     : "GuideEntry__GE_WildGarlic__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u849C",
           "en" : "Wild Garlic",
@@ -7776,7 +8606,7 @@
         "key" : "WillowTwigs",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WillowTwigs__CardImage",
+        "icon"     : "GuideEntry__GE_BasketryMaterial__OverrideIllustration",
         "name"     : {
           "zh" : "\u67F3\u679D",
           "en" : "Willow Twigs",
@@ -7798,7 +8628,7 @@
         "key" : "WolfsbanePlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__WolfsbaneExposure__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_PoisonsAndHazardousHandling__OverrideIllustration",
         "name"     : {
           "zh" : "\u4E4C\u5934",
           "en" : "Wolfsbane",
@@ -7820,7 +8650,7 @@
         "key" : "WolfsbanePlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__WolfsbaneExposure__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_PoisonsAndHazardousHandling__OverrideIllustration",
         "name"     : {
           "zh" : "\u4E4C\u5934",
           "en" : "Wolfsbane",
@@ -7842,7 +8672,7 @@
         "key" : "WolfsbanePlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__WolfsbaneExposure__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_PoisonsAndHazardousHandling__OverrideIllustration",
         "name"     : {
           "zh" : "\u4E4C\u5934",
           "en" : "Wolfsbane",
@@ -7864,7 +8694,7 @@
         "key" : "WolfsbanePlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__WolfsbaneExposure__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_PoisonsAndHazardousHandling__OverrideIllustration",
         "name"     : {
           "zh" : "\u4E4C\u5934",
           "en" : "Wolfsbane",
@@ -7886,7 +8716,7 @@
         "key" : "WoodSorrelPatch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__WoodSorrelPatch__CardImage",
+        "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u9162\u6D46\u8349",
           "en" : "Wood Sorrel Patch",
@@ -7908,7 +8738,7 @@
         "key" : "WoodSorrelPatch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__WoodSorrelPatch__CardImage",
+        "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u9162\u6D46\u8349",
           "en" : "Wood Sorrel Patch",
@@ -7930,7 +8760,7 @@
         "key" : "WoodSorrelPatch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__WoodSorrelPatch__CardImage",
+        "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u9162\u6D46\u8349",
           "en" : "Wood Sorrel Patch",
@@ -7952,7 +8782,7 @@
         "key" : "WoodSorrelPatch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__WoodSorrelPatch__CardImage",
+        "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u9162\u6D46\u8349",
           "en" : "Wood Sorrel Patch",
@@ -7974,7 +8804,7 @@
         "key" : "WoodSorrelPatch",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__WoodSorrelPatch__CardImage",
+        "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u9162\u6D46\u8349",
           "en" : "Wood Sorrel Patch",
@@ -7996,7 +8826,7 @@
         "key" : "WoodSorrelPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WoodSorrelPatch__CardImage",
+        "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
         "name"     : {
           "zh" : "\u9162\u6D46\u8349",
           "en" : "Wood Sorrel",
@@ -8018,7 +8848,7 @@
         "key" : "WoodSorrelPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WoodSorrelPatch__CardImage",
+        "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
         "name"     : {
           "zh" : "\u9162\u6D46\u8349",
           "en" : "Wood Sorrel",
@@ -8590,7 +9420,7 @@
         "key" : "LeechBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__HummingWidowLeechProtection__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_Leeches__OverrideIllustration",
         "name"     : {
           "zh" : "\u716E\u719F\u7684\u6C34\u86ED",
           "en" : "Boiled Leech",
@@ -8700,7 +9530,7 @@
         "key" : "MeatKidneyBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatKidneyBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Kidney__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u716E\u80BE\u810F",
           "en" : "Boiled Kidney",
@@ -8766,7 +9596,7 @@
         "key" : "MeatMincedBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatBoiled__AlternateNames-0-Art-CardImage",
+        "icon"     : "GuideEntry__GE_MincedMeat__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u716E\u8089\u672B",
           "en" : "Boiled Minced Meat",
@@ -8788,7 +9618,7 @@
         "key" : "MeatStomachBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_Milk__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Stomach__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u716E\u80C3",
           "en" : "Boiled Stomach",
@@ -8807,10 +9637,10 @@
     },
     {
       "source" : {
-        "key" : "TumourBoiled",
+        "key" : "StrangeGrowthBoiled",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u716E\u589E\u751F\u7624",
           "en" : "Boiled Growth",
@@ -9511,6 +10341,116 @@
     },
     {
       "source" : {
+        "key" : "Carcass_EweCarcassBleeding",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u653E\u8840\u7684\u6BCD\u7F8A\u5C38\u4F53",
+          "en" : "Bled Ewe Carcass",
+          "ja" : "Bled Ewe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASkin",
+        "en" : "Action: Skin",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_EweCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Ewe Carcass",
+          "ja" : "Skinned Ewe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "en" : "Action: Disembowel",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_EweCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Ewe Carcass",
+          "ja" : "Skinned Ewe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+        "en" : "Action: Harvest Haunch Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_EweCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Ewe Carcass",
+          "ja" : "Skinned Ewe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+        "en" : "Action: Harvest Loin Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_EweCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Ewe Carcass",
+          "ja" : "Skinned Ewe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+        "en" : "Action: Harvest Shoulder Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Carcass_ForestBeastCarcassBleeding",
         "type" : "CardData",
         "CardType" : 0,
@@ -9643,6 +10583,248 @@
     },
     {
       "source" : {
+        "key" : "Carcass_GoatBuckCarcassBleeding",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "\u653E\u8840\u7684\u516C\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Bled Goat Buck Carcass",
+          "ja" : "Bled Goat Buck Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASkin",
+        "en" : "Action: Skin",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatBuckCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Goat Buck Carcass",
+          "ja" : "Skinned Goat Buck Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "en" : "Action: Disembowel",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatBuckCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Goat Buck Carcass",
+          "ja" : "Skinned Goat Buck Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+        "en" : "Action: Harvest Haunch Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatBuckCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Goat Buck Carcass",
+          "ja" : "Skinned Goat Buck Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+        "en" : "Action: Harvest Loin Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatBuckCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Goat Buck Carcass",
+          "ja" : "Skinned Goat Buck Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+        "en" : "Action: Harvest Shoulder Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatDoeCarcassBleeding",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "\u653E\u8840\u7684\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Bled Goat Doe Carcass",
+          "ja" : "Bled Goat Doe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASkin",
+        "en" : "Action: Skin",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatDoeCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Goat Doe Carcass",
+          "ja" : "Skinned Goat Doe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "en" : "Action: Disembowel",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatDoeCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Goat Doe Carcass",
+          "ja" : "Skinned Goat Doe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+        "en" : "Action: Harvest Haunch Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatDoeCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Goat Doe Carcass",
+          "ja" : "Skinned Goat Doe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+        "en" : "Action: Harvest Loin Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatDoeCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Goat Doe Carcass",
+          "ja" : "Skinned Goat Doe Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+        "en" : "Action: Harvest Shoulder Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_GoatKidCarcass",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "\u5C71\u7F8A\u5E7C\u5D3D\u5C38\u4F53",
+          "en" : "Goat Kid Carcass",
+          "ja" : "Goat Kid Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AButcher",
+        "en" : "Action: Butcher",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AButcher"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Carcass_HareCarcass",
         "type" : "CardData",
         "CardType" : 0,
@@ -9767,6 +10949,28 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6536\u83B7\u80A9\u8089",
         "en" : "Action: Harvest Shoulder Meat",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_LambCarcass",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_LambCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u7F8A\u7F94\u5C38\u4F53",
+          "en" : "Lamb Carcass",
+          "ja" : "Lamb Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AButcher",
+        "en" : "Action: Butcher",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AButcher"
       },
       "value"       : {
         "x" : 2.0,
@@ -10009,6 +11213,446 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u6536\u83B7\u80A9\u8089",
         "en" : "Action: Harvest Shoulder Meat",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u80A9\u8089\u3092\u63A1\u53D6\u3059\u308B"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_RamCarcassBleeding",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u653E\u8840\u7684\u516C\u7F8A\u5C38\u4F53",
+          "en" : "Bled Ram Carcass",
+          "ja" : "Bled Ram Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASkin",
+        "en" : "Action: Skin",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_RamCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Ram Carcass",
+          "ja" : "Skinned Ram Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "en" : "Action: Disembowel",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_RamCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Ram Carcass",
+          "ja" : "Skinned Ram Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+        "en" : "Action: Harvest Haunch Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_RamCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Ram Carcass",
+          "ja" : "Skinned Ram Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+        "en" : "Action: Harvest Loin Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_RamCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u7F8A\u5C38\u4F53",
+          "en" : "Skinned Ram Carcass",
+          "ja" : "Skinned Ram Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+        "en" : "Action: Harvest Shoulder Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerBullCarcassBleeding",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u653E\u8840\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Bled Reindeer Bull Carcass",
+          "ja" : "Bled Reindeer Bull Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASkin",
+        "en" : "Action: Skin",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerBullCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerBullCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Skinned Reindeer Bull Carcass",
+          "ja" : "Skinned Reindeer Bull Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "en" : "Action: Disembowel",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerBullCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerBullCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Skinned Reindeer Bull Carcass",
+          "ja" : "Skinned Reindeer Bull Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+        "en" : "Action: Harvest Haunch Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerBullCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerBullCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Skinned Reindeer Bull Carcass",
+          "ja" : "Skinned Reindeer Bull Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+        "en" : "Action: Harvest Loin Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerBullCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerBullCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Skinned Reindeer Bull Carcass",
+          "ja" : "Skinned Reindeer Bull Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+        "en" : "Action: Harvest Shoulder Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCalfCarcassBleeding",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCalfCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u653E\u8840\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+          "en" : "Bled Reindeer Calf Carcass",
+          "ja" : "Bled Reindeer Calf Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASkin",
+        "en" : "Action: Skin",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCalfCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCalfCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+          "en" : "Skinned Reindeer Calf Carcass",
+          "ja" : "Skinned Reindeer Calf Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "en" : "Action: Disembowel",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCalfCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCalfCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+          "en" : "Skinned Reindeer Calf Carcass",
+          "ja" : "Skinned Reindeer Calf Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+        "en" : "Action: Harvest Haunch Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCalfCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCalfCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+          "en" : "Skinned Reindeer Calf Carcass",
+          "ja" : "Skinned Reindeer Calf Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+        "en" : "Action: Harvest Loin Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCalfCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCalfCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+          "en" : "Skinned Reindeer Calf Carcass",
+          "ja" : "Skinned Reindeer Calf Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+        "en" : "Action: Harvest Shoulder Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCowCarcassBleeding",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u653E\u8840\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Bled Reindeer Cow Carcass",
+          "ja" : "Bled Reindeer Cow Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASkin",
+        "en" : "Action: Skin",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASkin"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCowCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCowCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Skinned Reindeer Cow Carcass",
+          "ja" : "Skinned Reindeer Cow Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "en" : "Action: Disembowel",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCowCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCowCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Skinned Reindeer Cow Carcass",
+          "ja" : "Skinned Reindeer Cow Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Haunch Meat",
+        "en" : "Action: Harvest Haunch Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Haunch Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCowCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCowCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Skinned Reindeer Cow Carcass",
+          "ja" : "Skinned Reindeer Cow Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Loin Meat",
+        "en" : "Action: Harvest Loin Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Loin Meat"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Carcass_ReindeerCowCarcassSkinned",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCowCarcassSkinned__CardImage",
+        "name"     : {
+          "zh" : "\u5265\u76AE\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+          "en" : "Skinned Reindeer Cow Carcass",
+          "ja" : "Skinned Reindeer Cow Carcass"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AHarvest Shoulder Meat",
+        "en" : "Action: Harvest Shoulder Meat",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest Shoulder Meat"
       },
       "value"       : {
         "x" : 2.0,
@@ -10636,7 +12280,7 @@
         "key" : "SpiritMushroomsFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpiritMushroomsDried__CardImage",
+        "icon"     : "GuideEntry__GE_MatureSpiritMushrooms__OverrideIllustration",
         "name"     : {
           "zh" : "\u7075\u9B42\u83C7",
           "en" : "Spirit Mushrooms",
@@ -11142,7 +12786,7 @@
         "key" : "HealersMoss",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u7597\u4F24\u5730\u8863",
           "en" : "Healer's Moss",
@@ -11164,7 +12808,7 @@
         "key" : "JuniperberriesCrushed",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperberriesCrushed__CardImage",
+        "icon"     : "GuideEntry__GE_CrushedJuniperBerries__OverrideIllustration",
         "name"     : {
           "zh" : "\u788E\u675C\u677E\u5B50",
           "en" : "Crushed Juniper Berries",
@@ -11186,7 +12830,7 @@
         "key" : "JuniperberriesFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperBerriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_JuniperBerries__OverrideIllustration",
         "name"     : {
           "zh" : "\u675C\u677E\u5B50",
           "en" : "Juniper Berries",
@@ -11208,7 +12852,7 @@
         "key" : "JuniperberriesRoastedCrushed",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperberriesCrushed__CardImage",
+        "icon"     : "GuideEntry__GE_CrushedJuniperBerries__OverrideIllustration",
         "name"     : {
           "zh" : "\u788E\u7684\u70E4\u675C\u677E\u5B50",
           "en" : "Crushed  Roasted Juniper Berries",
@@ -11230,7 +12874,7 @@
         "key" : "Leech",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__HummingWidowLeechProtection__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_Leeches__OverrideIllustration",
         "name"     : {
           "zh" : "\u6C34\u86ED",
           "en" : "Leech",
@@ -11318,7 +12962,7 @@
         "key" : "MeatHeartRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatHeartRaw__CardImage",
+        "icon"     : "GuideEntry__GE_FearBargain__OverrideIllustration",
         "name"     : {
           "zh" : "\u5FC3\u810F",
           "en" : "Heart",
@@ -11340,7 +12984,7 @@
         "key" : "MeatIntestinesRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatIntestinesRaw__CardImage",
+        "icon"     : "GuideEntry__GE_ParasiticGutInfection__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u51C0\u7684\u80A0\u5B50",
           "en" : "Cleaned Intestines",
@@ -11384,7 +13028,7 @@
         "key" : "MeatLiverRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatLiverRaw__CardImage",
+        "icon"     : "GuideEntry__GE_Liver__OverrideIllustration",
         "name"     : {
           "zh" : "\u809D\u810F",
           "en" : "Liver",
@@ -11406,7 +13050,7 @@
         "key" : "MeatLungRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatLungRaw__CardImage",
+        "icon"     : "GuideEntry__GE_BaitIngredient__OverrideIllustration",
         "name"     : {
           "zh" : "\u80BA",
           "en" : "Lung",
@@ -11450,7 +13094,7 @@
         "key" : "MeatRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatLungRaw__CardImage",
+        "icon"     : "GuideEntry__GE_BaitIngredient__OverrideIllustration",
         "name"     : {
           "zh" : "\u8089",
           "en" : "Meat",
@@ -11560,7 +13204,7 @@
         "key" : "MinnowRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MinnowRaw__CardImage",
+        "icon"     : "GuideEntry__GE_Minnows__OverrideIllustration",
         "name"     : {
           "zh" : "\u9CA6\u9C7C",
           "en" : "Minnow",
@@ -11626,7 +13270,7 @@
         "key" : "SpringberriesFatCake",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpringberriesFatCake__CardImage",
+        "icon"     : "GuideEntry__GE_SpringberryFatCake__OverrideIllustration",
         "name"     : {
           "zh" : "\u6625\u8393\u8102\u6CB9\u7CD5",
           "en" : "Springberry Fat Cake",
@@ -11648,7 +13292,7 @@
         "key" : "SpringberriesFermenting",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpringberriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_Springberries__OverrideIllustration",
         "name"     : {
           "zh" : "\u53D1\u9175\u4E2D\u7684\u6625\u8393",
           "en" : "Fermenting Springberries",
@@ -11670,7 +13314,7 @@
         "key" : "SpringberriesFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpringberriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_Springberries__OverrideIllustration",
         "name"     : {
           "zh" : "\u6625\u8393",
           "en" : "Springberries",
@@ -11692,7 +13336,7 @@
         "key" : "SpringberryPulp",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpringberryPulp__CardImage",
+        "icon"     : "GuideEntry__GE_SpringberryPulp__OverrideIllustration",
         "name"     : {
           "zh" : "\u6625\u8393\u6D46",
           "en" : "Springberry Pulp",
@@ -11714,7 +13358,7 @@
         "key" : "SquirrelRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SquirrelCooked__CardImage",
+        "icon"     : "GuideEntry__GE_SquirrelAsFood__OverrideIllustration",
         "name"     : {
           "zh" : "\u6B7B\u677E\u9F20",
           "en" : "Dead Squirrel",
@@ -11733,10 +13377,10 @@
     },
     {
       "source" : {
-        "key" : "TumourRaw",
+        "key" : "StrangeGrowthRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u589E\u751F\u7624",
           "en" : "Strange Growth",
@@ -11758,7 +13402,7 @@
         "key" : "WolfsbaneFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "SpiceTag__Spice_WolfsbanePowder__CustomSpiceIcon",
+        "icon"     : "GuideEntry__GE_DryWolfsbane__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u7684\u4E4C\u5934",
           "en" : "Fresh Wolfsbane",
@@ -12352,7 +13996,7 @@
         "key" : "JuniperBerriesDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperBerriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_JuniperBerries__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u675C\u677E\u5B50",
           "en" : "Dried Juniper Berries",
@@ -12374,7 +14018,7 @@
         "key" : "JuniperberriesRoasted",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperBerriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_JuniperBerries__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u675C\u677E\u5B50",
           "en" : "Roasted Juniper Berries",
@@ -12396,7 +14040,7 @@
         "key" : "LeechCooked",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GameStat__HummingWidowLeechProtection__DefaultStatusIcon",
+        "icon"     : "GuideEntry__GE_Leeches__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u6C34\u86ED",
           "en" : "Cooked Leech",
@@ -12462,7 +14106,7 @@
         "key" : "MeatCake",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatCake__CardImage",
+        "icon"     : "GuideEntry__GE_MeatCake__OverrideIllustration",
         "name"     : {
           "zh" : "\u8089\u997C",
           "en" : "Meat Cake",
@@ -12616,7 +14260,7 @@
         "key" : "MeatKidneyCooked",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatKidneyBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Kidney__OverrideIllustration",
         "name"     : {
           "zh" : "\u719F\u80BE\u810F",
           "en" : "Cooked Kidney",
@@ -12638,7 +14282,7 @@
         "key" : "MeatKidneyDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatKidneyBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Kidney__OverrideIllustration",
         "name"     : {
           "zh" : "\u80BE\u810F\u5E72",
           "en" : "Dried Kidney",
@@ -12704,7 +14348,7 @@
         "key" : "MeatLoaf",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatCake__CardImage",
+        "icon"     : "GuideEntry__GE_MeatCake__OverrideIllustration",
         "name"     : {
           "zh" : "\u8089\u5377",
           "en" : "Meatloaf",
@@ -12770,7 +14414,7 @@
         "key" : "MeatMincedCooked",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__MeatBoiled__AlternateNames-0-Art-CardImage",
+        "icon"     : "GuideEntry__GE_MincedMeat__OverrideIllustration",
         "name"     : {
           "zh" : "\u719F\u8089\u672B",
           "en" : "Cooked Minced Meat",
@@ -12792,7 +14436,7 @@
         "key" : "MeatStomachCalfDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_Milk__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Stomach__OverrideIllustration",
         "name"     : {
           "zh" : "\u80C3\u5E72",
           "en" : "Dried Stomach",
@@ -12814,7 +14458,7 @@
         "key" : "MeatStomachCooked",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_Milk__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Stomach__OverrideIllustration",
         "name"     : {
           "zh" : "\u719F\u80C3",
           "en" : "Cooked Stomach",
@@ -12836,7 +14480,7 @@
         "key" : "MeatStomachDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LQ_Milk__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Stomach__OverrideIllustration",
         "name"     : {
           "zh" : "\u80C3\u5E72",
           "en" : "Dried Stomach",
@@ -12858,7 +14502,7 @@
         "key" : "PiePiece",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Pie__FuelCapacity-OverrideIcon",
+        "icon"     : "GuideEntry__GE_PieSlice__OverrideIllustration",
         "name"     : {
           "zh" : "\u6D3E\u5207\u7247",
           "en" : "Pie Slice",
@@ -12880,7 +14524,7 @@
         "key" : "RyeBilberryPasty",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeBilberryPasty__CardImage",
+        "icon"     : "GuideEntry__GE_RawRyeBilberryPasty__OverrideIllustration",
         "name"     : {
           "zh" : "\u9ED1\u9EA6\u8D8A\u6A58\u9985\u997C",
           "en" : "Rye Bilberry Pasty",
@@ -12902,7 +14546,7 @@
         "key" : "RyeBloodbread",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeBloodbread__CardImage",
+        "icon"     : "GuideEntry__GE_RyeBloodbread__OverrideIllustration",
         "name"     : {
           "zh" : "\u9ED1\u9EA6\u8840\u9762\u5305",
           "en" : "Rye Bloodbread",
@@ -12924,7 +14568,7 @@
         "key" : "RyeBloodPasty",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeBilberryPasty__CardImage",
+        "icon"     : "GuideEntry__GE_RawRyeBilberryPasty__OverrideIllustration",
         "name"     : {
           "zh" : "\u9ED1\u9EA6\u8840\u9985\u997C",
           "en" : "Rye Blood Pasty",
@@ -12968,7 +14612,7 @@
         "key" : "RyeMeatPasty",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeBilberryPasty__CardImage",
+        "icon"     : "GuideEntry__GE_RawRyeBilberryPasty__OverrideIllustration",
         "name"     : {
           "zh" : "\u9ED1\u9EA6\u8089\u9985\u997C",
           "en" : "Rye Meat Pasty",
@@ -12990,7 +14634,7 @@
         "key" : "RyeRoundBread",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeDoughRaw__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_RyeCake__OverrideIllustration",
         "name"     : {
           "zh" : "\u9ED1\u9EA6\u5706\u9762\u5305",
           "en" : "Rye Roundbread",
@@ -13012,7 +14656,7 @@
         "key" : "RyeRyeCake",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeDoughRaw__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_RyeCake__OverrideIllustration",
         "name"     : {
           "zh" : "\u9ED1\u9EA6\u86CB\u7CD5",
           "en" : "Rye Cake",
@@ -13034,7 +14678,7 @@
         "key" : "RyeRyeEggbread",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeDoughRaw__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_RyeCake__OverrideIllustration",
         "name"     : {
           "zh" : "\u9ED1\u9EA6\u9E21\u86CB\u9762\u5305",
           "en" : "Rye Eggbread",
@@ -13056,7 +14700,7 @@
         "key" : "RyeSpringberryPasty",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeBilberryPasty__CardImage",
+        "icon"     : "GuideEntry__GE_RawRyeBilberryPasty__OverrideIllustration",
         "name"     : {
           "zh" : "\u9ED1\u9EA6\u6625\u8393\u9985\u997C",
           "en" : "Rye Springberry Pasty",
@@ -13078,7 +14722,7 @@
         "key" : "SpiritMushroomsDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpiritMushroomsDried__CardImage",
+        "icon"     : "GuideEntry__GE_MatureSpiritMushrooms__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u7075\u9B42\u83C7",
           "en" : "Dry Spirit Mushrooms",
@@ -13100,7 +14744,7 @@
         "key" : "SpringberriesDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpringberriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_Springberries__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u6625\u8393",
           "en" : "Dried Springberries",
@@ -13122,7 +14766,7 @@
         "key" : "SpringberriesFermented",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpringberriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_Springberries__OverrideIllustration",
         "name"     : {
           "zh" : "\u53D1\u9175\u7684\u6625\u8393",
           "en" : "Fermented Springberries",
@@ -13144,7 +14788,7 @@
         "key" : "SpringberriesRoasted",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SpringberriesDried__CardImage",
+        "icon"     : "GuideEntry__GE_Springberries__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u6625\u8393",
           "en" : "Roasted Springberries",
@@ -13166,7 +14810,7 @@
         "key" : "SquirrelCooked",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SquirrelCooked__CardImage",
+        "icon"     : "GuideEntry__GE_SquirrelAsFood__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u677E\u9F20",
           "en" : "Roasted Squirrel",
@@ -13185,10 +14829,10 @@
     },
     {
       "source" : {
-        "key" : "TumourCooked",
+        "key" : "StrangeGrowthCooked",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u70F9\u5236\u589E\u751F\u7624",
           "en" : "Cooked Growth",
@@ -13207,10 +14851,10 @@
     },
     {
       "source" : {
-        "key" : "TumourDried",
+        "key" : "StrangeGrowthDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TumourBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_Growth__OverrideIllustration",
         "name"     : {
           "zh" : "\u589E\u751F\u7624\u5E72",
           "en" : "Dried Growth",
@@ -13232,7 +14876,7 @@
         "key" : "WheatBilberryPasty",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WheatBilberryPasty__CardImage",
+        "icon"     : "GuideEntry__GE_RawWheatBilberryPasty__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u8D8A\u6A58\u9985\u997C",
           "en" : "Wheat Bilberry Pasty",
@@ -13254,7 +14898,7 @@
         "key" : "WheatBloodbread",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeBloodbread__CardImage",
+        "icon"     : "GuideEntry__GE_RyeBloodbread__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u8840\u9762\u5305",
           "en" : "Wheat Bloodbread",
@@ -13276,7 +14920,7 @@
         "key" : "WheatBloodPasty",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WheatBilberryPasty__CardImage",
+        "icon"     : "GuideEntry__GE_RawWheatBilberryPasty__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u8840\u9985\u997C",
           "en" : "Wheat Blood Pasty",
@@ -13298,7 +14942,7 @@
         "key" : "WheatBreadSlice_",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WheatBreadLoaf__UsageDurability-OverrideIcon",
+        "icon"     : "GuideEntry__GE_WheatBreadSlice__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u9762\u5305\u7247",
           "en" : "Wheat Bread Slice",
@@ -13320,7 +14964,7 @@
         "key" : "WheatMeatPasty",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WheatBilberryPasty__CardImage",
+        "icon"     : "GuideEntry__GE_RawWheatBilberryPasty__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u8089\u9985\u997C",
           "en" : "Wheat Meat Pasty",
@@ -13342,7 +14986,7 @@
         "key" : "WheatRoundBread",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeDoughRaw__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_RyeCake__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u5706\u9762\u5305",
           "en" : "Wheat Roundbread",
@@ -13364,7 +15008,7 @@
         "key" : "WheatSpringberryPasty",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WheatBilberryPasty__CardImage",
+        "icon"     : "GuideEntry__GE_RawWheatBilberryPasty__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u6625\u8393\u9985\u997C",
           "en" : "Wheat Springberry Pasty",
@@ -13386,7 +15030,7 @@
         "key" : "WheatWheatCake",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeDoughRaw__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_RyeCake__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u86CB\u7CD5",
           "en" : "Wheat Cake",
@@ -13408,7 +15052,7 @@
         "key" : "WheatWheatEggbread",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__RyeDoughRaw__SpecialDurability3-OverrideIcon",
+        "icon"     : "GuideEntry__GE_RyeCake__OverrideIllustration",
         "name"     : {
           "zh" : "\u5C0F\u9EA6\u9E21\u86CB\u9762\u5305",
           "en" : "Wheat Eggbread",
@@ -13430,7 +15074,7 @@
         "key" : "WildGarlicCooked",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Bp_Fungicide__CardImage",
+        "icon"     : "GuideEntry__GE_PreparedWildGarlic__OverrideIllustration",
         "name"     : {
           "zh" : "\u719F\u91CE\u849C",
           "en" : "Cooked Wild Garlic",
@@ -13452,7 +15096,7 @@
         "key" : "WildGarlicDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Bp_Fungicide__CardImage",
+        "icon"     : "GuideEntry__GE_PreparedWildGarlic__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u91CE\u849C",
           "en" : "Dried Wild Garlic",
@@ -13474,7 +15118,7 @@
         "key" : "WolfsbaneDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "SpiceTag__Spice_WolfsbanePowder__CustomSpiceIcon",
+        "icon"     : "GuideEntry__GE_DryWolfsbane__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u4E4C\u5934",
           "en" : "Dry Wolfsbane",
@@ -14011,6 +15655,28 @@
       },
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
+        "en" : "Action: Smith",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Blank_MetalPliers",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "Metal Pliers Blank",
+          "en" : "Metal Pliers Blank",
+          "ja" : "Metal Pliers Blank"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASmith",
         "en" : "Action: Smith",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
       },
@@ -14574,7 +16240,7 @@
         "key" : "IronBloom",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__IronBloom__CardImage",
+        "icon"     : "GuideEntry__GE_IronBloom__OverrideIllustration",
         "name"     : {
           "zh" : "\u5757\u70BC\u94C1",
           "en" : "Iron Bloom",
@@ -14596,7 +16262,7 @@
         "key" : "MetalBarFinished",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+        "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
         "name"     : {
           "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u952D",
           "en" : "Heated Metal Bar",
@@ -14618,7 +16284,7 @@
         "key" : "MetalBarUnfinished",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+        "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
         "name"     : {
           "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
           "en" : "Unfinished Metal Bar",
@@ -14706,7 +16372,7 @@
         "key" : "MossDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82D4\u85D3",
           "en" : "Dry Moss",
@@ -14728,7 +16394,7 @@
         "key" : "MossFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u82D4\u85D3",
           "en" : "Moss",
@@ -15190,7 +16856,7 @@
         "key" : "Wood",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__Huntsman2_WoodGathering_Completed_Event__CardImage",
+        "icon"     : "GuideEntry__GE_Wood__OverrideIllustration",
         "name"     : {
           "zh" : "\u6728\u6750",
           "en" : "Wood",
@@ -15564,7 +17230,7 @@
         "key" : "PineRoots",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__PineRoots__CardImage",
+        "icon"     : "GuideEntry__GE_PineRoots__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811\u6839",
           "en" : "Pine Roots",
@@ -15795,6 +17461,28 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u7EC3\u4E60",
         "en" : "Action: Train",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u8A13\u7DF4"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "ToolOrWeapon_Pliers_Metal",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u94B3\u5B50",
+          "en" : "Pliers",
+          "ja" : "Pliers"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASmith",
+        "en" : "Action: Smith",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
       },
       "value"       : {
         "x" : 1.0,
@@ -16114,7 +17802,7 @@
         "key" : "LQ_Honey",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u8702\u871C",
           "en" : "Honey",
@@ -16136,7 +17824,7 @@
         "key" : "LQ_NightBroth",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6697\u591C\u6D53\u6C64",
           "en" : "Night Broth",
@@ -16158,7 +17846,7 @@
         "key" : "LQ_Water",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6C34",
           "en" : "Water",
@@ -16180,7 +17868,7 @@
         "key" : "LQ_Water",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6C34",
           "en" : "Water",
@@ -16202,7 +17890,7 @@
         "key" : "LQ_Water",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6C34",
           "en" : "Water",
@@ -16224,7 +17912,7 @@
         "key" : "LQ_Water",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6C34",
           "en" : "Water",
@@ -16421,7 +18109,7 @@
         "key" : "KilnExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u7A91\u7089",
           "en" : "Kiln",
@@ -16465,7 +18153,7 @@
         "key" : "OvenExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u7BB1",
           "en" : "Oven",
@@ -16683,7 +18371,7 @@
         "key" : "TreeLogPieceLocation",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLogPieceItem__CardImage",
+        "icon"     : "GuideEntry__GE_LogPiece__OverrideIllustration",
         "name"     : {
           "zh" : "\u539F\u6728\u58A9",
           "en" : "Log Stool",
@@ -16705,7 +18393,7 @@
         "key" : "TreeLogPieceLocation",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLogPieceItem__CardImage",
+        "icon"     : "GuideEntry__GE_LogPiece__OverrideIllustration",
         "name"     : {
           "zh" : "\u539F\u6728\u58A9",
           "en" : "Log Stool",
@@ -16720,6 +18408,28 @@
       "value"       : {
         "x" : 1.0,
         "y" : 1.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "BlackstoneVein",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__BlackstoneVein__CardImage",
+        "name"     : {
+          "zh" : "Blackstone Vein",
+          "en" : "Blackstone Vein",
+          "ja" : "Blackstone Vein"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AMine",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AMine"
+      },
+      "value"       : {
+        "x" : -2.0,
+        "y" : -2.0
       }
     },
     {
@@ -16856,10 +18566,32 @@
     },
     {
       "source" : {
+        "key" : "GoldstoneVein",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__GoldstoneVein__CardImage",
+        "name"     : {
+          "zh" : "Goldstone Vein",
+          "en" : "Goldstone Vein",
+          "ja" : "Goldstone Vein"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AMine",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AMine"
+      },
+      "value"       : {
+        "x" : -2.0,
+        "y" : -2.0
+      }
+    },
+    {
+      "source" : {
         "key" : "HagPond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6C60\u5858",
           "en" : "Hag Pond",
@@ -16881,7 +18613,7 @@
         "key" : "HagPond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6C60\u5858",
           "en" : "Hag Pond",
@@ -16903,7 +18635,7 @@
         "key" : "HagPond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6C60\u5858",
           "en" : "Hag Pond",
@@ -16925,7 +18657,7 @@
         "key" : "HagPond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6C60\u5858",
           "en" : "Hag Pond",
@@ -16947,7 +18679,7 @@
         "key" : "HagPond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6C60\u5858",
           "en" : "Hag Pond",
@@ -16969,7 +18701,7 @@
         "key" : "HagPondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
           "en" : "Frozen Hag Pond",
@@ -16991,7 +18723,7 @@
         "key" : "HagPondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
           "en" : "Frozen Hag Pond",
@@ -17057,7 +18789,7 @@
         "key" : "IceHolePond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -17079,7 +18811,7 @@
         "key" : "IceHolePond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -17101,7 +18833,7 @@
         "key" : "IceHoleRiver",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -17123,7 +18855,7 @@
         "key" : "IceHoleRiver",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -17145,7 +18877,7 @@
         "key" : "IceHoleRiver",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -17160,6 +18892,28 @@
       "value"       : {
         "x" : 4.0,
         "y" : 4.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "IronVein",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "GuideEntry__GE_IronVein__OverrideIllustration",
+        "name"     : {
+          "zh" : "\u94C1\u77FF\u8109",
+          "en" : "Iron Vein",
+          "ja" : "Iron Vein"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AMine",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AMine"
+      },
+      "value"       : {
+        "x" : -2.0,
+        "y" : -2.0
       }
     },
     {
@@ -17277,7 +19031,7 @@
         "key" : "PondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Pond__SeasonsArt-WinterArt-CardImage",
+        "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
           "en" : "Frozen Pond",
@@ -17299,7 +19053,7 @@
         "key" : "PondFrozen",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Pond__SeasonsArt-WinterArt-CardImage",
+        "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
           "en" : "Frozen Pond",
@@ -17321,7 +19075,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -17343,7 +19097,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -17365,7 +19119,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -17387,7 +19141,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -17409,7 +19163,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -17431,7 +19185,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17453,7 +19207,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17475,7 +19229,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17497,7 +19251,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17519,7 +19273,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17541,7 +19295,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -17563,7 +19317,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -17585,7 +19339,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -17607,7 +19361,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -17629,7 +19383,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -17651,7 +19405,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17673,7 +19427,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17695,7 +19449,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17717,7 +19471,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17739,7 +19493,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17761,7 +19515,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17783,7 +19537,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17805,7 +19559,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17827,7 +19581,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17849,7 +19603,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17871,7 +19625,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17893,7 +19647,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17915,7 +19669,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17937,7 +19691,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17959,7 +19713,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -17974,6 +19728,28 @@
       "value"       : {
         "x" : 4.0,
         "y" : 4.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "SilverstoneVein",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__SilverstoneVein__CardImage",
+        "name"     : {
+          "zh" : "Silverstone Vein",
+          "en" : "Silverstone Vein",
+          "ja" : "Silverstone Vein"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AMine",
+        "en" : "Action: Mine",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AMine"
+      },
+      "value"       : {
+        "x" : -2.0,
+        "y" : -2.0
       }
     },
     {
@@ -18223,7 +19999,7 @@
         "key" : "StreamQEE",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6EAA\u6D41",
           "en" : "Stream",
@@ -18245,7 +20021,7 @@
         "key" : "TanningPit",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TanningPit__CardImage",
+        "icon"     : "GuideEntry__GE_TanningPit__OverrideIllustration",
         "name"     : {
           "zh" : "\u97A3\u5236\u5751",
           "en" : "Tanning Pit",
@@ -18267,7 +20043,7 @@
         "key" : "TanningPit",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TanningPit__CardImage",
+        "icon"     : "GuideEntry__GE_TanningPit__OverrideIllustration",
         "name"     : {
           "zh" : "\u97A3\u5236\u5751",
           "en" : "Tanning Pit",
@@ -18286,10 +20062,98 @@
     },
     {
       "source" : {
+        "key" : "WarmSpring",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__WarmSpring__CardImage",
+        "name"     : {
+          "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+          "en" : "Warm Spring",
+          "ja" : "Warm Spring"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ATake Bath",
+        "en" : "Action: Take Bath",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATake Bath"
+      },
+      "value"       : {
+        "x" : 5.0,
+        "y" : 5.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "WarmSpring",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__WarmSpring__CardImage",
+        "name"     : {
+          "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+          "en" : "Warm Spring",
+          "ja" : "Warm Spring"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AWash yourself",
+        "en" : "Action: Wash yourself",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWash yourself"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "WarmSpring",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__WarmSpring__CardImage",
+        "name"     : {
+          "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+          "en" : "Warm Spring",
+          "ja" : "Warm Spring"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AGaze at Water",
+        "en" : "Action: Gaze at Water",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGaze at Water"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "WaterfallHiddenLake",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Event_WaterfallCave__CardImage",
+        "name"     : {
+          "zh" : "\u98DE\u7011\u6DF1\u6F6D",
+          "en" : "Waterfall",
+          "ja" : "Waterfall"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ATake a Shower",
+        "en" : "Action: Take a Shower",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATake a Shower"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
+      }
+    },
+    {
+      "source" : {
         "key" : "WitchstoneVein",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__WitchstoneVein__CardImage",
+        "icon"     : "GuideEntry__GE_WitchstoneVeins__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u8109",
           "en" : "Witchstone Vein",
@@ -18311,7 +20175,7 @@
         "key" : "WitchstoneVeinInfinite",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__WitchstoneVein__CardImage",
+        "icon"     : "GuideEntry__GE_WitchstoneVeins__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u8109",
           "en" : "Witchstone Vein",
@@ -18333,7 +20197,7 @@
         "key" : "W_Abrasion",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Abrasion__CardImage",
+        "icon"     : "GuideEntry__GE_Abrasion__OverrideIllustration",
         "name"     : {
           "zh" : "\u64E6\u4F24",
           "en" : "Abrasion",
@@ -18355,7 +20219,7 @@
         "key" : "W_Abrasion",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Abrasion__CardImage",
+        "icon"     : "GuideEntry__GE_Abrasion__OverrideIllustration",
         "name"     : {
           "zh" : "\u64E6\u4F24",
           "en" : "Abrasion",
@@ -18377,7 +20241,7 @@
         "key" : "W_Abrasion",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Abrasion__CardImage",
+        "icon"     : "GuideEntry__GE_Abrasion__OverrideIllustration",
         "name"     : {
           "zh" : "\u64E6\u4F24",
           "en" : "Abrasion",
@@ -18399,7 +20263,7 @@
         "key" : "W_ArmLacerationL",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18421,7 +20285,7 @@
         "key" : "W_ArmLacerationL",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18443,7 +20307,7 @@
         "key" : "W_ArmLacerationL",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18465,7 +20329,7 @@
         "key" : "W_ArmLacerationL",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18487,7 +20351,7 @@
         "key" : "W_ArmLacerationLStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18509,7 +20373,7 @@
         "key" : "W_ArmLacerationLStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18531,7 +20395,7 @@
         "key" : "W_ArmLacerationLStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18553,7 +20417,7 @@
         "key" : "W_ArmLacerationR",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u53F3\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18575,7 +20439,7 @@
         "key" : "W_ArmLacerationR",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u53F3\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18597,7 +20461,7 @@
         "key" : "W_ArmLacerationR",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u53F3\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18619,7 +20483,7 @@
         "key" : "W_ArmLacerationR",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u53F3\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18641,7 +20505,7 @@
         "key" : "W_ArmLacerationRStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u53F3\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18663,7 +20527,7 @@
         "key" : "W_ArmLacerationRStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u53F3\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18685,7 +20549,7 @@
         "key" : "W_ArmLacerationRStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u53F3\u81C2\u6495\u88C2\u4F24",
           "en" : "Arm Laceration",
@@ -18707,7 +20571,7 @@
         "key" : "W_BearBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u718A\u54AC\u4F24",
           "en" : "Bear Bite",
@@ -18729,7 +20593,7 @@
         "key" : "W_BearBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u718A\u54AC\u4F24",
           "en" : "Bear Bite",
@@ -18751,7 +20615,7 @@
         "key" : "W_BearBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u718A\u54AC\u4F24",
           "en" : "Bear Bite",
@@ -18773,7 +20637,7 @@
         "key" : "W_BearClawmarks",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearClawmarks__CardImage",
+        "icon"     : "GuideEntry__GE_BearClawmarks__OverrideIllustration",
         "name"     : {
           "zh" : "\u718A\u722A\u75D5",
           "en" : "Bear Clawmarks",
@@ -18795,7 +20659,7 @@
         "key" : "W_BearClawmarks",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearClawmarks__CardImage",
+        "icon"     : "GuideEntry__GE_BearClawmarks__OverrideIllustration",
         "name"     : {
           "zh" : "\u718A\u722A\u75D5",
           "en" : "Bear Clawmarks",
@@ -18817,7 +20681,7 @@
         "key" : "W_BearClawmarks",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearClawmarks__CardImage",
+        "icon"     : "GuideEntry__GE_BearClawmarks__OverrideIllustration",
         "name"     : {
           "zh" : "\u718A\u722A\u75D5",
           "en" : "Bear Clawmarks",
@@ -18839,7 +20703,7 @@
         "key" : "W_BiteWound",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BiteWound__CardImage",
+        "icon"     : "GuideEntry__GE_BiteWound__OverrideIllustration",
         "name"     : {
           "zh" : "\u54AC\u4F24",
           "en" : "Bite Wound",
@@ -18861,7 +20725,7 @@
         "key" : "W_BiteWound",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BiteWound__CardImage",
+        "icon"     : "GuideEntry__GE_BiteWound__OverrideIllustration",
         "name"     : {
           "zh" : "\u54AC\u4F24",
           "en" : "Bite Wound",
@@ -18883,7 +20747,7 @@
         "key" : "W_BiteWound",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BiteWound__CardImage",
+        "icon"     : "GuideEntry__GE_BiteWound__OverrideIllustration",
         "name"     : {
           "zh" : "\u54AC\u4F24",
           "en" : "Bite Wound",
@@ -18905,7 +20769,7 @@
         "key" : "W_Bruise",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Bruise__CardImage",
+        "icon"     : "GuideEntry__GE_Bruise__OverrideIllustration",
         "name"     : {
           "zh" : "\u6DE4\u9752",
           "en" : "Bruise",
@@ -18927,7 +20791,7 @@
         "key" : "W_Bruise",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Bruise__CardImage",
+        "icon"     : "GuideEntry__GE_Bruise__OverrideIllustration",
         "name"     : {
           "zh" : "\u6DE4\u9752",
           "en" : "Bruise",
@@ -18949,7 +20813,7 @@
         "key" : "W_Bruise",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Bruise__CardImage",
+        "icon"     : "GuideEntry__GE_Bruise__OverrideIllustration",
         "name"     : {
           "zh" : "\u6DE4\u9752",
           "en" : "Bruise",
@@ -18971,7 +20835,7 @@
         "key" : "W_ClawMarks",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearClawmarks__CardImage",
+        "icon"     : "GuideEntry__GE_BearClawmarks__OverrideIllustration",
         "name"     : {
           "zh" : "\u6293\u4F24",
           "en" : "Claw Marks",
@@ -18993,7 +20857,7 @@
         "key" : "W_ClawMarks",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearClawmarks__CardImage",
+        "icon"     : "GuideEntry__GE_BearClawmarks__OverrideIllustration",
         "name"     : {
           "zh" : "\u6293\u4F24",
           "en" : "Claw Marks",
@@ -19015,7 +20879,7 @@
         "key" : "W_ClawMarks",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearClawmarks__CardImage",
+        "icon"     : "GuideEntry__GE_BearClawmarks__OverrideIllustration",
         "name"     : {
           "zh" : "\u6293\u4F24",
           "en" : "Claw Marks",
@@ -19037,7 +20901,7 @@
         "key" : "W_FireBurn",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_FireBurn__CardImage",
+        "icon"     : "GuideEntry__GE_FireBurn__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E7\u4F24",
           "en" : "Fire Burn",
@@ -19059,7 +20923,7 @@
         "key" : "W_FireBurn",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_FireBurn__CardImage",
+        "icon"     : "GuideEntry__GE_FireBurn__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E7\u4F24",
           "en" : "Fire Burn",
@@ -19081,7 +20945,7 @@
         "key" : "W_FireBurn",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_FireBurn__CardImage",
+        "icon"     : "GuideEntry__GE_FireBurn__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E7\u4F24",
           "en" : "Fire Burn",
@@ -19103,7 +20967,7 @@
         "key" : "W_ForestBeastBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u68EE\u6797\u731B\u517D\u54AC\u4F24",
           "en" : "Forest Beast Bite",
@@ -19125,7 +20989,7 @@
         "key" : "W_ForestBeastBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u68EE\u6797\u731B\u517D\u54AC\u4F24",
           "en" : "Forest Beast Bite",
@@ -19147,7 +21011,7 @@
         "key" : "W_ForestBeastBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u68EE\u6797\u731B\u517D\u54AC\u4F24",
           "en" : "Forest Beast Bite",
@@ -19169,7 +21033,7 @@
         "key" : "W_ForestBeastClawmarks",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearClawmarks__CardImage",
+        "icon"     : "GuideEntry__GE_BearClawmarks__OverrideIllustration",
         "name"     : {
           "zh" : "\u68EE\u6797\u731B\u517D\u722A\u75D5",
           "en" : "Forest Beast Clawmarks",
@@ -19191,7 +21055,7 @@
         "key" : "W_ForestBeastClawmarks",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearClawmarks__CardImage",
+        "icon"     : "GuideEntry__GE_BearClawmarks__OverrideIllustration",
         "name"     : {
           "zh" : "\u68EE\u6797\u731B\u517D\u722A\u75D5",
           "en" : "Forest Beast Clawmarks",
@@ -19213,7 +21077,7 @@
         "key" : "W_ForestBeastClawmarks",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearClawmarks__CardImage",
+        "icon"     : "GuideEntry__GE_BearClawmarks__OverrideIllustration",
         "name"     : {
           "zh" : "\u68EE\u6797\u731B\u517D\u722A\u75D5",
           "en" : "Forest Beast Clawmarks",
@@ -19235,7 +21099,7 @@
         "key" : "W_Frostbite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_FireBurn__CardImage",
+        "icon"     : "GuideEntry__GE_FireBurn__OverrideIllustration",
         "name"     : {
           "zh" : "\u51BB\u4F24",
           "en" : "Frostbite",
@@ -19257,7 +21121,7 @@
         "key" : "W_Frostbite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_FireBurn__CardImage",
+        "icon"     : "GuideEntry__GE_FireBurn__OverrideIllustration",
         "name"     : {
           "zh" : "\u51BB\u4F24",
           "en" : "Frostbite",
@@ -19279,7 +21143,7 @@
         "key" : "W_Frostbite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_FireBurn__CardImage",
+        "icon"     : "GuideEntry__GE_FireBurn__OverrideIllustration",
         "name"     : {
           "zh" : "\u51BB\u4F24",
           "en" : "Frostbite",
@@ -19301,7 +21165,7 @@
         "key" : "W_Frostnip",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Frostnip__CardImage",
+        "icon"     : "GuideEntry__GE_Frostnip__OverrideIllustration",
         "name"     : {
           "zh" : "\u51BB\u75AE",
           "en" : "Frostnip",
@@ -19323,7 +21187,7 @@
         "key" : "W_Frostnip",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Frostnip__CardImage",
+        "icon"     : "GuideEntry__GE_Frostnip__OverrideIllustration",
         "name"     : {
           "zh" : "\u51BB\u75AE",
           "en" : "Frostnip",
@@ -19345,7 +21209,7 @@
         "key" : "W_Frostnip",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Frostnip__CardImage",
+        "icon"     : "GuideEntry__GE_Frostnip__OverrideIllustration",
         "name"     : {
           "zh" : "\u51BB\u75AE",
           "en" : "Frostnip",
@@ -19367,7 +21231,7 @@
         "key" : "W_LegLacerationL",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DE6\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19389,7 +21253,7 @@
         "key" : "W_LegLacerationL",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DE6\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19411,7 +21275,7 @@
         "key" : "W_LegLacerationL",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DE6\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19433,7 +21297,7 @@
         "key" : "W_LegLacerationL",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DE6\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19455,7 +21319,7 @@
         "key" : "W_LegLacerationLStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u5DE6\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19477,7 +21341,7 @@
         "key" : "W_LegLacerationLStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u5DE6\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19499,7 +21363,7 @@
         "key" : "W_LegLacerationLStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u5DE6\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19521,7 +21385,7 @@
         "key" : "W_LegLacerationR",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u53F3\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19543,7 +21407,7 @@
         "key" : "W_LegLacerationR",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u53F3\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19565,7 +21429,7 @@
         "key" : "W_LegLacerationR",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u53F3\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19587,7 +21451,7 @@
         "key" : "W_LegLacerationR",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationL__CardImage",
+        "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u53F3\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19609,7 +21473,7 @@
         "key" : "W_LegLacerationRStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u53F3\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19631,7 +21495,7 @@
         "key" : "W_LegLacerationRStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u53F3\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19653,7 +21517,7 @@
         "key" : "W_LegLacerationRStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_ArmLacerationLStitched__CardImage",
+        "icon"     : "GuideEntry__GE_ArmLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u53F3\u817F\u6495\u88C2\u4F24",
           "en" : "Leg Laceration",
@@ -19675,7 +21539,7 @@
         "key" : "W_MinorLaceration",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_MinorLaceration__CardImage",
+        "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
         "name"     : {
           "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
           "en" : "Minor Laceration",
@@ -19697,7 +21561,7 @@
         "key" : "W_MinorLaceration",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_MinorLaceration__CardImage",
+        "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
         "name"     : {
           "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
           "en" : "Minor Laceration",
@@ -19719,7 +21583,7 @@
         "key" : "W_MinorLaceration",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_MinorLaceration__CardImage",
+        "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
         "name"     : {
           "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
           "en" : "Minor Laceration",
@@ -19741,7 +21605,7 @@
         "key" : "W_MinorLaceration",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_MinorLaceration__CardImage",
+        "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
         "name"     : {
           "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
           "en" : "Minor Laceration",
@@ -19763,7 +21627,7 @@
         "key" : "W_MinorLacerationStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_MinorLacerationStitched__CardImage",
+        "icon"     : "GuideEntry__GE_MinorLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u8F7B\u5FAE\u6495\u88C2\u4F24",
           "en" : "Minor Laceration",
@@ -19785,7 +21649,7 @@
         "key" : "W_MinorLacerationStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_MinorLacerationStitched__CardImage",
+        "icon"     : "GuideEntry__GE_MinorLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u8F7B\u5FAE\u6495\u88C2\u4F24",
           "en" : "Minor Laceration",
@@ -19807,7 +21671,7 @@
         "key" : "W_MinorLacerationStitched",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_MinorLacerationStitched__CardImage",
+        "icon"     : "GuideEntry__GE_MinorLacerations__OverrideIllustration",
         "name"     : {
           "zh" : "\u5DF2\u7F1D\u5408\u7684\u8F7B\u5FAE\u6495\u88C2\u4F24",
           "en" : "Minor Laceration",
@@ -19892,7 +21756,7 @@
         "key" : "W_Puncture",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Puncture__CardImage",
+        "icon"     : "GuideEntry__GE_PunctureWound__OverrideIllustration",
         "name"     : {
           "zh" : "\u7A7F\u523A\u4F24",
           "en" : "Puncture Wound",
@@ -19914,7 +21778,7 @@
         "key" : "W_Puncture",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Puncture__CardImage",
+        "icon"     : "GuideEntry__GE_PunctureWound__OverrideIllustration",
         "name"     : {
           "zh" : "\u7A7F\u523A\u4F24",
           "en" : "Puncture Wound",
@@ -19936,7 +21800,7 @@
         "key" : "W_Puncture",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_Puncture__CardImage",
+        "icon"     : "GuideEntry__GE_PunctureWound__OverrideIllustration",
         "name"     : {
           "zh" : "\u7A7F\u523A\u4F24",
           "en" : "Puncture Wound",
@@ -19958,7 +21822,7 @@
         "key" : "W_StalkerBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u6F5C\u884C\u8005\u54AC\u4F24",
           "en" : "Stalker Bite",
@@ -19980,7 +21844,7 @@
         "key" : "W_StalkerBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u6F5C\u884C\u8005\u54AC\u4F24",
           "en" : "Stalker Bite",
@@ -20002,7 +21866,7 @@
         "key" : "W_StalkerBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u6F5C\u884C\u8005\u54AC\u4F24",
           "en" : "Stalker Bite",
@@ -20024,7 +21888,7 @@
         "key" : "W_WolfBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u72FC\u54AC\u4F24",
           "en" : "Wolf Bite",
@@ -20046,7 +21910,7 @@
         "key" : "W_WolfBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u72FC\u54AC\u4F24",
           "en" : "Wolf Bite",
@@ -20068,7 +21932,7 @@
         "key" : "W_WolfBite",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__W_BearBite__CardImage",
+        "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
         "name"     : {
           "zh" : "\u72FC\u54AC\u4F24",
           "en" : "Wolf Bite",
@@ -20090,7 +21954,7 @@
         "key" : "RyeStraw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettleStemsDried__CardImage",
+        "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
         "name"     : {
           "zh" : "\u9ED1\u9EA6\u79C6",
           "en" : "Rye Straw",
@@ -20112,7 +21976,7 @@
         "key" : "WheatStraw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettleStemsDried__CardImage",
+        "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
         "name"     : {
           "zh" : "\u9EA6\u6746",
           "en" : "Wheat Straw",
@@ -20127,28 +21991,6 @@
       "value"       : {
         "x" : -0.125,
         "y" : -0.125
-      }
-    },
-    {
-      "source" : {
-        "key" : "Bp_ForestBeastLure",
-        "type" : "CardData",
-        "CardType" : 7,
-        "icon"     : "CardData__Bp_ForestBeastLure__CardImage",
-        "name"     : {
-          "zh" : "Forest Beast Lure",
-          "en" : "Forest Beast Lure",
-          "ja" : "Forest Beast Lure"
-        }
-      },
-      "description" : {
-        "zh" : "\u84DD\u56FE\u5236\u4F5C",
-        "en" : "Blueprint",
-        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
-      },
-      "value"       : {
-        "x" : 5.0,
-        "y" : 5.0
       }
     },
     {
@@ -20908,7 +22750,7 @@
       "source" : {
         "key" : "Pk_2_8_Carnivore",
         "type" : "CharacterPerk",
-        "icon" : "CardData__LQ_MilkCurdled__SpecialDurability3-OverrideIcon",
+        "icon" : "GuideEntry__GE_Proteins__OverrideIllustration",
         "name" : {
           "zh" : "\u8089\u98DF\u4E3B\u4E49\u8005",
           "en" : "Carnivore",
@@ -21013,7 +22855,7 @@
       "source" : {
         "key" : "Pk_4_9_MeatLover",
         "type" : "CharacterPerk",
-        "icon" : "CardData__LQ_MilkCurdled__SpecialDurability3-OverrideIcon",
+        "icon" : "GuideEntry__GE_Proteins__OverrideIllustration",
         "name" : {
           "zh" : "\u8089\u98DF\u8111\u888B",
           "en" : "Meat Lover",
@@ -21055,7 +22897,7 @@
       "source" : {
         "key" : "Pk_4_9_SweetTooth",
         "type" : "CharacterPerk",
-        "icon" : "CardData__LQ_RyeFlour__CardImage",
+        "icon" : "GuideEntry__GE_RyeFlour__OverrideIllustration",
         "name" : {
           "zh" : "\u751C\u54C1\u8111\u888B",
           "en" : "Sweet Tooth",
@@ -21136,7 +22978,7 @@
       "source" : {
         "key" : "tag_Millable",
         "type" : "CardTag",
-        "count" : 41,
+        "count" : 49,
         "name"  : {
           "zh" : "\u53EF\u78E8\u788E",
           "en" : "Quality",
@@ -21157,7 +22999,7 @@
       "source" : {
         "key" : "tag_Millable",
         "type" : "CardTag",
-        "count" : 41,
+        "count" : 49,
         "name"  : {
           "zh" : "\u53EF\u78E8\u788E",
           "en" : "Quality",
@@ -21178,7 +23020,7 @@
       "source" : {
         "key" : "tag_Millable",
         "type" : "CardTag",
-        "count" : 41,
+        "count" : 49,
         "name"  : {
           "zh" : "\u53EF\u78E8\u788E",
           "en" : "Quality",
@@ -21199,7 +23041,7 @@
       "source" : {
         "key" : "tag_Millable",
         "type" : "CardTag",
-        "count" : 41,
+        "count" : 49,
         "name"  : {
           "zh" : "\u53EF\u78E8\u788E",
           "en" : "Quality",
@@ -21220,7 +23062,7 @@
       "source" : {
         "key" : "tag_Quality",
         "type" : "CardTag",
-        "count" : 272,
+        "count" : 271,
         "name"  : {
           "zh" : "\u542B\u54C1\u8D28\u7684",
           "en" : "Quality",
@@ -21241,7 +23083,7 @@
       "source" : {
         "key" : "tag_Quality",
         "type" : "CardTag",
-        "count" : 272,
+        "count" : 271,
         "name"  : {
           "zh" : "\u542B\u54C1\u8D28\u7684",
           "en" : "Quality",
@@ -21262,7 +23104,7 @@
       "source" : {
         "key" : "tag_Quality",
         "type" : "CardTag",
-        "count" : 272,
+        "count" : 271,
         "name"  : {
           "zh" : "\u542B\u54C1\u8D28\u7684",
           "en" : "Quality",
@@ -21283,7 +23125,7 @@
       "source" : {
         "key" : "tag_Quality",
         "type" : "CardTag",
-        "count" : 272,
+        "count" : 271,
         "name"  : {
           "zh" : "\u542B\u54C1\u8D28\u7684",
           "en" : "Quality",
@@ -21304,7 +23146,7 @@
       "source" : {
         "key" : "tag_Heatable",
         "type" : "CardTag",
-        "count" : 371,
+        "count" : 372,
         "name"  : {
           "zh" : "\u53EF\u52A0\u70ED\u7684",
           "en" : "Heatable",
@@ -21325,7 +23167,7 @@
       "source" : {
         "key" : "tag_Heatable",
         "type" : "CardTag",
-        "count" : 371,
+        "count" : 372,
         "name"  : {
           "zh" : "\u53EF\u52A0\u70ED\u7684",
           "en" : "Heatable",
@@ -21346,7 +23188,7 @@
       "source" : {
         "key" : "tag_Heatable",
         "type" : "CardTag",
-        "count" : 371,
+        "count" : 372,
         "name"  : {
           "zh" : "\u53EF\u52A0\u70ED\u7684",
           "en" : "Heatable",
@@ -21617,6 +23459,27 @@
     },
     {
       "source" : {
+        "key" : "Combat_EncounterGoat",
+        "type" : "Encounter",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "Goat Herd",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "\u906D\u9047\u6218\u7ED3\u679C",
+        "en" : "Encounter Result",
+        "ja" : "\u30A8\u30F3\u30AB\u30A6\u30F3\u30BF\u30FC\u7D50\u679C"
+      },
+      "value"       : {
+        "x" : 20.0,
+        "y" : 20.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Combat_EncounterHare",
         "type" : "Encounter",
         "icon" : "NPCAgent__Agent_Hare__AgentImage",
@@ -21739,6 +23602,27 @@
       "value"       : {
         "x" : 10.0,
         "y" : 10.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Combat_EncounterReindeer",
+        "type" : "Encounter",
+        "icon" : "NPCAgent__Agent_ReindeerHerd__AgentImage",
+        "name" : {
+          "zh" : "Reindeer",
+          "en" : "Reindeer",
+          "ja" : "Reindeer"
+        }
+      },
+      "description" : {
+        "zh" : "\u906D\u9047\u6218\u7ED3\u679C",
+        "en" : "Encounter Result",
+        "ja" : "\u30A8\u30F3\u30AB\u30A6\u30F3\u30BF\u30FC\u7D50\u679C"
+      },
+      "value"       : {
+        "x" : 20.0,
+        "y" : 20.0
       }
     },
     {
@@ -22016,7 +23900,7 @@
       "source" : {
         "key" : "Spice_JuniperBerries",
         "type" : "SpiceTag",
-        "icon" : "CardData__JuniperberriesCrushed__CardImage",
+        "icon" : "GuideEntry__GE_CrushedJuniperBerries__OverrideIllustration",
         "name" : {
           "zh" : "\u675C\u677E\u5B50",
           "en" : "Juniper Berries",
@@ -22037,7 +23921,7 @@
       "source" : {
         "key" : "Spice_RoastedJuniperBerries",
         "type" : "SpiceTag",
-        "icon" : "CardData__JuniperberriesCrushed__CardImage",
+        "icon" : "GuideEntry__GE_CrushedJuniperBerries__OverrideIllustration",
         "name" : {
           "zh" : "\u70E4\u675C\u677E\u5B50",
           "en" : "Roasted Juniper Berries",
@@ -22557,7 +24441,7 @@
         "key" : "ReedsDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__ReedsDry__CardImage",
+        "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82A6\u82C7",
           "en" : "Dry Reeds",
@@ -22645,7 +24529,7 @@
         "key" : "OLD_SkinCured",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__CardImage",
+        "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
         "name"     : {
           "zh" : "\u97A3\u5236\u517D\u76AE",
           "en" : "Cured Skin",
@@ -22667,7 +24551,7 @@
         "key" : "OLD_SkinLeather",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__UsageDurability-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
         "name"     : {
           "zh" : "\u76AE\u9769",
           "en" : "Leather",
@@ -22755,7 +24639,7 @@
         "key" : "SkinLeatherVeryLarge",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__OLD_SkinCured__UsageDurability-OverrideIcon",
+        "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
         "name"     : {
           "zh" : "\u7279\u5927\u5757\u76AE\u9769",
           "en" : "Very Large Leather",
@@ -22887,7 +24771,7 @@
         "key" : "PineRoots",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__PineRoots__CardImage",
+        "icon"     : "GuideEntry__GE_PineRoots__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811\u6839",
           "en" : "Pine Roots",
@@ -22913,27 +24797,6 @@
           "zh" : "\u706B\u7089",
           "en" : "Hearth",
           "ja" : "\u7089\u8FBA"
-        }
-      },
-      "description" : {
-        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u9999\u6C14",
-        "en" : "Passive Effect: Fragrance",
-        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AFragrance"
-      },
-      "value"       : {
-        "x" : 2.0,
-        "y" : 2.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
         }
       },
       "description" : {
@@ -23755,7 +25618,7 @@
       "source" : {
         "key" : "LungCapacity",
         "type" : "GameStat",
-        "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+        "icon" : "GameStat__Depth__DefaultStatusIcon",
         "min"  : 0.0,
         "max"  : 1000.0,
         "name" : {
@@ -23778,7 +25641,7 @@
       "source" : {
         "key" : "LungCapacity",
         "type" : "GameStat",
-        "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+        "icon" : "GameStat__Depth__DefaultStatusIcon",
         "min"  : 0.0,
         "max"  : 1000.0,
         "name" : {
@@ -23801,7 +25664,7 @@
       "source" : {
         "key" : "LungCapacity",
         "type" : "GameStat",
-        "icon" : "GameStat__LungCapacity__DefaultStatusIcon",
+        "icon" : "GameStat__Depth__DefaultStatusIcon",
         "min"  : 0.0,
         "max"  : 1000.0,
         "name" : {
@@ -24008,7 +25871,7 @@
       "source" : {
         "key" : "HeatherFlowersEffect",
         "type" : "GameStat",
-        "icon" : "CardData__HeatherFlowersDried__CardImage",
+        "icon" : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 48.0,
         "name" : {
@@ -24031,7 +25894,7 @@
       "source" : {
         "key" : "HeatherFlowersEffect",
         "type" : "GameStat",
-        "icon" : "CardData__HeatherFlowersDried__CardImage",
+        "icon" : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 48.0,
         "name" : {
@@ -24146,7 +26009,7 @@
       "source" : {
         "key" : "WoodSorrelEffect",
         "type" : "GameStat",
-        "icon" : "CardData__WoodSorrelDry__CardImage",
+        "icon" : "GuideEntry__GE_DryWoodSorrel__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 48.0,
         "name" : {
@@ -24169,7 +26032,7 @@
       "source" : {
         "key" : "WoodSorrelEffect",
         "type" : "GameStat",
-        "icon" : "CardData__WoodSorrelDry__CardImage",
+        "icon" : "GuideEntry__GE_DryWoodSorrel__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 48.0,
         "name" : {
@@ -24376,7 +26239,7 @@
       "source" : {
         "key" : "SaturationFruits",
         "type" : "GameStat",
-        "icon" : "GameStat__BeaverBlessing__FeedbackInfo-Icon",
+        "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability3-OverrideIcon",
         "min"  : 0.0,
         "max"  : 288.0,
         "name" : {
@@ -24399,7 +26262,7 @@
       "source" : {
         "key" : "SaturationFruits",
         "type" : "GameStat",
-        "icon" : "GameStat__BeaverBlessing__FeedbackInfo-Icon",
+        "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability3-OverrideIcon",
         "min"  : 0.0,
         "max"  : 288.0,
         "name" : {
@@ -24422,7 +26285,7 @@
       "source" : {
         "key" : "SaturationGrains",
         "type" : "GameStat",
-        "icon" : "CardData__RyeSheavesDry__CardImage",
+        "icon" : "GuideEntry__GE_DryRyeStalks__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 288.0,
         "name" : {
@@ -24445,7 +26308,7 @@
       "source" : {
         "key" : "SaturationGrains",
         "type" : "GameStat",
-        "icon" : "CardData__RyeSheavesDry__CardImage",
+        "icon" : "GuideEntry__GE_DryRyeStalks__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 288.0,
         "name" : {
@@ -24468,7 +26331,7 @@
       "source" : {
         "key" : "SaturationMeat",
         "type" : "GameStat",
-        "icon" : "CardData__LQ_MilkCurdled__SpecialDurability3-OverrideIcon",
+        "icon" : "GuideEntry__GE_Proteins__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 288.0,
         "name" : {
@@ -24491,7 +26354,7 @@
       "source" : {
         "key" : "SaturationMeat",
         "type" : "GameStat",
-        "icon" : "CardData__LQ_MilkCurdled__SpecialDurability3-OverrideIcon",
+        "icon" : "GuideEntry__GE_Proteins__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 288.0,
         "name" : {

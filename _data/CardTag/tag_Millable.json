@@ -52,7 +52,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           }
@@ -105,7 +107,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -1.0,
             "y" : -1.0
           }
@@ -157,7 +161,9 @@
               "en" : "Gratification",
               "ja" : "\u6E80\u8DB3\u611F"
             }
-          }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0
         }
       ],
       "FadeToBlack"        : 0
@@ -207,7 +213,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -260,7 +268,9 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 3.0,
             "y" : 3.0
           }
@@ -295,7 +305,9 @@
               "ja" : "\u9E7F\u306E\u6B32\u6C42"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -24.0,
             "y" : -24.0
           }
@@ -311,13 +323,13 @@
     "en" : "Quality",
     "ja" : "Quality"
   },
-  "count"            : 41,
+  "count"            : 49,
   "cards"            : [
     {
       "key" : "NettleStemsDried",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__NettleStemsDried__CardImage",
+      "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
       "name"     : {
         "zh" : "\u5E72\u8368\u9EBB\u830E",
         "en" : "Dried Nettle Stems",
@@ -328,7 +340,7 @@
       "key" : "NettleStemsFresh",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__NettleStemsDried__CardImage",
+      "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
       "name"     : {
         "zh" : "\u65B0\u9C9C\u8368\u9EBB\u830E",
         "en" : "Fresh Nettle Stems",
@@ -372,7 +384,7 @@
       "key" : "WheatGrainsRaw",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__LQ_WheatGrains__CardImage",
+      "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
       "name"     : {
         "zh" : "\u5C0F\u9EA6\u7C92",
         "en" : "Wheat Grains",
@@ -383,7 +395,7 @@
       "key" : "WheatMaltedWheat",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__LQ_WheatGrains__CardImage",
+      "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
       "name"     : {
         "zh" : "\u5C0F\u9EA6\u9EA6\u82BD",
         "en" : "Malted Wheat",
@@ -394,7 +406,7 @@
       "key" : "WheatMaltingWheat",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__LQ_WheatGrains__CardImage",
+      "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
       "name"     : {
         "zh" : "\u6B63\u5728\u53D1\u82BD\u7684\u5C0F\u9EA6",
         "en" : "Malting Wheat",
@@ -405,7 +417,7 @@
       "key" : "NettleLeavesBlanchedBoiled",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__KingcupBoiled__CardImage",
+      "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
       "name"     : {
         "zh" : "\u6C34\u712F\u8368\u9EBB",
         "en" : "Blanched Nettles",
@@ -413,10 +425,21 @@
       }
     },
     {
+      "key" : "LichenDried",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "GuideEntry__GE_Lichen__OverrideIllustration",
+      "name"     : {
+        "zh" : "\u5E72\u5730\u8863",
+        "en" : "Dried Lichen",
+        "ja" : "Dried Lichen"
+      }
+    },
+    {
       "key" : "NettleLeavesRaw",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__KingcupBoiled__CardImage",
+      "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
       "name"     : {
         "zh" : "\u8368\u9EBB\u53F6",
         "en" : "Nettle Leaves",
@@ -449,7 +472,7 @@
       "key" : "JuniperberriesFresh",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__JuniperBerriesDried__CardImage",
+      "icon"     : "GuideEntry__GE_JuniperBerries__OverrideIllustration",
       "name"     : {
         "zh" : "\u675C\u677E\u5B50",
         "en" : "Juniper Berries",
@@ -460,7 +483,7 @@
       "key" : "SpringberriesFresh",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__SpringberriesDried__CardImage",
+      "icon"     : "GuideEntry__GE_Springberries__OverrideIllustration",
       "name"     : {
         "zh" : "\u6625\u8393",
         "en" : "Springberries",
@@ -548,7 +571,7 @@
       "key" : "HeatherFlowersDried",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__HeatherFlowersDried__CardImage",
+      "icon"     : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
       "name"     : {
         "zh" : "\u5E72\u71E5\u7684\u5E1A\u77F3\u5357\u82B1",
         "en" : "Dry Heather Flowers",
@@ -559,7 +582,7 @@
       "key" : "JuniperberriesRoasted",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__JuniperBerriesDried__CardImage",
+      "icon"     : "GuideEntry__GE_JuniperBerries__OverrideIllustration",
       "name"     : {
         "zh" : "\u70E4\u675C\u677E\u5B50",
         "en" : "Roasted Juniper Berries",
@@ -570,7 +593,7 @@
       "key" : "NettleLeavesDried",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__KingcupBoiled__CardImage",
+      "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
       "name"     : {
         "zh" : "\u5E72\u8368\u9EBB\u53F6",
         "en" : "Dried Nettle Leaves",
@@ -581,7 +604,7 @@
       "key" : "SpiritMushroomsDried",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__SpiritMushroomsDried__CardImage",
+      "icon"     : "GuideEntry__GE_MatureSpiritMushrooms__OverrideIllustration",
       "name"     : {
         "zh" : "\u5E72\u7075\u9B42\u83C7",
         "en" : "Dry Spirit Mushrooms",
@@ -592,7 +615,7 @@
       "key" : "WildGarlicDried",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__Bp_Fungicide__CardImage",
+      "icon"     : "GuideEntry__GE_PreparedWildGarlic__OverrideIllustration",
       "name"     : {
         "zh" : "\u5E72\u91CE\u849C",
         "en" : "Dried Wild Garlic",
@@ -614,11 +637,33 @@
       "key" : "WolfsbaneDried",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "SpiceTag__Spice_WolfsbanePowder__CustomSpiceIcon",
+      "icon"     : "GuideEntry__GE_DryWolfsbane__OverrideIllustration",
       "name"     : {
         "zh" : "\u5E72\u4E4C\u5934",
         "en" : "Dry Wolfsbane",
         "ja" : "\u4E7E\u71E5\u3057\u305F\u30C8\u30EA\u30AB\u30D6\u30C8"
+      }
+    },
+    {
+      "key" : "Blackstone",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "CardData__Blackstone__CardImage",
+      "name"     : {
+        "zh" : "\u9ED1\u77F3",
+        "en" : "Blackstone",
+        "ja" : "Blackstone"
+      }
+    },
+    {
+      "key" : "BlackstoneSlag",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "CardData__BlackstoneSlag__CardImage",
+      "name"     : {
+        "zh" : "\u9ED1\u77F3\u77FF\u6E23",
+        "en" : "Blackstone Slag",
+        "ja" : "Blackstone Slag"
       }
     },
     {
@@ -710,6 +755,17 @@
       }
     },
     {
+      "key" : "Goldstone",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "CardData__Bp_Goldstone__CardImage",
+      "name"     : {
+        "zh" : "Goldstone",
+        "en" : "Goldstone",
+        "ja" : "Goldstone"
+      }
+    },
+    {
       "key" : "Greenstone",
       "type" : "CardData",
       "CardType" : 0,
@@ -724,11 +780,55 @@
       "key" : "GreenstoneSlag",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__GreenstoneSlag__CardImage",
+      "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
       "name"     : {
         "zh" : "\u7EFF\u7089\u77F3",
         "en" : "Greenstone Slag",
         "ja" : "\u30B0\u30EA\u30FC\u30F3\u30B9\u30C8\u30FC\u30F3\u9271\u6ED3"
+      }
+    },
+    {
+      "key" : "IronSlag",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
+      "name"     : {
+        "zh" : "\u94C1\u6E23",
+        "en" : "Iron Slag",
+        "ja" : "Iron Slag"
+      }
+    },
+    {
+      "key" : "Redstone",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "CardData__Bp_RedStone__CardImage",
+      "name"     : {
+        "zh" : "\u7EA2\u77F3",
+        "en" : "Redstone",
+        "ja" : "Redstone"
+      }
+    },
+    {
+      "key" : "Silverstone",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "CardData__Bp_Silverstone__CardImage",
+      "name"     : {
+        "zh" : "Silverstone",
+        "en" : "Silverstone",
+        "ja" : "Silverstone"
+      }
+    },
+    {
+      "key" : "SilverstoneSlag",
+      "type" : "CardData",
+      "CardType" : 0,
+      "icon"     : "CardData__SilverstoneSlag__CardImage",
+      "name"     : {
+        "zh" : "\u94F6\u77F3\u77FF\u6E23",
+        "en" : "Silverstone Slag",
+        "ja" : "Silverstone Slag"
       }
     },
     {

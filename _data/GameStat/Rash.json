@@ -10,6 +10,8 @@
     "en" : "Lowers wellbeing and increases stress. Can be treated with cool water and soothing medicines.",
     "ja" : "\u5E78\u798F\u5EA6\u304C\u843D\u3061\u3001\u30B9\u30C8\u30EC\u30B9\u304C\u5897\u3048\u308B\u3002\u51B7\u305F\u3044\u6C34\u304B\u85AC\u3067\u6CBB\u7642\u3067\u304D\u308B\u3002"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -32,7 +34,7 @@
     "a" : 1.0
   },
   "DefaultStatusIcon"           : {
-    "FileName" : "GameStat__Rash__DefaultStatusIcon"
+    "FileName" : "GuideEntry__GE_BugBites__OverrideIllustration"
   },
   "Statuses"                    : [
     {
@@ -47,7 +49,7 @@
         "ja" : "\u75D2\u3044\u30FB\u30FB\u30FB"
       },
       "Icon"        : {
-        "FileName" : "GameStat__Rash__DefaultStatusIcon"
+        "FileName" : "GuideEntry__GE_BugBites__OverrideIllustration"
       },
       "ValueRange"  : {
         "m_X" : 96,
@@ -67,7 +69,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -85,7 +89,9 @@
               "ja" : "\u5FEB\u9069\u3055"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           }
@@ -110,7 +116,7 @@
         "ja" : "\u771F\u3063\u8D64\u3060\u3002\u672C\u5F53\u306B\u75D2\u3044\u3002"
       },
       "Icon"        : {
-        "FileName" : "GameStat__Rash__DefaultStatusIcon"
+        "FileName" : "GuideEntry__GE_BugBites__OverrideIllustration"
       },
       "ValueRange"  : {
         "m_X" : 193,
@@ -130,7 +136,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -148,7 +156,9 @@
               "ja" : "\u5FEB\u9069\u3055"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -25.0,
             "y" : -25.0
           }
@@ -173,7 +183,7 @@
         "ja" : "\u304B\u306A\u308A\u8D64\u3044\u3002\u75D2\u3059\u304E\u3066\u982D\u304C\u6A5F\u80FD\u3057\u306B\u304F\u3044\u3002"
       },
       "Icon"        : {
-        "FileName" : "GameStat__Rash__DefaultStatusIcon"
+        "FileName" : "GuideEntry__GE_BugBites__OverrideIllustration"
       },
       "ValueRange"  : {
         "m_X" : 289,
@@ -193,7 +203,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 3.0,
             "y" : 3.0
           }
@@ -211,7 +223,9 @@
               "ja" : "\u5FEB\u9069\u3055"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -50.0,
             "y" : -50.0
           }
@@ -233,7 +247,7 @@
   },
   "type"                        : "GameStat",
   "key"                         : "Rash",
-  "icon"                        : "GameStat__Rash__DefaultStatusIcon",
+  "icon"                        : "GuideEntry__GE_BugBites__OverrideIllustration",
   "name"                        : {
     "zh" : "\u76AE\u75B9",
     "en" : "Rash",
@@ -332,6 +346,28 @@
     },
     {
       "source" : {
+        "key" : "Path_WaterfallCavesFromGreenFallsHidden 1",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Event_WaterfallCave__CardImage",
+        "name"     : {
+          "zh" : "\u98DE\u7011\u6DF1\u6F6D",
+          "en" : "Waterfall",
+          "ja" : "Waterfall"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ATake a Shower",
+        "en" : "Action: Take a Shower",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATake a Shower"
+      },
+      "value"       : {
+        "x" : -100.0,
+        "y" : -100.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Path_WaterfallCavesFromGreenFallsHidden",
         "type" : "CardData",
         "CardType" : 2,
@@ -379,7 +415,7 @@
         "key" : "NettlePatchWild",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u8368\u9EBB",
           "en" : "Nettle Patch",
@@ -401,7 +437,7 @@
         "key" : "NettlePatchWild",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u91CE\u751F\u8368\u9EBB",
           "en" : "Nettle Patch",
@@ -423,7 +459,7 @@
         "key" : "NettleStemsDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettleStemsDried__CardImage",
+        "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u8368\u9EBB\u830E",
           "en" : "Dried Nettle Stems",
@@ -445,7 +481,7 @@
         "key" : "NettleStemsFresh",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettleStemsDried__CardImage",
+        "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
         "name"     : {
           "zh" : "\u65B0\u9C9C\u8368\u9EBB\u830E",
           "en" : "Fresh Nettle Stems",
@@ -467,7 +503,7 @@
         "key" : "NettleStemsPlantedDormant",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u4F11\u7720\u4E2D\u7684\u8368\u9EBB\u830E",
           "en" : "Dormant Nettle Stems ",
@@ -489,7 +525,7 @@
         "key" : "NettleStemsPlantedGrowing",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u751F\u957F\u4E2D\u7684\u8368\u9EBB\u830E",
           "en" : "Planted Nettle Stems ",
@@ -511,7 +547,7 @@
         "key" : "NettleStemsPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u8368\u9EBB\u830E",
           "en" : "Nettle Stems",
@@ -533,7 +569,7 @@
         "key" : "NettleStemsPlantedMature",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__NettlePatchWild__CardImage",
+        "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
         "name"     : {
           "zh" : "\u8368\u9EBB\u830E",
           "en" : "Nettle Stems",
@@ -555,7 +591,7 @@
         "key" : "NettleLeavesRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u8368\u9EBB\u53F6",
           "en" : "Nettle Leaves",
@@ -577,7 +613,7 @@
         "key" : "NettleLeavesRaw",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u8368\u9EBB\u53F6",
           "en" : "Nettle Leaves",
@@ -599,7 +635,7 @@
         "key" : "NettleLeavesDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u8368\u9EBB\u53F6",
           "en" : "Dried Nettle Leaves",
@@ -621,7 +657,7 @@
         "key" : "NettleLeavesDried",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__KingcupBoiled__CardImage",
+        "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u8368\u9EBB\u53F6",
           "en" : "Dried Nettle Leaves",
@@ -662,10 +698,10 @@
     },
     {
       "source" : {
-        "key" : "LQ_RenetAbsorber",
+        "key" : "LQ_RennetAbsorber",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6C34",
           "en" : "Water",
@@ -684,10 +720,10 @@
     },
     {
       "source" : {
-        "key" : "LQ_RenetAbsorber",
+        "key" : "LQ_RennetAbsorber",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6C34",
           "en" : "Water",
@@ -709,7 +745,7 @@
         "key" : "LQ_SacredWater",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u795E\u5723\u4E4B\u6C34",
           "en" : "Sacred Water",
@@ -731,7 +767,7 @@
         "key" : "LQ_Water",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6C34",
           "en" : "Water",
@@ -753,7 +789,7 @@
         "key" : "LQ_Water",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6C34",
           "en" : "Water",
@@ -775,7 +811,7 @@
         "key" : "LQ_WaterRiver",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6CB3\u6C34",
           "en" : "River Water",
@@ -797,7 +833,7 @@
         "key" : "LQ_WaterUnsafe",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u4E0D\u5B89\u5168\u7684\u6C34",
           "en" : "Unsafe Water",
@@ -819,7 +855,7 @@
         "key" : "HagPond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6C60\u5858",
           "en" : "Hag Pond",
@@ -841,7 +877,7 @@
         "key" : "HagPond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__HagPond__CardImage",
+        "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
         "name"     : {
           "zh" : "\u8001\u5DEB\u6C60\u5858",
           "en" : "Hag Pond",
@@ -863,7 +899,7 @@
         "key" : "IceHolePond",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -885,7 +921,7 @@
         "key" : "IceHoleRiver",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__IceHolePond__CardImage",
+        "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
         "name"     : {
           "zh" : "\u51B0\u6D1E",
           "en" : "Ice Hole",
@@ -951,7 +987,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -973,7 +1009,7 @@
         "key" : "River",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6CB3\u6D41",
           "en" : "River",
@@ -995,7 +1031,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1017,7 +1053,7 @@
         "key" : "RiverBog",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1039,7 +1075,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -1061,7 +1097,7 @@
         "key" : "RiverLake",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Lake",
           "en" : "River Lake",
@@ -1083,7 +1119,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1105,7 +1141,7 @@
         "key" : "RiverMarsh",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1127,7 +1163,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1149,7 +1185,7 @@
         "key" : "RiverMire",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1171,7 +1207,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1193,7 +1229,7 @@
         "key" : "RiverSwamp",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "River Marsh",
           "en" : "River Marsh",
@@ -1259,7 +1295,7 @@
         "key" : "StreamQEE",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__NOT_USED_Event_FloodDamageFloodWaters__CardImage",
+        "icon"     : "GuideEntry__GE_River__OverrideIllustration",
         "name"     : {
           "zh" : "\u6EAA\u6D41",
           "en" : "Stream",
@@ -1278,10 +1314,76 @@
     },
     {
       "source" : {
+        "key" : "WarmSpring",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__WarmSpring__CardImage",
+        "name"     : {
+          "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+          "en" : "Warm Spring",
+          "ja" : "Warm Spring"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ATake Bath",
+        "en" : "Action: Take Bath",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATake Bath"
+      },
+      "value"       : {
+        "x" : -100.0,
+        "y" : -100.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "WarmSpring",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__WarmSpring__CardImage",
+        "name"     : {
+          "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+          "en" : "Warm Spring",
+          "ja" : "Warm Spring"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AWash yourself",
+        "en" : "Action: Wash yourself",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWash yourself"
+      },
+      "value"       : {
+        "x" : -100.0,
+        "y" : -100.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "WaterfallHiddenLake",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Event_WaterfallCave__CardImage",
+        "name"     : {
+          "zh" : "\u98DE\u7011\u6DF1\u6F6D",
+          "en" : "Waterfall",
+          "ja" : "Waterfall"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ATake a Shower",
+        "en" : "Action: Take a Shower",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATake a Shower"
+      },
+      "value"       : {
+        "x" : -100.0,
+        "y" : -100.0
+      }
+    },
+    {
+      "source" : {
         "key" : "DEBUG_LQ_MagicWater",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6C34",
           "en" : "Water",

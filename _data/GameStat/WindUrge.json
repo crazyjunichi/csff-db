@@ -10,6 +10,8 @@
     "en" : "Raises your stress levels if not satisfied.\nCan be satisfied by interacting with wind.",
     "ja" : "\u6B32\u3092\u6E80\u305F\u3059\u307E\u3067\u30B9\u30C8\u30EC\u30B9\u304C\u6E9C\u307E\u308B\u3002\n\u98A8\u3068\u95A2\u308F\u3063\u305F\u3089\u6E80\u305F\u305B\u308B\u3002"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -62,7 +64,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.25,
             "y" : 0.25
           }
@@ -102,7 +106,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.5,
             "y" : 0.5
           }
@@ -142,7 +148,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : 0.75,
             "y" : 0.75
           }
@@ -332,7 +340,7 @@
         "key" : "TreeLargeAlder",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLargeAlder__CardImage",
+        "icon"     : "GuideEntry__GE_AlderTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u6864\u6728",
           "en" : "Alder Tree",
@@ -354,7 +362,7 @@
         "key" : "TreeLargeOak",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__StickLong__SpecialDurability4-OverrideIcon",
+        "icon"     : "GuideEntry__GE_OakTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u6A61\u6811",
           "en" : "Oak Tree",
@@ -376,7 +384,7 @@
         "key" : "TreeLargePine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__TreeLargePine__CardImage",
+        "icon"     : "GuideEntry__GE_PineTree__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811",
           "en" : "Pine Tree",
@@ -420,7 +428,7 @@
         "key" : "SpiritShrine_Wind_WindPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Wind_WindPine__CardImage",
+        "icon"     : "GuideEntry__GE_WindPine__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u4E4B\u677E",
           "en" : "Wind Pine",
@@ -442,7 +450,7 @@
         "key" : "SpiritShrine_Wind_WindPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Wind_WindPine__CardImage",
+        "icon"     : "GuideEntry__GE_WindPine__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u4E4B\u677E",
           "en" : "Wind Pine",
@@ -463,10 +471,32 @@
   "_modifierRates"              : [
     {
       "source" : {
+        "key" : "GemSapphire",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__GemSapphire__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u539F\u84DD\u5B9D\u77F3",
+          "en" : "Raw Sapphire",
+          "ja" : "Raw Sapphire"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ASapphire Focus Noise and Spirit Urges",
+        "en" : "Passive Effect: Sapphire Focus Noise and Spirit Urges",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ASapphire Focus Noise and Spirit Urges"
+      },
+      "value"       : {
+        "x" : -0.25,
+        "y" : -0.25
+      }
+    },
+    {
+      "source" : {
         "key" : "SpiritShrine_Wind_WindPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Wind_WindPine__CardImage",
+        "icon"     : "GuideEntry__GE_WindPine__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u4E4B\u677E",
           "en" : "Wind Pine",

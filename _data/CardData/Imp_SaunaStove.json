@@ -11,7 +11,7 @@
     "ja" : "\u71B1\u3057\u305F\u72B6\u614B\u3067\u6C34\u3092\u304B\u3051\u308B\u3068\u6FC3\u3044\u84B8\u6C17\u3092\u653E\u3064\u5C02\u7528\u30B9\u30C8\u30FC\u30D6\u3002\u30B9\u30C8\u30EC\u30B9\u3092\u4E0B\u3052\u3001\u7CBE\u795E\u3092\u93AE\u3081\u3001\u8EAB\u4F53\u3092\u6E05\u3081\u3001\u514D\u75AB\u529B\u3092\u9AD8\u3081\u308B\u3002"
   },
   "CardImage"       : {
-    "FileName" : "CardData__Imp_SaunaStove__CardImage"
+    "FileName" : "GuideEntry__GE_SaunaStove__OverrideIllustration"
   },
   "CardType"        : 10,
   "ObjectWeight"    : 0.0,
@@ -321,7 +321,7 @@
             "key" : "StoneHeavy",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__StoneHeavy__CardImage",
+            "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
             "name"     : {
               "zh" : "\u5927\u77F3\u5757",
               "en" : "Heavy Stone",
@@ -336,7 +336,7 @@
             "key" : "StoneSmall",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+            "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
             "name"     : {
               "zh" : "\u77F3\u5934",
               "en" : "Stone",
@@ -351,7 +351,7 @@
             "key" : "Wood",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__Huntsman2_WoodGathering_Completed_Event__CardImage",
+            "icon"     : "GuideEntry__GE_Wood__OverrideIllustration",
             "name"     : {
               "zh" : "\u6728\u6750",
               "en" : "Wood",
@@ -385,7 +385,7 @@
             "key" : "StoneSmall",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+            "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
             "name"     : {
               "zh" : "\u77F3\u5934",
               "en" : "Stone",
@@ -465,8 +465,8 @@
             "type" : "CardTabGroup",
             "name" : {
               "zh" : "\u5851\u5F62\u5DE5\u5177",
-              "en" : "Shaping Tool",
-              "ja" : "Shaping Tool"
+              "en" : "Sharp Shaping Tool",
+              "ja" : "Sharp Shaping Tool"
             }
           },
           "RequiredQuantity" : 1,
@@ -548,7 +548,7 @@
             "key" : "Wood",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__Huntsman2_WoodGathering_Completed_Event__CardImage",
+            "icon"     : "GuideEntry__GE_Wood__OverrideIllustration",
             "name"     : {
               "zh" : "\u6728\u6750",
               "en" : "Wood",
@@ -563,7 +563,7 @@
             "key" : "StoneSmall",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "GameStat__Skill_RockThrowing__DefaultStatusIcon",
+            "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
             "name"     : {
               "zh" : "\u77F3\u5934",
               "en" : "Stone",
@@ -597,7 +597,7 @@
         "key" : "SaunaStoveExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -650,7 +650,9 @@
           "ja" : "\u30AF\u30E9\u30D5\u30C6\u30A3\u30F3\u30B0"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 1.0,
         "y" : 1.0
       }
@@ -668,17 +670,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -687,17 +691,19 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -706,7 +712,9 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -43.0,
         "y" : -43.0
       }
@@ -724,7 +732,9 @@
           "ja" : "\u30B9\u30C8\u30EC\u30B9"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
       }
@@ -748,7 +758,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "Imp_SaunaStove",
-  "icon"                            : "CardData__Imp_SaunaStove__CardImage",
+  "icon"                            : "GuideEntry__GE_SaunaStove__OverrideIllustration",
   "name"                            : {
     "zh" : "\u6851\u62FF\u7089",
     "en" : "Sauna Stove",
@@ -760,7 +770,7 @@
         "key" : "SaunaStoveExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",

@@ -1,0 +1,643 @@
+
+{
+  "GameName" : {
+    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+    "en" : "Population Goat",
+    "ja" : "Population Goat"
+  },
+  "Scope"    : 0,
+  "LocalLoadOption" : 0,
+  "DoesNotAffectPassiveEffects" : true,
+  "BaseValue"                   : 15000.0,
+  "MinMaxValue"                 : {
+    "x" : 0.0,
+    "y" : 15000.0
+  },
+  "BaseRatePerTick"             : 0.0,
+  "StatPriority"                : 0,
+  "Visibility"                  : 2,
+  "Statuses"                    : [
+    {
+      "GameName" : {
+        "zh" : "Small Population",
+        "en" : "Small Population",
+        "ja" : "Small Population"
+      },
+      "ValueRange" : {
+        "m_X" : 0,
+        "m_Y" : 3000
+      },
+      "EffectsOnStats" : [
+        {
+          "Stat" : {
+            "key" : "Pop_Goat",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u5C71\u7F8A\u6570\u91CF",
+              "en" : "Population Goat",
+              "ja" : "Population Goat"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
+            "x" : 0.5,
+            "y" : 0.5
+          }
+        }
+      ],
+      "NotifyPlayer"   : 0,
+      "RepeatTextNotification" : 0,
+      "AlertLevel"             : 0,
+      "RepeatAlertSounds"      : 0,
+      "ActionsMaxTicks"        : 0,
+      "ConfidenceModifier"     : 0.0
+    },
+    {
+      "GameName" : {
+        "zh" : "Medium Population",
+        "en" : "Medium Population",
+        "ja" : "Medium Population"
+      },
+      "ValueRange" : {
+        "m_X" : 3001,
+        "m_Y" : 6000
+      },
+      "EffectsOnStats" : [
+        {
+          "Stat" : {
+            "key" : "Pop_Goat",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u5C71\u7F8A\u6570\u91CF",
+              "en" : "Population Goat",
+              "ja" : "Population Goat"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      ],
+      "NotifyPlayer"   : 0,
+      "RepeatTextNotification" : 0,
+      "AlertLevel"             : 0,
+      "RepeatAlertSounds"      : 0,
+      "ActionsMaxTicks"        : 0,
+      "ConfidenceModifier"     : 0.0
+    },
+    {
+      "GameName" : {
+        "zh" : "Large Population",
+        "en" : "Large Population",
+        "ja" : "Large Population"
+      },
+      "ValueRange" : {
+        "m_X" : 6001,
+        "m_Y" : 10000
+      },
+      "EffectsOnStats" : [
+        {
+          "Stat" : {
+            "key" : "Pop_Goat",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u5C71\u7F8A\u6570\u91CF",
+              "en" : "Population Goat",
+              "ja" : "Population Goat"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
+            "x" : 1.5,
+            "y" : 1.5
+          }
+        }
+      ],
+      "NotifyPlayer"   : 0,
+      "RepeatTextNotification" : 0,
+      "AlertLevel"             : 0,
+      "RepeatAlertSounds"      : 0,
+      "ActionsMaxTicks"        : 0,
+      "ConfidenceModifier"     : 0.0
+    },
+    {
+      "GameName" : {
+        "zh" : "Very Large Population",
+        "en" : "Very Large Population",
+        "ja" : "Very Large Population"
+      },
+      "ValueRange" : {
+        "m_X" : 10001,
+        "m_Y" : 15000
+      },
+      "EffectsOnStats" : [
+        {
+          "Stat" : {
+            "key" : "Pop_Goat",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u5C71\u7F8A\u6570\u91CF",
+              "en" : "Population Goat",
+              "ja" : "Population Goat"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
+            "x" : 2.0,
+            "y" : 2.0
+          }
+        }
+      ],
+      "NotifyPlayer"   : 0,
+      "RepeatTextNotification" : 0,
+      "AlertLevel"             : 0,
+      "RepeatAlertSounds"      : 0,
+      "ActionsMaxTicks"        : 0,
+      "ConfidenceModifier"     : 0.0
+    }
+  ],
+  "NoveltyCooldownDuration"     : 0,
+  "StalenessMultiplier"         : 0.0,
+  "MaxStalenessStack"           : 0,
+  "FeedbackInfo"                : {
+    "StepValue" : 1.0
+  },
+  "NotEnoughText"               : {
+    "zh" : "It's to dark for this action...",
+    "en" : "It's to dark for this action...",
+    "ja" : "It's to dark for this action..."
+  },
+  "type"                        : "GameStat",
+  "key"                         : "Pop_Goat",
+  "name"                        : {
+    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+    "en" : "Population Goat",
+    "ja" : "Population Goat"
+  },
+  "min"                         : 0.0,
+  "max"                         : 15000.0,
+  "_modifierValues"             : [
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Agent_GoatHerd",
+        "type" : "NPCAgent",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentImage",
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u7FA4",
+          "en" : "Goat Herd",
+          "ja" : "Goat Herd"
+        }
+      },
+      "description" : {
+        "zh" : "NPC\u52A8\u4F5C",
+        "en" : "NPC Action",
+        "ja" : "NPC\u30A2\u30AF\u30B7\u30E7\u30F3"
+      },
+      "value"       : {
+        "x" : -1000.0,
+        "y" : -1000.0
+      }
+    }
+  ],
+  "_modifierRates"              : [
+    {
+      "source" : {
+        "key" : "Pop_Goat",
+        "type" : "GameStat",
+        "min"  : 0.0,
+        "max"  : 15000.0,
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u6570\u91CF",
+          "en" : "Population Goat",
+          "ja" : "Population Goat"
+        }
+      },
+      "description" : {
+        "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1ASmall Population",
+        "en" : "Status Stage: Small Population",
+        "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1ASmall Population"
+      },
+      "value"       : {
+        "x" : 0.5,
+        "y" : 0.5
+      }
+    },
+    {
+      "source" : {
+        "key" : "Pop_Goat",
+        "type" : "GameStat",
+        "min"  : 0.0,
+        "max"  : 15000.0,
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u6570\u91CF",
+          "en" : "Population Goat",
+          "ja" : "Population Goat"
+        }
+      },
+      "description" : {
+        "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1AMedium Population",
+        "en" : "Status Stage: Medium Population",
+        "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1AMedium Population"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Pop_Goat",
+        "type" : "GameStat",
+        "min"  : 0.0,
+        "max"  : 15000.0,
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u6570\u91CF",
+          "en" : "Population Goat",
+          "ja" : "Population Goat"
+        }
+      },
+      "description" : {
+        "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1ALarge Population",
+        "en" : "Status Stage: Large Population",
+        "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1ALarge Population"
+      },
+      "value"       : {
+        "x" : 1.5,
+        "y" : 1.5
+      }
+    },
+    {
+      "source" : {
+        "key" : "Pop_Goat",
+        "type" : "GameStat",
+        "min"  : 0.0,
+        "max"  : 15000.0,
+        "name" : {
+          "zh" : "\u5C71\u7F8A\u6570\u91CF",
+          "en" : "Population Goat",
+          "ja" : "Population Goat"
+        }
+      },
+      "description" : {
+        "zh" : "\u72B6\u6001\u9636\u6BB5\uFF1AVery Large Population",
+        "en" : "Status Stage: Very Large Population",
+        "ja" : "\u30B9\u30C6\u30FC\u30BF\u30B9\u6BB5\u968E\uFF1AVery Large Population"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    }
+  ],
+  "_uuid"                       : "398900047b9efa76fec0350b227c8024"
+}

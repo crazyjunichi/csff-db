@@ -26,7 +26,7 @@
     {
       "key" : "tag_Millable",
       "type" : "CardTag",
-      "count" : 41,
+      "count" : 49,
       "name"  : {
         "zh" : "\u53EF\u78E8\u788E",
         "en" : "Quality",
@@ -36,7 +36,7 @@
     {
       "key" : "tag_Feed",
       "type" : "CardTag",
-      "count" : 305,
+      "count" : 307,
       "name"  : {
         "zh" : "\u5582/\u6DFB\u52A0",
         "en" : "Feed",
@@ -56,7 +56,7 @@
     {
       "key" : "tag_SugarsMedium",
       "type" : "CardTag",
-      "count" : 121,
+      "count" : 122,
       "name"  : {
         "zh" : "\u4E2D\u7B49\u7CD6\u5206",
         "en" : "Medium Sugars",
@@ -104,7 +104,7 @@
           "key" : "RottenRemains",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__RavagedCrop__CardImage",
+          "icon"     : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
           "name"     : {
             "zh" : "\u8150\u70C2\u7269",
             "en" : "Rotten Remains",
@@ -134,7 +134,7 @@
           "key" : "LQ_WaterUnsafe",
           "type" : "CardData",
           "CardType" : 9,
-          "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+          "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
           "name"     : {
             "zh" : "\u4E0D\u5B89\u5168\u7684\u6C34",
             "en" : "Unsafe Water",
@@ -378,7 +378,7 @@
           "key" : "OvenExtinguished",
           "type" : "CardData",
           "CardType" : 2,
-          "icon"     : "CardData__KilnExtinguished__CardImage",
+          "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
           "name"     : {
             "zh" : "\u70E4\u7BB1",
             "en" : "Oven",
@@ -441,7 +441,7 @@
           "key" : "LQ_SpringberrySyrup",
           "type" : "CardData",
           "CardType" : 9,
-          "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+          "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
           "name"     : {
             "zh" : "\u6625\u8393\u7CD6\u6D46",
             "en" : "Springberry Syrup",
@@ -607,7 +607,7 @@
           "key" : "RotaryQuern",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__RotaryQuern__CardImage",
+          "icon"     : "GuideEntry__GE_RotaryQuern__OverrideIllustration",
           "name"     : {
             "zh" : "\u77F3\u78E8",
             "en" : "Rotary Quern",
@@ -749,7 +749,7 @@
             "key" : "LQ_Water",
             "type" : "CardData",
             "CardType" : 9,
-            "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
             "name"     : {
               "zh" : "\u6C34",
               "en" : "Water",
@@ -781,7 +781,7 @@
             "key" : "StoneMortarAndPestle",
             "type" : "CardData",
             "CardType" : 0,
-            "icon"     : "CardData__StoneMortarAndPestle__CardImage",
+            "icon"     : "GuideEntry__GE_StoneMortarAndPestle__OverrideIllustration",
             "name"     : {
               "zh" : "\u77F3\u81FC\u548C\u77F3\u6775",
               "en" : "Stone Mortar and Pestle",
@@ -835,7 +835,7 @@
           "Stat" : {
             "key" : "Skill_Herbalism",
             "type" : "GameStat",
-            "icon" : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -844,7 +844,9 @@
               "ja" : "\u85AC\u8349\u5B66"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -862,7 +864,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 20.0,
             "y" : 20.0
           }
@@ -880,11 +884,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -899,17 +905,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -918,13 +926,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -933,11 +943,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges" : {
@@ -980,7 +992,7 @@
             "count" : 39,
             "name"  : {
               "zh" : "\u9524",
-              "en" : "Hammer",
+              "en" : "Hammering Tool",
               "ja" : "\u30CF\u30F3\u30DE\u30FC"
             }
           }
@@ -1030,7 +1042,7 @@
           "Stat" : {
             "key" : "Skill_Herbalism",
             "type" : "GameStat",
-            "icon" : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -1039,7 +1051,9 @@
               "ja" : "\u85AC\u8349\u5B66"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 1.0,
             "y" : 1.0
           }
@@ -1057,7 +1071,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 20.0,
             "y" : 20.0
           }
@@ -1075,11 +1091,13 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -1094,17 +1112,19 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -1113,13 +1133,15 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ApplyEachTick" : true
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
             "key" : "Weight",
             "type" : "GameStat",
-            "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+            "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
             "min"  : 293999.0,
             "max"  : 1000000.0,
             "name" : {
@@ -1128,11 +1150,13 @@
               "ja" : "\u4F53\u91CD"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -3.0,
             "y" : -3.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "ReceivingCardChanges" : {
@@ -1410,6 +1434,114 @@
     },
     {
       "source" : {
+        "key" : "GoatTiedCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u5C71\u7F8A\u5E7C\u5D3D",
+          "en" : "Tied up Goat Kid",
+          "ja" : "Tied up Goat Kid"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatTiedFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "Tied up Goat Doe",
+          "en" : "Tied up Goat Doe",
+          "ja" : "Tied up Goat Doe"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatTiedMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "Tied up Goat Buck",
+          "en" : "Tied up Goat Buck",
+          "ja" : "Tied up Goat Buck"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerTiedCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCalfCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u9A6F\u9E7F\u5E7C\u5D3D",
+          "en" : "Tied up Reindeer Calf",
+          "ja" : "Tied up Reindeer Calf"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerTiedFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u6BCD\u9A6F\u9E7F",
+          "en" : "Tied up Reindeer Cow",
+          "ja" : "Tied up Reindeer Cow"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerTiedMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u516C\u9A6F\u9E7F",
+          "en" : "Tied up Reindeer Bull",
+          "ja" : "Tied up Reindeer Bull"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
         "key" : "ChickenFreeChick",
         "type" : "CardData",
         "CardType" : 0,
@@ -1458,42 +1590,6 @@
       },
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
-        "en" : "Action: Feed",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u990C\u3092\u3042\u3052\u308B"
-      }
-    },
-    {
-      "source" : {
-        "key" : "PartridgeFeeder",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
-        "name"     : {
-          "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-          "en" : "Partridge Feeder",
-          "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u6DFB\u5165",
-        "en" : "Action: Feed",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u990C\u3092\u3042\u3052\u308B"
-      }
-    },
-    {
-      "source" : {
-        "key" : "PartridgeFeederEmpty",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
-        "name"     : {
-          "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-          "en" : "Partridge Feeder",
-          "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u6DFB\u5165",
         "en" : "Action: Feed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u990C\u3092\u3042\u3052\u308B"
       }
@@ -1676,23 +1772,6 @@
     },
     {
       "source" : {
-        "key" : "GoatTiedFemale",
-        "type" : "CardData",
-        "CardType" : 0,
-        "name"     : {
-          "zh" : "Goat",
-          "en" : "Goat",
-          "ja" : "Goat"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AFeed",
-        "en" : "Action: Feed",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
-      }
-    },
-    {
-      "source" : {
         "key" : "GoatTiedFemaleLactating",
         "type" : "CardData",
         "CardType" : 0,
@@ -1717,23 +1796,6 @@
           "zh" : "Juvenile Goat",
           "en" : "Juvenile Goat",
           "ja" : "Juvenile Goat"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AFeed",
-        "en" : "Action: Feed",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
-      }
-    },
-    {
-      "source" : {
-        "key" : "GoatTiedMale",
-        "type" : "CardData",
-        "CardType" : 0,
-        "name"     : {
-          "zh" : "Male Goat",
-          "en" : "Male Goat",
-          "ja" : "Male Goat"
         }
       },
       "description" : {
@@ -1853,7 +1915,7 @@
         "key" : "LQ_WaterUnsafe",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u4E0D\u5B89\u5168\u7684\u6C34",
           "en" : "Unsafe Water",
@@ -1974,7 +2036,7 @@
       "key" : "RotaryQuern",
       "type" : "CardData",
       "CardType" : 0,
-      "icon"     : "CardData__RotaryQuern__CardImage",
+      "icon"     : "GuideEntry__GE_RotaryQuern__OverrideIllustration",
       "name"     : {
         "zh" : "\u77F3\u78E8",
         "en" : "Rotary Quern",

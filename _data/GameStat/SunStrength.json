@@ -10,6 +10,8 @@
     "en" : "Shows strong the sun is.",
     "ja" : "\u65E5\u5DEE\u3057\u306E\u5F37\u3055\u3092\u793A\u3059"
   },
+  "Scope"       : 2,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -90,7 +92,9 @@
               "ja" : "\u65E5\u5149\u3078\u306E\u9732\u51FA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           }
@@ -130,7 +134,9 @@
               "ja" : "\u65E5\u5149\u3078\u306E\u9732\u51FA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 4.0,
             "y" : 4.0
           }
@@ -170,7 +176,9 @@
               "ja" : "\u65E5\u5149\u3078\u306E\u9732\u51FA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 6.0,
             "y" : 6.0
           }
@@ -201,6 +209,72 @@
   "min"                         : 0.0,
   "max"                         : 6.0,
   "_modifierValues"             : [
+    {
+      "source" : {
+        "key" : "OLD_Weather_1_Drizzle",
+        "type" : "CardData",
+        "CardType" : 5,
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
+        "name"     : {
+          "zh" : "\u6BDB\u6BDB\u96E8",
+          "en" : "Drizzle",
+          "ja" : "\u5C0F\u96E8"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : 2.0,
+        "y" : 2.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Weather_2_LightRain",
+        "type" : "CardData",
+        "CardType" : 5,
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
+        "name"     : {
+          "zh" : "\u5C0F\u96E8",
+          "en" : "Light Rain",
+          "ja" : "\u5F31\u96E8"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "OLD_Weather_2_LightSnow",
+        "type" : "CardData",
+        "CardType" : 5,
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
+        "name"     : {
+          "zh" : "\u5C0F\u96EA",
+          "en" : "Light Snow",
+          "ja" : "\u8EFD\u3044\u96EA"
+        }
+      },
+      "description" : {
+        "zh" : "\u88AB\u52A8\u6548\u679C",
+        "en" : "Passive Effect",
+        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
+      }
+    },
     {
       "source" : {
         "key" : "Weather_0_Clear",
@@ -247,14 +321,14 @@
     },
     {
       "source" : {
-        "key" : "Weather_1_Drizzle",
+        "key" : "Weather_1_DrizzleLightSnow",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_1_Drizzle__CardImage",
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
         "name"     : {
           "zh" : "\u6BDB\u6BDB\u96E8",
           "en" : "Drizzle",
-          "ja" : "\u5C0F\u96E8"
+          "ja" : "Drizzle"
         }
       },
       "description" : {
@@ -269,36 +343,14 @@
     },
     {
       "source" : {
-        "key" : "Weather_2_LightRain",
+        "key" : "Weather_2_LightRainLightSnow",
         "type" : "CardData",
         "CardType" : 5,
-        "icon"     : "CardData__Weather_1_Drizzle__CardImage",
+        "icon"     : "CardData__OLD_Weather_1_Drizzle__CardImage",
         "name"     : {
           "zh" : "\u5C0F\u96E8",
           "en" : "Light Rain",
-          "ja" : "\u5F31\u96E8"
-        }
-      },
-      "description" : {
-        "zh" : "\u88AB\u52A8\u6548\u679C",
-        "en" : "Passive Effect",
-        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C"
-      },
-      "value"       : {
-        "x" : 1.0,
-        "y" : 1.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "Weather_2_LightSnow",
-        "type" : "CardData",
-        "CardType" : 5,
-        "icon"     : "CardData__Weather_1_Drizzle__CardImage",
-        "name"     : {
-          "zh" : "\u5C0F\u96EA",
-          "en" : "Light Snow",
-          "ja" : "\u8EFD\u3044\u96EA"
+          "ja" : "Light Rain"
         }
       },
       "description" : {
@@ -480,7 +532,7 @@
         "key" : "LeavesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryLeaves__OverrideIllustration",
         "name"     : {
           "zh" : "\u67AF\u53F6",
           "en" : "Dry Leaves",
@@ -502,7 +554,7 @@
         "key" : "MossDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82D4\u85D3",
           "en" : "Dry Moss",
@@ -524,7 +576,7 @@
         "key" : "NeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -546,7 +598,7 @@
         "key" : "TricksterFluff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TricksterFluff__CardImage",
+        "icon"     : "GuideEntry__GE_TricksterFluff__OverrideIllustration",
         "name"     : {
           "zh" : "\u8BE1\u672F\u7ED2\u6BDB",
           "en" : "Trickster Fluff",
@@ -590,7 +642,7 @@
         "key" : "PineRoots",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__PineRoots__CardImage",
+        "icon"     : "GuideEntry__GE_PineRoots__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811\u6839",
           "en" : "Pine Roots",

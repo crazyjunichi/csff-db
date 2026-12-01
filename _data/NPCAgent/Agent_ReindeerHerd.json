@@ -1,0 +1,4893 @@
+
+{
+  "AgentName" : {
+    "zh" : "\u9A6F\u9E7F\u7FA4",
+    "en" : "Reindeer Herd",
+    "ja" : "Reindeer Herd"
+  },
+  "AgentDescription" : {
+    "zh" : "A small herd of reindeer.",
+    "en" : "A small herd of reindeer.",
+    "ja" : "A small herd of reindeer."
+  },
+  "AgentImage"       : {
+    "FileName" : "NPCAgent__Agent_ReindeerHerd__AgentImage"
+  },
+  "WeightCategory"   : {
+    "key" : "Medium",
+    "type" : "AgentWeightCategory",
+    "name" : {
+      "zh" : "\u4E0D\u8F7B\u4E0D\u91CD\u7684",
+      "en" : "Medium",
+      "ja" : "\u666E\u901A"
+    }
+  },
+  "AgentTags"        : [
+    {
+      "key" : "AgentTag_WolfPackPrey",
+      "type" : "NPCTag",
+      "name" : {
+        "zh" : "\u72FC\u7FA4\u730E\u7269",
+        "en" : "AgentTag_WolfPackPrey",
+        "ja" : "AgentTag_WolfPackPrey"
+      }
+    },
+    {
+      "key" : "AgentTag_WolfPackSafePrey",
+      "type" : "NPCTag",
+      "name" : {
+        "zh" : "\u72FC\u7FA4\u5B89\u5168\u730E\u7269",
+        "en" : "AgentTag_WolfPackSafePrey",
+        "ja" : "AgentTag_WolfPackSafePrey"
+      }
+    }
+  ],
+  "Interactions"     : [
+    {
+      "ButtonName" : {
+        "zh" : "Approach",
+        "en" : "Approach",
+        "ja" : "Approach"
+      },
+      "ButtonType" : 0,
+      "Dialog"     : {
+        "key" : "Dialogue_AgentReindeerHerd",
+        "type" : "DialogScene",
+        "firstLine" : {
+          "zh" : "You approach the Reindeer Herd. ",
+          "en" : "You approach the Reindeer Herd. ",
+          "ja" : "You approach the Reindeer Herd. "
+        }
+      },
+      "DroppedEncounter" : {
+        "key" : "Combat_EncounterWolfPack",
+        "type" : "Encounter",
+        "icon" : "NPCAgent__Agent_WolfPack__AgentImage",
+        "name" : {
+          "zh" : "\u72FC\u7FA4",
+          "en" : "Wolf Pack",
+          "ja" : "\u72FC\u306E\u7FA4\u308C"
+        }
+      }
+    }
+  ],
+  "DefaultTracks"    : {
+    "Active" : true,
+    "TrackLifetime" : {
+      "m_X" : 32,
+      "m_Y" : 32
+    },
+    "OverrideDefaultTracksCard" : {
+      "key" : "DefaultTracksCard",
+      "type" : "CardData",
+      "CardType" : 2,
+      "icon"     : "CardData__BeastTracksCardInvisible__CardImage",
+      "name"     : {
+        "zh" : "\u6709\u8E2A\u8FF9\uFF01",
+        "en" : "Tracks!",
+        "ja" : "\u8DB3\u8DE1\uFF01"
+      }
+    },
+    "TracksDirection"           : 0,
+    "OverrideTrackDurabilities" : 0,
+    "NPCStatsToTrackDurabilities" : [
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentBlood",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u8840\u91CF",
+            "en" : "AgentBlood",
+            "ja" : "AgentBlood"
+          }
+        },
+        "OutputDurability"   : 32,
+        "Value"              : {
+          "Active" : true,
+          "InputValueRange" : {
+            "x" : 0.0,
+            "y" : 1000.0
+          },
+          "OutputValueRange" : {
+            "x" : 100.0,
+            "y" : 100.0
+          },
+          "WhenOutOfRange"   : 0,
+          "OutOfRangeCustomValue" : 0.0
+        }
+      }
+    ]
+  },
+  "AmbientSoundRealRange" : 0.0,
+  "AmbientSoundNodesRange" : 0,
+  "AmbientSounds"          : [
+    {
+      "DontPlayWhenInCombat" : true,
+      "AddedRealRange"       : 0.0,
+      "AddedNodesRange"      : 0,
+      "InternalName"         : "ReindeerHerd"
+    }
+  ],
+  "AgentStats"             : [
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u5237\u65B0\u5012\u8BA1\u65F6",
+          "en" : "Agent Respawn Counter - The default values probably do not need to be changed. Reduce Value to 0 by using Agent actions to enable spawning. Reset the value to max value when Agent is killed. ",
+          "ja" : "Agent Respawn Counter - The default values probably do not need to be changed. Reduce Value to 0 by using Agent actions to enable spawning. Reset the value to max value when Agent is killed. "
+        },
+        "DefaultStartingValue" : 0.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 2880.0
+        },
+        "DefaultRate"          : 0.0,
+        "DefaultMinMaxRate"    : {
+          "x" : -10000.0,
+          "y" : 10000.0
+        },
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentRespawnCounter",
+        "zh"                      : "\u5237\u65B0\u5012\u8BA1\u65F6",
+        "en"                      : "AgentRespawnCounter",
+        "ja"                      : "AgentRespawnCounter"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 2880.0,
+        "FloatValue" : 0.0
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 0.0,
+        "FloatValue" : -10.0
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u5B58\u5728",
+          "en" : "1 if Agent is in the World. 0 if not. Used not to spawn additional Agents until the previous one perishes. Change to 0 in Encounter when animal is killed. Change to 1 in Agent Action when it is spawned. ",
+          "ja" : "1 if Agent is in the World. 0 if not. Used not to spawn additional Agents until the previous one perishes. Change to 0 in Encounter when animal is killed. Change to 1 in Agent Action when it is spawned. "
+        },
+        "DefaultStartingValue" : 0.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 1.0
+        },
+        "DefaultRate"          : 0.0,
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentExists",
+        "zh"                      : "\u5B58\u5728",
+        "en"                      : "AgentExists",
+        "ja"                      : "AgentExists"
+      },
+      "OverrideMinMaxValue" : {
+        "MaxValue" : 10000.0,
+        "FloatValue" : -3520.0
+      },
+      "OverrideRate"        : {
+        "FloatValue" : 1.0
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u8840\u91CF",
+          "en" : "Agent Stamina",
+          "ja" : "Agent Stamina"
+        },
+        "DefaultStartingValue" : 100.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 10000.0
+        },
+        "DefaultRate"          : 0.0,
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentBlood",
+        "zh"                      : "\u8840\u91CF",
+        "en"                      : "AgentBlood",
+        "ja"                      : "AgentBlood"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 1000.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 1000.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : 0.17,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u996E\u6C34",
+          "en" : "Agent Hydration",
+          "ja" : "Agent Hydration"
+        },
+        "DefaultStartingValue" : 100.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 100.0
+        },
+        "DefaultRate"          : -1.0,
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentHydration",
+        "zh"                      : "\u996E\u6C34",
+        "en"                      : "AgentHydration",
+        "ja"                      : "AgentHydration"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 100.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 100.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : -1.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u9971\u98DF",
+          "en" : "Agent Satiation",
+          "ja" : "Agent Satiation"
+        },
+        "DefaultStartingValue" : 100.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 100.0
+        },
+        "DefaultRate"          : -1.0,
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentSatiation",
+        "zh"                      : "\u9971\u98DF",
+        "en"                      : "AgentSatiation",
+        "ja"                      : "AgentSatiation"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 100.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 100.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : -1.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u6E05\u9192",
+          "en" : "Agent Satiation",
+          "ja" : "Agent Satiation"
+        },
+        "DefaultStartingValue" : 100.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 100.0
+        },
+        "DefaultRate"          : -1.0,
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentWakefulness",
+        "zh"                      : "\u6E05\u9192",
+        "en"                      : "AgentWakefulness",
+        "ja"                      : "AgentWakefulness"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 100.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 100.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : -1.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u6597\u5FD7",
+          "en" : "Agent Morale",
+          "ja" : "Agent Morale"
+        },
+        "DefaultStartingValue" : 100.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 10000.0
+        },
+        "DefaultRate"          : 1.0,
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentMorale",
+        "zh"                      : "\u6597\u5FD7",
+        "en"                      : "AgentMorale",
+        "ja"                      : "AgentMorale"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 100.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 100.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : 10.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u8010\u529B",
+          "en" : "Agent Stamina",
+          "ja" : "Agent Stamina"
+        },
+        "DefaultStartingValue" : 100.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 10000.0
+        },
+        "DefaultRate"          : -1.0,
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentStamina",
+        "zh"                      : "\u8010\u529B",
+        "en"                      : "AgentStamina",
+        "ja"                      : "AgentStamina"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 100.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 100.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u6570\u91CF",
+          "en" : "Agent Special2",
+          "ja" : "Agent Special2"
+        },
+        "DefaultStartingValue" : 0.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 1.0
+        },
+        "DefaultRate"          : -1.0,
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentSpecial2",
+        "zh"                      : "\u6570\u91CF",
+        "en"                      : "AgentSpecial2",
+        "ja"                      : "AgentSpecial2"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 10.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u6BD2\u6297",
+          "en" : "Agent Special1",
+          "ja" : "Agent Special1"
+        },
+        "DefaultStartingValue" : 0.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 1.0
+        },
+        "DefaultRate"          : -1.0,
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentPoisonResistance",
+        "zh"                      : "\u6BD2\u6297",
+        "en"                      : "AgentPoisonResistance",
+        "ja"                      : "AgentPoisonResistance"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 384.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 384.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : 0.4,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u9677\u9631\u7C7B\u578B",
+          "en" : "Agent Trap Type, Deadfall = 10, Snare = 20, PitTrap = 30, LogTrap = 40",
+          "ja" : "Agent Trap Type, Deadfall = 10, Snare = 20, PitTrap = 30, LogTrap = 40"
+        },
+        "DefaultStartingValue" : 0.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 100.0
+        },
+        "DefaultRate"          : 0.0,
+        "DefaultMinMaxRate"    : {
+          "x" : -10000.0,
+          "y" : 10000.0
+        },
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentTrapType",
+        "zh"                      : "\u9677\u9631\u7C7B\u578B",
+        "en"                      : "AgentTrapType",
+        "ja"                      : "AgentTrapType"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 100.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u9677\u9631\u6280\u5DE7",
+          "en" : "Agent Cunning Value, use to calculate the % catch reduction for traps. ",
+          "ja" : "Agent Cunning Value, use to calculate the % catch reduction for traps. "
+        },
+        "DefaultStartingValue" : 0.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 100.0
+        },
+        "DefaultRate"          : 0.0,
+        "DefaultMinMaxRate"    : {
+          "x" : -10000.0,
+          "y" : 10000.0
+        },
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentTrapCunning",
+        "zh"                      : "\u9677\u9631\u6280\u5DE7",
+        "en"                      : "AgentTrapCunning",
+        "ja"                      : "AgentTrapCunning"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 25.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 25.0,
+        "FloatValue" : 25.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u5957\u7D22\u9677\u9631\u6280\u5DE7",
+          "en" : "Agent Cunning Value bonus for Snares, use to calculate the % catch reduction for traps. ",
+          "ja" : "Agent Cunning Value bonus for Snares, use to calculate the % catch reduction for traps. "
+        },
+        "DefaultStartingValue" : 0.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 10000.0
+        },
+        "DefaultRate"          : 0.0,
+        "DefaultMinMaxRate"    : {
+          "x" : -10000.0,
+          "y" : 10000.0
+        },
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentTrapCunningSnare",
+        "zh"                      : "\u5957\u7D22\u9677\u9631\u6280\u5DE7",
+        "en"                      : "AgentTrapCunningSnare",
+        "ja"                      : "AgentTrapCunningSnare"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 10000.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 10000.0,
+        "FloatValue" : 10000.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u9677\u5751\u6280\u5DE7",
+          "en" : "Agent Cunning Value bonus for Pit Traps, use to calculate the % catch reduction for traps. ",
+          "ja" : "Agent Cunning Value bonus for Pit Traps, use to calculate the % catch reduction for traps. "
+        },
+        "DefaultStartingValue" : 0.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 10000.0
+        },
+        "DefaultRate"          : 0.0,
+        "DefaultMinMaxRate"    : {
+          "x" : -10000.0,
+          "y" : 10000.0
+        },
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentTrapCunningPitTrap",
+        "zh"                      : "\u9677\u5751\u6280\u5DE7",
+        "en"                      : "AgentTrapCunningPitTrap",
+        "ja"                      : "AgentTrapCunningPitTrap"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 0.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u539F\u6728\u9677\u9631\u6280\u5DE7",
+          "en" : "Agent Cunning Value bonus for Log Traps, use to calculate the % catch reduction for traps. ",
+          "ja" : "Agent Cunning Value bonus for Log Traps, use to calculate the % catch reduction for traps. "
+        },
+        "DefaultStartingValue" : 0.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 10000.0
+        },
+        "DefaultRate"          : 0.0,
+        "DefaultMinMaxRate"    : {
+          "x" : -10000.0,
+          "y" : 10000.0
+        },
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentTrapCunningLogTrap",
+        "zh"                      : "\u539F\u6728\u9677\u9631\u6280\u5DE7",
+        "en"                      : "AgentTrapCunningLogTrap",
+        "ja"                      : "AgentTrapCunningLogTrap"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 0.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    },
+    {
+      "ModelStat" : {
+        "GameName" : {
+          "zh" : "\u843D\u77F3\u9677\u9631\u6280\u5DE7",
+          "en" : "Agent Cunning Value bonus for Deadfall traps, use to calculate the % catch reduction for traps. ",
+          "ja" : "Agent Cunning Value bonus for Deadfall traps, use to calculate the % catch reduction for traps. "
+        },
+        "DefaultStartingValue" : 0.0,
+        "DefaultMinMaxValue"   : {
+          "x" : 0.0,
+          "y" : 10000.0
+        },
+        "DefaultRate"          : 0.0,
+        "DefaultMinMaxRate"    : {
+          "x" : -10000.0,
+          "y" : 10000.0
+        },
+        "HidingOptions"        : 0,
+        "TextDisplay"          : 0,
+        "NumberPrecision"      : 0,
+        "NoveltyCooldownDuration" : 0,
+        "StalenessMultiplier"     : 0.0,
+        "MaxStalenessStack"       : 0,
+        "key"                     : "AgentTrapCunningDeadfall",
+        "zh"                      : "\u843D\u77F3\u9677\u9631\u6280\u5DE7",
+        "en"                      : "AgentTrapCunningDeadfall",
+        "ja"                      : "AgentTrapCunningDeadfall"
+      },
+      "OverrideStartingValue" : {
+        "FloatValue" : 10000.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxValue"   : {
+        "MaxValue" : 10000.0,
+        "FloatValue" : 10000.0,
+        "Active"     : true
+      },
+      "OverrideRate"          : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "OverrideMinMaxRate"    : {
+        "MaxValue" : 10.0,
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "StatAddedPercentageToModifiersOverride" : 0,
+      "NPCStatAddedPercentageToModifiersOverride" : 0,
+      "StatusesOverride"                          : 0
+    }
+  ],
+  "AgentActions"           : [
+    {
+      "ActionID" : "If Agent Exist is 0 Go to Spirit World",
+      "ActionLocalizedName" : {
+        "zh" : "If Agent Exist is 0 Go to Spirit World",
+        "en" : "If Agent Exist is 0 Go to Spirit World",
+        "ja" : "If Agent Exist is 0 Go to Spirit World"
+      },
+      "RepeatOptions"       : 1,
+      "CannotPerformWhileDoingOtherAction" : true,
+      "Conditions"                         : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetAgent"        : {
+              "key" : "Agent_Doe",
+              "type" : "NPCAgent",
+              "icon" : "NPCAgent__Agent_Doe__AgentImage",
+              "name" : {
+                "zh" : "\u6BCD\u9E7F",
+                "en" : "Doe",
+                "ja" : "\u96CC\u9E7F"
+              }
+            },
+            "TargetStat"         : {
+              "key" : "AgentExists",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u5B58\u5728",
+                "en" : "AgentExists",
+                "ja" : "AgentExists"
+              }
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetAgent"        : {
+              "key" : "Agent_Doe",
+              "type" : "NPCAgent",
+              "icon" : "NPCAgent__Agent_Doe__AgentImage",
+              "name" : {
+                "zh" : "\u6BCD\u9E7F",
+                "en" : "Doe",
+                "ja" : "\u96CC\u9E7F"
+              }
+            },
+            "TargetStat"         : {
+              "key" : "AgentRespawnCounter",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u5237\u65B0\u5012\u8BA1\u65F6",
+                "en" : "AgentRespawnCounter",
+                "ja" : "AgentRespawnCounter"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 100.0,
+              "y" : 2880.0
+            }
+          }
+        ]
+      },
+      "StatModifications"                  : [
+        {
+          "Stat" : {
+            "key" : "Agent_ReindeerHerdExists",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1.0,
+            "name" : {
+              "zh" : "Reindeer Herd Exists",
+              "en" : "Reindeer Herd Exists",
+              "ja" : "Reindeer Herd Exists"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "MoveToEnvironment"                  : {
+        "key" : "Env_SpiritWorld",
+        "type" : "CardData",
+        "CardType" : 4,
+        "name"     : {
+          "zh" : "SpiritWorld",
+          "en" : "SpiritWorld",
+          "ja" : "SpiritWorld"
+        }
+      },
+      "MoveTiming"                         : 1
+    },
+    {
+      "ActionID" : "Spawn into the World_1",
+      "ActionLocalizedName" : {
+        "zh" : "Spawn into the World_1",
+        "en" : "Spawn into the World_1",
+        "ja" : "Spawn into the World_1"
+      },
+      "RepeatOptions"       : 2,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetAgent"        : {
+              "key" : "Agent_Wolf",
+              "type" : "NPCAgent",
+              "icon" : "NPCAgent__Agent_Wolf__AgentImage",
+              "name" : {
+                "zh" : "\u72FC",
+                "en" : "Wolf",
+                "ja" : "\u72FC"
+              }
+            },
+            "TargetStat"         : {
+              "key" : "AgentRespawnCounter",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u5237\u65B0\u5012\u8BA1\u65F6",
+                "en" : "AgentRespawnCounter",
+                "ja" : "AgentRespawnCounter"
+              }
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetAgent"        : {
+              "key" : "Agent_Wolf",
+              "type" : "NPCAgent",
+              "icon" : "NPCAgent__Agent_Wolf__AgentImage",
+              "name" : {
+                "zh" : "\u72FC",
+                "en" : "Wolf",
+                "ja" : "\u72FC"
+              }
+            },
+            "TargetStat"         : {
+              "key" : "AgentExists",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u5B58\u5728",
+                "en" : "AgentExists",
+                "ja" : "AgentExists"
+              }
+            }
+          }
+        ]
+      },
+      "StatModifications"   : [
+        {
+          "Stat" : {
+            "key" : "Agent_ReindeerHerdExists",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1.0,
+            "name" : {
+              "zh" : "Reindeer Herd Exists",
+              "en" : "Reindeer Herd Exists",
+              "ja" : "Reindeer Herd Exists"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      ],
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentExists",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5B58\u5728",
+              "en" : "AgentExists",
+              "ja" : "AgentExists"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        },
+        {
+          "TargetStat" : {
+            "key" : "AgentHydration",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u996E\u6C34",
+              "en" : "AgentHydration",
+              "ja" : "AgentHydration"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 100.0,
+            "y" : 100.0
+          }
+        },
+        {
+          "TargetStat" : {
+            "key" : "AgentSatiation",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u9971\u98DF",
+              "en" : "AgentSatiation",
+              "ja" : "AgentSatiation"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 100.0,
+            "y" : 100.0
+          }
+        },
+        {
+          "TargetStat" : {
+            "key" : "AgentWakefulness",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6E05\u9192",
+              "en" : "AgentWakefulness",
+              "ja" : "AgentWakefulness"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 100.0,
+            "y" : 100.0
+          }
+        },
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 10.0,
+            "y" : 10.0
+          }
+        },
+        {
+          "TargetStat" : {
+            "key" : "AgentTrapType",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u9677\u9631\u7C7B\u578B",
+              "en" : "AgentTrapType",
+              "ja" : "AgentTrapType"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -100.0,
+            "y" : -100.0
+          }
+        }
+      ],
+      "MoveToEnvironment"    : {
+        "key" : "Env_Barren_MountainFields",
+        "type" : "CardData",
+        "CardType" : 4,
+        "name"     : {
+          "zh" : "\u9AD8\u5C71\u539F\u91CE",
+          "en" : "Mountain Fields",
+          "ja" : "Mountain Fields"
+        }
+      },
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Agent Exists Stat is 0 ( happens when trapped for example ) die, reset, do NOT drop Carcass and go to Spirit World",
+      "ActionLocalizedName" : {
+        "zh" : "If Agent Exists Stat is 0 ( happens when trapped for example ) die, reset, do NOT drop Carcass and go to Spirit World",
+        "en" : "If Agent Exists Stat is 0 ( happens when trapped for example ) die, reset, do NOT drop Carcass and go to Spirit World",
+        "ja" : "If Agent Exists Stat is 0 ( happens when trapped for example ) die, reset, do NOT drop Carcass and go to Spirit World"
+      },
+      "RepeatOptions"       : 2,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredStatValues" : [
+          {
+            "Stat" : {
+              "key" : "Agent_ReindeerHerdExists",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 1.0,
+              "name" : {
+                "zh" : "Reindeer Herd Exists",
+                "en" : "Reindeer Herd Exists",
+                "ja" : "Reindeer Herd Exists"
+              }
+            }
+          }
+        ],
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetAgent"        : {
+              "key" : "Agent_Wolf",
+              "type" : "NPCAgent",
+              "icon" : "NPCAgent__Agent_Wolf__AgentImage",
+              "name" : {
+                "zh" : "\u72FC",
+                "en" : "Wolf",
+                "ja" : "\u72FC"
+              }
+            },
+            "TargetStat"         : {
+              "key" : "AgentExists",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u5B58\u5728",
+                "en" : "AgentExists",
+                "ja" : "AgentExists"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 1.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentRespawnCounter",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5237\u65B0\u5012\u8BA1\u65F6",
+              "en" : "AgentRespawnCounter",
+              "ja" : "AgentRespawnCounter"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 2880.0,
+            "y" : 2880.0
+          }
+        },
+        {
+          "TargetStat" : {
+            "key" : "AgentExists",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5B58\u5728",
+              "en" : "AgentExists",
+              "ja" : "AgentExists"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "MoveToEnvironment"    : {
+        "key" : "Env_SpiritWorld",
+        "type" : "CardData",
+        "CardType" : 4,
+        "name"     : {
+          "zh" : "SpiritWorld",
+          "en" : "SpiritWorld",
+          "ja" : "SpiritWorld"
+        }
+      },
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is 0 ( from Predator or Player ) die, reset, drop carcass, and go to Spirit World_1",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is 0 ( from Predator or Player ) die, reset, drop carcass, and go to Spirit World_1",
+        "en" : "If Blood is 0 ( from Predator or Player ) die, reset, drop carcass, and go to Spirit World_1",
+        "ja" : "If Blood is 0 ( from Predator or Player ) die, reset, drop carcass, and go to Spirit World_1"
+      },
+      "RepeatOptions"       : 1,
+      "CannotPerformWhileInCombat" : true,
+      "Conditions"                 : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetAgent"        : {
+              "key" : "Agent_Wolf",
+              "type" : "NPCAgent",
+              "icon" : "NPCAgent__Agent_Wolf__AgentImage",
+              "name" : {
+                "zh" : "\u72FC",
+                "en" : "Wolf",
+                "ja" : "\u72FC"
+              }
+            },
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 0.0,
+              "y" : 6.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetAgent"        : {
+              "key" : "Agent_Wolf",
+              "type" : "NPCAgent",
+              "icon" : "NPCAgent__Agent_Wolf__AgentImage",
+              "name" : {
+                "zh" : "\u72FC",
+                "en" : "Wolf",
+                "ja" : "\u72FC"
+              }
+            },
+            "TargetStat"         : {
+              "key" : "AgentExists",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u5B58\u5728",
+                "en" : "AgentExists",
+                "ja" : "AgentExists"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 1.0
+            }
+          }
+        ]
+      },
+      "StatModifications"          : [
+        {
+          "Stat" : {
+            "key" : "Pop_Reindeer",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+              "en" : "Population Reindeer",
+              "ja" : "Population Reindeer"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1000.0,
+            "y" : -1000.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Agent_ReindeerHerdExists",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1.0,
+            "name" : {
+              "zh" : "Reindeer Herd Exists",
+              "en" : "Reindeer Herd Exists",
+              "ja" : "Reindeer Herd Exists"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "NPCStatModifications"       : [
+        {
+          "TargetStat" : {
+            "key" : "AgentRespawnCounter",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5237\u65B0\u5012\u8BA1\u65F6",
+              "en" : "AgentRespawnCounter",
+              "ja" : "AgentRespawnCounter"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 2880.0,
+            "y" : 2880.0
+          }
+        },
+        {
+          "TargetStat" : {
+            "key" : "AgentExists",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5B58\u5728",
+              "en" : "AgentExists",
+              "ja" : "AgentExists"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"               : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "MoveToEnvironment"          : {
+        "key" : "Env_SpiritWorld",
+        "type" : "CardData",
+        "CardType" : 4,
+        "name"     : {
+          "zh" : "SpiritWorld",
+          "en" : "SpiritWorld",
+          "ja" : "SpiritWorld"
+        }
+      },
+      "MoveTiming"                 : 1
+    },
+    {
+      "ActionID" : "If Poison Resistance is 0 ( from Predator or Player ) die, reset, drop carcass, move to spirit world",
+      "ActionLocalizedName" : {
+        "zh" : "If Poison Resistance is 0 ( from Predator or Player ) die, reset, drop carcass, move to spirit world",
+        "en" : "If Poison Resistance is 0 ( from Predator or Player ) die, reset, drop carcass, move to spirit world",
+        "ja" : "If Poison Resistance is 0 ( from Predator or Player ) die, reset, drop carcass, move to spirit world"
+      },
+      "RepeatOptions"       : 2,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetAgent"        : {
+              "key" : "Agent_Wolf",
+              "type" : "NPCAgent",
+              "icon" : "NPCAgent__Agent_Wolf__AgentImage",
+              "name" : {
+                "zh" : "\u72FC",
+                "en" : "Wolf",
+                "ja" : "\u72FC"
+              }
+            },
+            "TargetStat"         : {
+              "key" : "AgentPoisonResistance",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6BD2\u6297",
+                "en" : "AgentPoisonResistance",
+                "ja" : "AgentPoisonResistance"
+              }
+            }
+          }
+        ]
+      },
+      "StatModifications"   : [
+        {
+          "Stat" : {
+            "key" : "Pop_Reindeer",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+              "en" : "Population Reindeer",
+              "ja" : "Population Reindeer"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1000.0,
+            "y" : -1000.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "Agent_ReindeerHerdExists",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 1.0,
+            "name" : {
+              "zh" : "Reindeer Herd Exists",
+              "en" : "Reindeer Herd Exists",
+              "ja" : "Reindeer Herd Exists"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentRespawnCounter",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5237\u65B0\u5012\u8BA1\u65F6",
+              "en" : "AgentRespawnCounter",
+              "ja" : "AgentRespawnCounter"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 2880.0,
+            "y" : 2880.0
+          }
+        },
+        {
+          "TargetStat" : {
+            "key" : "AgentExists",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5B58\u5728",
+              "en" : "AgentExists",
+              "ja" : "AgentExists"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "MoveToEnvironment"    : {
+        "key" : "Env_SpiritWorld",
+        "type" : "CardData",
+        "CardType" : 4,
+        "name"     : {
+          "zh" : "SpiritWorld",
+          "en" : "SpiritWorld",
+          "ja" : "SpiritWorld"
+        }
+      },
+      "MoveTiming"           : 1
+    },
+    {
+      "ActionID" : "Very large Population_1",
+      "ActionLocalizedName" : {
+        "zh" : "Very large Population",
+        "en" : "Very large Population",
+        "ja" : "Very large Population"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredStatValues" : [
+          {
+            "Stat" : {
+              "key" : "Pop_Reindeer",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 15000.0,
+              "name" : {
+                "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+                "en" : "Population Reindeer",
+                "ja" : "Population Reindeer"
+              }
+            },
+            "TriggerRange" : {
+              "x" : 10001.0,
+              "y" : 100000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentRespawnCounter",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5237\u65B0\u5012\u8BA1\u65F6",
+              "en" : "AgentRespawnCounter",
+              "ja" : "AgentRespawnCounter"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.67,
+            "y" : -1.67
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "Large Population_1",
+      "ActionLocalizedName" : {
+        "zh" : "Large Population",
+        "en" : "Large Population",
+        "ja" : "Large Population"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredStatValues" : [
+          {
+            "Stat" : {
+              "key" : "Pop_Reindeer",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 15000.0,
+              "name" : {
+                "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+                "en" : "Population Reindeer",
+                "ja" : "Population Reindeer"
+              }
+            },
+            "TriggerRange" : {
+              "x" : 6001.0,
+              "y" : 10000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentRespawnCounter",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5237\u65B0\u5012\u8BA1\u65F6",
+              "en" : "AgentRespawnCounter",
+              "ja" : "AgentRespawnCounter"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.25,
+            "y" : -1.25
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "Medium Population_1",
+      "ActionLocalizedName" : {
+        "zh" : "Medium Population",
+        "en" : "Medium Population",
+        "ja" : "Medium Population"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredStatValues" : [
+          {
+            "Stat" : {
+              "key" : "Pop_Reindeer",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 15000.0,
+              "name" : {
+                "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+                "en" : "Population Reindeer",
+                "ja" : "Population Reindeer"
+              }
+            },
+            "TriggerRange" : {
+              "x" : 3001.0,
+              "y" : 6000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentRespawnCounter",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5237\u65B0\u5012\u8BA1\u65F6",
+              "en" : "AgentRespawnCounter",
+              "ja" : "AgentRespawnCounter"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -0.83,
+            "y" : -0.83
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "Small Population_1",
+      "ActionLocalizedName" : {
+        "zh" : "Small Population",
+        "en" : "Small Population",
+        "ja" : "Small Population"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredStatValues" : [
+          {
+            "Stat" : {
+              "key" : "Pop_Reindeer",
+              "type" : "GameStat",
+              "min"  : 0.0,
+              "max"  : 15000.0,
+              "name" : {
+                "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+                "en" : "Population Reindeer",
+                "ja" : "Population Reindeer"
+              }
+            },
+            "TriggerRange" : {
+              "x" : 2000.0,
+              "y" : 3000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentRespawnCounter",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5237\u65B0\u5012\u8BA1\u65F6",
+              "en" : "AgentRespawnCounter",
+              "ja" : "AgentRespawnCounter"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -0.42,
+            "y" : -0.42
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "Interact with a Trap",
+      "ActionLocalizedName" : {
+        "zh" : "Interact with a Trap",
+        "en" : "Interact with a Trap",
+        "ja" : "Interact with a Trap"
+      },
+      "RepeatOptions"       : 3,
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 10,
+          "NPCStatsDropChanceModifiers" : [
+            {
+              "Stat" : {
+                "key" : "AgentTrapType",
+                "type" : "NPCStat",
+                "name" : {
+                  "zh" : "\u9677\u9631\u7C7B\u578B",
+                  "en" : "AgentTrapType",
+                  "ja" : "AgentTrapType"
+                }
+              },
+              "UseAssociatedAgent" : true,
+              "StatRange"          : {
+                "x" : 40.0,
+                "y" : 40.0
+              },
+              "InterpWeightRange"  : {
+                "m_X" : -10,
+                "m_Y" : -10
+              },
+              "WhenOutOfRange"     : 0
+            }
+          ],
+          "DroppedCards"                : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCalfCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCalfCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+                  "en" : "Reindeer Calf Carcass",
+                  "ja" : "Reindeer Calf Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ],
+          "StatModifications"           : [
+            {
+              "Stat" : {
+                "key" : "Pop_Reindeer",
+                "type" : "GameStat",
+                "min"  : 0.0,
+                "max"  : 15000.0,
+                "name" : {
+                  "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+                  "en" : "Population Reindeer",
+                  "ja" : "Population Reindeer"
+                }
+              },
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
+                "x" : -1000.0,
+                "y" : -1000.0
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "11",
+          "CollectionWeight" : 60,
+          "NPCStatsDropChanceModifiers" : [
+            {
+              "Stat" : {
+                "key" : "AgentTrapType",
+                "type" : "NPCStat",
+                "name" : {
+                  "zh" : "\u9677\u9631\u7C7B\u578B",
+                  "en" : "AgentTrapType",
+                  "ja" : "AgentTrapType"
+                }
+              },
+              "UseAssociatedAgent" : true,
+              "StatRange"          : {
+                "x" : 40.0,
+                "y" : 40.0
+              },
+              "InterpWeightRange"  : {
+                "m_X" : -60,
+                "m_Y" : -60
+              },
+              "WhenOutOfRange"     : 0
+            }
+          ],
+          "DroppedCards"                : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ],
+          "StatModifications"           : [
+            {
+              "Stat" : {
+                "key" : "Pop_Reindeer",
+                "type" : "GameStat",
+                "min"  : 0.0,
+                "max"  : 15000.0,
+                "name" : {
+                  "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+                  "en" : "Population Reindeer",
+                  "ja" : "Population Reindeer"
+                }
+              },
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
+                "x" : -1000.0,
+                "y" : -1000.0
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "12",
+          "CollectionWeight" : 30,
+          "NPCStatsDropChanceModifiers" : [
+            {
+              "Stat" : {
+                "key" : "AgentTrapType",
+                "type" : "NPCStat",
+                "name" : {
+                  "zh" : "\u9677\u9631\u7C7B\u578B",
+                  "en" : "AgentTrapType",
+                  "ja" : "AgentTrapType"
+                }
+              },
+              "UseAssociatedAgent" : true,
+              "StatRange"          : {
+                "x" : 40.0,
+                "y" : 40.0
+              },
+              "InterpWeightRange"  : {
+                "m_X" : -30,
+                "m_Y" : -30
+              },
+              "WhenOutOfRange"     : 0
+            }
+          ],
+          "DroppedCards"                : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ],
+          "StatModifications"           : [
+            {
+              "Stat" : {
+                "key" : "Pop_Reindeer",
+                "type" : "GameStat",
+                "min"  : 0.0,
+                "max"  : 15000.0,
+                "name" : {
+                  "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+                  "en" : "Population Reindeer",
+                  "ja" : "Population Reindeer"
+                }
+              },
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
+                "x" : -1000.0,
+                "y" : -1000.0
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 0,
+          "NPCStatsDropChanceModifiers" : [
+            {
+              "Stat" : {
+                "key" : "AgentTrapType",
+                "type" : "NPCStat",
+                "name" : {
+                  "zh" : "\u9677\u9631\u7C7B\u578B",
+                  "en" : "AgentTrapType",
+                  "ja" : "AgentTrapType"
+                }
+              },
+              "UseAssociatedAgent" : true,
+              "StatRange"          : {
+                "x" : 40.0,
+                "y" : 40.0
+              },
+              "InterpWeightRange"  : {
+                "m_X" : 30,
+                "m_Y" : 30
+              },
+              "WhenOutOfRange"     : 0
+            }
+          ],
+          "DroppedCards"                : [
+            {
+              "DroppedCard" : {
+                "key" : "ReindeerTiedMale",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u88AB\u62F4\u4F4F\u7684\u516C\u9A6F\u9E7F",
+                  "en" : "Tied up Reindeer Bull",
+                  "ja" : "Tied up Reindeer Bull"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ],
+          "StatModifications"           : [
+            {
+              "Stat" : {
+                "key" : "Pop_Reindeer",
+                "type" : "GameStat",
+                "min"  : 0.0,
+                "max"  : 15000.0,
+                "name" : {
+                  "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+                  "en" : "Population Reindeer",
+                  "ja" : "Population Reindeer"
+                }
+              },
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
+                "x" : -1000.0,
+                "y" : -1000.0
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "3",
+          "CollectionWeight" : 0,
+          "NPCStatsDropChanceModifiers" : [
+            {
+              "Stat" : {
+                "key" : "AgentTrapType",
+                "type" : "NPCStat",
+                "name" : {
+                  "zh" : "\u9677\u9631\u7C7B\u578B",
+                  "en" : "AgentTrapType",
+                  "ja" : "AgentTrapType"
+                }
+              },
+              "UseAssociatedAgent" : true,
+              "StatRange"          : {
+                "x" : 40.0,
+                "y" : 40.0
+              },
+              "InterpWeightRange"  : {
+                "m_X" : 60,
+                "m_Y" : 60
+              },
+              "WhenOutOfRange"     : 0
+            }
+          ],
+          "DroppedCards"                : [
+            {
+              "DroppedCard" : {
+                "key" : "ReindeerTiedFemale",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u88AB\u62F4\u4F4F\u7684\u6BCD\u9A6F\u9E7F",
+                  "en" : "Tied up Reindeer Cow",
+                  "ja" : "Tied up Reindeer Cow"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ],
+          "StatModifications"           : [
+            {
+              "Stat" : {
+                "key" : "Pop_Reindeer",
+                "type" : "GameStat",
+                "min"  : 0.0,
+                "max"  : 15000.0,
+                "name" : {
+                  "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+                  "en" : "Population Reindeer",
+                  "ja" : "Population Reindeer"
+                }
+              },
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
+                "x" : -1000.0,
+                "y" : -1000.0
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "4",
+          "CollectionWeight" : 0,
+          "NPCStatsDropChanceModifiers" : [
+            {
+              "Stat" : {
+                "key" : "AgentTrapType",
+                "type" : "NPCStat",
+                "name" : {
+                  "zh" : "\u9677\u9631\u7C7B\u578B",
+                  "en" : "AgentTrapType",
+                  "ja" : "AgentTrapType"
+                }
+              },
+              "UseAssociatedAgent" : true,
+              "StatRange"          : {
+                "x" : 40.0,
+                "y" : 40.0
+              },
+              "InterpWeightRange"  : {
+                "m_X" : 10,
+                "m_Y" : 10
+              },
+              "WhenOutOfRange"     : 0
+            }
+          ],
+          "DroppedCards"                : [
+            {
+              "DroppedCard" : {
+                "key" : "ReindeerTiedCalf",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCalfCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u88AB\u62F4\u4F4F\u7684\u9A6F\u9E7F\u5E7C\u5D3D",
+                  "en" : "Tied up Reindeer Calf",
+                  "ja" : "Tied up Reindeer Calf"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ],
+          "StatModifications"           : [
+            {
+              "Stat" : {
+                "key" : "Pop_Reindeer",
+                "type" : "GameStat",
+                "min"  : 0.0,
+                "max"  : 15000.0,
+                "name" : {
+                  "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+                  "en" : "Population Reindeer",
+                  "ja" : "Population Reindeer"
+                }
+              },
+              "TargetMode" : 0,
+              "AdjacentDirections" : 0,
+              "ValueModifier"      : {
+                "x" : -1000.0,
+                "y" : -1000.0
+              }
+            }
+          ]
+        }
+      ],
+      "DropCardsInTriggerContainer" : true,
+      "MoveTiming"                  : 1
+    },
+    {
+      "ActionID" : "Reset Agent Trap Type",
+      "ActionLocalizedName" : {
+        "zh" : "Reset Agent Trap Type",
+        "en" : "Reset Agent Trap Type",
+        "ja" : "Reset Agent Trap Type"
+      },
+      "RepeatOptions"       : 1,
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentTrapType",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u9677\u9631\u7C7B\u578B",
+              "en" : "AgentTrapType",
+              "ja" : "AgentTrapType"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -100.0,
+            "y" : -100.0
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "Reset if Reindeer Count is 0",
+      "ActionLocalizedName" : {
+        "zh" : "Reset if Reindeer Count is 0",
+        "en" : "Reset if Reindeer Count is 0",
+        "ja" : "Reset if Reindeer Count is 0"
+      },
+      "RepeatOptions"       : 1,
+      "CanBePerformedDuringTriggeredActions" : [
+        "Interact with a Trap"
+      ],
+      "Conditions"                           : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            }
+          }
+        ]
+      },
+      "NPCStatModifications"                 : [
+        {
+          "TargetStat" : {
+            "key" : "AgentRespawnCounter",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5237\u65B0\u5012\u8BA1\u65F6",
+              "en" : "AgentRespawnCounter",
+              "ja" : "AgentRespawnCounter"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 2880.0,
+            "y" : 2880.0
+          }
+        },
+        {
+          "TargetStat" : {
+            "key" : "AgentExists",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u5B58\u5728",
+              "en" : "AgentExists",
+              "ja" : "AgentExists"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"                         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 100,
+          "DroppedCards"     : [
+            {
+              "Quantity" : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "DropCardsInTriggerContainer"          : true,
+      "MoveToEnvironment"                    : {
+        "key" : "Env_SpiritWorld",
+        "type" : "CardData",
+        "CardType" : 4,
+        "name"     : {
+          "zh" : "SpiritWorld",
+          "en" : "SpiritWorld",
+          "ja" : "SpiritWorld"
+        }
+      },
+      "MoveTiming"                           : 1
+    },
+    {
+      "ActionID" : "If Blood is Bellow 900 and Reindeer Count is 10 drop Carcass and Reduce Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Bellow 900 and Reindeer Count is 10 drop Carcass and Reduce Reindeer Count",
+        "en" : "If Blood is Bellow 900 and Reindeer Count is 10 drop Carcass and Reduce Reindeer Count",
+        "ja" : "If Blood is Bellow 900 and Reindeer Count is 10 drop Carcass and Reduce Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 10.0,
+              "y" : 10.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 900.0
+            }
+          }
+        ]
+      },
+      "StatModifications"   : [
+        {
+          "Stat" : {
+            "key" : "Pop_Reindeer",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+              "en" : "Population Reindeer",
+              "ja" : "Population Reindeer"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1000.0,
+            "y" : -1000.0
+          }
+        }
+      ],
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Bellow 800 and Reindeer Count is 9 drop Carcass and Reduce Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Bellow 800 and Reindeer Count is 9 drop Carcass and Reduce Reindeer Count",
+        "en" : "If Blood is Bellow 800 and Reindeer Count is 9 drop Carcass and Reduce Reindeer Count",
+        "ja" : "If Blood is Bellow 800 and Reindeer Count is 9 drop Carcass and Reduce Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 9.0,
+              "y" : 9.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 800.0
+            }
+          }
+        ]
+      },
+      "StatModifications"   : [
+        {
+          "Stat" : {
+            "key" : "Pop_Reindeer",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+              "en" : "Population Reindeer",
+              "ja" : "Population Reindeer"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1000.0,
+            "y" : -1000.0
+          }
+        }
+      ],
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Bellow 700 and Reindeer Count is 8 drop Carcass and Reduce Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Bellow 700 and Reindeer Count is 8 drop Carcass and Reduce Reindeer Count",
+        "en" : "If Blood is Bellow 700 and Reindeer Count is 8 drop Carcass and Reduce Reindeer Count",
+        "ja" : "If Blood is Bellow 700 and Reindeer Count is 8 drop Carcass and Reduce Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 8.0,
+              "y" : 8.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 700.0
+            }
+          }
+        ]
+      },
+      "StatModifications"   : [
+        {
+          "Stat" : {
+            "key" : "Pop_Reindeer",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+              "en" : "Population Reindeer",
+              "ja" : "Population Reindeer"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1000.0,
+            "y" : -1000.0
+          }
+        }
+      ],
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Bellow 600 and Reindeer Count is 7 drop Carcass and Reduce Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Bellow 600 and Reindeer Count is 7 drop Carcass and Reduce Reindeer Count",
+        "en" : "If Blood is Bellow 600 and Reindeer Count is 7 drop Carcass and Reduce Reindeer Count",
+        "ja" : "If Blood is Bellow 600 and Reindeer Count is 7 drop Carcass and Reduce Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 7.0,
+              "y" : 7.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 600.0
+            }
+          }
+        ]
+      },
+      "StatModifications"   : [
+        {
+          "Stat" : {
+            "key" : "Pop_Reindeer",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+              "en" : "Population Reindeer",
+              "ja" : "Population Reindeer"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1000.0,
+            "y" : -1000.0
+          }
+        }
+      ],
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Bellow 500 and Reindeer Count is 6 drop Carcass and Reduce Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Bellow 500 and Reindeer Count is 6 drop Carcass and Reduce Reindeer Count",
+        "en" : "If Blood is Bellow 500 and Reindeer Count is 6 drop Carcass and Reduce Reindeer Count",
+        "ja" : "If Blood is Bellow 500 and Reindeer Count is 6 drop Carcass and Reduce Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 6.0,
+              "y" : 6.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 500.0
+            }
+          }
+        ]
+      },
+      "StatModifications"   : [
+        {
+          "Stat" : {
+            "key" : "Pop_Reindeer",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+              "en" : "Population Reindeer",
+              "ja" : "Population Reindeer"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1000.0,
+            "y" : -1000.0
+          }
+        }
+      ],
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Bellow 400 and Reindeer Count is 5 drop Carcass and Reduce Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Bellow 400 and Reindeer Count is 5 drop Carcass and Reduce Reindeer Count",
+        "en" : "If Blood is Bellow 400 and Reindeer Count is 5 drop Carcass and Reduce Reindeer Count",
+        "ja" : "If Blood is Bellow 400 and Reindeer Count is 5 drop Carcass and Reduce Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 5.0,
+              "y" : 5.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 400.0
+            }
+          }
+        ]
+      },
+      "StatModifications"   : [
+        {
+          "Stat" : {
+            "key" : "Pop_Reindeer",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+              "en" : "Population Reindeer",
+              "ja" : "Population Reindeer"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1000.0,
+            "y" : -1000.0
+          }
+        }
+      ],
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Bellow 300 and Reindeer Count is 4 drop Carcass and Reduce Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Bellow 300 and Reindeer Count is 4 drop Carcass and Reduce Reindeer Count",
+        "en" : "If Blood is Bellow 300 and Reindeer Count is 4 drop Carcass and Reduce Reindeer Count",
+        "ja" : "If Blood is Bellow 300 and Reindeer Count is 4 drop Carcass and Reduce Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 4.0,
+              "y" : 4.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 300.0
+            }
+          }
+        ]
+      },
+      "StatModifications"   : [
+        {
+          "Stat" : {
+            "key" : "Pop_Reindeer",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+              "en" : "Population Reindeer",
+              "ja" : "Population Reindeer"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1000.0,
+            "y" : -1000.0
+          }
+        }
+      ],
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Bellow 200 and Reindeer Count is 3 drop Carcass and Reduce Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Bellow 200 and Reindeer Count is 3 drop Carcass and Reduce Reindeer Count",
+        "en" : "If Blood is Bellow 200 and Reindeer Count is 3 drop Carcass and Reduce Reindeer Count",
+        "ja" : "If Blood is Bellow 200 and Reindeer Count is 3 drop Carcass and Reduce Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 3.0,
+              "y" : 3.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 200.0
+            }
+          }
+        ]
+      },
+      "StatModifications"   : [
+        {
+          "Stat" : {
+            "key" : "Pop_Reindeer",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+              "en" : "Population Reindeer",
+              "ja" : "Population Reindeer"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1000.0,
+            "y" : -1000.0
+          }
+        }
+      ],
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Bellow 100 and Reindeer Count is 2 drop Carcass and Reduce Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Bellow 100 and Reindeer Count is 2 drop Carcass and Reduce Reindeer Count",
+        "en" : "If Blood is Bellow 100 and Reindeer Count is 2 drop Carcass and Reduce Reindeer Count",
+        "ja" : "If Blood is Bellow 100 and Reindeer Count is 2 drop Carcass and Reduce Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 2.0,
+              "y" : 2.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 100.0
+            }
+          }
+        ]
+      },
+      "StatModifications"   : [
+        {
+          "Stat" : {
+            "key" : "Pop_Reindeer",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 15000.0,
+            "name" : {
+              "zh" : "\u9A6F\u9E7F\u6570\u91CF",
+              "en" : "Population Reindeer",
+              "ja" : "Population Reindeer"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -1000.0,
+            "y" : -1000.0
+          }
+        }
+      ],
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "DroppedCards"         : [
+        {
+          "CollectionName" : "1",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerBullCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Bull Carcass",
+                  "ja" : "Reindeer Bull Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "2",
+          "CollectionWeight" : 1,
+          "DroppedCards"     : [
+            {
+              "DroppedCard" : {
+                "key" : "Carcass_ReindeerCowCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+                  "en" : "Reindeer Cow Carcass",
+                  "ja" : "Reindeer Cow Carcass"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Above 150 and Reindeer Count 1 Increease Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Above 150 and Reindeer Count 1 Increease Reindeer Count",
+        "en" : "If Blood is Above 150 and Reindeer Count 1 Increease Reindeer Count",
+        "ja" : "If Blood is Above 150 and Reindeer Count 1 Increease Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 1.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 150.0,
+              "y" : 1000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Above 250 and Reindeer Count 2 Increease Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Above 250 and Reindeer Count 2 Increease Reindeer Count",
+        "en" : "If Blood is Above 250 and Reindeer Count 2 Increease Reindeer Count",
+        "ja" : "If Blood is Above 250 and Reindeer Count 2 Increease Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 2.0,
+              "y" : 2.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 250.0,
+              "y" : 1000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Above 350 and Reindeer Count 3 Increease Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Above 350 and Reindeer Count 3 Increease Reindeer Count",
+        "en" : "If Blood is Above 350 and Reindeer Count 3 Increease Reindeer Count",
+        "ja" : "If Blood is Above 350 and Reindeer Count 3 Increease Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 3.0,
+              "y" : 3.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 350.0,
+              "y" : 1000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Above 450 and Reindeer Count 4 Increease Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Above 450 and Reindeer Count 4 Increease Reindeer Count",
+        "en" : "If Blood is Above 450 and Reindeer Count 4 Increease Reindeer Count",
+        "ja" : "If Blood is Above 450 and Reindeer Count 4 Increease Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 4.0,
+              "y" : 4.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 450.0,
+              "y" : 1000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Above 550 and Reindeer Count 5 Increease Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Above 550 and Reindeer Count 5 Increease Reindeer Count",
+        "en" : "If Blood is Above 550 and Reindeer Count 5 Increease Reindeer Count",
+        "ja" : "If Blood is Above 550 and Reindeer Count 5 Increease Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 5.0,
+              "y" : 5.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 550.0,
+              "y" : 1000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Above 650 and Reindeer Count 6 Increease Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Above 650 and Reindeer Count 6 Increease Reindeer Count",
+        "en" : "If Blood is Above 650 and Reindeer Count 6 Increease Reindeer Count",
+        "ja" : "If Blood is Above 650 and Reindeer Count 6 Increease Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 6.0,
+              "y" : 6.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 650.0,
+              "y" : 1000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Above 750 and Reindeer Count 7 Increease Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Above 750 and Reindeer Count 7 Increease Reindeer Count",
+        "en" : "If Blood is Above 750 and Reindeer Count 7 Increease Reindeer Count",
+        "ja" : "If Blood is Above 750 and Reindeer Count 7 Increease Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 7.0,
+              "y" : 7.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 750.0,
+              "y" : 1000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Above 850 and Reindeer Count 8 Increease Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Above 850 and Reindeer Count 8 Increease Reindeer Count",
+        "en" : "If Blood is Above 850 and Reindeer Count 8 Increease Reindeer Count",
+        "ja" : "If Blood is Above 850 and Reindeer Count 8 Increease Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 8.0,
+              "y" : 8.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 850.0,
+              "y" : 1000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "If Blood is Above 950 and Reindeer Count 9 Increease Reindeer Count",
+      "ActionLocalizedName" : {
+        "zh" : "If Blood is Above 950 and Reindeer Count 9 Increease Reindeer Count",
+        "en" : "If Blood is Above 950 and Reindeer Count 9 Increease Reindeer Count",
+        "ja" : "If Blood is Above 950 and Reindeer Count 9 Increease Reindeer Count"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentSpecial2",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6570\u91CF",
+                "en" : "AgentSpecial2",
+                "ja" : "AgentSpecial2"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 9.0,
+              "y" : 9.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 950.0,
+              "y" : 1000.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentSpecial2",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u6570\u91CF",
+              "en" : "AgentSpecial2",
+              "ja" : "AgentSpecial2"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    },
+    {
+      "ActionID" : "Bleed",
+      "ActionLocalizedName" : {
+        "zh" : "Bleed",
+        "en" : "Bleed",
+        "ja" : "Bleed"
+      },
+      "RepeatOptions"       : 1,
+      "Conditions"          : {
+        "PlayerUsesCard" : 0,
+        "RequiredNPCStatValues" : [
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentBlood",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u8840\u91CF",
+                "en" : "AgentBlood",
+                "ja" : "AgentBlood"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 0.0,
+              "y" : 50.0
+            }
+          },
+          {
+            "UseAssociatedAgent" : true,
+            "TargetStat"         : {
+              "key" : "AgentExists",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u5B58\u5728",
+                "en" : "AgentExists",
+                "ja" : "AgentExists"
+              }
+            },
+            "ConditionRange"     : {
+              "x" : 1.0,
+              "y" : 1.0
+            }
+          }
+        ]
+      },
+      "NPCStatModifications" : [
+        {
+          "TargetStat" : {
+            "key" : "AgentBlood",
+            "type" : "NPCStat",
+            "name" : {
+              "zh" : "\u8840\u91CF",
+              "en" : "AgentBlood",
+              "ja" : "AgentBlood"
+            }
+          },
+          "UseAssociatedAgent" : true,
+          "ValueChange"        : {
+            "x" : -5.0,
+            "y" : -5.0
+          }
+        }
+      ],
+      "MoveTiming"           : 0
+    }
+  ],
+  "AgentDuties"            : [
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_AllAnimals_WaitIfBleedingOut",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u7B49\u5F85\u6D41\u8840",
+          "en" : "All Animals Wait if Bleeding Out",
+          "ja" : "All Animals Wait if Bleeding Out"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 1000000000
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_Rest",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u4F11\u606F",
+          "en" : "Reindeer Herd Rest",
+          "ja" : "Reindeer Herd Rest"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 5000
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_Flee",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u9003\u8DD1",
+          "en" : "Reindeer Herd Flee",
+          "ja" : "Reindeer Herd Flee"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 4000
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_AvoidPlayer",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u8EB2\u907F\u73A9\u5BB6",
+          "en" : "Reindeer Herd Avoid Player",
+          "ja" : "Reindeer Herd Avoid Player"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 0,
+        "StatWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "Skill_Stealth",
+              "type" : "GameStat",
+              "icon" : "GameStat__AmbushAid__DefaultStatusIcon",
+              "min"  : 0.0,
+              "max"  : 150.0,
+              "name" : {
+                "zh" : "\u6F5C\u884C",
+                "en" : "Stealth",
+                "ja" : "\u30B9\u30C6\u30EB\u30B9"
+              }
+            },
+            "StatRange" : {
+              "x" : 0.0,
+              "y" : 150.0
+            },
+            "InterpWeightRange" : {
+              "m_X" : 0,
+              "m_Y" : -3000
+            },
+            "WhenOutOfRange"    : 0
+          },
+          {
+            "Stat" : {
+              "key" : "Profile",
+              "type" : "GameStat",
+              "icon" : "CardData__LeatherTunic__AlternateNames-0-Art-CardImage",
+              "min"  : 0.0,
+              "max"  : 150.0,
+              "name" : {
+                "zh" : "\u8F6E\u5ED3",
+                "en" : "Profile",
+                "ja" : "\u30D7\u30ED\u30D5\u30A3\u30FC\u30EB"
+              }
+            },
+            "StatRange" : {
+              "x" : 0.0,
+              "y" : 150.0
+            },
+            "InterpWeightRange" : {
+              "m_X" : 600,
+              "m_Y" : -2400
+            },
+            "WhenOutOfRange"    : 0
+          },
+          {
+            "Stat" : {
+              "key" : "AmbushAid",
+              "type" : "GameStat",
+              "icon" : "GameStat__AmbushAid__DefaultStatusIcon",
+              "min"  : 0.0,
+              "max"  : 288.0,
+              "name" : {
+                "zh" : "\u8FFD\u730E\u8005\u7684\u6700\u7231",
+                "en" : "Stalker's Favour",
+                "ja" : "\u30B9\u30C8\u30FC\u30AB\u30FC\u306E\u6069\u6075"
+              }
+            },
+            "StatRange" : {
+              "x" : 0.0,
+              "y" : 288.0
+            },
+            "InterpWeightRange" : {
+              "m_X" : 0,
+              "m_Y" : -1920
+            },
+            "WhenOutOfRange"    : 0
+          }
+        ],
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentWakefulness",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6E05\u9192",
+                "en" : "AgentWakefulness",
+                "ja" : "AgentWakefulness"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 100.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 0,
+              "m_Y" : 3000
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ],
+        "DistanceToOthersWeightModifiers" : [
+          {
+            "Target" : {
+              "TargetPlayer" : true,
+              "Method"       : 0,
+              "UsePathfinding" : true
+            },
+            "DistanceRange" : {
+              "x" : 0.0,
+              "y" : 10.0
+            },
+            "WhenOutOfRange" : 2
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_DrinkSnow",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u996E\u6C34",
+          "en" : "Reindeer Herd Drink Snow",
+          "ja" : "Reindeer Herd Drink Snow"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 200,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentHydration",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u996E\u6C34",
+                "en" : "AgentHydration",
+                "ja" : "AgentHydration"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_Drink",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u996E\u6C34",
+          "en" : "Reindeer Herd Drink",
+          "ja" : "Reindeer Herd Drink"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 200,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentHydration",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u996E\u6C34",
+                "en" : "AgentHydration",
+                "ja" : "AgentHydration"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_Sleep",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u7761\u89C9",
+          "en" : "Reindeer Herd Sleep",
+          "ja" : "Reindeer Herd Sleep"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 200,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentWakefulness",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u6E05\u9192",
+                "en" : "AgentWakefulness",
+                "ja" : "AgentWakefulness"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_SeekDrink",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u524D\u5F80\u6C34\u6E90",
+          "en" : "Reindeer Herd Seek Drink",
+          "ja" : "Reindeer Herd Seek Drink"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 100,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentHydration",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u996E\u6C34",
+                "en" : "AgentHydration",
+                "ja" : "AgentHydration"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_FeedHerbi",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u8349\u98DF\u8FDB\u98DF",
+          "en" : "Reindeer Herd Feed Herbi",
+          "ja" : "Reindeer Herd Feed Herbi"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 402,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentSatiation",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u9971\u98DF",
+                "en" : "AgentSatiation",
+                "ja" : "AgentSatiation"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_FeedHerbiOmni",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u8349\u98DF\u6742\u98DF\u8FDB\u98DF",
+          "en" : "Reindeer Herd Feed Herbi Omni",
+          "ja" : "Reindeer Herd Feed Herbi Omni"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 401,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentSatiation",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u9971\u98DF",
+                "en" : "AgentSatiation",
+                "ja" : "AgentSatiation"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_FeedNatureSpring",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u8FDB\u98DF",
+          "en" : "Reindeer Herd Feed Nature Spring",
+          "ja" : "Reindeer Herd Feed Nature Spring"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 200,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentSatiation",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u9971\u98DF",
+                "en" : "AgentSatiation",
+                "ja" : "AgentSatiation"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_FeedNatureSummer",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u8FDB\u98DF",
+          "en" : "Reindeer Herd Feed Nature Summer",
+          "ja" : "Reindeer Herd Feed Nature Summer"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 200,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentSatiation",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u9971\u98DF",
+                "en" : "AgentSatiation",
+                "ja" : "AgentSatiation"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_FeedNatureAutumnWinter",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u8FDB\u98DF",
+          "en" : "Reindeer Herd Feed Nature Autumn Winter",
+          "ja" : "Reindeer Herd Feed Nature Autumn Winter"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 200,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentSatiation",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u9971\u98DF",
+                "en" : "AgentSatiation",
+                "ja" : "AgentSatiation"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_SeekFoodNatureAutumnWinter",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u5BFB\u627E\u98DF\u7269",
+          "en" : "Reindeer Herd Seek Food Nature Autumn Winter",
+          "ja" : "Reindeer Herd Seek Food Nature Autumn Winter"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 100,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentSatiation",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u9971\u98DF",
+                "en" : "AgentSatiation",
+                "ja" : "AgentSatiation"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_SeekFoodNatureSpring",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u5BFB\u627E\u98DF\u7269",
+          "en" : "Reindeer Herd Seek Food Nature Spring",
+          "ja" : "Reindeer Herd Seek Food Nature Spring"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 100,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentSatiation",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u9971\u98DF",
+                "en" : "AgentSatiation",
+                "ja" : "AgentSatiation"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_SeekFoodNatureSummer",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u5BFB\u627E\u98DF\u7269",
+          "en" : "Reindeer Herd Seek Food Nature Summer",
+          "ja" : "Reindeer Herd Seek Food Nature Summer"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 100,
+        "AgentStatsWeightModifiers" : [
+          {
+            "Stat" : {
+              "key" : "AgentSatiation",
+              "type" : "NPCStat",
+              "name" : {
+                "zh" : "\u9971\u98DF",
+                "en" : "AgentSatiation",
+                "ja" : "AgentSatiation"
+              }
+            },
+            "UseAssociatedAgent" : true,
+            "StatRange"          : {
+              "x" : 0.0,
+              "y" : 75.0
+            },
+            "InterpWeightRange"  : {
+              "m_X" : 200,
+              "m_Y" : 0
+            },
+            "WhenOutOfRange"     : 0
+          }
+        ]
+      }
+    },
+    {
+      "TargetDuty" : {
+        "key" : "AgentDuty_ReindeerHerd_Wandering",
+        "type" : "NPCDuty",
+        "name" : {
+          "zh" : "\u95F2\u901B",
+          "en" : "Reindeer Herd Wondering",
+          "ja" : "Reindeer Herd Wondering"
+        }
+      },
+      "ActivatingMode" : 1,
+      "PreferenceWeights" : {
+        "BaseWeight" : 1
+      }
+    }
+  ],
+  "MaxCarryWeight"         : 1.0,
+  "CannotTrade"            : true,
+  "DebugColor"             : {
+    "r" : 0.5377,
+    "g" : 0.5377,
+    "b" : 0.5377,
+    "a" : 1.0
+  },
+  "type"                   : "NPCAgent",
+  "key"                    : "Agent_ReindeerHerd",
+  "icon"                   : "NPCAgent__Agent_ReindeerHerd__AgentImage",
+  "name"                   : {
+    "zh" : "\u9A6F\u9E7F\u7FA4",
+    "en" : "Reindeer Herd",
+    "ja" : "Reindeer Herd"
+  },
+  "_uuid"                  : "fea4d3a527446fa45ac599a795b4249b"
+}

@@ -1,0 +1,68 @@
+
+{
+  "DutyName" : {
+    "zh" : "\u4F11\u606F",
+    "en" : "Reindeer Herd Rest",
+    "ja" : "Reindeer Herd Rest"
+  },
+  "MaxPerformPerDay" : 0,
+  "DutyConditions"   : {
+    "PlayerUsesCard" : 0,
+    "RequiredNPCStatValues" : [
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentStamina",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u8010\u529B",
+            "en" : "AgentStamina",
+            "ja" : "AgentStamina"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 0.0,
+          "y" : 10.0
+        }
+      },
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentExists",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u5B58\u5728",
+            "en" : "AgentExists",
+            "ja" : "AgentExists"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ]
+  },
+  "DutyExecutionOptions" : 0,
+  "ActionSequence"       : [
+    {
+      "key" : "ReindeerHerdRest",
+      "type" : "ChangeNPCStatDutyAction",
+      "name" : {
+        "zh" : "ReindeerHerdRest",
+        "en" : "ReindeerHerdRest",
+        "ja" : "ReindeerHerdRest"
+      }
+    }
+  ],
+  "GiveUpOptions"        : 0,
+  "GiveUpTicks"          : 0,
+  "type"                 : "NPCDuty",
+  "key"                  : "AgentDuty_ReindeerHerd_Rest",
+  "name"                 : {
+    "zh" : "\u4F11\u606F",
+    "en" : "Reindeer Herd Rest",
+    "ja" : "Reindeer Herd Rest"
+  },
+  "_uuid"                : "5d12d4840a816924fa1e271407dcab55"
+}

@@ -10,8 +10,10 @@
     "en" : "How much in common you have with the spirit of fire.\n\nStart fires, feed them and gaze into their flames to increase it.",
     "ja" : "\u706B\u306E\u7CBE\u970A\u3068\u306E\u5171\u9CF4\u306E\u6DF1\u3055\u3002\n\n\u706B\u3092\u8D77\u3053\u3057\u3001\u71C3\u6599\u3092\u8DB3\u3057\u3001\u305D\u306E\u708E\u3092\u898B\u3064\u3081\u308B\u3053\u3068\u3067\u9AD8\u307E\u308B\u3002"
   },
-  "BaseValue"   : 0.0,
-  "MinMaxValue" : {
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
+  "BaseValue"       : 0.0,
+  "MinMaxValue"     : {
     "x" : 0.0,
     "y" : 1000.0
   },
@@ -148,7 +150,7 @@
         "key" : "ReedsDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__ReedsDry__CardImage",
+        "icon"     : "GuideEntry__GE_Chinking__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82A6\u82C7",
           "en" : "Dry Reeds",
@@ -170,7 +172,7 @@
         "key" : "WillowTwigs",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__WillowTwigs__CardImage",
+        "icon"     : "GuideEntry__GE_BasketryMaterial__OverrideIllustration",
         "name"     : {
           "zh" : "\u67F3\u679D",
           "en" : "Willow Twigs",
@@ -627,48 +629,6 @@
     },
     {
       "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u53D6\u6696",
-        "en" : "Action: Warm Up",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6E29\u307E\u308B"
-      },
-      "value"       : {
-        "x" : 2.0,
-        "y" : 2.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u51DD\u89C6\u706B\u7130",
-        "en" : "Action: Gaze into Fire",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u706B\u3092\u773A\u3081\u308B"
-      },
-      "value"       : {
-        "x" : 2.0,
-        "y" : 2.0
-      }
-    },
-    {
-      "source" : {
         "key" : "Kiln",
         "type" : "CardData",
         "CardType" : 2,
@@ -716,7 +676,7 @@
         "key" : "KilnExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u7A91\u7089",
           "en" : "Kiln",
@@ -782,7 +742,7 @@
         "key" : "OvenExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__KilnExtinguished__CardImage",
+        "icon"     : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name"     : {
           "zh" : "\u70E4\u7BB1",
           "en" : "Oven",
@@ -848,7 +808,7 @@
         "key" : "SaunaStoveExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -870,7 +830,7 @@
         "key" : "SaunaStoveExtinguished",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__Imp_SaunaStove__CardImage",
+        "icon"     : "GuideEntry__GE_SaunaStove__OverrideIllustration",
         "name"     : {
           "zh" : "\u6851\u62FF\u7089",
           "en" : "Sauna Stove",
@@ -969,6 +929,28 @@
         "zh" : "\u52A8\u4F5C\uFF1A\u8D50\u798F",
         "en" : "Action: Blessing",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u795D\u798F"
+      },
+      "value"       : {
+        "x" : 12.0,
+        "y" : 12.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "SpiritShrine_Frost_FrostShrineIceCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_SpiritShrine_Frost_FrostShrine__CardImage",
+        "name"     : {
+          "zh" : "\u971C\u51BB\u796D\u575B",
+          "en" : "Frost Shrine",
+          "ja" : "\u6C37\u971C\u306E\u7960"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ABlessing",
+        "en" : "Action: Blessing",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABlessing"
       },
       "value"       : {
         "x" : 12.0,
@@ -1326,90 +1308,6 @@
       },
       "value"       : {
         "x" : 200.0,
-        "y" : 1000.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u53D6\u6696",
-        "en" : "Action: Warm Up",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u6E29\u307E\u308B"
-      },
-      "value"       : {
-        "x" : 200.0,
-        "y" : 1000.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u51DD\u89C6\u706B\u7130",
-        "en" : "Action: Gaze into Fire",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u706B\u3092\u773A\u3081\u308B"
-      },
-      "value"       : {
-        "x" : 200.0,
-        "y" : 1000.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-        }
-      },
-      "description" : {
-        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u4F4E\u4EB2\u548C",
-        "en" : "Passive Effect: Low Affinity",
-        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ALow Affinity"
-      },
-      "value"       : {
-        "x" : 0.0,
-        "y" : 250.0
-      }
-    },
-    {
-      "source" : {
-        "key" : "HearthAwakened",
-        "type" : "CardData",
-        "CardType" : 2,
-        "name"     : {
-          "zh" : "\u71C3\u70E7\u7684\u706B\u7089",
-          "en" : "Awakened Hearth",
-          "ja" : "\u518D\u71C3\u3057\u305F\u6696\u7089"
-        }
-      },
-      "description" : {
-        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u9AD8\u4EB2\u548C",
-        "en" : "Passive Effect: High Affinity",
-        "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AHigh Affinity"
-      },
-      "value"       : {
-        "x" : 251.0,
         "y" : 1000.0
       }
     },

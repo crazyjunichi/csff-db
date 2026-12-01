@@ -1,0 +1,67 @@
+
+{
+  "ItemSelection" : {
+    "ItemPool" : [
+      {
+        "Target" : {
+          "Target" : {
+            "key" : "Imp_VentilationDucts",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "GuideEntry__GE_VentilationDucts__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u901A\u98CE\u7BA1\u9053",
+              "en" : "Ventilation Ducts",
+              "ja" : "Ventilation Ducts"
+            }
+          }
+        },
+        "Quantity" : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ],
+    "SearchPriority" : 1,
+    "OwnershipPriority" : 0,
+    "DutyPriority"      : 2,
+    "Containers"        : {
+      "CanLookInContainers" : true
+    },
+    "DebugItemSelection" : true
+  },
+  "AffectType"    : 4,
+  "SimpleAffectDuration" : 0,
+  "BpIngredientsSelection" : {
+    "SearchPriority" : 0,
+    "OwnershipPriority" : 1,
+    "DutyPriority"      : 0,
+    "Containers"        : {
+      "CanLookInContainers" : true,
+      "NOTAllowedContainers" : [
+        {
+          "Target" : {
+            "key" : "Imp_VentilationDucts",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "GuideEntry__GE_VentilationDucts__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u901A\u98CE\u7BA1\u9053",
+              "en" : "Ventilation Ducts",
+              "ja" : "Ventilation Ducts"
+            }
+          }
+        }
+      ]
+    },
+    "DebugItemSelection" : true
+  },
+  "key"                    : "Work on Imp_VentilationDucts (CardData)",
+  "type"                   : "NPCDutyAction",
+  "name"                   : {
+    "zh" : "\u65BD\u5DE5\uFF1AVentilation Ducts",
+    "en" : "Work on Ventilation Ducts",
+    "ja" : "Work on Imp_VentilationDucts (CardData)"
+  },
+  "actionType"             : "AffectItemsDutyAction"
+}

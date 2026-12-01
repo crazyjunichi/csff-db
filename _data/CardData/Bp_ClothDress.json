@@ -270,7 +270,7 @@
             "LiquidEffectScaling"       : 0
           },
           "AffectResultDurabilities" : {
-            "MaskValue" : 64
+            "MaskValue" : 96
           },
           "Remember"                 : true
         },
@@ -287,7 +287,10 @@
             }
           },
           "RequiredQuantity" : 6,
-          "DurabilityFeedback" : 0
+          "DurabilityFeedback" : 0,
+          "AffectResultDurabilities" : {
+            "MaskValue" : 32
+          }
         },
         {
           "RequiredTabGroup" : {
@@ -295,7 +298,7 @@
             "type" : "CardTabGroup",
             "name" : {
               "zh" : "\u9488",
-              "en" : "Needle",
+              "en" : "Sewing Needle",
               "ja" : "\u91DD"
             }
           },
@@ -339,7 +342,8 @@
       }
     }
   ],
-  "BlueprintResult"               : [
+  "IngredientDurabilityAveragesReplaceResultDurabilities" : true,
+  "BlueprintResult"                                       : [
     {
       "DroppedCard" : {
         "key" : "ClothDress",
@@ -384,7 +388,7 @@
       }
     }
   ],
-  "ResultInterpolatedDurabilityModifiers" : [
+  "ResultInterpolatedDurabilityModifiers"                 : [
     {
       "InputStat" : {
         "key" : "Skill_Tailoring",
@@ -414,7 +418,7 @@
       }
     }
   ],
-  "BlueprintStatModifications"            : [
+  "BlueprintStatModifications"                            : [
     {
       "Stat" : {
         "key" : "Skill_Tailoring",
@@ -428,7 +432,9 @@
           "ja" : "\u4ED5\u7ACB\u3066\u306E\u30B9\u30AD\u30EB"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       }
@@ -446,7 +452,9 @@
           "ja" : "\u6C5A\u308C"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
@@ -461,17 +469,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -480,13 +490,15 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ApplyEachTick" : true
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -495,11 +507,13 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -3.0,
         "y" : -3.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
@@ -514,37 +528,39 @@
           "ja" : "\u6E80\u8DB3\u611F"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 5.0,
         "y" : 5.0
       }
     }
   ],
-  "RoadDirection"                         : 0,
-  "MainHandUse"                           : 0,
-  "OffHandUse"                            : 0,
-  "BothHandsUse"                          : 0,
-  "RequiredDistance"                      : 0,
-  "RequiredWrestlingState"                : 0,
-  "RequiredAmbush"                        : 0,
-  "RequiredSelfVulnerableState"           : 0,
-  "RequiredOpponentVulnerableState"       : 0,
-  "ActionRange"                           : 0,
-  "AmmoUsageCost"                         : 0.0,
-  "WeaponReach"                           : 0.0,
-  "PlayerAddedCover"                      : 0.0,
-  "EnemyAddedCover"                       : 0.0,
-  "PlayerAddedStealth"                    : 0.0,
-  "EnemyAddedStealth"                     : 0.0,
-  "type"                                  : "CardData",
-  "key"                                   : "Bp_ClothDress",
-  "icon"                                  : "CardData__Bp_ClothDress__CardImage",
-  "name"                                  : {
+  "RoadDirection"                                         : 0,
+  "MainHandUse"                                           : 0,
+  "OffHandUse"                                            : 0,
+  "BothHandsUse"                                          : 0,
+  "RequiredDistance"                                      : 0,
+  "RequiredWrestlingState"                                : 0,
+  "RequiredAmbush"                                        : 0,
+  "RequiredSelfVulnerableState"                           : 0,
+  "RequiredOpponentVulnerableState"                       : 0,
+  "ActionRange"                                           : 0,
+  "AmmoUsageCost"                                         : 0.0,
+  "WeaponReach"                                           : 0.0,
+  "PlayerAddedCover"                                      : 0.0,
+  "EnemyAddedCover"                                       : 0.0,
+  "PlayerAddedStealth"                                    : 0.0,
+  "EnemyAddedStealth"                                     : 0.0,
+  "type"                                                  : "CardData",
+  "key"                                                   : "Bp_ClothDress",
+  "icon"                                                  : "CardData__Bp_ClothDress__CardImage",
+  "name"                                                  : {
     "zh" : "\u5E03\u88D9",
     "en" : "Cloth Dress",
     "ja" : "\u5E03\u88FD\u30C9\u30EC\u30B9"
   },
-  "_gotFrom"                              : [
+  "_gotFrom"                                              : [
     {
       "source" : {
         "key" : "Pk_6_8_Weaver",
@@ -563,7 +579,7 @@
       }
     }
   ],
-  "_transformTo"                          : [
+  "_transformTo"                                          : [
     {
       "source" : {
         "key" : "ClothDress",
@@ -583,5 +599,5 @@
       }
     }
   ],
-  "_uuid"                                 : "1f1d739778cf0ff438455af6e7ad14e6"
+  "_uuid"                                                 : "1f1d739778cf0ff438455af6e7ad14e6"
 }

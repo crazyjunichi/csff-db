@@ -175,7 +175,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -187,6 +187,25 @@
           "TriggerRange" : {
             "x" : 11.0,
             "y" : 32.0
+          },
+          "NotifyWhenNotMet" : true
+        },
+        {
+          "Stat" : {
+            "key" : "Obstruction",
+            "type" : "GameStat",
+            "icon" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+            "min"  : 0.0,
+            "max"  : 4.0,
+            "name" : {
+              "zh" : "\u963B\u788D",
+              "en" : "Obstruction",
+              "ja" : "Obstruction"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 0.0,
+            "y" : 3.0
           },
           "NotifyWhenNotMet" : true
         }
@@ -276,6 +295,29 @@
           "CountsAsSuccess" : true,
           "CollectionWeight" : 10,
           "StatsDropChanceModifiers" : [
+            {
+              "Stat" : {
+                "key" : "MountainBlessing",
+                "type" : "GameStat",
+                "icon" : "CardData__ClearingPine_SecretVale__CardImage",
+                "min"  : 0.0,
+                "max"  : 32.0,
+                "name" : {
+                  "zh" : "\u5C71\u5CB3\u8D50\u798F",
+                  "en" : "Mountain Blessing",
+                  "ja" : "Mountain Blessing"
+                }
+              },
+              "StatRange" : {
+                "x" : 1.0,
+                "y" : 32.0
+              },
+              "InterpWeightRange" : {
+                "m_X" : 10,
+                "m_Y" : 10
+              },
+              "WhenOutOfRange"    : 0
+            },
             {
               "Stat" : {
                 "key" : "Skill_Climbing",
@@ -376,7 +418,9 @@
               "ja" : "\u8DB3\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           }
@@ -394,7 +438,9 @@
               "ja" : "\u624B\u306E\u30C0\u30E1\u30FC\u30B8"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           }
@@ -403,7 +449,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -412,7 +458,9 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -10.0,
             "y" : -10.0
           }
@@ -430,7 +478,9 @@
               "ja" : "\u6C5A\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 6.0,
             "y" : 6.0
           }
@@ -448,7 +498,9 @@
               "ja" : "\u30AF\u30E9\u30A4\u30DF\u30F3\u30B0\u306E\u30B9\u30AD\u30EB"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 0.25,
             "y" : 0.25
           }
@@ -466,7 +518,9 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -5.0,
             "y" : -5.0
           }

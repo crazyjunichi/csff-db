@@ -1,0 +1,57 @@
+
+{
+  "DutyName" : {
+    "zh" : "Mining",
+    "en" : "Mining",
+    "ja" : "Mining"
+  },
+  "DutySummary" : {
+    "zh" : "Mining veins with a pickaxe.",
+    "en" : "Mining veins with a pickaxe.",
+    "ja" : "Mining veins with a pickaxe."
+  },
+  "RequiresMarkedCard" : true,
+  "DutyTags"           : [
+    {
+      "key" : "DutyTag_Physical",
+      "type" : "NPCDutyTag",
+      "name" : {
+        "zh" : "\u4F53\u529B",
+        "en" : "Physical",
+        "ja" : "Physical"
+      }
+    }
+  ],
+  "MaxPerformPerDay"   : 0,
+  "DutyExecutionOptions" : 0,
+  "ActionSequence"       : [
+    {
+      "key" : "Mine Vein With Pickaxe",
+      "type" : "AffectItemsDutyAction",
+      "name" : {
+        "zh" : "Mine Vein With Pickaxe",
+        "en" : "Mine Vein With Pickaxe",
+        "ja" : "Mine Vein With Pickaxe"
+      }
+    },
+    {
+      "key" : "Reduce Favour",
+      "type" : "ChangeNPCStatDutyAction",
+      "name" : {
+        "zh" : "Reduce Favour",
+        "en" : "Reduce Favour",
+        "ja" : "Reduce Favour"
+      }
+    }
+  ],
+  "GiveUpOptions"        : 0,
+  "GiveUpTicks"          : 0,
+  "type"                 : "NPCDuty",
+  "key"                  : "PartnerDuty_Mining",
+  "name"                 : {
+    "zh" : "Mining",
+    "en" : "Mining",
+    "ja" : "Mining"
+  },
+  "_uuid"                : "9a7e87b5739a42df97c99522d2326106"
+}

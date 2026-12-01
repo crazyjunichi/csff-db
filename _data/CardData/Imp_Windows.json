@@ -10,15 +10,36 @@
     "en" : "Lowers temperature and decrease cabin fever gain.",
     "ja" : "Lowers temperature and decrease cabin fever gain."
   },
-  "CardImage"       : {
-    "FileName" : "CardData__Imp_Windows__CardImage"
-  },
-  "SeasonsArt"      : {
-    "WinterArt" : {
-      "CardImage" : {
-        "FileName" : "CardData__Imp_Windows__SeasonsArt-WinterArt-CardImage"
+  "AlternateNames"  : [
+    {
+      "StatConditions" : [
+        {
+          "Stat" : {
+            "key" : "SnowInvisible",
+            "type" : "GameStat",
+            "min"  : 0.0,
+            "max"  : 480.0,
+            "name" : {
+              "zh" : "\u96EA(\u4E0D\u53EF\u89C1)",
+              "en" : "Snow Invisible",
+              "ja" : "Snow Invisible"
+            }
+          },
+          "TriggerRange" : {
+            "x" : 49.0,
+            "y" : 480.0
+          }
+        }
+      ],
+      "Art"            : {
+        "CardImage" : {
+          "FileName" : "CardData__Imp_Windows__AlternateNames-0-Art-CardImage"
+        }
       }
     }
+  ],
+  "CardImage"       : {
+    "FileName" : "GuideEntry__GE_SanctuaryAndIndoorLife__OverrideIllustration"
   },
   "CardType"        : 10,
   "ObjectWeight"    : 0.0,
@@ -155,7 +176,9 @@
               "ja" : "\u4F53\u611F\u6E29\u5EA6"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -1.0,
             "y" : -1.0
           }
@@ -191,7 +214,9 @@
               "ja" : "\u30AD\u30E3\u30D3\u30F3\u30D5\u30A3\u30FC\u30D0\u30FC"
             }
           },
-          "RateModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
             "x" : -0.5,
             "y" : -0.5
           }
@@ -296,7 +321,7 @@
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -405,8 +430,8 @@
             "type" : "CardTabGroup",
             "name" : {
               "zh" : "\u5851\u5F62\u5DE5\u5177",
-              "en" : "Shaping Tool",
-              "ja" : "Shaping Tool"
+              "en" : "Sharp Shaping Tool",
+              "ja" : "Sharp Shaping Tool"
             }
           },
           "RequiredQuantity" : 1,
@@ -428,7 +453,7 @@
         },
         {
           "RequiredTabGroup" : {
-            "key" : "GpTag_SharpKnife",
+            "key" : "GpTag_SharpCuttingTool",
             "type" : "CardTabGroup",
             "name" : {
               "zh" : "\u950B\u5229\u7684\u5207\u5272\u5DE5\u5177",
@@ -489,8 +514,8 @@
             "type" : "CardTabGroup",
             "name" : {
               "zh" : "\u5851\u5F62\u5DE5\u5177",
-              "en" : "Shaping Tool",
-              "ja" : "Shaping Tool"
+              "en" : "Sharp Shaping Tool",
+              "ja" : "Sharp Shaping Tool"
             }
           },
           "RequiredQuantity" : 1,
@@ -647,7 +672,7 @@
       "Stat" : {
         "key" : "Skill_Woodworking",
         "type" : "GameStat",
-        "icon" : "NPCCharacterPerk__PartnerPerk_KnowledgeWoodworker__PerkIcon",
+        "icon" : "GuideEntry__GE_WolfFigure__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 150.0,
         "name" : {
@@ -656,7 +681,9 @@
           "ja" : "\u6728\u5DE5\u306E\u30B9\u30AD\u30EB"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 1.0,
         "y" : 1.0
       }
@@ -674,17 +701,19 @@
           "ja" : "\u96C6\u4E2D\u529B"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : 2.0,
         "y" : 2.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Stamina",
         "type" : "GameStat",
-        "icon" : "GameStat__Stamina__DefaultStatusIcon",
+        "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 32.0,
         "name" : {
@@ -693,17 +722,19 @@
           "ja" : "\u30B9\u30BF\u30DF\u30CA"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -12.0,
         "y" : -12.0
       },
-      "ApplyEachTick" : true
+      "ApplyEachTick"      : true
     },
     {
       "Stat" : {
         "key" : "Weight",
         "type" : "GameStat",
-        "icon" : "NPCPerkTabGroup__NPCPkTab1_Body__Icon",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "min"  : 293999.0,
         "max"  : 1000000.0,
         "name" : {
@@ -712,7 +743,9 @@
           "ja" : "\u4F53\u91CD"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -183.0,
         "y" : -183.0
       }
@@ -730,7 +763,9 @@
           "ja" : "\u30B9\u30C8\u30EC\u30B9"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -10.0,
         "y" : -10.0
       }
@@ -754,7 +789,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "Imp_Windows",
-  "icon"                            : "CardData__Imp_Windows__CardImage",
+  "icon"                            : "GuideEntry__GE_SanctuaryAndIndoorLife__OverrideIllustration",
   "name"                            : {
     "zh" : "\u7A97\u6237",
     "en" : "Windows",

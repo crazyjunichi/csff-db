@@ -1,0 +1,3319 @@
+
+{
+  "EncounterTitle" : {
+    "zh" : "Goat Herd",
+    "en" : "Goat Herd",
+    "ja" : "Goat Herd"
+  },
+  "EncounterImage" : {
+    "FileName" : "NPCAgent__Agent_GoatHerd__AgentImage"
+  },
+  "EnemyName"      : {
+    "zh" : "\u5C71\u7F8A",
+    "en" : "The Goat Herd",
+    "ja" : "The Goat Herd"
+  },
+  "EnemyCover"     : {
+    "x" : 200.0,
+    "y" : 200.0
+  },
+  "PlayerCover"    : {
+    "x" : 200.0,
+    "y" : 200.0
+  },
+  "EnemyAwareness" : {
+    "x" : 150.0,
+    "y" : 150.0
+  },
+  "EnemySize"      : {
+    "x" : 120.0,
+    "y" : 120.0
+  },
+  "EnemyBodyTemplate" : {
+    "key" : "Combat_ BTGoat",
+    "type" : "BodyTemplate",
+    "name" : {
+      "zh" : "Combat_ BTGoat",
+      "en" : "Combat_ BTGoat",
+      "ja" : "Combat_ BTGoat"
+    }
+  },
+  "MeleeSkill"        : {
+    "Name" : "Melee Skill",
+    "StartingValue" : {
+      "x" : 100.0,
+      "y" : 100.0
+    },
+    "TriggerLoadStat" : 0,
+    "MaxValue"        : 0.0,
+    "OnZeroEncounterResult" : 0
+  },
+  "Blood"             : {
+    "Name" : "Blood",
+    "StartingValue" : {
+      "x" : 1000.0,
+      "y" : 1000.0
+    },
+    "LoadedFromNPCStat" : {
+      "key" : "AgentBlood",
+      "type" : "NPCStat",
+      "name" : {
+        "zh" : "\u8840\u91CF",
+        "en" : "AgentBlood",
+        "ja" : "AgentBlood"
+      }
+    },
+    "TriggerLoadStat"   : 1,
+    "MaxValue"          : 1000.0,
+    "OnZeroEncounterResult" : 4
+  },
+  "Stamina"           : {
+    "Name" : "Stamina",
+    "StartingValue" : {
+      "x" : 100.0,
+      "y" : 100.0
+    },
+    "LoadedFromNPCStat" : {
+      "key" : "AgentStamina",
+      "type" : "NPCStat",
+      "name" : {
+        "zh" : "\u8010\u529B",
+        "en" : "AgentStamina",
+        "ja" : "AgentStamina"
+      }
+    },
+    "TriggerLoadStat"   : 1,
+    "MaxValue"          : 100.0,
+    "OnZeroEncounterResult" : 0
+  },
+  "Morale"            : {
+    "Name" : "Morale",
+    "StartingValue" : {
+      "x" : 100.0,
+      "y" : 100.0
+    },
+    "LoadedFromNPCStat" : {
+      "key" : "AgentMorale",
+      "type" : "NPCStat",
+      "name" : {
+        "zh" : "\u6597\u5FD7",
+        "en" : "AgentMorale",
+        "ja" : "AgentMorale"
+      }
+    },
+    "TriggerLoadStat"   : 1,
+    "MaxValue"          : 0.0,
+    "OnZeroEncounterResult" : 0
+  },
+  "Value1"            : {
+    "Name" : "Rearing DIsplay Ranged Used",
+    "TriggerLoadStat" : 0,
+    "MaxValue"        : 1.0,
+    "OnZeroEncounterResult" : 0
+  },
+  "Value2"            : {
+    "Name" : "CombatStart",
+    "StartingValue" : {
+      "x" : 1.0,
+      "y" : 1.0
+    },
+    "TriggerLoadStat" : 0,
+    "MaxValue"        : 1.0,
+    "OnZeroEncounterResult" : 0
+  },
+  "Value3"            : {
+    "Name" : "Number",
+    "StartingValue" : {
+      "x" : 10.0,
+      "y" : 10.0
+    },
+    "LoadedFromNPCStat" : {
+      "key" : "AgentSpecial2",
+      "type" : "NPCStat",
+      "name" : {
+        "zh" : "\u6570\u91CF",
+        "en" : "AgentSpecial2",
+        "ja" : "AgentSpecial2"
+      }
+    },
+    "TriggerLoadStat"   : 0,
+    "MaxValue"          : 10.0,
+    "OnZeroEncounterResult" : 4
+  },
+  "Value4"            : {
+    "Name" : "PoisonResistance",
+    "StartingValue" : {
+      "x" : 960.0,
+      "y" : 960.0
+    },
+    "LoadedFromNPCStat" : {
+      "key" : "AgentPoisonResistance",
+      "type" : "NPCStat",
+      "name" : {
+        "zh" : "\u6BD2\u6297",
+        "en" : "AgentPoisonResistance",
+        "ja" : "AgentPoisonResistance"
+      }
+    },
+    "TriggerLoadStat"   : 1,
+    "MaxValue"          : 960.0,
+    "OnZeroEncounterResult" : 1
+  },
+  "EnemyActions"      : [
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "The goat herd notices you...",
+          "en" : "The goat herd notices you...",
+          "ja" : "The goat herd notices you..."
+        }
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 0,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 10000,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "StatsWeightModifiers"                : [
+        {
+          "Stat" : {
+            "key" : "ViolenceTracker",
+            "type" : "GameStat",
+            "min"  : -1152.0,
+            "max"  : 1152.0,
+            "name" : {
+              "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+              "en" : "Violence Tracker",
+              "ja" : "Violence Tracker"
+            }
+          },
+          "StatRange" : {
+            "x" : 0.0,
+            "y" : 1152.0
+          },
+          "WhenOutOfRange" : 0
+        }
+      ],
+      "ValuesWeightModifiers"               : {
+        "WeightPerBlood" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 0.0,
+            "y" : 99.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -10000,
+            "m_Y" : -10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale" : {
+          "DurabilityRange" : {
+            "x" : 1.0,
+            "y" : 100.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : 100,
+            "m_Y" : 100
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue1" : {
+          "InterpWeightRange" : {
+            "m_X" : -10000,
+            "m_Y" : -10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue2" : {
+          "Active" : true,
+          "InterpWeightRange" : {
+            "m_X" : -10000,
+            "m_Y" : -10000
+          },
+          "WhenOutOfRange"    : 0
+        }
+      },
+      "ActionRange"                         : 1,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 0,
+      "CannotFailClash"                     : true,
+      "DoesNotAttack"                       : true,
+      "BaseClashValue"                      : 300.0,
+      "ArmorDurabilityDamage"               : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "RangedApplies" : 0,
+        "BloodApplies"  : 0,
+        "StaminaApplies" : 0,
+        "MoraleApplies"  : 0,
+        "Value1Applies"  : 0,
+        "Value2Applies"  : 0,
+        "Value2Modifier" : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "Value3Applies"  : 0,
+        "Value4Applies"  : 0
+      },
+      "EncounterResult"                     : 0
+    },
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "They stop to catch their breath...",
+          "en" : "They stop to catch their breath...",
+          "ja" : "They stop to catch their breath..."
+        }
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 0,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 0,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "StatsWeightModifiers"                : [
+        {
+          "Stat" : {
+            "key" : "ViolenceTracker",
+            "type" : "GameStat",
+            "min"  : -1152.0,
+            "max"  : 1152.0,
+            "name" : {
+              "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+              "en" : "Violence Tracker",
+              "ja" : "Violence Tracker"
+            }
+          },
+          "StatRange" : {
+            "x" : 0.0,
+            "y" : 1152.0
+          },
+          "WhenOutOfRange" : 0
+        }
+      ],
+      "ValuesWeightModifiers"               : {
+        "WeightPerStamina" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 0.0,
+            "y" : 70.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : 100,
+            "m_Y" : 0
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale"  : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        }
+      },
+      "ActionRange"                         : 0,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 1,
+      "CannotFailClash"                     : true,
+      "DoesNotAttack"                       : true,
+      "IsEscapeAction"                      : true,
+      "BaseClashValue"                      : 400.0,
+      "ArmorDurabilityDamage"               : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "RangedApplies" : 0,
+        "BloodApplies"  : 0,
+        "StaminaApplies" : 0,
+        "StaminaModifier" : {
+          "x" : 50.0,
+          "y" : 50.0
+        },
+        "MoraleApplies"   : 0,
+        "Value1Applies"   : 0,
+        "Value2Applies"   : 0,
+        "Value3Applies"   : 0,
+        "Value4Applies"   : 0
+      },
+      "SelfVulnerableStateChange"           : {
+        "Change" : 3,
+        "PercentageChance" : {
+          "UseChance" : true,
+          "ChanceValue" : 1.0
+        }
+      },
+      "EncounterResult"                     : 0
+    },
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "They turn around and try to escape...",
+          "en" : "They turn around and try to escape...",
+          "ja" : "They turn around and try to escape..."
+        }
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 0,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 1,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "StatsWeightModifiers"                : [
+        {
+          "Stat" : {
+            "key" : "ViolenceTracker",
+            "type" : "GameStat",
+            "min"  : -1152.0,
+            "max"  : 1152.0,
+            "name" : {
+              "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+              "en" : "Violence Tracker",
+              "ja" : "Violence Tracker"
+            }
+          },
+          "StatRange" : {
+            "x" : 0.0,
+            "y" : 1152.0
+          },
+          "WhenOutOfRange" : 0
+        }
+      ],
+      "ValuesWeightModifiers"               : {
+        "WeightPerStamina" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 0.0,
+            "y" : 70.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -100,
+            "m_Y" : 0
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale"  : {
+          "DurabilityRange" : {
+            "x" : 21.0,
+            "y" : 59.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -1000000,
+            "m_Y" : -1000000
+          },
+          "WhenOutOfRange"    : 0
+        }
+      },
+      "ActionRange"                         : 0,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 1,
+      "CannotFailClash"                     : true,
+      "DoesNotAttack"                       : true,
+      "IsEscapeAction"                      : true,
+      "BaseClashValue"                      : 400.0,
+      "ArmorDurabilityDamage"               : {
+        "FloatValue" : 0.0,
+        "Active"     : true
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "RangedApplies" : 0,
+        "BloodApplies"  : 0,
+        "StaminaApplies" : 0,
+        "StaminaModifier" : {
+          "x" : -70.0,
+          "y" : -70.0
+        },
+        "MoraleApplies"   : 0,
+        "Value1Applies"   : 0,
+        "Value2Applies"   : 0,
+        "Value2Modifier"  : {
+          "x" : 1.0,
+          "y" : 1.0
+        },
+        "Value3Applies"   : 0,
+        "Value4Applies"   : 0
+      },
+      "EncounterResult"                     : 2
+    },
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "A goat collapses from its wounds.",
+          "en" : "A goat collapses from its wounds.",
+          "ja" : "A goat collapses from its wounds."
+        }
+      },
+      "SuccessLog" : {
+        "TextSettings" : {
+          "Bold" : true,
+          "Active" : true
+        },
+        "ScreenShake"  : true
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 2,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 0,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "ValuesWeightModifiers"               : {
+        "WeightPerBlood" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 800.0,
+            "y" : 900.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : 74,
+            "m_Y" : 25
+          },
+          "WhenOutOfRange"    : 2
+        },
+        "WeightPerStamina" : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale"  : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue1"  : {
+          "DurabilityRange" : {
+            "x" : 1.0,
+            "y" : 1.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -100,
+            "m_Y" : -100
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue2"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue3"  : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 10.0,
+            "y" : 10.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue4"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        }
+      },
+      "ActionRange"                         : 0,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 0,
+      "CannotFailClash"                     : true,
+      "SkipPlayerTurn"                      : true,
+      "CannotBeDodged"                      : true,
+      "BaseClashValue"                      : 0.0,
+      "Damage"                              : {
+        "x" : -10000.0,
+        "y" : -10000.0
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "MeleeSkillModifier" : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "RangedApplies"      : 0,
+        "BloodApplies"       : 0,
+        "StaminaApplies"     : 0,
+        "StaminaModifier"    : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "MoraleApplies"      : 0,
+        "MoraleModifier"     : {
+          "x" : -75.0,
+          "y" : -75.0
+        },
+        "Value1Applies"      : 0,
+        "Value2Applies"      : 0,
+        "Value3Applies"      : 0,
+        "Value3Modifier"     : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "Value4Applies"      : 0
+      },
+      "PlayerWounds"                        : {
+        "UnharmedResults" : [
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatBuckCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Buck Carcass",
+                  "ja" : "Goat Buck Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          },
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatDoeCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Doe Carcass",
+                  "ja" : "Goat Doe Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          }
+        ]
+      },
+      "EncounterResult"                     : 1
+    },
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "A goat collapses from its wounds.",
+          "en" : "A goat collapses from its wounds.",
+          "ja" : "A goat collapses from its wounds."
+        }
+      },
+      "SuccessLog" : {
+        "TextSettings" : {
+          "Bold" : true,
+          "Active" : true
+        },
+        "ScreenShake"  : true
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 2,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 0,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "ValuesWeightModifiers"               : {
+        "WeightPerBlood" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 700.0,
+            "y" : 800.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : 74,
+            "m_Y" : 25
+          },
+          "WhenOutOfRange"    : 2
+        },
+        "WeightPerStamina" : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale"  : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue1"  : {
+          "DurabilityRange" : {
+            "x" : 1.0,
+            "y" : 1.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -100,
+            "m_Y" : -100
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue2"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue3"  : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 9.0,
+            "y" : 10.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue4"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        }
+      },
+      "ActionRange"                         : 0,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 0,
+      "CannotFailClash"                     : true,
+      "SkipPlayerTurn"                      : true,
+      "CannotBeDodged"                      : true,
+      "BaseClashValue"                      : 0.0,
+      "Damage"                              : {
+        "x" : -10000.0,
+        "y" : -10000.0
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "MeleeSkillModifier" : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "RangedApplies"      : 0,
+        "BloodApplies"       : 0,
+        "StaminaApplies"     : 0,
+        "StaminaModifier"    : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "MoraleApplies"      : 0,
+        "MoraleModifier"     : {
+          "x" : -75.0,
+          "y" : -75.0
+        },
+        "Value1Applies"      : 0,
+        "Value2Applies"      : 0,
+        "Value3Applies"      : 0,
+        "Value3Modifier"     : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "Value4Applies"      : 0
+      },
+      "PlayerWounds"                        : {
+        "UnharmedResults" : [
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatBuckCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Buck Carcass",
+                  "ja" : "Goat Buck Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          },
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatDoeCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Doe Carcass",
+                  "ja" : "Goat Doe Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          }
+        ]
+      },
+      "EncounterResult"                     : 1
+    },
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "A goat collapses from its wounds.",
+          "en" : "A goat collapses from its wounds.",
+          "ja" : "A goat collapses from its wounds."
+        }
+      },
+      "SuccessLog" : {
+        "TextSettings" : {
+          "Bold" : true,
+          "Active" : true
+        },
+        "ScreenShake"  : true
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 2,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 0,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "ValuesWeightModifiers"               : {
+        "WeightPerBlood" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 600.0,
+            "y" : 700.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : 74,
+            "m_Y" : 25
+          },
+          "WhenOutOfRange"    : 2
+        },
+        "WeightPerStamina" : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale"  : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue1"  : {
+          "DurabilityRange" : {
+            "x" : 1.0,
+            "y" : 1.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -100,
+            "m_Y" : -100
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue2"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue3"  : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 8.0,
+            "y" : 10.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue4"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        }
+      },
+      "ActionRange"                         : 0,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 0,
+      "CannotFailClash"                     : true,
+      "SkipPlayerTurn"                      : true,
+      "CannotBeDodged"                      : true,
+      "BaseClashValue"                      : 0.0,
+      "Damage"                              : {
+        "x" : -10000.0,
+        "y" : -10000.0
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "MeleeSkillModifier" : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "RangedApplies"      : 0,
+        "BloodApplies"       : 0,
+        "StaminaApplies"     : 0,
+        "StaminaModifier"    : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "MoraleApplies"      : 0,
+        "MoraleModifier"     : {
+          "x" : -75.0,
+          "y" : -75.0
+        },
+        "Value1Applies"      : 0,
+        "Value2Applies"      : 0,
+        "Value3Applies"      : 0,
+        "Value3Modifier"     : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "Value4Applies"      : 0
+      },
+      "PlayerWounds"                        : {
+        "UnharmedResults" : [
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatBuckCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Buck Carcass",
+                  "ja" : "Goat Buck Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          },
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatDoeCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Doe Carcass",
+                  "ja" : "Goat Doe Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          }
+        ]
+      },
+      "EncounterResult"                     : 1
+    },
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "A goat collapses from its wounds.",
+          "en" : "A goat collapses from its wounds.",
+          "ja" : "A goat collapses from its wounds."
+        }
+      },
+      "SuccessLog" : {
+        "TextSettings" : {
+          "Bold" : true,
+          "Active" : true
+        },
+        "ScreenShake"  : true
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 2,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 0,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "ValuesWeightModifiers"               : {
+        "WeightPerBlood" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 500.0,
+            "y" : 600.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : 74,
+            "m_Y" : 25
+          },
+          "WhenOutOfRange"    : 2
+        },
+        "WeightPerStamina" : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale"  : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue1"  : {
+          "DurabilityRange" : {
+            "x" : 1.0,
+            "y" : 1.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -100,
+            "m_Y" : -100
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue2"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue3"  : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 7.0,
+            "y" : 10.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue4"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        }
+      },
+      "ActionRange"                         : 0,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 0,
+      "CannotFailClash"                     : true,
+      "SkipPlayerTurn"                      : true,
+      "CannotBeDodged"                      : true,
+      "BaseClashValue"                      : 0.0,
+      "Damage"                              : {
+        "x" : -10000.0,
+        "y" : -10000.0
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "MeleeSkillModifier" : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "RangedApplies"      : 0,
+        "BloodApplies"       : 0,
+        "StaminaApplies"     : 0,
+        "StaminaModifier"    : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "MoraleApplies"      : 0,
+        "MoraleModifier"     : {
+          "x" : -75.0,
+          "y" : -75.0
+        },
+        "Value1Applies"      : 0,
+        "Value2Applies"      : 0,
+        "Value3Applies"      : 0,
+        "Value3Modifier"     : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "Value4Applies"      : 0
+      },
+      "PlayerWounds"                        : {
+        "UnharmedResults" : [
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatBuckCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Buck Carcass",
+                  "ja" : "Goat Buck Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          },
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatDoeCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Doe Carcass",
+                  "ja" : "Goat Doe Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          }
+        ]
+      },
+      "EncounterResult"                     : 1
+    },
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "A goat collapses from its wounds.",
+          "en" : "A goat collapses from its wounds.",
+          "ja" : "A goat collapses from its wounds."
+        }
+      },
+      "SuccessLog" : {
+        "TextSettings" : {
+          "Bold" : true,
+          "Active" : true
+        },
+        "ScreenShake"  : true
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 2,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 0,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "ValuesWeightModifiers"               : {
+        "WeightPerBlood" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 400.0,
+            "y" : 500.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : 74,
+            "m_Y" : 25
+          },
+          "WhenOutOfRange"    : 2
+        },
+        "WeightPerStamina" : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale"  : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue1"  : {
+          "DurabilityRange" : {
+            "x" : 1.0,
+            "y" : 1.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -100,
+            "m_Y" : -100
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue2"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue3"  : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 6.0,
+            "y" : 10.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue4"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        }
+      },
+      "ActionRange"                         : 0,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 0,
+      "CannotFailClash"                     : true,
+      "SkipPlayerTurn"                      : true,
+      "CannotBeDodged"                      : true,
+      "BaseClashValue"                      : 0.0,
+      "Damage"                              : {
+        "x" : -10000.0,
+        "y" : -10000.0
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "MeleeSkillModifier" : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "RangedApplies"      : 0,
+        "BloodApplies"       : 0,
+        "StaminaApplies"     : 0,
+        "StaminaModifier"    : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "MoraleApplies"      : 0,
+        "MoraleModifier"     : {
+          "x" : -75.0,
+          "y" : -75.0
+        },
+        "Value1Applies"      : 0,
+        "Value2Applies"      : 0,
+        "Value3Applies"      : 0,
+        "Value3Modifier"     : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "Value4Applies"      : 0
+      },
+      "PlayerWounds"                        : {
+        "UnharmedResults" : [
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatBuckCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Buck Carcass",
+                  "ja" : "Goat Buck Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          },
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatDoeCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Doe Carcass",
+                  "ja" : "Goat Doe Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          }
+        ]
+      },
+      "EncounterResult"                     : 1
+    },
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "A goat collapses from its wounds.",
+          "en" : "A goat collapses from its wounds.",
+          "ja" : "A goat collapses from its wounds."
+        }
+      },
+      "SuccessLog" : {
+        "TextSettings" : {
+          "Bold" : true,
+          "Active" : true
+        },
+        "ScreenShake"  : true
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 2,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 0,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "ValuesWeightModifiers"               : {
+        "WeightPerBlood" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 300.0,
+            "y" : 400.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : 74,
+            "m_Y" : 25
+          },
+          "WhenOutOfRange"    : 2
+        },
+        "WeightPerStamina" : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale"  : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue1"  : {
+          "DurabilityRange" : {
+            "x" : 1.0,
+            "y" : 1.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -100,
+            "m_Y" : -100
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue2"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue3"  : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 5.0,
+            "y" : 10.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue4"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        }
+      },
+      "ActionRange"                         : 0,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 0,
+      "CannotFailClash"                     : true,
+      "SkipPlayerTurn"                      : true,
+      "CannotBeDodged"                      : true,
+      "BaseClashValue"                      : 0.0,
+      "Damage"                              : {
+        "x" : -10000.0,
+        "y" : -10000.0
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "MeleeSkillModifier" : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "RangedApplies"      : 0,
+        "BloodApplies"       : 0,
+        "StaminaApplies"     : 0,
+        "StaminaModifier"    : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "MoraleApplies"      : 0,
+        "MoraleModifier"     : {
+          "x" : -75.0,
+          "y" : -75.0
+        },
+        "Value1Applies"      : 0,
+        "Value2Applies"      : 0,
+        "Value3Applies"      : 0,
+        "Value3Modifier"     : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "Value4Applies"      : 0
+      },
+      "PlayerWounds"                        : {
+        "UnharmedResults" : [
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatBuckCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Buck Carcass",
+                  "ja" : "Goat Buck Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          },
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatDoeCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Doe Carcass",
+                  "ja" : "Goat Doe Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          }
+        ]
+      },
+      "EncounterResult"                     : 1
+    },
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "A goat collapses from its wounds.",
+          "en" : "A goat collapses from its wounds.",
+          "ja" : "A goat collapses from its wounds."
+        }
+      },
+      "SuccessLog" : {
+        "TextSettings" : {
+          "Bold" : true,
+          "Active" : true
+        },
+        "ScreenShake"  : true
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 2,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 0,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "ValuesWeightModifiers"               : {
+        "WeightPerBlood" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 200.0,
+            "y" : 300.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : 74,
+            "m_Y" : 25
+          },
+          "WhenOutOfRange"    : 2
+        },
+        "WeightPerStamina" : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale"  : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue1"  : {
+          "DurabilityRange" : {
+            "x" : 1.0,
+            "y" : 1.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -100,
+            "m_Y" : -100
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue2"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue3"  : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 10.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue4"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        }
+      },
+      "ActionRange"                         : 0,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 0,
+      "CannotFailClash"                     : true,
+      "SkipPlayerTurn"                      : true,
+      "CannotBeDodged"                      : true,
+      "BaseClashValue"                      : 0.0,
+      "Damage"                              : {
+        "x" : -10000.0,
+        "y" : -10000.0
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "MeleeSkillModifier" : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "RangedApplies"      : 0,
+        "BloodApplies"       : 0,
+        "StaminaApplies"     : 0,
+        "StaminaModifier"    : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "MoraleApplies"      : 0,
+        "MoraleModifier"     : {
+          "x" : -75.0,
+          "y" : -75.0
+        },
+        "Value1Applies"      : 0,
+        "Value2Applies"      : 0,
+        "Value3Applies"      : 0,
+        "Value3Modifier"     : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "Value4Applies"      : 0
+      },
+      "PlayerWounds"                        : {
+        "UnharmedResults" : [
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatBuckCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Buck Carcass",
+                  "ja" : "Goat Buck Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          },
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatDoeCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Doe Carcass",
+                  "ja" : "Goat Doe Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          }
+        ]
+      },
+      "EncounterResult"                     : 1
+    },
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "A goat collapses from its wounds.",
+          "en" : "A goat collapses from its wounds.",
+          "ja" : "A goat collapses from its wounds."
+        }
+      },
+      "SuccessLog" : {
+        "TextSettings" : {
+          "Bold" : true,
+          "Active" : true
+        },
+        "ScreenShake"  : true
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 2,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 0,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "ValuesWeightModifiers"               : {
+        "WeightPerBlood" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 100.0,
+            "y" : 200.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : 74,
+            "m_Y" : 25
+          },
+          "WhenOutOfRange"    : 2
+        },
+        "WeightPerStamina" : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale"  : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue1"  : {
+          "DurabilityRange" : {
+            "x" : 1.0,
+            "y" : 1.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -100,
+            "m_Y" : -100
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue2"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue3"  : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 3.0,
+            "y" : 10.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue4"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        }
+      },
+      "ActionRange"                         : 0,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 0,
+      "CannotFailClash"                     : true,
+      "SkipPlayerTurn"                      : true,
+      "CannotBeDodged"                      : true,
+      "BaseClashValue"                      : 0.0,
+      "Damage"                              : {
+        "x" : -10000.0,
+        "y" : -10000.0
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "MeleeSkillModifier" : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "RangedApplies"      : 0,
+        "BloodApplies"       : 0,
+        "StaminaApplies"     : 0,
+        "StaminaModifier"    : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "MoraleApplies"      : 0,
+        "MoraleModifier"     : {
+          "x" : -75.0,
+          "y" : -75.0
+        },
+        "Value1Applies"      : 0,
+        "Value2Applies"      : 0,
+        "Value3Applies"      : 0,
+        "Value3Modifier"     : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "Value4Applies"      : 0
+      },
+      "PlayerWounds"                        : {
+        "UnharmedResults" : [
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatBuckCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Buck Carcass",
+                  "ja" : "Goat Buck Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          },
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatDoeCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Doe Carcass",
+                  "ja" : "Goat Doe Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          }
+        ]
+      },
+      "EncounterResult"                     : 1
+    },
+    {
+      "ActionLog" : {
+        "LogText" : {
+          "zh" : "A goat collapses from its wounds.",
+          "en" : "A goat collapses from its wounds.",
+          "ja" : "A goat collapses from its wounds."
+        }
+      },
+      "SuccessLog" : {
+        "TextSettings" : {
+          "Bold" : true,
+          "Active" : true
+        },
+        "ScreenShake"  : true
+      },
+      "RequiredDistance" : 2,
+      "RequiredWrestlingState" : 2,
+      "RequiresAmbushState"    : 0,
+      "RequiredSelfVulnerableState" : 0,
+      "RequiredOpponentVulnerableState" : 0,
+      "BaseWeight"                      : 0,
+      "DistanceWeightModifier"          : 0,
+      "CloseRangeWeightModifier"        : 0,
+      "EnemyHiddenWeightModifier"       : 0,
+      "PlayerHiddenWeightModifier"      : 0,
+      "WrestlingWeightModifier"         : 0,
+      "NOTWrestlingWeightModifier"      : 0,
+      "SelfVulnerableWeightModifier"    : 0,
+      "SelfNOTVulnerableWeightModifier" : 0,
+      "OpponentVulnerableWeightModifier" : 0,
+      "OpponentNOTVulnerableWeightModifier" : 0,
+      "ValuesWeightModifiers"               : {
+        "WeightPerBlood" : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 1.0,
+            "y" : 100.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : 74,
+            "m_Y" : 25
+          },
+          "WhenOutOfRange"    : 2
+        },
+        "WeightPerStamina" : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerMorale"  : {
+          "InterpWeightRange" : {
+            "m_X" : 10000,
+            "m_Y" : 10000
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue1"  : {
+          "DurabilityRange" : {
+            "x" : 1.0,
+            "y" : 1.0
+          },
+          "InterpWeightRange" : {
+            "m_X" : -100,
+            "m_Y" : -100
+          },
+          "WhenOutOfRange"    : 0
+        },
+        "WeightPerValue2"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue3"  : {
+          "Active" : true,
+          "DurabilityRange" : {
+            "x" : 2.0,
+            "y" : 10.0
+          },
+          "WhenOutOfRange"  : 2
+        },
+        "WeightPerValue4"  : {
+          "DurabilityRange" : {
+            "x" : 4.0,
+            "y" : 4.0
+          },
+          "WhenOutOfRange"  : 2
+        }
+      },
+      "ActionRange"                         : 0,
+      "Reach"                               : 0.0,
+      "PreClashDistanceChange"              : 0,
+      "CannotFailClash"                     : true,
+      "SkipPlayerTurn"                      : true,
+      "CannotBeDodged"                      : true,
+      "BaseClashValue"                      : 0.0,
+      "Damage"                              : {
+        "x" : -10000.0,
+        "y" : -10000.0
+      },
+      "EnemyValueChanges"                   : {
+        "MeleeApplies" : 0,
+        "MeleeSkillModifier" : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "RangedApplies"      : 0,
+        "BloodApplies"       : 0,
+        "StaminaApplies"     : 0,
+        "StaminaModifier"    : {
+          "x" : -50.0,
+          "y" : -50.0
+        },
+        "MoraleApplies"      : 0,
+        "MoraleModifier"     : {
+          "x" : -75.0,
+          "y" : -75.0
+        },
+        "Value1Applies"      : 0,
+        "Value2Applies"      : 0,
+        "Value3Applies"      : 0,
+        "Value3Modifier"     : {
+          "x" : -1.0,
+          "y" : -1.0
+        },
+        "Value4Applies"      : 0
+      },
+      "PlayerWounds"                        : {
+        "UnharmedResults" : [
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatBuckCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u516C\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Buck Carcass",
+                  "ja" : "Goat Buck Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          },
+          {
+            "DroppedCards" : [
+              {
+                "key" : "Carcass_GoatDoeCarcass",
+                "type" : "CardData",
+                "CardType" : 0,
+                "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+                "name"     : {
+                  "zh" : "\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+                  "en" : "Goat Doe Carcass",
+                  "ja" : "Goat Doe Carcass"
+                }
+              }
+            ],
+            "StatChanges"  : [
+              {
+                "Stat" : {
+                  "key" : "ViolenceTracker",
+                  "type" : "GameStat",
+                  "min"  : -1152.0,
+                  "max"  : 1152.0,
+                  "name" : {
+                    "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+                    "en" : "Violence Tracker",
+                    "ja" : "Violence Tracker"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : 110.0,
+                  "y" : 110.0
+                }
+              },
+              {
+                "Stat" : {
+                  "key" : "Pop_Goat",
+                  "type" : "GameStat",
+                  "min"  : 0.0,
+                  "max"  : 15000.0,
+                  "name" : {
+                    "zh" : "\u5C71\u7F8A\u6570\u91CF",
+                    "en" : "Population Goat",
+                    "ja" : "Population Goat"
+                  }
+                },
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
+                  "x" : -1000.0,
+                  "y" : -1000.0
+                }
+              }
+            ],
+            "WoundSelectionWeight" : 0.0,
+            "EncounterResult"      : 0
+          }
+        ]
+      },
+      "EncounterResult"                     : 1
+    }
+  ],
+  "EnemyGettingCloseLog" : {
+    "LogText" : {
+      "zh" : "The goat gets closer.",
+      "en" : "The goat gets closer.",
+      "ja" : "The goat gets closer."
+    }
+  },
+  "EnemyDefeatedEffects" : {
+    "ResultLog" : {
+      "LogText" : {
+        "zh" : "The goat collapses on the floor.",
+        "en" : "The goat collapses on the floor.",
+        "ja" : "The goat collapses on the floor."
+      }
+    },
+    "StatChanges" : [
+      {
+        "Stat" : {
+          "key" : "Gratification",
+          "type" : "GameStat",
+          "icon" : "CardData__BoarFreeFemale__UsageDurability-OverrideIcon",
+          "min"  : -100.0,
+          "max"  : 100.0,
+          "name" : {
+            "zh" : "\u6EE1\u8DB3\u611F",
+            "en" : "Gratification",
+            "ja" : "\u6E80\u8DB3\u611F"
+          }
+        },
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
+          "x" : 20.0,
+          "y" : 20.0
+        }
+      },
+      {
+        "Stat" : {
+          "key" : "BloodSpilled",
+          "type" : "GameStat",
+          "min"  : 0.0,
+          "max"  : 11520.0,
+          "name" : {
+            "zh" : "\u98D9\u8840",
+            "en" : "Blood Spilled",
+            "ja" : "\u6D41\u3057\u305F\u8840"
+          }
+        },
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
+          "x" : 2880.0,
+          "y" : 2880.0
+        }
+      },
+      {
+        "Stat" : {
+          "key" : "ViolenceTracker",
+          "type" : "GameStat",
+          "min"  : -1152.0,
+          "max"  : 1152.0,
+          "name" : {
+            "zh" : "\u66B4\u529B\u8FFD\u8E2A",
+            "en" : "Violence Tracker",
+            "ja" : "Violence Tracker"
+          }
+        },
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
+          "x" : 230.0,
+          "y" : 230.0
+        }
+      }
+    ],
+    "TransferValuesToStats" : [
+      {
+        "FromValue" : 2,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentBlood",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u8840\u91CF",
+            "en" : "AgentBlood",
+            "ja" : "AgentBlood"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 3,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentStamina",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u8010\u529B",
+            "en" : "AgentStamina",
+            "ja" : "AgentStamina"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 4,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentMorale",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6597\u5FD7",
+            "en" : "AgentMorale",
+            "ja" : "AgentMorale"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 7,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentSpecial2",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6570\u91CF",
+            "en" : "AgentSpecial2",
+            "ja" : "AgentSpecial2"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 8,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentPoisonResistance",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6BD2\u6297",
+            "en" : "AgentPoisonResistance",
+            "ja" : "AgentPoisonResistance"
+          }
+        },
+        "TransferType"       : 2
+      }
+    ],
+    "AmmoRecovery"          : 0,
+    "MovePlayer"            : 0,
+    "MoveDuration"          : 0,
+    "MoveNPC"               : 1,
+    "SaveEncounterToNPC"    : true
+  },
+  "EnemyEscapedEffects"  : {
+    "OnlyTriggerOnMainActions" : true,
+    "ResultLog"                : {
+      "LogText" : {
+        "zh" : "The goat disappears into the foliage...",
+        "en" : "The goat disappears into the foliage...",
+        "ja" : "The goat disappears into the foliage..."
+      }
+    },
+    "TransferValuesToStats"    : [
+      {
+        "FromValue" : 2,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentBlood",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u8840\u91CF",
+            "en" : "AgentBlood",
+            "ja" : "AgentBlood"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 3,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentStamina",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u8010\u529B",
+            "en" : "AgentStamina",
+            "ja" : "AgentStamina"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 4,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentMorale",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6597\u5FD7",
+            "en" : "AgentMorale",
+            "ja" : "AgentMorale"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 7,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentSpecial2",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6570\u91CF",
+            "en" : "AgentSpecial2",
+            "ja" : "AgentSpecial2"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 8,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentPoisonResistance",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6BD2\u6297",
+            "en" : "AgentPoisonResistance",
+            "ja" : "AgentPoisonResistance"
+          }
+        },
+        "TransferType"       : 2
+      }
+    ],
+    "AmmoRecovery"             : 0,
+    "ChaseNPC"                 : {
+      "Active" : true,
+      "AddedEnemyEscapeModifiers" : {
+        "BaseEnemyEscapeValue" : {
+          "x" : 10.0,
+          "y" : 20.0
+        }
+      }
+    },
+    "MovePlayer"               : 0,
+    "MoveDuration"             : 0,
+    "MoveNPC"                  : 4,
+    "MoveNPCPathfindingAction" : {
+      "key" : "GoatHerdFleeMove",
+      "type" : "MoveDutyAction",
+      "name" : {
+        "zh" : "GoatHerdFleeMove",
+        "en" : "GoatHerdFleeMove",
+        "ja" : "GoatHerdFleeMove"
+      }
+    },
+    "SaveEncounterToNPC"       : true
+  },
+  "PlayerEscapedEffects" : {
+    "ResultLog" : {
+      "LogText" : {
+        "zh" : "You retreat and escape...",
+        "en" : "You retreat and escape...",
+        "ja" : "You retreat and escape..."
+      }
+    },
+    "TransferValuesToStats" : [
+      {
+        "FromValue" : 2,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentBlood",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u8840\u91CF",
+            "en" : "AgentBlood",
+            "ja" : "AgentBlood"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 3,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentStamina",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u8010\u529B",
+            "en" : "AgentStamina",
+            "ja" : "AgentStamina"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 4,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentMorale",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6597\u5FD7",
+            "en" : "AgentMorale",
+            "ja" : "AgentMorale"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 8,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentPoisonResistance",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6BD2\u6297",
+            "en" : "AgentPoisonResistance",
+            "ja" : "AgentPoisonResistance"
+          }
+        },
+        "TransferType"       : 2
+      }
+    ],
+    "AmmoRecovery"          : 3,
+    "MovePlayer"            : 0,
+    "MoveDuration"          : 0,
+    "MoveNPC"               : 0,
+    "SaveEncounterToNPC"    : true
+  },
+  "PlayerDemoralizedEffects" : {
+    "ResultLog" : {
+      "LogText" : {
+        "zh" : "You run away from the goat...",
+        "en" : "You run away from the goat...",
+        "ja" : "You run away from the goat..."
+      }
+    },
+    "TransferValuesToStats" : [
+      {
+        "FromValue" : 2,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentBlood",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u8840\u91CF",
+            "en" : "AgentBlood",
+            "ja" : "AgentBlood"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 3,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentStamina",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u8010\u529B",
+            "en" : "AgentStamina",
+            "ja" : "AgentStamina"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 4,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentMorale",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6597\u5FD7",
+            "en" : "AgentMorale",
+            "ja" : "AgentMorale"
+          }
+        },
+        "TransferType"       : 2
+      },
+      {
+        "FromValue" : 8,
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
+          "key" : "AgentPoisonResistance",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6BD2\u6297",
+            "en" : "AgentPoisonResistance",
+            "ja" : "AgentPoisonResistance"
+          }
+        },
+        "TransferType"       : 2
+      }
+    ],
+    "AmmoRecovery"          : 3,
+    "MovePlayer"            : 3,
+    "MoveDuration"          : 0,
+    "MoveNPC"               : 0,
+    "SaveEncounterToNPC"    : true
+  },
+  "ChaseNPCPathfinding"      : {
+    "key" : "GoatHerdFleeMove",
+    "type" : "MoveDutyAction",
+    "name" : {
+      "zh" : "GoatHerdFleeMove",
+      "en" : "GoatHerdFleeMove",
+      "ja" : "GoatHerdFleeMove"
+    }
+  },
+  "StartingOptions"          : {
+    "EventTitle" : {
+      "zh" : "You see a Goat",
+      "en" : "You see a Goat",
+      "ja" : "You see a Goat"
+    },
+    "EventSetup" : 0,
+    "MoveNPCOnCancel" : {
+      "ToRandomConnectedArea" : true
+    },
+    "EscapeOptionText" : {
+      "zh" : "Leave it alone",
+      "en" : "Leave it alone",
+      "ja" : "Leave it alone"
+    },
+    "EscapeOptionStatChanges" : [
+      {
+        "Stat" : {
+          "key" : "DeerUrge",
+          "type" : "GameStat",
+          "icon" : "NPCAgent__Agent_Stag__AgentImage",
+          "min"  : 0.0,
+          "max"  : 96.0,
+          "name" : {
+            "zh" : "\u9E7F\u4E4B\u672C\u80FD",
+            "en" : "Deer Urge",
+            "ja" : "\u9E7F\u306E\u6B32\u6C42"
+          }
+        },
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
+          "x" : -24.0,
+          "y" : -24.0
+        }
+      }
+    ],
+    "FightOptionStatChanges"  : [
+      {
+        "Stat" : {
+          "key" : "Skill_Stealth",
+          "type" : "GameStat",
+          "icon" : "GameStat__AmbushAid__DefaultStatusIcon",
+          "min"  : 0.0,
+          "max"  : 150.0,
+          "name" : {
+            "zh" : "\u6F5C\u884C",
+            "en" : "Stealth",
+            "ja" : "\u30B9\u30C6\u30EB\u30B9"
+          }
+        },
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
+          "x" : 0.5,
+          "y" : 0.5
+        }
+      },
+      {
+        "Stat" : {
+          "key" : "Stat_StealthMalus",
+          "type" : "GameStat",
+          "min"  : 0.0,
+          "max"  : 12.0,
+          "name" : {
+            "zh" : "\u6F5C\u884C\u51CF\u76CA",
+            "en" : "Stealth Malus",
+            "ja" : "Stealth Malus"
+          }
+        },
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0
+      },
+      {
+        "Stat" : {
+          "key" : "BeastAffinity",
+          "type" : "GameStat",
+          "icon" : "GameStat__BeastAffinity__DefaultStatusIcon",
+          "min"  : 0.0,
+          "max"  : 1000.0,
+          "name" : {
+            "zh" : "\u91CE\u517D\u4EB2\u548C\u5EA6",
+            "en" : "Beast Affinity",
+            "ja" : "\u7363\u306E\u89AA\u548C\u6027"
+          }
+        },
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
+          "x" : 100.0,
+          "y" : 100.0
+        }
+      },
+      {
+        "Stat" : {
+          "key" : "Stress",
+          "type" : "GameStat",
+          "icon" : "GameStat__Arousal__DefaultStatusIcon",
+          "min"  : 0.0,
+          "max"  : 240.0,
+          "name" : {
+            "zh" : "\u538B\u529B",
+            "en" : "Stress",
+            "ja" : "\u30B9\u30C8\u30EC\u30B9"
+          }
+        },
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
+          "x" : 4.0,
+          "y" : 4.0
+        }
+      },
+      {
+        "Stat" : {
+          "key" : "DeerUrge",
+          "type" : "GameStat",
+          "icon" : "NPCAgent__Agent_Stag__AgentImage",
+          "min"  : 0.0,
+          "max"  : 96.0,
+          "name" : {
+            "zh" : "\u9E7F\u4E4B\u672C\u80FD",
+            "en" : "Deer Urge",
+            "ja" : "\u9E7F\u306E\u6B32\u6C42"
+          }
+        },
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
+          "x" : 96.0,
+          "y" : 96.0
+        }
+      },
+      {
+        "Stat" : {
+          "key" : "WolfUrge",
+          "type" : "GameStat",
+          "icon" : "NPCAgent__Agent_Wolf__AgentImage",
+          "min"  : 0.0,
+          "max"  : 96.0,
+          "name" : {
+            "zh" : "\u72FC\u4E4B\u672C\u80FD",
+            "en" : "Wolf Urge",
+            "ja" : "\u72FC\u306E\u6B32\u6C42"
+          }
+        },
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
+          "x" : -96.0,
+          "y" : -96.0
+        }
+      }
+    ]
+  },
+  "type"                     : "Encounter",
+  "key"                      : "Combat_EncounterGoat",
+  "icon"                     : "NPCAgent__Agent_GoatHerd__AgentImage",
+  "name"                     : {
+    "zh" : "Goat Herd",
+    "en" : "Goat Herd",
+    "ja" : "Goat Herd"
+  },
+  "_uuid"                    : "d796d7d03c1c14882578235e05238d49"
+}

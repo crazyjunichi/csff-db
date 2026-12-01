@@ -1,0 +1,68 @@
+
+{
+  "DutyName" : {
+    "zh" : "\u7761\u89C9",
+    "en" : "Reindeer Herd Sleep",
+    "ja" : "Reindeer Herd Sleep"
+  },
+  "MaxPerformPerDay" : 0,
+  "DutyConditions"   : {
+    "PlayerUsesCard" : 0,
+    "RequiredNPCStatValues" : [
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentWakefulness",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u6E05\u9192",
+            "en" : "AgentWakefulness",
+            "ja" : "AgentWakefulness"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 0.0,
+          "y" : 25.0
+        }
+      },
+      {
+        "UseAssociatedAgent" : true,
+        "TargetStat"         : {
+          "key" : "AgentExists",
+          "type" : "NPCStat",
+          "name" : {
+            "zh" : "\u5B58\u5728",
+            "en" : "AgentExists",
+            "ja" : "AgentExists"
+          }
+        },
+        "ConditionRange"     : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ]
+  },
+  "DutyExecutionOptions" : 0,
+  "ActionSequence"       : [
+    {
+      "key" : "ReinderHerdSleep",
+      "type" : "ChangeNPCStatDutyAction",
+      "name" : {
+        "zh" : "ReinderHerdSleep",
+        "en" : "ReinderHerdSleep",
+        "ja" : "ReinderHerdSleep"
+      }
+    }
+  ],
+  "GiveUpOptions"        : 0,
+  "GiveUpTicks"          : 0,
+  "type"                 : "NPCDuty",
+  "key"                  : "AgentDuty_ReindeerHerd_Sleep",
+  "name"                 : {
+    "zh" : "\u7761\u89C9",
+    "en" : "Reindeer Herd Sleep",
+    "ja" : "Reindeer Herd Sleep"
+  },
+  "_uuid"                : "f5e7e6cc3b8ca4540b3b60cbc10b19eb"
+}

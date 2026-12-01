@@ -56,7 +56,21 @@
     "RLegArmor"                   : 0.0,
     "RLegHitProbabilityModifier"  : 0.0
   },
-  "MeleeSkill"        : {
+  "DamageTypeAddedDmg" : [
+    {
+      "DmgType" : {
+        "key" : "DMG_Spiritual",
+        "type" : "DamageType",
+        "name" : {
+          "zh" : "\u7CBE\u795E\u4F24",
+          "en" : "Spiritual",
+          "ja" : "\u970A\u7684"
+        }
+      },
+      "Modifier" : 50.0
+    }
+  ],
+  "MeleeSkill"         : {
     "Name" : "Melee Skill",
     "StartingValue" : {
       "x" : 150.0,
@@ -66,7 +80,7 @@
     "MaxValue"        : 0.0,
     "OnZeroEncounterResult" : 0
   },
-  "Blood"             : {
+  "Blood"              : {
     "Name" : "Blood",
     "StartingValue" : {
       "x" : 100.0,
@@ -85,7 +99,7 @@
     "MaxValue"          : 100.0,
     "OnZeroEncounterResult" : 1
   },
-  "Stamina"           : {
+  "Stamina"            : {
     "Name" : "Stamina",
     "StartingValue" : {
       "x" : 100.0,
@@ -104,7 +118,7 @@
     "MaxValue"          : 100.0,
     "OnZeroEncounterResult" : 0
   },
-  "Morale"            : {
+  "Morale"             : {
     "Name" : "Morale",
     "StartingValue" : {
       "x" : 100.0,
@@ -123,19 +137,19 @@
     "MaxValue"          : 0.0,
     "OnZeroEncounterResult" : 0
   },
-  "Value1"            : {
+  "Value1"             : {
     "Name" : "Growled",
     "TriggerLoadStat" : 0,
     "MaxValue"        : 1.0,
     "OnZeroEncounterResult" : 0
   },
-  "Value3"            : {
+  "Value3"             : {
     "Name" : "CatchBreath",
     "TriggerLoadStat" : 0,
     "MaxValue"        : 1.0,
     "OnZeroEncounterResult" : 0
   },
-  "Value4"            : {
+  "Value4"             : {
     "Name" : "PoisonResistance",
     "StartingValue" : {
       "x" : 40.0,
@@ -154,7 +168,7 @@
     "MaxValue"          : 40.0,
     "OnZeroEncounterResult" : 1
   },
-  "EnemyActions"      : [
+  "EnemyActions"       : [
     {
       "ActionLog" : {
         "LogText" : {
@@ -421,7 +435,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 8.0,
                   "y" : 8.0
                 }
@@ -445,7 +461,7 @@
                 "key" : "W_MinorLaceration",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_MinorLaceration__CardImage",
+                "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
                   "en" : "Minor Laceration",
@@ -467,7 +483,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 15.0,
                   "y" : 15.0
                 }
@@ -489,7 +507,7 @@
                 "key" : "W_BiteWound",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BiteWound__CardImage",
+                "icon"     : "GuideEntry__GE_BiteWound__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u54AC\u4F24",
                   "en" : "Bite Wound",
@@ -511,7 +529,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 15.0,
                   "y" : 15.0
                 }
@@ -535,7 +555,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -557,7 +577,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 30.0,
                   "y" : 30.0
                 }
@@ -584,7 +606,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -595,7 +617,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -617,7 +639,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -642,7 +666,7 @@
                 "key" : "W_LegLacerationL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u817F\u6495\u88C2\u4F24",
                   "en" : "Leg Laceration",
@@ -664,7 +688,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -689,7 +715,7 @@
                 "key" : "W_LegLacerationR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u817F\u6495\u88C2\u4F24",
                   "en" : "Leg Laceration",
@@ -711,7 +737,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -736,7 +764,7 @@
                 "key" : "W_ArmLacerationL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
                   "en" : "Arm Laceration",
@@ -758,7 +786,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -783,7 +813,7 @@
                 "key" : "W_ArmLacerationR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u81C2\u6495\u88C2\u4F24",
                   "en" : "Arm Laceration",
@@ -805,7 +835,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -827,7 +859,7 @@
                 "key" : "W_BiteWound",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BiteWound__CardImage",
+                "icon"     : "GuideEntry__GE_BiteWound__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u54AC\u4F24",
                   "en" : "Bite Wound",
@@ -838,7 +870,7 @@
                 "key" : "W_MinorLaceration",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_MinorLaceration__CardImage",
+                "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
                   "en" : "Minor Laceration",
@@ -860,7 +892,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -988,7 +1022,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 45.0,
                   "y" : 45.0
                 }
@@ -1019,7 +1055,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 45.0,
                   "y" : 45.0
                 }
@@ -1050,7 +1088,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 45.0,
                   "y" : 45.0
                 }
@@ -1081,7 +1121,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 45.0,
                   "y" : 45.0
                 }
@@ -1361,7 +1403,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 8.0,
                   "y" : 8.0
                 }
@@ -1385,7 +1429,7 @@
                 "key" : "W_MinorLaceration",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_MinorLaceration__CardImage",
+                "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
                   "en" : "Minor Laceration",
@@ -1407,7 +1451,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 15.0,
                   "y" : 15.0
                 }
@@ -1431,7 +1477,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -1453,7 +1499,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 30.0,
                   "y" : 30.0
                 }
@@ -1480,7 +1528,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -1491,7 +1539,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -1513,7 +1561,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -1538,7 +1588,7 @@
                 "key" : "W_LegLacerationL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u817F\u6495\u88C2\u4F24",
                   "en" : "Leg Laceration",
@@ -1560,7 +1610,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -1585,7 +1637,7 @@
                 "key" : "W_LegLacerationR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u817F\u6495\u88C2\u4F24",
                   "en" : "Leg Laceration",
@@ -1607,7 +1659,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -1632,7 +1686,7 @@
                 "key" : "W_ArmLacerationL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
                   "en" : "Arm Laceration",
@@ -1654,7 +1708,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -1679,7 +1735,7 @@
                 "key" : "W_ArmLacerationR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u81C2\u6495\u88C2\u4F24",
                   "en" : "Arm Laceration",
@@ -1701,7 +1757,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -1723,7 +1781,7 @@
                 "key" : "W_BiteWound",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BiteWound__CardImage",
+                "icon"     : "GuideEntry__GE_BiteWound__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u54AC\u4F24",
                   "en" : "Bite Wound",
@@ -1734,7 +1792,7 @@
                 "key" : "W_MinorLaceration",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_MinorLaceration__CardImage",
+                "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
                   "en" : "Minor Laceration",
@@ -1756,7 +1814,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -1781,7 +1841,7 @@
                 "key" : "W_ArmFractureL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmFractureL__CardImage",
+                "icon"     : "GuideEntry__GE_ArmFractures__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u81C2\u9AA8\u6298",
                   "en" : "Arm Fracture",
@@ -1803,7 +1863,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -1828,7 +1890,7 @@
                 "key" : "W_ArmFractureR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmFractureL__CardImage",
+                "icon"     : "GuideEntry__GE_ArmFractures__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u81C2\u9AA8\u6298",
                   "en" : "Arm Fracture",
@@ -1850,7 +1912,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -1875,7 +1939,7 @@
                 "key" : "W_LegFractureL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmFractureL__CardImage",
+                "icon"     : "GuideEntry__GE_ArmFractures__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u817F\u9AA8\u6298",
                   "en" : "Leg Fracture",
@@ -1897,7 +1961,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -1922,7 +1988,7 @@
                 "key" : "W_LegFractureR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmFractureL__CardImage",
+                "icon"     : "GuideEntry__GE_ArmFractures__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u817F\u9AA8\u6298",
                   "en" : "Leg Fracture",
@@ -1944,7 +2010,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -2223,7 +2291,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 8.0,
                   "y" : 8.0
                 }
@@ -2247,7 +2317,7 @@
                 "key" : "W_MinorLaceration",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_MinorLaceration__CardImage",
+                "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
                   "en" : "Minor Laceration",
@@ -2269,7 +2339,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 15.0,
                   "y" : 15.0
                 }
@@ -2291,7 +2363,7 @@
                 "key" : "W_BiteWound",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BiteWound__CardImage",
+                "icon"     : "GuideEntry__GE_BiteWound__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u54AC\u4F24",
                   "en" : "Bite Wound",
@@ -2313,7 +2385,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 15.0,
                   "y" : 15.0
                 }
@@ -2337,7 +2411,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -2359,7 +2433,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 30.0,
                   "y" : 30.0
                 }
@@ -2386,7 +2462,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -2397,7 +2473,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -2419,7 +2495,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -2444,7 +2522,7 @@
                 "key" : "W_LegLacerationL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u817F\u6495\u88C2\u4F24",
                   "en" : "Leg Laceration",
@@ -2466,7 +2544,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -2491,7 +2571,7 @@
                 "key" : "W_LegLacerationR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u817F\u6495\u88C2\u4F24",
                   "en" : "Leg Laceration",
@@ -2513,7 +2593,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -2538,7 +2620,7 @@
                 "key" : "W_ArmLacerationL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
                   "en" : "Arm Laceration",
@@ -2560,7 +2642,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -2585,7 +2669,7 @@
                 "key" : "W_ArmLacerationR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u81C2\u6495\u88C2\u4F24",
                   "en" : "Arm Laceration",
@@ -2607,7 +2691,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -2629,7 +2715,7 @@
                 "key" : "W_BiteWound",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BiteWound__CardImage",
+                "icon"     : "GuideEntry__GE_BiteWound__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u54AC\u4F24",
                   "en" : "Bite Wound",
@@ -2640,7 +2726,7 @@
                 "key" : "W_MinorLaceration",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_MinorLaceration__CardImage",
+                "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
                   "en" : "Minor Laceration",
@@ -2662,7 +2748,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -2968,7 +3056,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 8.0,
                   "y" : 8.0
                 }
@@ -2992,7 +3082,7 @@
                 "key" : "W_MinorLaceration",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_MinorLaceration__CardImage",
+                "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
                   "en" : "Minor Laceration",
@@ -3014,7 +3104,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 15.0,
                   "y" : 15.0
                 }
@@ -3036,7 +3128,7 @@
                 "key" : "W_BiteWound",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BiteWound__CardImage",
+                "icon"     : "GuideEntry__GE_BiteWound__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u54AC\u4F24",
                   "en" : "Bite Wound",
@@ -3058,7 +3150,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 15.0,
                   "y" : 15.0
                 }
@@ -3085,7 +3179,7 @@
                 "key" : "W_ArmSprainedL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmSprainedL__CardImage",
+                "icon"     : "GuideEntry__GE_SprainedAnkles__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u624B\u8155\u626D\u4F24",
                   "en" : "Sprained Wrist",
@@ -3107,7 +3201,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 30.0,
                   "y" : 30.0
                 }
@@ -3132,7 +3228,7 @@
                 "key" : "W_ArmSprainedR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmSprainedL__CardImage",
+                "icon"     : "GuideEntry__GE_SprainedAnkles__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u624B\u8155\u626D\u4F24",
                   "en" : "Sprained Wrist",
@@ -3154,7 +3250,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 30.0,
                   "y" : 30.0
                 }
@@ -3179,7 +3277,7 @@
                 "key" : "W_LegSprainedL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmSprainedL__CardImage",
+                "icon"     : "GuideEntry__GE_SprainedAnkles__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u811A\u8E1D\u626D\u4F24",
                   "en" : "Sprained Ankle",
@@ -3201,7 +3299,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 30.0,
                   "y" : 30.0
                 }
@@ -3226,7 +3326,7 @@
                 "key" : "W_LegSprainedR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmSprainedL__CardImage",
+                "icon"     : "GuideEntry__GE_SprainedAnkles__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u811A\u8E1D\u626D\u4F24",
                   "en" : "Sprained Ankle",
@@ -3248,7 +3348,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 30.0,
                   "y" : 30.0
                 }
@@ -3270,7 +3372,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -3292,7 +3394,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 30.0,
                   "y" : 30.0
                 }
@@ -3319,7 +3423,7 @@
                 "key" : "W_LegLacerationL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u817F\u6495\u88C2\u4F24",
                   "en" : "Leg Laceration",
@@ -3341,7 +3445,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -3366,7 +3472,7 @@
                 "key" : "W_LegLacerationR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u817F\u6495\u88C2\u4F24",
                   "en" : "Leg Laceration",
@@ -3388,7 +3494,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -3413,7 +3521,7 @@
                 "key" : "W_ArmLacerationL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
                   "en" : "Arm Laceration",
@@ -3435,7 +3543,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -3460,7 +3570,7 @@
                 "key" : "W_ArmLacerationR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u81C2\u6495\u88C2\u4F24",
                   "en" : "Arm Laceration",
@@ -3482,7 +3592,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -3504,7 +3616,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -3515,7 +3627,7 @@
                 "key" : "W_BiteWound",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BiteWound__CardImage",
+                "icon"     : "GuideEntry__GE_BiteWound__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u54AC\u4F24",
                   "en" : "Bite Wound",
@@ -3537,7 +3649,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -3837,7 +3951,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 8.0,
                   "y" : 8.0
                 }
@@ -3861,7 +3977,7 @@
                 "key" : "W_MinorLaceration",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_MinorLaceration__CardImage",
+                "icon"     : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u8F7B\u5FAE\u6495\u88C2\u4F24",
                   "en" : "Minor Laceration",
@@ -3883,7 +3999,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 15.0,
                   "y" : 15.0
                 }
@@ -3905,7 +4023,7 @@
                 "key" : "W_BiteWound",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BiteWound__CardImage",
+                "icon"     : "GuideEntry__GE_BiteWound__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u54AC\u4F24",
                   "en" : "Bite Wound",
@@ -3927,7 +4045,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 15.0,
                   "y" : 15.0
                 }
@@ -3951,7 +4071,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -3973,7 +4093,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 30.0,
                   "y" : 30.0
                 }
@@ -4000,7 +4122,7 @@
                 "key" : "W_LegLacerationL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u817F\u6495\u88C2\u4F24",
                   "en" : "Leg Laceration",
@@ -4022,7 +4144,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -4047,7 +4171,7 @@
                 "key" : "W_LegLacerationR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u817F\u6495\u88C2\u4F24",
                   "en" : "Leg Laceration",
@@ -4069,7 +4193,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -4094,7 +4220,7 @@
                 "key" : "W_ArmLacerationL",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u5DE6\u81C2\u6495\u88C2\u4F24",
                   "en" : "Arm Laceration",
@@ -4116,7 +4242,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -4141,7 +4269,7 @@
                 "key" : "W_ArmLacerationR",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_ArmLacerationL__CardImage",
+                "icon"     : "GuideEntry__GE_LegLacerations__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u53F3\u81C2\u6495\u88C2\u4F24",
                   "en" : "Arm Laceration",
@@ -4163,7 +4291,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -4188,7 +4318,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -4199,7 +4329,7 @@
                 "key" : "W_WolfBite",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "CardData__W_BearBite__CardImage",
+                "icon"     : "GuideEntry__GE_BearBite__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u72FC\u54AC\u4F24",
                   "en" : "Wolf Bite",
@@ -4221,7 +4351,9 @@
                     "ja" : "\u6050\u6016"
                   }
                 },
-                "ValueModifier" : {
+                "TargetMode" : 0,
+                "AdjacentDirections" : 0,
+                "ValueModifier"      : {
                   "x" : 60.0,
                   "y" : 60.0
                 }
@@ -4475,7 +4607,9 @@
             "ja" : "\u6E80\u8DB3\u611F"
           }
         },
-        "ValueModifier" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
           "x" : 20.0,
           "y" : 20.0
         }
@@ -4492,17 +4626,21 @@
             "ja" : "Violence Tracker"
           }
         },
-        "ValueModifier" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
           "x" : 110.0,
           "y" : 110.0
         },
-        "IgnoreNovelty" : true
+        "IgnoreNovelty"      : true
       }
     ],
     "TransferValuesToStats" : [
       {
         "FromValue" : 2,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentBlood",
           "type" : "NPCStat",
           "name" : {
@@ -4511,11 +4649,13 @@
             "ja" : "AgentBlood"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 3,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentStamina",
           "type" : "NPCStat",
           "name" : {
@@ -4524,11 +4664,13 @@
             "ja" : "AgentStamina"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 4,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentMorale",
           "type" : "NPCStat",
           "name" : {
@@ -4537,11 +4679,13 @@
             "ja" : "AgentMorale"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 8,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentPoisonResistance",
           "type" : "NPCStat",
           "name" : {
@@ -4550,7 +4694,7 @@
             "ja" : "AgentPoisonResistance"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       }
     ],
     "AmmoRecovery"          : 0,
@@ -4581,7 +4725,9 @@
             "ja" : "\u6E80\u8DB3\u611F"
           }
         },
-        "ValueModifier" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ValueModifier"      : {
           "x" : 10.0,
           "y" : 10.0
         }
@@ -4590,7 +4736,9 @@
     "TransferValuesToStats" : [
       {
         "FromValue" : 2,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentBlood",
           "type" : "NPCStat",
           "name" : {
@@ -4599,11 +4747,13 @@
             "ja" : "AgentBlood"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 3,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentStamina",
           "type" : "NPCStat",
           "name" : {
@@ -4612,11 +4762,13 @@
             "ja" : "AgentStamina"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 8,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentPoisonResistance",
           "type" : "NPCStat",
           "name" : {
@@ -4625,7 +4777,7 @@
             "ja" : "AgentPoisonResistance"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       }
     ],
     "AmmoRecovery"          : 0,
@@ -4660,7 +4812,9 @@
     "TransferValuesToStats" : [
       {
         "FromValue" : 2,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentBlood",
           "type" : "NPCStat",
           "name" : {
@@ -4669,11 +4823,13 @@
             "ja" : "AgentBlood"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 3,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentStamina",
           "type" : "NPCStat",
           "name" : {
@@ -4682,11 +4838,13 @@
             "ja" : "AgentStamina"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 8,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentPoisonResistance",
           "type" : "NPCStat",
           "name" : {
@@ -4695,7 +4853,7 @@
             "ja" : "AgentPoisonResistance"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       }
     ],
     "AmmoRecovery"          : 0,
@@ -4714,7 +4872,9 @@
     "TransferValuesToStats" : [
       {
         "FromValue" : 2,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentBlood",
           "type" : "NPCStat",
           "name" : {
@@ -4723,11 +4883,13 @@
             "ja" : "AgentBlood"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 3,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentStamina",
           "type" : "NPCStat",
           "name" : {
@@ -4736,11 +4898,13 @@
             "ja" : "AgentStamina"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       },
       {
         "FromValue" : 8,
-        "ToNPCStat" : {
+        "TargetMode" : 0,
+        "AdjacentDirections" : 0,
+        "ToNPCStat"          : {
           "key" : "AgentPoisonResistance",
           "type" : "NPCStat",
           "name" : {
@@ -4749,7 +4913,7 @@
             "ja" : "AgentPoisonResistance"
           }
         },
-        "TransferType" : 2
+        "TransferType"       : 2
       }
     ],
     "AmmoRecovery"          : 0,

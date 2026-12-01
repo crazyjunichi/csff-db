@@ -7,7 +7,7 @@
   },
   "CanBeRenamed" : true,
   "CardImage"    : {
-    "FileName" : "CardData__Bp_CopperMine__CardImage"
+    "FileName" : "CardData__Bp_BlackstoneMine__CardImage"
   },
   "CardType"     : 2,
   "ObjectWeight" : 0.0,
@@ -17,7 +17,7 @@
     {
       "key" : "NOT_USED_tag_FloodSafe",
       "type" : "CardTag",
-      "count" : 140,
+      "count" : 192,
       "name"  : {
         "zh" : "\u4E0D\u6015\u6D2A\u6C34",
         "en" : "Safe from Floods",
@@ -28,7 +28,6 @@
   "MapStructureType"            : 1,
   "FlavourFadeRate"             : 0.0,
   "CanBeTrashed"                : true,
-  "CanDragItemsToTravel"        : true,
   "SpoilageTime"                : {
     "RandomStartingOffset" : 0.0,
     "MaxValue"             : 0.0,
@@ -145,12 +144,57 @@
         "ja" : "\u5165\u308B"
       },
       "DaytimeCost"             : 0,
-      "UseMiniTicks"            : 2,
+      "UseMiniTicks"            : 0,
+      "ActionTags"              : [
+        {
+          "key" : "LegAction",
+          "type" : "ActionTag",
+          "name" : {
+            "zh" : "\u817F\u90E8\u52A8\u4F5C",
+            "en" : "LegAction",
+            "ja" : "LegAction"
+          }
+        },
+        {
+          "key" : "TravelAction",
+          "type" : "ActionTag",
+          "name" : {
+            "zh" : "\u65C5\u884C\u52A8\u4F5C",
+            "en" : "TravelAction",
+            "ja" : "TravelAction"
+          }
+        }
+      ],
       "ProducedCards"           : [
         {
           "CollectionName" : "Enter",
-          "CollectionWeight" : 1,
-          "DroppedCards"     : [
+          "CollectionWeight" : 60,
+          "StatsDropChanceModifiers" : [
+            {
+              "Stat" : {
+                "key" : "MountainBlessing",
+                "type" : "GameStat",
+                "icon" : "CardData__ClearingPine_SecretVale__CardImage",
+                "min"  : 0.0,
+                "max"  : 32.0,
+                "name" : {
+                  "zh" : "\u5C71\u5CB3\u8D50\u798F",
+                  "en" : "Mountain Blessing",
+                  "ja" : "Mountain Blessing"
+                }
+              },
+              "StatRange" : {
+                "x" : 1.0,
+                "y" : 32.0
+              },
+              "InterpWeightRange" : {
+                "m_X" : -30,
+                "m_Y" : -30
+              },
+              "WhenOutOfRange"    : 0
+            }
+          ],
+          "DroppedCards"             : [
             {
               "DroppedCard" : {
                 "key" : "Env_MineConstructionStartingPointCopperMine",
@@ -160,6 +204,126 @@
                   "zh" : "\u94DC\u77FF\u4E95",
                   "en" : "Copper Mine",
                   "ja" : "\u9285\u306E\u9271\u5C71"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "Enter GreenstoneSilverstone Mine",
+          "CollectionWeight" : 0,
+          "StatsDropChanceModifiers" : [
+            {
+              "Stat" : {
+                "key" : "Depth",
+                "type" : "GameStat",
+                "icon" : "GameStat__Depth__DefaultStatusIcon",
+                "min"  : 0.0,
+                "max"  : 1000.0,
+                "name" : {
+                  "zh" : "\u6DF1\u5EA6",
+                  "en" : "Depth",
+                  "ja" : "Depth"
+                }
+              },
+              "StatRange" : {
+                "x" : 2.0,
+                "y" : 1000.0
+              },
+              "WhenOutOfRange" : 2
+            }
+          ],
+          "CardDropChanceModifiers"  : [
+            {
+              "TagOnBoard" : {
+                "key" : "tag_Env_MountainMine",
+                "type" : "CardTag",
+                "count" : 18,
+                "name"  : {
+                  "zh" : "Mountain Mine",
+                  "en" : "Mountain Mine",
+                  "ja" : "Mountain Mine"
+                }
+              },
+              "LookInside" : 0,
+              "MaxWeightPerCard" : 20,
+              "MaxStack"         : 1
+            }
+          ],
+          "DroppedCards"             : [
+            {
+              "DroppedCard" : {
+                "key" : "Env_MineConstructionStartingPointGreenstoneSilverstoneMine",
+                "type" : "CardData",
+                "CardType" : 4,
+                "name"     : {
+                  "zh" : "\u7EFF\u77F3-\u94F6\u77F3\u77FF",
+                  "en" : "Greenstone-Silverstone Mine",
+                  "ja" : "Greenstone-Silverstone Mine"
+                }
+              },
+              "Quantity"    : {
+                "m_X" : 1,
+                "m_Y" : 1
+              }
+            }
+          ]
+        },
+        {
+          "CollectionName" : "Enter GreenstoneBlackstone Mine",
+          "CollectionWeight" : 0,
+          "StatsDropChanceModifiers" : [
+            {
+              "Stat" : {
+                "key" : "Depth",
+                "type" : "GameStat",
+                "icon" : "GameStat__Depth__DefaultStatusIcon",
+                "min"  : 0.0,
+                "max"  : 1000.0,
+                "name" : {
+                  "zh" : "\u6DF1\u5EA6",
+                  "en" : "Depth",
+                  "ja" : "Depth"
+                }
+              },
+              "StatRange" : {
+                "x" : 2.0,
+                "y" : 1000.0
+              },
+              "WhenOutOfRange" : 2
+            }
+          ],
+          "CardDropChanceModifiers"  : [
+            {
+              "TagOnBoard" : {
+                "key" : "tag_Env_MountainMine",
+                "type" : "CardTag",
+                "count" : 18,
+                "name"  : {
+                  "zh" : "Mountain Mine",
+                  "en" : "Mountain Mine",
+                  "ja" : "Mountain Mine"
+                }
+              },
+              "LookInside" : 0,
+              "MaxWeightPerCard" : 20,
+              "MaxStack"         : 1
+            }
+          ],
+          "DroppedCards"             : [
+            {
+              "DroppedCard" : {
+                "key" : "Env_MineConstructionStartingPointGreenstoneBlackstoneMine",
+                "type" : "CardData",
+                "CardType" : 4,
+                "name"     : {
+                  "zh" : "\u7EFF\u77F3-\u9ED1\u77F3\u77FF",
+                  "en" : "Greenstone-Blackstone Mine",
+                  "ja" : "Greenstone-Blackstone Mine"
                 }
               },
               "Quantity"    : {
@@ -204,7 +368,7 @@
   "EnemyAddedStealth"               : 0.0,
   "type"                            : "CardData",
   "key"                             : "MineConstructionDoorEntranceMainCopperMine",
-  "icon"                            : "CardData__Bp_CopperMine__CardImage",
+  "icon"                            : "CardData__Bp_BlackstoneMine__CardImage",
   "name"                            : {
     "zh" : "\u94DC\u77FF\u4E95",
     "en" : "Copper Mine",
@@ -216,7 +380,7 @@
         "key" : "Bp_CopperMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u94DC\u77FF\u4E95",
           "en" : "Copper Mine",
@@ -236,7 +400,7 @@
         "key" : "Bp_CopperMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u94DC\u77FF\u4E95",
           "en" : "Copper Mine",
@@ -260,6 +424,40 @@
           "zh" : "\u94DC\u77FF\u4E95",
           "en" : "Copper Mine",
           "ja" : "\u9285\u306E\u9271\u5C71"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u8FDB\u5165",
+        "en" : "Action: Enter",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5165\u308B"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Env_MineConstructionStartingPointGreenstoneSilverstoneMine",
+        "type" : "CardData",
+        "CardType" : 4,
+        "name"     : {
+          "zh" : "\u7EFF\u77F3-\u94F6\u77F3\u77FF",
+          "en" : "Greenstone-Silverstone Mine",
+          "ja" : "Greenstone-Silverstone Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1A\u8FDB\u5165",
+        "en" : "Action: Enter",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u5165\u308B"
+      }
+    },
+    {
+      "source" : {
+        "key" : "Env_MineConstructionStartingPointGreenstoneBlackstoneMine",
+        "type" : "CardData",
+        "CardType" : 4,
+        "name"     : {
+          "zh" : "\u7EFF\u77F3-\u9ED1\u77F3\u77FF",
+          "en" : "Greenstone-Blackstone Mine",
+          "ja" : "Greenstone-Blackstone Mine"
         }
       },
       "description" : {

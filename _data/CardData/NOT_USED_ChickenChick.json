@@ -34,7 +34,7 @@
     {
       "key" : "tag_Feed",
       "type" : "CardTag",
-      "count" : 305,
+      "count" : 307,
       "name"  : {
         "zh" : "\u5582/\u6DFB\u52A0",
         "en" : "Feed",
@@ -568,7 +568,7 @@
           {
             "key" : "tag_SugarsMedium",
             "type" : "CardTag",
-            "count" : 121,
+            "count" : 122,
             "name"  : {
               "zh" : "\u4E2D\u7B49\u7CD6\u5206",
               "en" : "Medium Sugars",
@@ -775,7 +775,9 @@
           "ja" : "\u9CE5\u306E\u89AA\u548C\u6027"
         }
       },
-      "RateModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "RateModifier"       : {
         "x" : 0.5,
         "y" : 0.5
       }
@@ -790,7 +792,7 @@
           {
             "key" : "tag_LargeAnimal",
             "type" : "CardTag",
-            "count" : 15,
+            "count" : 24,
             "name"  : {
               "zh" : "\u5927\u578B\u52A8\u7269",
               "en" : "Large Animal",
@@ -901,22 +903,7 @@
   ],
   "RemotePassiveEffects"        : [
     {
-      "AppliesTo" : [
-        {
-          "Target" : {
-            "key" : "Coop",
-            "type" : "CardData",
-            "CardType" : 8,
-            "icon"     : "CardData__Coop__CardImage",
-            "name"     : {
-              "zh" : "\u7B3C\u5B50",
-              "en" : "Coop",
-              "ja" : "\u9CE5\u5C0F\u5C4B"
-            }
-          }
-        }
-      ],
-      "Effect"    : {
+      "Effect" : {
         "EffectName" : "Generate Stress",
         "Conditions" : {
           "PlayerUsesCard" : 0,
@@ -948,25 +935,12 @@
       "Targets"    : [
         {
           "Target" : {
-            "key" : "PartridgeFeeder",
-            "type" : "CardData",
-            "CardType" : 2,
-            "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
-            "name"     : {
-              "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-              "en" : "Partridge Feeder",
-              "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
-            }
-          }
-        },
-        {
-          "Target" : {
             "key" : "tag_LushEnviroment",
             "type" : "CardTag",
             "count" : 27,
             "name"  : {
               "zh" : "\u90C1\u90C1\u8471\u8471\u7684\u73AF\u5883",
-              "en" : "Lush Enviroment",
+              "en" : "Lush Environment",
               "ja" : "\u7DD1\u8C4A\u304B\u306A\u74B0\u5883"
             }
           }
@@ -1198,6 +1172,114 @@
     },
     {
       "source" : {
+        "key" : "GoatTiedCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u5C71\u7F8A\u5E7C\u5D3D",
+          "en" : "Tied up Goat Kid",
+          "ja" : "Tied up Goat Kid"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatTiedFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "Tied up Goat Doe",
+          "en" : "Tied up Goat Doe",
+          "ja" : "Tied up Goat Doe"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "GoatTiedMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+        "name"     : {
+          "zh" : "Tied up Goat Buck",
+          "en" : "Tied up Goat Buck",
+          "ja" : "Tied up Goat Buck"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerTiedCalf",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCalfCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u9A6F\u9E7F\u5E7C\u5D3D",
+          "en" : "Tied up Reindeer Calf",
+          "ja" : "Tied up Reindeer Calf"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerTiedFemale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u6BCD\u9A6F\u9E7F",
+          "en" : "Tied up Reindeer Cow",
+          "ja" : "Tied up Reindeer Cow"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
+        "key" : "ReindeerTiedMale",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+        "name"     : {
+          "zh" : "\u88AB\u62F4\u4F4F\u7684\u516C\u9A6F\u9E7F",
+          "en" : "Tied up Reindeer Bull",
+          "ja" : "Tied up Reindeer Bull"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "en" : "Action: Feed",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
+      }
+    },
+    {
+      "source" : {
         "key" : "ChickenFreeChick",
         "type" : "CardData",
         "CardType" : 0,
@@ -1246,42 +1328,6 @@
       },
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
-        "en" : "Action: Feed",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u990C\u3092\u3042\u3052\u308B"
-      }
-    },
-    {
-      "source" : {
-        "key" : "PartridgeFeeder",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
-        "name"     : {
-          "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-          "en" : "Partridge Feeder",
-          "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u6DFB\u5165",
-        "en" : "Action: Feed",
-        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u990C\u3092\u3042\u3052\u308B"
-      }
-    },
-    {
-      "source" : {
-        "key" : "PartridgeFeederEmpty",
-        "type" : "CardData",
-        "CardType" : 2,
-        "icon"     : "CardData__Bp_PartridgeFeeder__CardImage",
-        "name"     : {
-          "zh" : "\u7070\u5C71\u9E51\u5582\u98DF\u5668",
-          "en" : "Partridge Feeder",
-          "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u990C\u7BB1"
-        }
-      },
-      "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1A\u6DFB\u5165",
         "en" : "Action: Feed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1A\u990C\u3092\u3042\u3052\u308B"
       }
@@ -1551,7 +1597,7 @@
       "key" : "SnareTrapTriggered",
       "type" : "CardData",
       "CardType" : 2,
-      "icon"     : "CardData__SnareTrapTriggered__CardImage",
+      "icon"     : "GuideEntry__GE_SnareTrap__OverrideIllustration",
       "name"     : {
         "zh" : "\u5957\u7D22\u9677\u9631",
         "en" : "Snare Trap",

@@ -5,6 +5,8 @@
     "en" : "Willpower",
     "ja" : "\u610F\u5FD7\u529B"
   },
+  "Scope"    : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 250.0,
   "MinMaxValue"                 : {
@@ -36,7 +38,7 @@
   "ShowActionEffects"           : true,
   "FeedbackInfo"                : {
     "Icon" : {
-      "FileName" : "GameStat__Assertiveness__FeedbackInfo-Icon"
+      "FileName" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-Progress-OverrideIcon"
     },
     "NegativeIcon" : {
       "FileName" : "GameStat__Assertiveness__FeedbackInfo-NegativeIcon"
@@ -66,7 +68,7 @@
         "CardType" : 7,
         "icon"     : "NPCAgent__Agent_Fox1__AgentImage",
         "name"     : {
-          "zh" : "Summoning Ritual",
+          "zh" : "\u53EC\u5524\u4EEA\u5F0F",
           "en" : "Summoning Ritual",
           "ja" : "Summoning Ritual"
         }
@@ -592,7 +594,7 @@
         "key" : "Bp_DuckEnchantment",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "NPCAgent__Agent_Partridge1__AgentImage",
+        "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
         "name"     : {
           "zh" : "\u9E2D\u5B50\u9644\u9B54",
           "en" : "Duck Enchantment",
@@ -959,6 +961,28 @@
       "value"       : {
         "x" : -100.0,
         "y" : -100.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_FrostCurseAppeasementRitual",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Basket__SpecialDurability3-OverrideIcon",
+        "name"     : {
+          "zh" : "\u5E73\u606F\u4EEA\u5F0F",
+          "en" : "Appeasement Ritual",
+          "ja" : "Appeasement Ritual"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : -250.0,
+        "y" : -250.0
       }
     },
     {
@@ -2481,6 +2505,28 @@
     },
     {
       "source" : {
+        "key" : "SpiritShrine_Frost_FrostShrineIceCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_SpiritShrine_Frost_FrostShrine__CardImage",
+        "name"     : {
+          "zh" : "\u971C\u51BB\u796D\u575B",
+          "en" : "Frost Shrine",
+          "ja" : "\u6C37\u971C\u306E\u7960"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ABlessing",
+        "en" : "Action: Blessing",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABlessing"
+      },
+      "value"       : {
+        "x" : -50.0,
+        "y" : -50.0
+      }
+    },
+    {
+      "source" : {
         "key" : "SpiritShrine_Bugs_MosquitoPond",
         "type" : "CardData",
         "CardType" : 2,
@@ -2506,7 +2552,7 @@
         "key" : "SpiritShrine_Earth_SacredOak",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__GroveOak_SacredGrove__CardImage",
+        "icon"     : "GuideEntry__GE_SacredOak__OverrideIllustration",
         "name"     : {
           "zh" : "\u795E\u5723\u6A61\u6811",
           "en" : "Sacred Oak",
@@ -2616,7 +2662,7 @@
         "key" : "SpiritShrine_Willow_SacredWillow",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Willow_SacredWillow__CardImage",
+        "icon"     : "GuideEntry__GE_SacredWillow__OverrideIllustration",
         "name"     : {
           "zh" : "\u795E\u5723\u67F3\u6811",
           "en" : "Sacred Willow",
@@ -2638,7 +2684,7 @@
         "key" : "SpiritShrine_Wind_WindPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Wind_WindPine__CardImage",
+        "icon"     : "GuideEntry__GE_WindPine__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u4E4B\u677E",
           "en" : "Wind Pine",
@@ -2814,7 +2860,7 @@
         "key" : "LQ_SpiritEarth",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+        "icon"     : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
         "name"     : {
           "zh" : "\u5927\u5730\u7CBE\u9B44",
           "en" : "Earth Spirit",
@@ -3232,7 +3278,7 @@
         "key" : "DEBUG_LQ_MagicWater",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__AlembicOff__UsageDurability-OverrideIcon",
+        "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
         "name"     : {
           "zh" : "\u6C34",
           "en" : "Water",
@@ -3351,7 +3397,7 @@
         "CardType" : 7,
         "icon"     : "NPCAgent__Agent_Fox1__AgentImage",
         "name"     : {
-          "zh" : "Summoning Ritual",
+          "zh" : "\u53EC\u5524\u4EEA\u5F0F",
           "en" : "Summoning Ritual",
           "ja" : "Summoning Ritual"
         }
@@ -3877,7 +3923,7 @@
         "key" : "Bp_DuckEnchantment",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "NPCAgent__Agent_Partridge1__AgentImage",
+        "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
         "name"     : {
           "zh" : "\u9E2D\u5B50\u9644\u9B54",
           "en" : "Duck Enchantment",
@@ -4243,6 +4289,28 @@
       },
       "value"       : {
         "x" : 100.0,
+        "y" : 1000000000.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_FrostCurseAppeasementRitual",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Basket__SpecialDurability3-OverrideIcon",
+        "name"     : {
+          "zh" : "\u5E73\u606F\u4EEA\u5F0F",
+          "en" : "Appeasement Ritual",
+          "ja" : "Appeasement Ritual"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 250.0,
         "y" : 1000000000.0
       }
     },
@@ -5766,6 +5834,28 @@
     },
     {
       "source" : {
+        "key" : "SpiritShrine_Frost_FrostShrineIceCave",
+        "type" : "CardData",
+        "CardType" : 2,
+        "icon"     : "CardData__Bp_SpiritShrine_Frost_FrostShrine__CardImage",
+        "name"     : {
+          "zh" : "\u971C\u51BB\u796D\u575B",
+          "en" : "Frost Shrine",
+          "ja" : "\u6C37\u971C\u306E\u7960"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ABlessing",
+        "en" : "Action: Blessing",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABlessing"
+      },
+      "value"       : {
+        "x" : 50.0,
+        "y" : 1000000000.0
+      }
+    },
+    {
+      "source" : {
         "key" : "SpiritShrine_Bugs_MosquitoPond",
         "type" : "CardData",
         "CardType" : 2,
@@ -5791,7 +5881,7 @@
         "key" : "SpiritShrine_Earth_SacredOak",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__GroveOak_SacredGrove__CardImage",
+        "icon"     : "GuideEntry__GE_SacredOak__OverrideIllustration",
         "name"     : {
           "zh" : "\u795E\u5723\u6A61\u6811",
           "en" : "Sacred Oak",
@@ -5901,7 +5991,7 @@
         "key" : "SpiritShrine_Willow_SacredWillow",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Willow_SacredWillow__CardImage",
+        "icon"     : "GuideEntry__GE_SacredWillow__OverrideIllustration",
         "name"     : {
           "zh" : "\u795E\u5723\u67F3\u6811",
           "en" : "Sacred Willow",
@@ -5923,7 +6013,7 @@
         "key" : "SpiritShrine_Wind_WindPine",
         "type" : "CardData",
         "CardType" : 2,
-        "icon"     : "CardData__SpiritShrine_Wind_WindPine__CardImage",
+        "icon"     : "GuideEntry__GE_WindPine__OverrideIllustration",
         "name"     : {
           "zh" : "\u98CE\u4E4B\u677E",
           "en" : "Wind Pine",
@@ -6099,7 +6189,7 @@
         "key" : "LQ_SpiritEarth",
         "type" : "CardData",
         "CardType" : 9,
-        "icon"     : "CardData__Caves_FmOvergrownTunnel__Progress-OverrideIcon",
+        "icon"     : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
         "name"     : {
           "zh" : "\u5927\u5730\u7CBE\u9B44",
           "en" : "Earth Spirit",

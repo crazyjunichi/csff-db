@@ -10,6 +10,8 @@
     "en" : "Increases the quality of your metal crafts.",
     "ja" : "\u91D1\u5C5E\u88FD\u4F5C\u7269\u306E\u54C1\u8CEA\u304C\u5411\u4E0A\u3059\u308B\u3002"
   },
+  "Scope"       : 0,
+  "LocalLoadOption" : 0,
   "DoesNotAffectPassiveEffects" : true,
   "BaseValue"                   : 0.0,
   "MinMaxValue"                 : {
@@ -1060,13 +1062,57 @@
     },
     {
       "source" : {
-        "key" : "Bp_SlagPanning",
+        "key" : "Bp_BlackstoneSlagPanning",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_ClayPlate__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneSlagPanning__CardImage",
+        "name"     : {
+          "zh" : "\u6DD8\u6D17\u9ED1\u77F3\u77FF\u6E23",
+          "en" : "Blackstone Slag Panning",
+          "ja" : "Blackstone Slag Panning"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.25,
+        "y" : 0.25
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_GoldstonePanning",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneSlagPanning__CardImage",
+        "name"     : {
+          "zh" : "\u6DD8\u91D1\u77F3",
+          "en" : "Goldstone Panning",
+          "ja" : "Goldstone Panning"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.25,
+        "y" : 0.25
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_GreenstoneSlagPanning",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneSlagPanning__CardImage",
         "name"     : {
           "zh" : "\u6DD8\u6D17\u7089\u77F3",
-          "en" : "Slag Panning",
+          "en" : "Greenstone Slag Panning",
           "ja" : "\u30B9\u30E9\u30B0\u9078\u9271"
         }
       },
@@ -1078,6 +1124,50 @@
       "value"       : {
         "x" : 0.25,
         "y" : 0.25
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_SilverExtraction",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneSlagPanning__CardImage",
+        "name"     : {
+          "zh" : "\u767D\u94F6\u63D0\u53D6",
+          "en" : "Silver Extraction",
+          "ja" : "Silver Extraction"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 0.25,
+        "y" : 0.25
+      }
+    },
+    {
+      "source" : {
+        "key" : "Bp_ToolOrWeapon_Pliers_Metal",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u94B3\u5B50",
+          "en" : "Pliers",
+          "ja" : "Pliers"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u5236\u4F5C",
+        "en" : "Blueprint",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
       }
     },
     {
@@ -1380,6 +1470,28 @@
       },
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
+        "en" : "Action: Smith",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
+      }
+    },
+    {
+      "source" : {
+        "key" : "Blank_MetalPliers",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "Metal Pliers Blank",
+          "en" : "Metal Pliers Blank",
+          "ja" : "Metal Pliers Blank"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASmith",
         "en" : "Action: Smith",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
       },
@@ -1899,7 +2011,7 @@
         "key" : "IronBloom",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__IronBloom__CardImage",
+        "icon"     : "GuideEntry__GE_IronBloom__OverrideIllustration",
         "name"     : {
           "zh" : "\u5757\u70BC\u94C1",
           "en" : "Iron Bloom",
@@ -1921,7 +2033,7 @@
         "key" : "MetalBarFinished",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+        "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
         "name"     : {
           "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u952D",
           "en" : "Heated Metal Bar",
@@ -1943,7 +2055,7 @@
         "key" : "MetalBarUnfinished",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+        "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
         "name"     : {
           "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
           "en" : "Unfinished Metal Bar",
@@ -2732,6 +2844,28 @@
     },
     {
       "source" : {
+        "key" : "ToolOrWeapon_Pliers_Metal",
+        "type" : "CardData",
+        "CardType" : 0,
+        "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+        "name"     : {
+          "zh" : "\u94B3\u5B50",
+          "en" : "Pliers",
+          "ja" : "Pliers"
+        }
+      },
+      "description" : {
+        "zh" : "\u52A8\u4F5C\uFF1ASmith",
+        "en" : "Action: Smith",
+        "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
+      },
+      "value"       : {
+        "x" : 1.0,
+        "y" : 1.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Pk_6_7_Smith",
         "type" : "CharacterPerk",
         "icon" : "CardData__Bp_Furnace__CardImage",
@@ -2758,7 +2892,7 @@
         "key" : "Bp_CopperMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u94DC\u77FF\u4E95",
           "en" : "Copper Mine",
@@ -2777,10 +2911,32 @@
     },
     {
       "source" : {
+        "key" : "Bp_IronMine",
+        "type" : "CardData",
+        "CardType" : 7,
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+        "name"     : {
+          "zh" : "\u94C1\u77FF",
+          "en" : "Iron Mine",
+          "ja" : "Iron Mine"
+        }
+      },
+      "description" : {
+        "zh" : "\u84DD\u56FE\u76EE\u6807",
+        "en" : "Blueprint Objective",
+        "ja" : "\u30D6\u30EB\u30FC\u30D7\u30EA\u30F3\u30C8\u76EE\u6A19"
+      },
+      "value"       : {
+        "x" : 25.0,
+        "y" : 150.0
+      }
+    },
+    {
+      "source" : {
         "key" : "Bp_WitchStoneMine",
         "type" : "CardData",
         "CardType" : 7,
-        "icon"     : "CardData__Bp_CopperMine__CardImage",
+        "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
         "name"     : {
           "zh" : "\u5DEB\u77F3\u77FF\u4E95",
           "en" : "Witchstone Mine",

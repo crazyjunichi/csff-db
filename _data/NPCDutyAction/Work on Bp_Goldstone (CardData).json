@@ -1,0 +1,67 @@
+
+{
+  "ItemSelection" : {
+    "ItemPool" : [
+      {
+        "Target" : {
+          "Target" : {
+            "key" : "Bp_Goldstone",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_Goldstone__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u77F3",
+              "en" : "Goldstone",
+              "ja" : "Goldstone"
+            }
+          }
+        },
+        "Quantity" : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      }
+    ],
+    "SearchPriority" : 1,
+    "OwnershipPriority" : 0,
+    "DutyPriority"      : 2,
+    "Containers"        : {
+      "CanLookInContainers" : true
+    },
+    "DebugItemSelection" : true
+  },
+  "AffectType"    : 4,
+  "SimpleAffectDuration" : 0,
+  "BpIngredientsSelection" : {
+    "SearchPriority" : 0,
+    "OwnershipPriority" : 1,
+    "DutyPriority"      : 0,
+    "Containers"        : {
+      "CanLookInContainers" : true,
+      "NOTAllowedContainers" : [
+        {
+          "Target" : {
+            "key" : "Bp_Goldstone",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_Goldstone__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u77F3",
+              "en" : "Goldstone",
+              "ja" : "Goldstone"
+            }
+          }
+        }
+      ]
+    },
+    "DebugItemSelection" : true
+  },
+  "key"                    : "Work on Bp_Goldstone (CardData)",
+  "type"                   : "NPCDutyAction",
+  "name"                   : {
+    "zh" : "\u5236\u4F5C\uFF1AGoldstone",
+    "en" : "Work on Goldstone",
+    "ja" : "Work on Bp_Goldstone (CardData)"
+  },
+  "actionType"             : "AffectItemsDutyAction"
+}

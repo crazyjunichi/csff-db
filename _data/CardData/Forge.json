@@ -21,7 +21,7 @@
     {
       "key" : "tag_FireSource",
       "type" : "CardTag",
-      "count" : 20,
+      "count" : 19,
       "name"  : {
         "zh" : "\u706B\u6E90",
         "en" : "Fire Source",
@@ -62,7 +62,7 @@
       "ja" : "Temperature"
     },
     "RandomStartingOffset" : 0.0,
-    "MaxValue"             : 1000.0,
+    "MaxValue"             : 1300.0,
     "RatePerDaytimePoint"  : 0.0,
     "ExtraRateWhenEquipped" : 0.0,
     "HidingOptions"         : 1,
@@ -187,6 +187,50 @@
         "value"       : {
           "x" : 120.0,
           "y" : 120.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Forge",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Bp_Forge__CardImage",
+          "name"     : {
+            "zh" : "\u953B\u9020\u53F0",
+            "en" : "Forge",
+            "ja" : "Forge"
+          }
+        },
+        "description" : {
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u8FBE\u5230\u6E29\u5EA6\u4E0A\u9650\u540E\u505C\u6B62\u5347\u6E29 1000",
+          "en" : "Passive Effect\uFF1AStop gaining temperature at 1000",
+          "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AStop gaining temperature at 1000"
+        },
+        "value"       : {
+          "x" : -10.0,
+          "y" : -10.0
+        }
+      },
+      {
+        "source" : {
+          "key" : "Forge",
+          "type" : "CardData",
+          "CardType" : 2,
+          "icon"     : "CardData__Bp_Forge__CardImage",
+          "name"     : {
+            "zh" : "\u953B\u9020\u53F0",
+            "en" : "Forge",
+            "ja" : "Forge"
+          }
+        },
+        "description" : {
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u65E0\u98CE\u6E4D\u6D41\u9AD8\u6E29\u6563\u5931",
+          "en" : "Passive Effect\uFF1ANo Windflow Rapids High Temperature loss",
+          "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ANo Windflow Rapids High Temperature loss"
+        },
+        "value"       : {
+          "x" : -300.0,
+          "y" : -300.0
         }
       }
     ]
@@ -358,6 +402,11 @@
   },
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
+    "CardStatName" : {
+      "zh" : "\u98CE\u529B",
+      "en" : "Windflow",
+      "ja" : "\u98A8\u901A\u3057"
+    },
     "RandomStartingOffset" : 0.0,
     "MaxValue"             : 8.0,
     "RatePerDaytimePoint"  : -4.0,
@@ -368,6 +417,7 @@
     "OnZeroNotification"    : 0,
     "OnFullNotification"    : 0,
     "FloatValue"            : 0.0,
+    "Active"                : true,
     "durabilityKey"         : "SpecialDurability1",
     "_valueModifications"   : [
       {
@@ -679,7 +729,7 @@
           "Stat" : {
             "key" : "Stamina",
             "type" : "GameStat",
-            "icon" : "GameStat__Stamina__DefaultStatusIcon",
+            "icon" : "GuideEntry__GE_Stamina__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 32.0,
             "name" : {
@@ -688,11 +738,13 @@
               "ja" : "\u30B9\u30BF\u30DF\u30CA"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 12.0,
             "y" : 12.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -707,7 +759,9 @@
               "ja" : "\u4F53\u6E29"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 85.0,
             "y" : 85.0
           },
@@ -731,11 +785,13 @@
               "ja" : "\u6FE1\u308C"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -20.0,
             "y" : -20.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -750,11 +806,13 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -9.0,
             "y" : -9.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -769,11 +827,13 @@
               "ja" : "\u6E80\u8DB3\u611F"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 5.0,
             "y" : 5.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -788,11 +848,13 @@
               "ja" : "\u708E\u306E\u89AA\u548C\u6027"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -807,11 +869,13 @@
               "ja" : "\u708E\u306E\u6B32\u6C42"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -24.0,
             "y" : -24.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -826,11 +890,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 7.0,
             "y" : 7.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "RoomDirection"                 : 0,
@@ -887,11 +953,13 @@
               "ja" : "\u30B9\u30C8\u30EC\u30B9"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -5.0,
             "y" : -5.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -906,11 +974,13 @@
               "ja" : "\u708E\u306E\u89AA\u548C\u6027"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -925,11 +995,13 @@
               "ja" : "\u708E\u306E\u6B32\u6C42"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : -24.0,
             "y" : -24.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         },
         {
           "Stat" : {
@@ -944,11 +1016,13 @@
               "ja" : "\u96C6\u4E2D\u529B"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 2.0,
             "y" : 2.0
           },
-          "ApplyEachTick" : true
+          "ApplyEachTick"      : true
         }
       ],
       "RoomDirection"                 : 0,
@@ -971,7 +1045,9 @@
           "ja" : "\u30B9\u30C6\u30EB\u30B9"
         }
       },
-      "ValueModifier" : {
+      "TargetMode" : 0,
+      "AdjacentDirections" : 0,
+      "ValueModifier"      : {
         "x" : -150.0,
         "y" : -150.0
       }
@@ -1019,7 +1095,9 @@
               "ja" : "\u4F53\u611F\u6E29\u5EA6"
             }
           },
-          "ValueModifier" : {
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
             "x" : 10.0,
             "y" : 10.0
           }
@@ -1114,7 +1192,7 @@
           {
             "key" : "tag_Env_Windy",
             "type" : "CardTag",
-            "count" : 5,
+            "count" : 30,
             "name"  : {
               "zh" : "\u5927\u98CE\u5730\u5F62",
               "en" : "Windy Enviroment",
@@ -1138,6 +1216,91 @@
         "zh" : "\u591A\u98CE\u73AF\u5883\u81EA\u7136\u901A\u98CE",
         "en" : "Natural Windflow in Windy Enviroments",
         "ja" : "Natural Windflow in Windy Enviroments"
+      }
+    },
+    {
+      "EffectName" : "Oxygen Consumption",
+      "StatModifiers" : [
+        {
+          "Stat" : {
+            "key" : "Oxygen",
+            "type" : "GameStat",
+            "icon" : "GameStat__Depth__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 16.0,
+            "name" : {
+              "zh" : "\u6C27\u6C14",
+              "en" : "Oxygen",
+              "ja" : "Oxygen"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
+            "x" : -1.0,
+            "y" : -1.0
+          }
+        }
+      ],
+      "OnBoardEffectCap" : 0,
+      "LiquidRateModifier" : 0.0,
+      "WeightCapacityModifier" : 0.0,
+      "_EffectNameI18n"        : {
+        "zh" : "Oxygen Consumption",
+        "en" : "Oxygen Consumption",
+        "ja" : "Oxygen Consumption"
+      }
+    },
+    {
+      "EffectName" : "Stop gaining temperature at 1000",
+      "Conditions" : {
+        "PlayerUsesCard" : 0,
+        "ReceivingRequiredDurabilityRanges" : {
+          "SpoilageRange" : {
+            "x" : 1000.0,
+            "y" : 1000000000.0
+          }
+        }
+      },
+      "OnBoardEffectCap" : 0,
+      "SpoilageRateModifier" : {
+        "FloatValue" : -10.0,
+        "Active"     : true
+      },
+      "LiquidRateModifier"   : 0.0,
+      "WeightCapacityModifier" : 0.0,
+      "_EffectNameI18n"        : {
+        "zh" : "\u8FBE\u5230\u6E29\u5EA6\u4E0A\u9650\u540E\u505C\u6B62\u5347\u6E29 1000",
+        "en" : "Stop gaining temperature at 1000",
+        "ja" : "Stop gaining temperature at 1000"
+      }
+    },
+    {
+      "EffectName" : "No Windflow Rapids High Temperature loss",
+      "Conditions" : {
+        "PlayerUsesCard" : 0,
+        "ReceivingRequiredDurabilityRanges" : {
+          "SpoilageRange" : {
+            "x" : 1001.0,
+            "y" : 1300.0
+          },
+          "Special1Range" : {
+            "x" : 0.0,
+            "y" : 1.0
+          }
+        }
+      },
+      "OnBoardEffectCap" : 0,
+      "SpoilageRateModifier" : {
+        "FloatValue" : -300.0,
+        "Active"     : true
+      },
+      "LiquidRateModifier"   : 0.0,
+      "WeightCapacityModifier" : 0.0,
+      "_EffectNameI18n"        : {
+        "zh" : "\u65E0\u98CE\u6E4D\u6D41\u9AD8\u6E29\u6563\u5931",
+        "en" : "No Windflow Rapids High Temperature loss",
+        "ja" : "No Windflow Rapids High Temperature loss"
       }
     }
   ],
@@ -1174,7 +1337,7 @@
           "key" : "IronBloom",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardData__IronBloom__CardImage",
+          "icon"     : "GuideEntry__GE_IronBloom__OverrideIllustration",
           "name"     : {
             "zh" : "\u5757\u70BC\u94C1",
             "en" : "Iron Bloom",
@@ -1196,7 +1359,7 @@
           "key" : "MetalBarUnfinished",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+          "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
           "name"     : {
             "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
             "en" : "Unfinished Metal Bar",
@@ -1207,7 +1370,7 @@
           "key" : "MetalBarFinished",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "CardTabGroup__GpTag_HeatedIronBar__CustomBpCyclingImages-0",
+          "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
           "name"     : {
             "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u952D",
             "en" : "Heated Metal Bar",
@@ -1241,7 +1404,7 @@
         {
           "key" : "tag_ToolShape",
           "type" : "CardTag",
-          "count" : 23,
+          "count" : 24,
           "name"  : {
             "zh" : "\u5DE5\u5177\u5916\u5F62",
             "en" : "Copper Tool Shape",
@@ -1251,7 +1414,7 @@
         {
           "key" : "tag_ToolBlank",
           "type" : "CardTag",
-          "count" : 21,
+          "count" : 22,
           "name"  : {
             "zh" : "\u5DE5\u5177\u576F",
             "en" : "Copper Tool Shape",
@@ -1282,6 +1445,50 @@
       },
       "FeedbackMode"         : 1,
       "ProgressBar"          : 3,
+      "Notification"         : 0
+    },
+    {
+      "ActionName" : {
+        "zh" : "Extract Silver from Cupel",
+        "en" : "Extract Silver from Cupel",
+        "ja" : "Extract Silver from Cupel"
+      },
+      "CompatibleCards" : [
+        {
+          "key" : "SilverCupel",
+          "type" : "CardData",
+          "CardType" : 0,
+          "icon"     : "CardData__SilverCupel__CardImage",
+          "name"     : {
+            "zh" : "\u94F6\u7070\u76BF",
+            "en" : "Silver Cupel",
+            "ja" : "Silver Cupel"
+          }
+        }
+      ],
+      "ConditionsCard"  : 0,
+      "Conditions"      : {
+        "PlayerUsesCard" : 0,
+        "ReceivingRequiredDurabilityRanges" : {
+          "SpoilageRange" : {
+            "x" : 1300.0,
+            "y" : 1300.0
+          }
+        }
+      },
+      "Duration"        : 1,
+      "DurationRdmVariation" : 0,
+      "IngredientChanges"    : {
+        "ModType" : 1,
+        "TransformToLiquidQuantity" : 0.0,
+        "LiquidEffectScaling"       : 0,
+        "ChargesChange"             : {
+          "x" : 1.0,
+          "y" : 1.0
+        }
+      },
+      "FeedbackMode"         : 1,
+      "ProgressBar"          : 4,
       "Notification"         : 0
     }
   ],
@@ -1396,7 +1603,7 @@
         "key" : "JuniperNeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u675C\u677E\u9488",
           "en" : "Dry Juniper Needles",
@@ -1414,7 +1621,7 @@
         "key" : "LeavesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__LeavesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryLeaves__OverrideIllustration",
         "name"     : {
           "zh" : "\u67AF\u53F6",
           "en" : "Dry Leaves",
@@ -1432,7 +1639,7 @@
         "key" : "MossDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__HealersMoss__CardImage",
+        "icon"     : "GuideEntry__GE_DryMoss__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u82D4\u85D3",
           "en" : "Dry Moss",
@@ -1450,7 +1657,7 @@
         "key" : "NeedlesDry",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__JuniperNeedlesDry__CardImage",
+        "icon"     : "GuideEntry__GE_DryJuniperNeedles__OverrideIllustration",
         "name"     : {
           "zh" : "\u5E72\u677E\u9488",
           "en" : "Dry Needles",
@@ -1468,7 +1675,7 @@
         "key" : "SnowPile",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__SnowPile__CardImage",
+        "icon"     : "GuideEntry__GE_SnowPile__OverrideIllustration",
         "name"     : {
           "zh" : "\u96EA\u5806",
           "en" : "Snow Pile",
@@ -1486,7 +1693,7 @@
         "key" : "TricksterFluff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TricksterFluff__CardImage",
+        "icon"     : "GuideEntry__GE_TricksterFluff__OverrideIllustration",
         "name"     : {
           "zh" : "\u8BE1\u672F\u7ED2\u6BDB",
           "en" : "Trickster Fluff",
@@ -1540,7 +1747,7 @@
         "key" : "PineRoots",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__PineRoots__CardImage",
+        "icon"     : "GuideEntry__GE_PineRoots__OverrideIllustration",
         "name"     : {
           "zh" : "\u677E\u6811\u6839",
           "en" : "Pine Roots",
@@ -1576,7 +1783,7 @@
         "key" : "TorchOff",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "CardData__TorchOff__CardImage",
+        "icon"     : "GuideEntry__GE_Torch__OverrideIllustration",
         "name"     : {
           "zh" : "\u706B\u70AC",
           "en" : "Torch",
