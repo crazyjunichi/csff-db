@@ -15,12 +15,12 @@
     }
   ],
   "OverrideTitle"   : {
-    "zh" : "Unsafe Water",
+    "zh" : "\u4E0D\u5B89\u5168\u7684\u6C34",
     "en" : "Unsafe Water",
     "ja" : "Unsafe Water"
   },
   "OverrideDescription" : {
-    "zh" : "Water that is probably full of [bacteria and parasites](hygiene-illness-and-parasites).\r\n\r\nSource of [hydration](hydration). Reduces [thirst](thirst) when drunk but increases parasites and [gastrointestinal infection](parasitic-gut-infection). \r\nCan be used for washing but will leave some [filth](filth) behind. \r\nWashing with it reduces [rash](rash), [wolfsbane exposure](wolfsbane-exposure), and any mixture or cream that is currently applied to the skin. \r\n\r\nDrinkable. \r\n[Boil](cooking-methods-and-cookware) unsafe water before using it to turn it into [clean water](water) that is safe for consumption and clean for washing. \r\n",
+    "zh" : "\u5F88\u53EF\u80FD\u5145\u6EE1[\u7EC6\u83CC\u548C\u5BC4\u751F\u866B](hygiene-illness-and-parasites)\u7684\u6C34\u3002\n\n[\u6C34\u5206](hydration)\u6765\u6E90\u3002\u996E\u7528\u540E\u53EF\u7F13\u89E3[\u53E3\u6E34](thirst)\uFF0C\u4F46\u4F1A\u589E\u52A0\u5BC4\u751F\u866B\u5E76\u52A0\u91CD[\u80A0\u9053\u5BC4\u751F\u866B\u611F\u67D3](parasitic-gut-infection)\u3002 \n\u53EF\u7528\u4E8E\u6E05\u6D17\uFF0C\u4F46\u4F1A\u6B8B\u7559\u4E00\u4E9B[\u6C61\u57A2](filth)\u3002 \n\u7528\u5B83\u6E05\u6D17\u53EF\u51CF\u5C11[\u76AE\u75B9](rash)\u3001[\u4E4C\u5934\u66B4\u9732](wolfsbane-exposure)\u4EE5\u53CA\u5F53\u524D\u6D82\u5728\u76AE\u80A4\u4E0A\u7684\u4EFB\u4F55\u6DF7\u5408\u836F\u5242\u6216\u4E73\u818F\u3002 \n\n\u53EF\u996E\u7528\u3002 \n\u4F7F\u7528\u524D\u5148\u5C06\u4E0D\u5B89\u5168\u7684\u6C34[\u716E\u6CB8](cooking-methods-and-cookware)\uFF0C\u5C06\u5176\u53D8\u6210\u53EF\u5B89\u5168\u996E\u7528\u548C\u6E05\u6D17\u7684[\u5E72\u51C0\u6C34](water)\u3002 \n",
     "en" : "Water that is probably full of [bacteria and parasites](hygiene-illness-and-parasites).\r\n\r\nSource of [hydration](hydration). Reduces [thirst](thirst) when drunk but increases parasites and [gastrointestinal infection](parasitic-gut-infection). \r\nCan be used for washing but will leave some [filth](filth) behind. \r\nWashing with it reduces [rash](rash), [wolfsbane exposure](wolfsbane-exposure), and any mixture or cream that is currently applied to the skin. \r\n\r\nDrinkable. \r\n[Boil](cooking-methods-and-cookware) unsafe water before using it to turn it into [clean water](water) that is safe for consumption and clean for washing. \r\n",
     "ja" : "Water that is probably full of [bacteria and parasites](hygiene-illness-and-parasites).\r\n\r\nSource of [hydration](hydration). Reduces [thirst](thirst) when drunk but increases parasites and [gastrointestinal infection](parasitic-gut-infection). \r\nCan be used for washing but will leave some [filth](filth) behind. \r\nWashing with it reduces [rash](rash), [wolfsbane exposure](wolfsbane-exposure), and any mixture or cream that is currently applied to the skin. \r\n\r\nDrinkable. \r\n[Boil](cooking-methods-and-cookware) unsafe water before using it to turn it into [clean water](water) that is safe for consumption and clean for washing. \r\n"
   },
@@ -28,6 +28,7 @@
     {
       "key" : "GE_WaterSupplyAndHydration",
       "type" : "GuideEntry",
+      "icon" : "GameStat__CalmingFlow__DefaultStatusIcon",
       "name" : {
         "zh" : "Water Supply and Hydration",
         "en" : "Water Supply and Hydration",
@@ -41,6 +42,7 @@
       "TargetEntry" : {
         "key" : "GE_HygieneIllnessAndParasites",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Fever__DefaultStatusIcon",
         "name" : {
           "zh" : "Hygiene, Illness and Parasites",
           "en" : "Hygiene, Illness and Parasites",
@@ -53,11 +55,13 @@
       "TargetEntry" : {
         "key" : "GE_CookingMethodsAndCookware",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_CookingPot__CardImage",
         "name" : {
-          "zh" : "Cooking Methods and Cookware",
+          "zh" : "\u70F9\u996A\u65B9\u5F0F\u4E0E\u53A8\u5177",
           "en" : "Cooking Methods and Cookware",
           "ja" : "Cooking Methods and Cookware"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -65,6 +69,7 @@
       "TargetEntry" : {
         "key" : "GE_ParasiticGutInfection",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_ParasiticGutInfection__OverrideIllustration",
         "name" : {
           "zh" : "Parasitic Gut Infection",
           "en" : "Parasitic Gut Infection",
@@ -77,11 +82,13 @@
       "TargetEntry" : {
         "key" : "GE_WolfsbaneExposure",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_PoisonsAndHazardousHandling__OverrideIllustration",
         "name" : {
-          "zh" : "Wolfsbane Exposure",
+          "zh" : "\u4E4C\u5934\u66B4\u9732",
           "en" : "Wolfsbane Exposure",
           "ja" : "Wolfsbane Exposure"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -89,6 +96,7 @@
       "TargetEntry" : {
         "key" : "GE_Rash",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_BugBites__OverrideIllustration",
         "name" : {
           "zh" : "Rash",
           "en" : "Rash",
@@ -101,6 +109,7 @@
       "TargetEntry" : {
         "key" : "GE_Hydration",
         "type" : "GuideEntry",
+        "icon" : "GameStat__CalmingFlow__DefaultStatusIcon",
         "name" : {
           "zh" : "Hydration ",
           "en" : "Hydration ",
@@ -113,6 +122,7 @@
       "TargetEntry" : {
         "key" : "GE_Thirst",
         "type" : "GuideEntry",
+        "icon" : "CardData__BearCoat__FuelCapacity-OverrideIcon",
         "name" : {
           "zh" : "Thirst",
           "en" : "Thirst",
@@ -125,11 +135,13 @@
       "TargetEntry" : {
         "key" : "GE_Filth",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Bruising__DefaultStatusIcon",
         "name" : {
-          "zh" : "Filth",
+          "zh" : "\u6C61\u57A2",
           "en" : "Filth",
           "ja" : "Filth"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -148,7 +160,7 @@
   "type"                : "GuideEntry",
   "key"                 : "GE_UnsafeWater",
   "name"                : {
-    "zh" : "Unsafe Water",
+    "zh" : "\u4E0D\u5B89\u5168\u7684\u6C34",
     "en" : "Unsafe Water",
     "ja" : "Unsafe Water"
   }

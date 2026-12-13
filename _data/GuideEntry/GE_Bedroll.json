@@ -27,12 +27,12 @@
     "FileName" : "CardData__Bp_ButcheringMat__CardImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Bedroll",
+    "zh" : "\u7761\u888B",
     "en" : "Bedroll",
     "ja" : "Bedroll"
   },
   "OverrideDescription"  : {
-    "zh" : "A portable bed sewn together from [leather](leather) and some [rope](rope) and [twine](twine-and-leather-cordage). \nRequires a [sewing needle](sewing-needle) to be made. \n\r\nIncreases [wellbeing](wellbeing), [focus](focus), [perceived temperature](perceived-temperature) and reduces [stress](stress) and [altered mind state](altered-mind-state) when slept in. ",
+    "zh" : "\u7531[\u76AE\u9769](leather)\u548C\u4E00\u4E9B[\u7EF3\u5B50](rope)\u3001[\u7EC6\u7EBF](twine-and-leather-cordage)\u7F1D\u5236\u800C\u6210\u7684\u4FBF\u643A\u5E8A\u3002\n\u5236\u4F5C\u9700\u8981[\u7F1D\u8863\u9488](sewing-needle)\u3002\n\n\u5728\u5176\u4E2D\u7761\u89C9\u53EF\u63D0\u5347[\u5E78\u798F\u5EA6](wellbeing)\u3001[\u4E13\u6CE8](focus)\u3001[\u4F53\u611F\u6E29\u5EA6](perceived-temperature)\uFF0C\u5E76\u964D\u4F4E[\u538B\u529B](stress)\u548C[\u7CBE\u795E\u5931\u5E38](altered-mind-state)\u3002",
     "en" : "A portable bed sewn together from [leather](leather) and some [rope](rope) and [twine](twine-and-leather-cordage). \nRequires a [sewing needle](sewing-needle) to be made. \n\r\nIncreases [wellbeing](wellbeing), [focus](focus), [perceived temperature](perceived-temperature) and reduces [stress](stress) and [altered mind state](altered-mind-state) when slept in. ",
     "ja" : "A portable bed sewn together from [leather](leather) and some [rope](rope) and [twine](twine-and-leather-cordage). \nRequires a [sewing needle](sewing-needle) to be made. \n\r\nIncreases [wellbeing](wellbeing), [focus](focus), [perceived temperature](perceived-temperature) and reduces [stress](stress) and [altered mind state](altered-mind-state) when slept in. "
   },
@@ -42,11 +42,13 @@
       "TargetEntry" : {
         "key" : "GE_Leather",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Leather__OverrideIllustration",
         "name" : {
-          "zh" : "Leather",
+          "zh" : "\u76AE\u9769",
           "en" : "Leather",
           "ja" : "Leather"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -54,11 +56,13 @@
       "TargetEntry" : {
         "key" : "GE_Rope",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_Rope__CardImage",
         "name" : {
-          "zh" : "Rope",
+          "zh" : "\u7EF3\u5B50",
           "en" : "Rope",
           "ja" : "Rope"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -66,11 +70,13 @@
       "TargetEntry" : {
         "key" : "GE_TwineAndLeatherCordage",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_LeatherCordage__CardImage",
         "name" : {
-          "zh" : "Twine and Leather Cordage",
+          "zh" : "\u7EC6\u7EBF\u4E0E\u76AE\u9769\u7EF3\u7D22",
           "en" : "Twine and Leather Cordage",
           "ja" : "Twine and Leather Cordage"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -78,11 +84,13 @@
       "TargetEntry" : {
         "key" : "GE_SewingNeedle",
         "type" : "GuideEntry",
+        "icon" : "CardData__BoneNeedle__CardImage",
         "name" : {
-          "zh" : "Sewing Needle",
+          "zh" : "\u7F1D\u7EAB\u9488",
           "en" : "Sewing Needle",
           "ja" : "Sewing Needle"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -90,6 +98,7 @@
       "TargetEntry" : {
         "key" : "GE_Wellbeing",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
         "name" : {
           "zh" : "Wellbeing",
           "en" : "Wellbeing",
@@ -102,11 +111,13 @@
       "TargetEntry" : {
         "key" : "GE_Focus",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Focus__DefaultStatusIcon",
         "name" : {
-          "zh" : "Focus",
+          "zh" : "\u4E13\u6CE8\u5EA6",
           "en" : "Focus",
           "ja" : "Focus"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -114,6 +125,7 @@
       "TargetEntry" : {
         "key" : "GE_PerceivedTemperature",
         "type" : "GuideEntry",
+        "icon" : "CardData__AcornDoughRaw__FuelCapacity-OverrideIcon",
         "name" : {
           "zh" : "Perceived Temperature",
           "en" : "Perceived Temperature",
@@ -126,6 +138,7 @@
       "TargetEntry" : {
         "key" : "GE_Stress",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Arousal__DefaultStatusIcon",
         "name" : {
           "zh" : "Stress",
           "en" : "Stress",
@@ -138,18 +151,21 @@
       "TargetEntry" : {
         "key" : "GE_AlteredMindState",
         "type" : "GuideEntry",
+        "icon" : "GameStat__AlteredMindstate__DefaultStatusIcon",
         "name" : {
-          "zh" : "Altered Mind State",
+          "zh" : "\u7CBE\u795E\u5931\u5E38",
           "en" : "Altered Mind State",
           "ja" : "Altered Mind State"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_Bedroll",
+  "icon"                 : "CardData__Bp_ButcheringMat__CardImage",
   "name"                 : {
-    "zh" : "Bedroll",
+    "zh" : "\u7761\u888B",
     "en" : "Bedroll",
     "ja" : "Bedroll"
   }

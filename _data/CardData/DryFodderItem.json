@@ -135,7 +135,7 @@
   },
   "Progress"                    : {
     "CardStatName" : {
-      "zh" : "\u8425\u517B",
+      "zh" : "\u725B\u9972\u6599\u503C",
       "en" : "Cow Nutrition",
       "ja" : "\u6804\u990A"
     },
@@ -469,7 +469,7 @@
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
     "CardStatName" : {
-      "zh" : "Reindeer nutrition",
+      "zh" : "\u9A6F\u9E7F\u9972\u6599\u503C",
       "en" : "Reindeer nutrition",
       "ja" : "Reindeer nutrition"
     },
@@ -936,6 +936,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u98FC\u6599"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_DryFodder",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_DryFodder__CardImage",
+            "name"     : {
+              "zh" : "\u5E72\u9972\u6599",
+              "en" : "Dry Fodder",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u98FC\u6599"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -954,6 +970,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u98FC\u6599"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "DryFodderPlaced",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_DryFodder__CardImage",
+            "name"     : {
+              "zh" : "\u5E72\u9972\u6599",
+              "en" : "Dry Fodder",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u98FC\u6599"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u62FF\u8D77",
         "en" : "Action: Pick up",
@@ -972,6 +1004,22 @@
           "ja" : "\u4E7E\u71E5\u98FC\u8449"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Pk_5_25_StartingCattle_MaxQualityFodder",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__DryFodderItem__UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u5E72\u9972\u6599",
+              "en" : "Dry Fodder",
+              "ja" : "\u4E7E\u71E5\u98FC\u8449"
+            }
+          },
+          "path"  : "OnStatsChangeActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u72B6\u6001\u89E6\u53D1",
         "en" : "Stats Change",
@@ -1009,6 +1057,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u98FC\u6599"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "DryFodderItem",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_DryFodder__CardImage",
+            "name"     : {
+              "zh" : "\u5E72\u9972\u6599",
+              "en" : "Dry Fodder",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u98FC\u6599"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u653E\u7F6E",
         "en" : "Action: Place",

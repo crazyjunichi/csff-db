@@ -1566,6 +1566,22 @@
           "ja" : "\u7089\u8FBA"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_FirePlace",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Fireplace__CardImage",
+            "name"     : {
+              "zh" : "\u58C1\u7089",
+              "en" : "Fireplace",
+              "ja" : "\u7089\u8FBA"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1584,6 +1600,22 @@
           "ja" : "\u6696\u7089"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Fireplace",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Fireplace__CardImage",
+            "name"     : {
+              "zh" : "\u58C1\u7089",
+              "en" : "Fireplace",
+              "ja" : "\u6696\u7089"
+            }
+          },
+          "path"  : "FuelCapacity.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u71C3\u6599 \u964D\u4E3A\u96F6",
         "en" : "Fuel Depleted",
@@ -1602,6 +1634,22 @@
           "ja" : "\u6696\u7089"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Fireplace",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Fireplace__CardImage",
+            "name"     : {
+              "zh" : "\u58C1\u7089",
+              "en" : "Fireplace",
+              "ja" : "\u6696\u7089"
+            }
+          },
+          "path"  : "DismantleActions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7184\u706D\u706B\u7130",
         "en" : "Action: Extinguish Fire",
@@ -1622,6 +1670,22 @@
           "ja" : "\u708E\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritFire",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__AcornFlatbread__SpecialDurability1-OverrideIcon",
+            "name"     : {
+              "zh" : "\u706B\u7CBE\u9B44",
+              "en" : "Fire Spirit",
+              "ja" : "\u708E\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6DFB\u706B\u52A0\u85AA",
         "en" : "Action: Feed Fire",
@@ -1642,6 +1706,22 @@
           "ja" : "\u6728\u70AD"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FireplaceExtinguished",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__FireplaceExtinguished__CardImage",
+            "name"     : {
+              "zh" : "\u58C1\u7089",
+              "en" : "Fireplace",
+              "ja" : "\u6696\u7089"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u53D6\u51FA\u6728\u70AD\u548C\u7070\u70EC",
         "en" : "Action: Take Charcoal and Ash",
@@ -1660,6 +1740,22 @@
           "ja" : "\u7070"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FireplaceExtinguished",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__FireplaceExtinguished__CardImage",
+            "name"     : {
+              "zh" : "\u58C1\u7089",
+              "en" : "Fireplace",
+              "ja" : "\u6696\u7089"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u53D6\u51FA\u6728\u70AD\u548C\u7070\u70EC",
         "en" : "Action: Take Charcoal and Ash",
@@ -1689,6 +1785,36 @@
             "en" : "Lit Tinder",
             "ja" : "\u706B\u304C\u3064\u3044\u3066\u308B\u706B\u3064\u304D"
           }
+        }
+      ],
+      "ruleRefs"   : [
+        {
+          "owner" : {
+            "key" : "FireplaceExtinguished",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__FireplaceExtinguished__CardImage",
+            "name"     : {
+              "zh" : "\u58C1\u7089",
+              "en" : "Fireplace",
+              "ja" : "\u6696\u7089"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        },
+        {
+          "owner" : {
+            "key" : "FireplaceExtinguished",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__FireplaceExtinguished__CardImage",
+            "name"     : {
+              "zh" : "\u58C1\u7089",
+              "en" : "Fireplace",
+              "ja" : "\u6696\u7089"
+            }
+          },
+          "path"  : "CardInteractions[10]"
         }
       ],
       "description" : {

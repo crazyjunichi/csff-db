@@ -6,9 +6,9 @@
     "ja" : "Hollowness"
   },
   "Description" : {
-    "zh" : "Increases when killing animals and not paying your respects by releasing their spirits.\n\nIncreases nightmares and void affinity but reduces most other affinities considerably making it a lot harder to do magic.",
-    "en" : "Increases when killing animals and not paying your respects by releasing their spirits.\n\nIncreases nightmares and void affinity but reduces most other affinities considerably making it a lot harder to do magic.",
-    "ja" : "Increases when killing animals and not paying your respects by releasing their spirits.\n\nIncreases nightmares and void affinity but reduces most other affinities considerably making it a lot harder to do magic."
+    "zh" : "\u6740\u6B7B\u52A8\u7269\u540E\uFF0C\u82E5\u4E0D\u91CA\u653E\u5176\u7CBE\u9B44\u4EE5\u8868\u656C\u610F\uFF0C\u7A7A\u58F3\u5316\u4FBF\u4F1A\u52A0\u5267\u3002\n\n\u7A7A\u58F3\u5316\u4F1A\u589E\u52A0\u5669\u68A6\u4E0E\u865A\u7A7A\u4EB2\u548C\u5EA6\uFF0C\u4F46\u4F1A\u5927\u5E45\u964D\u4F4E\u5176\u4ED6\u5927\u591A\u6570\u4EB2\u548C\u5EA6\uFF0C\u4F7F\u65BD\u5C55\u9B54\u6CD5\u53D8\u5F97\u56F0\u96BE\u5F97\u591A\u3002",
+    "en" : "Increases when you skin or butcher animals without paying your respects by releasing their spirits.\n\nIncreases nightmares and void affinity but reduces most other affinities considerably, making it a lot harder to do magic.",
+    "ja" : "Increases when you skin or butcher animals without paying your respects by releasing their spirits.\n\nIncreases nightmares and void affinity but reduces most other affinities considerably, making it a lot harder to do magic."
   },
   "Scope"       : 0,
   "LocalLoadOption" : 0,
@@ -20,8 +20,7 @@
   },
   "BaseRatePerTick"             : -0.25,
   "StatPriority"                : 0,
-  "Visibility"                  : 2,
-  "StatusesHaveNoBar"           : true,
+  "Visibility"                  : 0,
   "BarColor"                    : {
     "r" : 0.8706,
     "g" : 0.4431,
@@ -33,6 +32,9 @@
     "g" : 0.7285,
     "b" : 0.0,
     "a" : 1.0
+  },
+  "DefaultStatusIcon"           : {
+    "FileName" : "GameStat__BloodSpilled__FeedbackInfo-Icon"
   },
   "Statuses"                    : [
     {
@@ -51,25 +53,314 @@
       "EffectsOnStats" : [
         {
           "Stat" : {
-            "key" : "HollownessStatus",
+            "key" : "NightmareFuel",
             "type" : "GameStat",
+            "icon" : "GameStat__AmbushAid__DefaultStatusIcon",
             "min"  : 0.0,
-            "max"  : 10.0,
+            "max"  : 96.0,
             "name" : {
-              "zh" : "\u7A7A\u58F3\u5316\u72B6\u6001",
-              "en" : "Hollowness Status",
-              "ja" : "Hollowness Status"
+              "zh" : "\u68A6\u9B47\u71C3\u6599",
+              "en" : "Nightmare Fuel",
+              "ja" : "\u60AA\u5922\u306E\u71C3\u6599"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
+            "x" : 1.5,
+            "y" : 1.5
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "VoidAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__BloodSpilled__FeedbackInfo-Icon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u865A\u7A7A\u4EB2\u548C\u5EA6",
+              "en" : "Void Affinity",
+              "ja" : "\u865A\u7121\u89AA\u548C\u6027"
             }
           },
           "TargetMode" : 0,
           "AdjacentDirections" : 0,
           "ValueModifier"      : {
-            "x" : 4.0,
-            "y" : 4.0
+            "x" : 250.0,
+            "y" : 250.0
+          },
+          "RateModifier"       : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "BeastAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__BeastAffinity__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u91CE\u517D\u4EB2\u548C\u5EA6",
+              "en" : "Beast Affinity",
+              "ja" : "\u7363\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -125.0,
+            "y" : -125.0
+          },
+          "RateModifier"       : {
+            "x" : -0.1,
+            "y" : -0.1
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "BirdAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__BirdAffinity__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u79BD\u9E1F\u4EB2\u548C\u5EA6",
+              "en" : "Bird Affinity",
+              "ja" : "\u9CE5\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -125.0,
+            "y" : -125.0
+          },
+          "RateModifier"       : {
+            "x" : -0.1,
+            "y" : -0.1
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "DarknessAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__AmbushAid__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u9ED1\u6697\u4EB2\u548C\u5EA6",
+              "en" : "Darkness Affinity",
+              "ja" : "\u95C7\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -125.0,
+            "y" : -125.0
+          },
+          "RateModifier"       : {
+            "x" : -0.1,
+            "y" : -0.1
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "EarthAffinity",
+            "type" : "GameStat",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u5927\u5730\u4EB2\u548C\u5EA6",
+              "en" : "Earth Affinity",
+              "ja" : "\u5730\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -125.0,
+            "y" : -125.0
+          },
+          "RateModifier"       : {
+            "x" : -0.1,
+            "y" : -0.1
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "FearAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__FearAffinity__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u6050\u60E7\u4EB2\u548C\u5EA6",
+              "en" : "Fear Affinity",
+              "ja" : "\u6050\u6016\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -125.0,
+            "y" : -125.0
+          },
+          "RateModifier"       : {
+            "x" : -0.1,
+            "y" : -0.1
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "FireAffinity",
+            "type" : "GameStat",
+            "icon" : "CardData__AcornFlatbread__SpecialDurability1-OverrideIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u706B\u4EB2\u548C\u5EA6",
+              "en" : "Fire Affinity",
+              "ja" : "\u708E\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -125.0,
+            "y" : -125.0
+          },
+          "RateModifier"       : {
+            "x" : -0.1,
+            "y" : -0.1
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "FlintAffinity",
+            "type" : "GameStat",
+            "icon" : "CardData__Bp_FlintBlessing__CardImage",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u71E7\u77F3\u4EB2\u548C\u5EA6",
+              "en" : "Flint Affinity",
+              "ja" : "\u706B\u6253\u3061\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -125.0,
+            "y" : -125.0
+          },
+          "RateModifier"       : {
+            "x" : -0.1,
+            "y" : -0.1
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "FrostAffinity",
+            "type" : "GameStat",
+            "icon" : "CardData__Basket__SpecialDurability3-OverrideIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u51B0\u971C\u4EB2\u548C\u5EA6",
+              "en" : "Frost Affinity",
+              "ja" : "\u6C37\u971C\u3068\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -125.0,
+            "y" : -125.0
+          },
+          "RateModifier"       : {
+            "x" : -0.1,
+            "y" : -0.1
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "MoonAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__MoonAffinity__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u6708\u4EB2\u548C\u5EA6",
+              "en" : "Moon Affinity",
+              "ja" : "\u6708\u3078\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -125.0,
+            "y" : -125.0
+          },
+          "RateModifier"       : {
+            "x" : -0.1,
+            "y" : -0.1
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "WaterAffinity",
+            "type" : "GameStat",
+            "icon" : "CardData__BearCoat__FuelCapacity-OverrideIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u6C34\u4EB2\u548C\u5EA6",
+              "en" : "Water Affinity",
+              "ja" : "\u6C34\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -125.0,
+            "y" : -125.0
+          },
+          "RateModifier"       : {
+            "x" : -0.1,
+            "y" : -0.1
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "WindAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__WindAffinity__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u98CE\u4EB2\u548C\u5EA6",
+              "en" : "Wind Affinity",
+              "ja" : "\u98A8\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -125.0,
+            "y" : -125.0
+          },
+          "RateModifier"       : {
+            "x" : -0.1,
+            "y" : -0.1
           }
         }
       ],
-      "NotifyPlayer"   : 0,
+      "NotifyPlayer"   : 2,
       "RepeatTextNotification" : 0,
       "AlertLevel"             : 0,
       "RepeatAlertSounds"      : 0,
@@ -79,8 +370,8 @@
     {
       "GameName" : {
         "zh" : "\u6781\u5EA6\u7A7A\u6D1E",
-        "en" : "Overwhelming Hollowness",
-        "ja" : "Overwhelming Hollowness"
+        "en" : "Hollowness",
+        "ja" : "Hollowness"
       },
       "Icon"     : {
         "FileName" : "GameStat__BloodSpilled__FeedbackInfo-Icon"
@@ -92,27 +383,316 @@
       "EffectsOnStats" : [
         {
           "Stat" : {
-            "key" : "HollownessStatus",
+            "key" : "NightmareFuel",
             "type" : "GameStat",
+            "icon" : "GameStat__AmbushAid__DefaultStatusIcon",
             "min"  : 0.0,
-            "max"  : 10.0,
+            "max"  : 96.0,
             "name" : {
-              "zh" : "\u7A7A\u58F3\u5316\u72B6\u6001",
-              "en" : "Hollowness Status",
-              "ja" : "Hollowness Status"
+              "zh" : "\u68A6\u9B47\u71C3\u6599",
+              "en" : "Nightmare Fuel",
+              "ja" : "\u60AA\u5922\u306E\u71C3\u6599"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "RateModifier"       : {
+            "x" : 2.0,
+            "y" : 2.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "VoidAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__BloodSpilled__FeedbackInfo-Icon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u865A\u7A7A\u4EB2\u548C\u5EA6",
+              "en" : "Void Affinity",
+              "ja" : "\u865A\u7121\u89AA\u548C\u6027"
             }
           },
           "TargetMode" : 0,
           "AdjacentDirections" : 0,
           "ValueModifier"      : {
-            "x" : 8.0,
-            "y" : 8.0
+            "x" : 500.0,
+            "y" : 500.0
+          },
+          "RateModifier"       : {
+            "x" : 2.0,
+            "y" : 2.0
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "BeastAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__BeastAffinity__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u91CE\u517D\u4EB2\u548C\u5EA6",
+              "en" : "Beast Affinity",
+              "ja" : "\u7363\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -250.0,
+            "y" : -250.0
+          },
+          "RateModifier"       : {
+            "x" : -0.25,
+            "y" : -0.25
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "BirdAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__BirdAffinity__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u79BD\u9E1F\u4EB2\u548C\u5EA6",
+              "en" : "Bird Affinity",
+              "ja" : "\u9CE5\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -250.0,
+            "y" : -250.0
+          },
+          "RateModifier"       : {
+            "x" : -0.25,
+            "y" : -0.25
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "DarknessAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__AmbushAid__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u9ED1\u6697\u4EB2\u548C\u5EA6",
+              "en" : "Darkness Affinity",
+              "ja" : "\u95C7\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -250.0,
+            "y" : -250.0
+          },
+          "RateModifier"       : {
+            "x" : -0.25,
+            "y" : -0.25
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "EarthAffinity",
+            "type" : "GameStat",
+            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u5927\u5730\u4EB2\u548C\u5EA6",
+              "en" : "Earth Affinity",
+              "ja" : "\u5730\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -250.0,
+            "y" : -250.0
+          },
+          "RateModifier"       : {
+            "x" : -0.25,
+            "y" : -0.25
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "FearAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__FearAffinity__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u6050\u60E7\u4EB2\u548C\u5EA6",
+              "en" : "Fear Affinity",
+              "ja" : "\u6050\u6016\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -250.0,
+            "y" : -250.0
+          },
+          "RateModifier"       : {
+            "x" : -0.25,
+            "y" : -0.25
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "FireAffinity",
+            "type" : "GameStat",
+            "icon" : "CardData__AcornFlatbread__SpecialDurability1-OverrideIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u706B\u4EB2\u548C\u5EA6",
+              "en" : "Fire Affinity",
+              "ja" : "\u708E\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -250.0,
+            "y" : -250.0
+          },
+          "RateModifier"       : {
+            "x" : -0.25,
+            "y" : -0.25
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "FlintAffinity",
+            "type" : "GameStat",
+            "icon" : "CardData__Bp_FlintBlessing__CardImage",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u71E7\u77F3\u4EB2\u548C\u5EA6",
+              "en" : "Flint Affinity",
+              "ja" : "\u706B\u6253\u3061\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -250.0,
+            "y" : -250.0
+          },
+          "RateModifier"       : {
+            "x" : -0.25,
+            "y" : -0.25
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "FrostAffinity",
+            "type" : "GameStat",
+            "icon" : "CardData__Basket__SpecialDurability3-OverrideIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u51B0\u971C\u4EB2\u548C\u5EA6",
+              "en" : "Frost Affinity",
+              "ja" : "\u6C37\u971C\u3068\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -250.0,
+            "y" : -250.0
+          },
+          "RateModifier"       : {
+            "x" : -0.25,
+            "y" : -0.25
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "MoonAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__MoonAffinity__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u6708\u4EB2\u548C\u5EA6",
+              "en" : "Moon Affinity",
+              "ja" : "\u6708\u3078\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -250.0,
+            "y" : -250.0
+          },
+          "RateModifier"       : {
+            "x" : -0.25,
+            "y" : -0.25
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "WaterAffinity",
+            "type" : "GameStat",
+            "icon" : "CardData__BearCoat__FuelCapacity-OverrideIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u6C34\u4EB2\u548C\u5EA6",
+              "en" : "Water Affinity",
+              "ja" : "\u6C34\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -250.0,
+            "y" : -250.0
+          },
+          "RateModifier"       : {
+            "x" : -0.25,
+            "y" : -0.25
+          }
+        },
+        {
+          "Stat" : {
+            "key" : "WindAffinity",
+            "type" : "GameStat",
+            "icon" : "GameStat__WindAffinity__DefaultStatusIcon",
+            "min"  : 0.0,
+            "max"  : 1000.0,
+            "name" : {
+              "zh" : "\u98CE\u4EB2\u548C\u5EA6",
+              "en" : "Wind Affinity",
+              "ja" : "\u98A8\u306E\u89AA\u548C\u6027"
+            }
+          },
+          "TargetMode" : 0,
+          "AdjacentDirections" : 0,
+          "ValueModifier"      : {
+            "x" : -250.0,
+            "y" : -250.0
+          },
+          "RateModifier"       : {
+            "x" : -0.25,
+            "y" : -0.25
           }
         }
       ],
-      "NotifyPlayer"   : 0,
+      "NotifyPlayer"   : 2,
       "RepeatTextNotification" : 0,
-      "AlertLevel"             : 0,
+      "AlertLevel"             : 1,
       "RepeatAlertSounds"      : 0,
       "ActionsMaxTicks"        : 0,
       "ConfidenceModifier"     : 0.0
@@ -324,7 +904,7 @@
         }
       },
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ABleed",
+        "zh" : "\u52A8\u4F5C\uFF1A\u653E\u8840",
         "en" : "Action: Bleed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABleed"
       },
@@ -390,7 +970,7 @@
         }
       },
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ABleed",
+        "zh" : "\u52A8\u4F5C\uFF1A\u653E\u8840",
         "en" : "Action: Bleed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABleed"
       },
@@ -412,7 +992,7 @@
         }
       },
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ABleed",
+        "zh" : "\u52A8\u4F5C\uFF1A\u653E\u8840",
         "en" : "Action: Bleed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABleed"
       },
@@ -544,7 +1124,7 @@
         }
       },
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ABleed",
+        "zh" : "\u52A8\u4F5C\uFF1A\u653E\u8840",
         "en" : "Action: Bleed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABleed"
       },

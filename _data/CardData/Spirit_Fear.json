@@ -813,7 +813,7 @@
       "Stat" : {
         "key" : "Skill_RockThrowing",
         "type" : "GameStat",
-        "icon" : "GuideEntry__GE_RockThrowing__OverrideIllustration",
+        "icon" : "GuideEntry__GE_BurntStone__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 150.0,
         "name" : {
@@ -855,6 +855,22 @@
           "ja" : "\u53EC\u559A\u306E\u5100\u5F0F"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Event_FearSpiritSummoningGranted",
+            "type" : "CardData",
+            "CardType" : 3,
+            "icon"     : "CardData__Event_FearSpiritAngry__CardImage",
+            "name"     : {
+              "zh" : "\u53EC\u5524\u4EEA\u5F0F",
+              "en" : "Summoning Ritual",
+              "ja" : "\u53EC\u559A\u306E\u5100\u5F0F"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7EE7\u7EED",
         "en" : "Action: Continue",
@@ -875,6 +891,22 @@
           "ja" : "\u708E\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Fear",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Event_FearSpiritAngry__CardImage",
+            "name"     : {
+              "zh" : "\u6050\u60E7\u7CBE\u9B44",
+              "en" : "Fear Spirit",
+              "ja" : "\u6050\u6016\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "SpoilageTime.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u5171\u9E23 \u964D\u4E3A\u96F6",
         "en" : "Attunement Depleted",
@@ -893,6 +925,22 @@
           "ja" : "\u6050\u6016"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Fear",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Event_FearSpiritAngry__CardImage",
+            "name"     : {
+              "zh" : "\u6050\u60E7\u7CBE\u9B44",
+              "en" : "Fear Spirit",
+              "ja" : "\u6050\u6016\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "FuelCapacity.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u8017\u65F6 \u964D\u4E3A\u96F6",
         "en" : "Duration Depleted",
@@ -911,6 +959,22 @@
           "ja" : "\u6050\u6016"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Fear",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Event_FearSpiritAngry__CardImage",
+            "name"     : {
+              "zh" : "\u6050\u60E7\u7CBE\u9B44",
+              "en" : "Fear Spirit",
+              "ja" : "\u6050\u6016\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "Progress.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "NoMoreLiquid \u964D\u4E3A\u96F6",
         "en" : "NoMoreLiquid Depleted",

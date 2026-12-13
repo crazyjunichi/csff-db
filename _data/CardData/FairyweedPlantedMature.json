@@ -398,7 +398,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADamage crops",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u4F24\u5BB3\u4F5C\u7269",
           "en" : "Passive Effect\uFF1ADamage crops",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADamage crops"
         },
@@ -420,7 +420,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AFrost Curse",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u51B0\u971C\u8BC5\u5492",
           "en" : "Passive Effect\uFF1AFrost Curse",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AFrost Curse"
         },
@@ -662,7 +662,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ACare",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u7167\u6599",
           "en" : "Passive Effect\uFF1ACare",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ACare"
         },
@@ -684,7 +684,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADamage Plants",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u4F24\u5BB3\u690D\u7269",
           "en" : "Passive Effect\uFF1ADamage Plants",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADamage Plants"
         },
@@ -798,7 +798,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADamage crops",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u4F24\u5BB3\u4F5C\u7269",
           "en" : "Passive Effect\uFF1ADamage crops",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADamage crops"
         },
@@ -908,7 +908,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AFungicide",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u6740\u83CC\u5242",
           "en" : "Passive Effect\uFF1AFungicide",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AFungicide"
         },
@@ -930,7 +930,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ACare",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u7167\u6599",
           "en" : "Passive Effect\uFF1ACare",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ACare"
         },
@@ -1088,7 +1088,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1Ainsecticide",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u6740\u866B\u5242",
           "en" : "Passive Effect\uFF1Ainsecticide",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1Ainsecticide"
         },
@@ -1110,7 +1110,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ACare",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u7167\u6599",
           "en" : "Passive Effect\uFF1ACare",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ACare"
         },
@@ -2173,7 +2173,7 @@
       "LiquidRateModifier"           : 0.0,
       "WeightCapacityModifier"       : 0.0,
       "_EffectNameI18n"              : {
-        "zh" : "Frost Curse",
+        "zh" : "\u51B0\u971C\u8BC5\u5492",
         "en" : "Frost Curse",
         "ja" : "Frost Curse"
       }
@@ -2625,6 +2625,22 @@
           "ja" : "\u6210\u9577\u4E2D\u306E\u7CBE\u970A\u8349"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FairyWeedPlantedGrowing",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__FairyWeedPlantedDormant__CardImage",
+            "name"     : {
+              "zh" : "\u751F\u957F\u4E2D\u7684\u4ED9\u7075\u8349",
+              "en" : "Growing Fairyweed",
+              "ja" : "\u6210\u9577\u4E2D\u306E\u7CBE\u970A\u8349"
+            }
+          },
+          "path"  : "Progress.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u6210\u957F\u5EA6 \u8FBE\u5230\u6700\u5927",
         "en" : "Growth Full",
@@ -2645,6 +2661,22 @@
           "ja" : "\u5730\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritEarth",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
+            "name"     : {
+              "zh" : "\u5927\u5730\u7CBE\u9B44",
+              "en" : "Earth Spirit",
+              "ja" : "\u5730\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6CBB\u7597\u690D\u7269",
         "en" : "Action: Heal Plant",
@@ -2665,6 +2697,22 @@
           "ja" : "\u4F11\u7720\u3057\u3066\u308B\u7CBE\u970A\u8349"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FairyweedPlantedMature",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__FairyWeedPlantedDormant__CardImage",
+            "name"     : {
+              "zh" : "\u4ED9\u7075\u8349",
+              "en" : "Fairyweed",
+              "ja" : "\u7CBE\u970A\u8349"
+            }
+          },
+          "path"  : "SpecialDurability2.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u5065\u5EB7\u5EA6 \u964D\u4E3A\u96F6",
         "en" : "Health Depleted",
@@ -2683,6 +2731,36 @@
           "ja" : "\u65B0\u3057\u3044\u7CBE\u970A\u8349"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FairyweedPlantedMature",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__FairyWeedPlantedDormant__CardImage",
+            "name"     : {
+              "zh" : "\u4ED9\u7075\u8349",
+              "en" : "Fairyweed",
+              "ja" : "\u7CBE\u970A\u8349"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "FairyweedPlantedMature",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__FairyWeedPlantedDormant__CardImage",
+            "name"     : {
+              "zh" : "\u4ED9\u7075\u8349",
+              "en" : "Fairyweed",
+              "ja" : "\u7CBE\u970A\u8349"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6536\u83B7",
         "en" : "Action: Harvest",
@@ -2712,6 +2790,36 @@
             "en" : "Metal Sickle",
             "ja" : "\u91D1\u5C5E\u88FD\u306E\u938C"
           }
+        }
+      ],
+      "ruleRefs"   : [
+        {
+          "owner" : {
+            "key" : "FairyweedPlantedMature",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__FairyWeedPlantedDormant__CardImage",
+            "name"     : {
+              "zh" : "\u4ED9\u7075\u8349",
+              "en" : "Fairyweed",
+              "ja" : "\u7CBE\u970A\u8349"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "FairyweedPlantedMature",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__FairyWeedPlantedDormant__CardImage",
+            "name"     : {
+              "zh" : "\u4ED9\u7075\u8349",
+              "en" : "Fairyweed",
+              "ja" : "\u7CBE\u970A\u8349"
+            }
+          },
+          "path"  : "CardInteractions[0]"
         }
       ],
       "description" : {

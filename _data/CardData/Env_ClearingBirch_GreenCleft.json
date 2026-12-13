@@ -15,7 +15,7 @@
       "type" : "CardTag",
       "count" : 3,
       "name"  : {
-        "zh" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
+        "zh" : "\u91CE\u51542\u85CF\u8EAB\u5904",
         "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
         "ja" : "Used for Agent Duties. Has to be on an Enviroment Card. "
       }
@@ -25,7 +25,7 @@
       "type" : "CardTag",
       "count" : 3,
       "name"  : {
-        "zh" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
+        "zh" : "\u91CE\u51542\u6D3B\u52A8\u533A",
         "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
         "ja" : "Used for Agent Duties. Has to be on an Enviroment Card. "
       }
@@ -55,7 +55,7 @@
       "type" : "CardTag",
       "count" : 14,
       "name"  : {
-        "zh" : "Altitude5",
+        "zh" : "\u6D77\u62D45",
         "en" : "Altitude5",
         "ja" : "Altitude5"
       }
@@ -65,7 +65,7 @@
       "type" : "CardTag",
       "count" : 4,
       "name"  : {
-        "zh" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
+        "zh" : "\u9A6F\u9E7F\u9003\u8DD1\u533A",
         "en" : "Used for Agent Duties. Has to be on an Enviroment Card. ",
         "ja" : "Used for Agent Duties. Has to be on an Enviroment Card. "
       }
@@ -85,7 +85,7 @@
       "type" : "CardTag",
       "count" : 17,
       "name"  : {
-        "zh" : "Has Cave",
+        "zh" : "\u6709\u6D1E\u7A74",
         "en" : "Has Cave",
         "ja" : "Has Cave"
       }
@@ -95,7 +95,7 @@
       "type" : "CardTag",
       "count" : 18,
       "name"  : {
-        "zh" : "Mountain Mine",
+        "zh" : "\u5C71\u4F53\u77FF\u6D1E",
         "en" : "Mountain Mine",
         "ja" : "Mountain Mine"
       }
@@ -504,8 +504,24 @@
           "ja" : "Windy Pines"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BarrenPine_WindyPines",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__BarrenPine_WindyPines__CardImage",
+            "name"     : {
+              "zh" : "\u98CE\u5578\u677E\u6797",
+              "en" : "Windy Pines",
+              "ja" : "Windy Pines"
+            }
+          },
+          "path"  : "DismantleActions[3]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AClimb West",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5411\u897F\u6500\u722C",
         "en" : "Action: Climb West",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AClimb West"
       }
@@ -522,8 +538,24 @@
           "ja" : "Green Cleft"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ClearingBirch_GreenCleft",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__ClearingBirch_GreenCleft__CardImage",
+            "name"     : {
+              "zh" : "\u7FE0\u8272\u88C2\u9699",
+              "en" : "Green Cleft",
+              "ja" : "Green Cleft"
+            }
+          },
+          "path"  : "AlternateDismantleActions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ASouth",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
         "en" : "Action: South",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASouth"
       }
@@ -540,8 +572,38 @@
           "ja" : "Birch Ravine"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GroveBirch_BirchRavine",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "GuideEntry__GE_NorthernWoods__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6866\u6797\u6DF1\u58D1",
+              "en" : "Birch Ravine",
+              "ja" : "Birch Ravine"
+            }
+          },
+          "path"  : "DismantleActions[3]"
+        },
+        {
+          "owner" : {
+            "key" : "GroveBirch_BirchRavine",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "GuideEntry__GE_NorthernWoods__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6866\u6797\u6DF1\u58D1",
+              "en" : "Birch Ravine",
+              "ja" : "Birch Ravine"
+            }
+          },
+          "path"  : "AlternateDismantleActions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ANorth",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5317\u65B9",
         "en" : "Action: North",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ANorth"
       }
@@ -558,8 +620,24 @@
           "ja" : "Birch Ravine"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GroveBirch_BirchRavine",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "GuideEntry__GE_NorthernWoods__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6866\u6797\u6DF1\u58D1",
+              "en" : "Birch Ravine",
+              "ja" : "Birch Ravine"
+            }
+          },
+          "path"  : "AlternateDismantleActions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ASouth",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5357\u65B9",
         "en" : "Action: South",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASouth"
       }
@@ -576,8 +654,24 @@
           "ja" : "Birch Ravine"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GroveBirch_BirchRavine",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "GuideEntry__GE_NorthernWoods__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6866\u6797\u6DF1\u58D1",
+              "en" : "Birch Ravine",
+              "ja" : "Birch Ravine"
+            }
+          },
+          "path"  : "AlternateDismantleActions[2]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AWest",
+        "zh" : "\u52A8\u4F5C\uFF1A\u897F\u65B9",
         "en" : "Action: West",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWest"
       }
@@ -594,8 +688,24 @@
           "ja" : "Exit (Open)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Path_GreenCleftFromBigCopperCave",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+            "name"     : {
+              "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+              "en" : "Exit (Open)",
+              "ja" : "Exit (Open)"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "zh" : "\u52A8\u4F5C\uFF1A\u79BB\u5F00",
         "en" : "Action: Exit",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
       }
@@ -612,8 +722,24 @@
           "ja" : "Exit (Open)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Path_GreenCleftFromSmallCopperCave",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+            "name"     : {
+              "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+              "en" : "Exit (Open)",
+              "ja" : "Exit (Open)"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AExit",
+        "zh" : "\u52A8\u4F5C\uFF1A\u79BB\u5F00",
         "en" : "Action: Exit",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExit"
       }
@@ -629,6 +755,21 @@
           "ja" : "East"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "VDEBUG_Path_TeleportBarrens",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "East",
+              "en" : "East",
+              "ja" : "East"
+            }
+          },
+          "path"  : "DismantleActions[8]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1Agreen cleft",
         "en" : "Action: green cleft",

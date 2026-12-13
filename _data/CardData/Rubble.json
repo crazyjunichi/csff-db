@@ -6,7 +6,7 @@
     "ja" : "Rubble"
   },
   "CardDescription" : {
-    "zh" : "A heavy pile of broken rock left behind by mining and excavation.",
+    "zh" : "\u91C7\u77FF\u548C\u6316\u6398\u540E\u7559\u4E0B\u7684\u4E00\u5927\u5806\u788E\u5CA9\u77F3\u3002",
     "en" : "A heavy pile of broken rock left behind by mining and excavation.",
     "ja" : "A heavy pile of broken rock left behind by mining and excavation."
   },
@@ -147,12 +147,12 @@
       "AppearsOnCardsInInventory" : true,
       "VisibilityWithInventory"   : 0,
       "ActionName"                : {
-        "zh" : "Sort",
+        "zh" : "\u6E05\u7406",
         "en" : "Sort",
         "ja" : "Sort"
       },
       "ActionDescription"         : {
-        "zh" : "Sort the rubble into heavy stones and stones. Requires an outdoor location.",
+        "zh" : "\u628A\u788E\u77F3\u6309\u5927\u77F3\u5934\u548C\u77F3\u5934\u5206\u7C7B\u3002\u9700\u8981\u5728\u6237\u5916\u573A\u5730\u3002",
         "en" : "Sort the rubble into heavy stones and stones. Requires an outdoor location.",
         "ja" : "Sort the rubble into heavy stones and stones. Requires an outdoor location."
       },
@@ -227,7 +227,7 @@
                 "key" : "StoneSmall",
                 "type" : "CardData",
                 "CardType" : 0,
-                "icon"     : "GuideEntry__GE_RockThrowing__OverrideIllustration",
+                "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
                 "name"     : {
                   "zh" : "\u77F3\u5934",
                   "en" : "Stone",
@@ -316,7 +316,7 @@
       "LiquidRateModifier" : 0.0,
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Obstruction",
+        "zh" : "\u963B\u788D",
         "en" : "Obstruction",
         "ja" : "Obstruction"
       }
@@ -371,6 +371,22 @@
           "ja" : "Blackstone Mine"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_BlackstoneMine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u9ED1\u77F3\u77FF",
+              "en" : "Blackstone Mine",
+              "ja" : "Blackstone Mine"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -389,6 +405,22 @@
           "ja" : "\u9285\u306E\u9271\u5C71"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_CopperMine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u94DC\u77FF\u4E95",
+              "en" : "Copper Mine",
+              "ja" : "\u9285\u306E\u9271\u5C71"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -407,6 +439,22 @@
           "ja" : "\u706B\u6253\u77F3\u9271\u5C71"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_FlintMine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u71E7\u77F3\u77FF\u4E95",
+              "en" : "Flint Mine",
+              "ja" : "\u706B\u6253\u77F3\u9271\u5C71"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -425,6 +473,22 @@
           "ja" : "Gold Mine"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_GoldMine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u77FF",
+              "en" : "Gold Mine",
+              "ja" : "Gold Mine"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -443,6 +507,22 @@
           "ja" : "Iron Mine"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_IronMine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u94C1\u77FF",
+              "en" : "Iron Mine",
+              "ja" : "Iron Mine"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -461,6 +541,22 @@
           "ja" : "Silverstone Mine"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_SilverstoneMine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u94F6\u77F3\u77FF",
+              "en" : "Silverstone Mine",
+              "ja" : "Silverstone Mine"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -479,6 +575,22 @@
           "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_WitchStoneMine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u5DEB\u77F3\u77FF\u4E95",
+              "en" : "Witchstone Mine",
+              "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -497,6 +609,22 @@
           "ja" : "New Blackstone Mine (East)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationBlackstoneMineEast",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u4E1C\uFF09",
+              "en" : "New Blackstone Mine (East)",
+              "ja" : "New Blackstone Mine (East)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -515,6 +643,22 @@
           "ja" : "New Blackstone Mine (North)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationBlackstoneMineNorth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5317\uFF09",
+              "en" : "New Blackstone Mine (North)",
+              "ja" : "New Blackstone Mine (North)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -533,6 +677,22 @@
           "ja" : "New Blackstone Mine (South)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationBlackstoneMineSouth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u5357\uFF09",
+              "en" : "New Blackstone Mine (South)",
+              "ja" : "New Blackstone Mine (South)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -551,6 +711,22 @@
           "ja" : "New Blackstone Mine (West)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationBlackstoneMineWest",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u9ED1\u77F3\u77FF\uFF08\u897F\uFF09",
+              "en" : "New Blackstone Mine (West)",
+              "ja" : "New Blackstone Mine (West)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -569,6 +745,22 @@
           "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5357\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationCopperMineEast",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u4E1C\uFF09",
+              "en" : "New Copper Mine (East)",
+              "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5357\uFF09"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -587,6 +779,22 @@
           "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5317\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationCopperMineNorth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5317\uFF09",
+              "en" : "New Copper Mine (North)",
+              "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5317\uFF09"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -605,6 +813,22 @@
           "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5357\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationCopperMineSouth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u5357\uFF09",
+              "en" : "New Copper Mine (South)",
+              "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u5357\uFF09"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -623,6 +847,22 @@
           "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u897F\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationCopperMineWest",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94DC\u77FF\u4E95\uFF08\u897F\uFF09",
+              "en" : "New Copper Mine (West)",
+              "ja" : "\u65B0\u3057\u3044\u9285\u306E\u9271\u5C71\uFF08\u897F\uFF09"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -641,6 +881,22 @@
           "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u6771\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationFlintMineEast",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
+              "en" : "New Flint Mine (East)",
+              "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u6771\uFF09"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -659,6 +915,22 @@
           "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u5317\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationFlintMineNorth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
+              "en" : "New Flint Mine (North)",
+              "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u5317\uFF09"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -677,6 +949,22 @@
           "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u5357\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationFlintMineSouth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
+              "en" : "New Flint Mine (South)",
+              "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u5357\uFF09"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -695,6 +983,22 @@
           "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u897F\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationFlintMineWest",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u71E7\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
+              "en" : "New Flint Mine (West)",
+              "ja" : "\u65B0\u3057\u3044\u706B\u6253\u77F3\u9271\u5C71\uFF08\u897F\uFF09"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -713,6 +1017,22 @@
           "ja" : "New Gold Mine (East)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationGoldMineEast",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u91D1\u77FF\uFF08\u4E1C\uFF09",
+              "en" : "New Gold Mine (East)",
+              "ja" : "New Gold Mine (East)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -731,6 +1051,22 @@
           "ja" : "New Gold Mine (North)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationGoldMineNorth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u91D1\u77FF\uFF08\u5317\uFF09",
+              "en" : "New Gold Mine (North)",
+              "ja" : "New Gold Mine (North)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -749,6 +1085,22 @@
           "ja" : "New Gold Mine (South)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationGoldMineSouth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u91D1\u77FF\uFF08\u5357\uFF09",
+              "en" : "New Gold Mine (South)",
+              "ja" : "New Gold Mine (South)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -767,6 +1119,22 @@
           "ja" : "New Gold Mine (West)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationGoldMineWest",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u91D1\u77FF\uFF08\u897F\uFF09",
+              "en" : "New Gold Mine (West)",
+              "ja" : "New Gold Mine (West)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -785,6 +1153,22 @@
           "ja" : "New Iron Mine (East)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationIronMineEast",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94C1\u77FF\uFF08\u4E1C\uFF09",
+              "en" : "New Iron Mine (East)",
+              "ja" : "New Iron Mine (East)"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -803,6 +1187,22 @@
           "ja" : "New Iron Mine (North)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationIronMineNorth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94C1\u77FF\uFF08\u5317\uFF09",
+              "en" : "New Iron Mine (North)",
+              "ja" : "New Iron Mine (North)"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -821,6 +1221,22 @@
           "ja" : "New Iron Mine (South)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationIronMineSouth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94C1\u77FF\uFF08\u5357\uFF09",
+              "en" : "New Iron Mine (South)",
+              "ja" : "New Iron Mine (South)"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -839,6 +1255,22 @@
           "ja" : "New Iron Mine (West)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationIronMineWest",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94C1\u77FF\uFF08\u897F\uFF09",
+              "en" : "New Iron Mine (West)",
+              "ja" : "New Iron Mine (West)"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -857,6 +1289,22 @@
           "ja" : "New Silverstone Mine (East)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationSilverstoneMineEast",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u4E1C\uFF09",
+              "en" : "New Silverstone Mine (East)",
+              "ja" : "New Silverstone Mine (East)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -875,6 +1323,22 @@
           "ja" : "New Silverstone Mine (North)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationSilverstoneMineNorth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5317\uFF09",
+              "en" : "New Silverstone Mine (North)",
+              "ja" : "New Silverstone Mine (North)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -893,6 +1357,22 @@
           "ja" : "New Silverstone Mine (South)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationSilverstoneMineSouth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u5357\uFF09",
+              "en" : "New Silverstone Mine (South)",
+              "ja" : "New Silverstone Mine (South)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -911,6 +1391,22 @@
           "ja" : "New Silverstone Mine (West)"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationSilverstoneMineWest",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u94F6\u77F3\u77FF\uFF08\u897F\uFF09",
+              "en" : "New Silverstone Mine (West)",
+              "ja" : "New Silverstone Mine (West)"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -929,6 +1425,22 @@
           "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u6771\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationWitchstoneMineEast",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u4E1C\uFF09",
+              "en" : "New Witchstone Mine (East)",
+              "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u6771\uFF09"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -947,6 +1459,22 @@
           "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u5317\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationWitchstoneMineNorth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5317\uFF09",
+              "en" : "New Witchstone Mine (North)",
+              "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u5317\uFF09"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -965,6 +1493,22 @@
           "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u5357\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationWitchstoneMineSouth",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u5357\uFF09",
+              "en" : "New Witchstone Mine (South)",
+              "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u5357\uFF09"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -983,6 +1527,22 @@
           "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u897F\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_MineConstructionLocationWitchstoneMineWest",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u5DEB\u77F3\u77FF\u4E95\uFF08\u897F\uFF09",
+              "en" : "New Witchstone Mine (West)",
+              "ja" : "\u65B0\u3057\u3044\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u5C71\uFF08\u897F\uFF09"
+            }
+          },
+          "path"  : "BlueprintResultCollections"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1001,6 +1561,22 @@
           "ja" : "Ventilation Shaft"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_VentilationShaft",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "GuideEntry__GE_VentilationShaft__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u901A\u98CE\u4E95",
+              "en" : "Ventilation Shaft",
+              "ja" : "Ventilation Shaft"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1019,6 +1595,22 @@
           "ja" : "Blackstone Vein"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BlackstoneVein",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__BlackstoneVein__CardImage",
+            "name"     : {
+              "zh" : "Blackstone Vein",
+              "en" : "Blackstone Vein",
+              "ja" : "Blackstone Vein"
+            }
+          },
+          "path"  : "DroppedOnDestroy"
+        }
+      ],
       "description" : {
         "zh" : "\u9500\u6BC1\u6389\u843D",
         "en" : "Dropped On Destroy",
@@ -1037,6 +1629,22 @@
           "ja" : "\u9285\u9271\u8108"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "CopperVein_",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__CopperVein___CardImage",
+            "name"     : {
+              "zh" : "\u94DC\u77FF\u8109",
+              "en" : "Copper Vein",
+              "ja" : "\u9285\u9271\u8108"
+            }
+          },
+          "path"  : "DroppedOnDestroy"
+        }
+      ],
       "description" : {
         "zh" : "\u9500\u6BC1\u6389\u843D",
         "en" : "Dropped On Destroy",
@@ -1055,6 +1663,22 @@
           "ja" : "\u706B\u6253\u77F3\u306E\u8108"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FlintVein",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__FlintVein__CardImage",
+            "name"     : {
+              "zh" : "\u71E7\u77F3\u77FF\u8109",
+              "en" : "Flint Vein",
+              "ja" : "\u706B\u6253\u77F3\u306E\u8108"
+            }
+          },
+          "path"  : "DroppedOnDestroy"
+        }
+      ],
       "description" : {
         "zh" : "\u9500\u6BC1\u6389\u843D",
         "en" : "Dropped On Destroy",
@@ -1073,6 +1697,22 @@
           "ja" : "Goldstone Vein"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoldstoneVein",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__GoldstoneVein__CardImage",
+            "name"     : {
+              "zh" : "Goldstone Vein",
+              "en" : "Goldstone Vein",
+              "ja" : "Goldstone Vein"
+            }
+          },
+          "path"  : "DroppedOnDestroy"
+        }
+      ],
       "description" : {
         "zh" : "\u9500\u6BC1\u6389\u843D",
         "en" : "Dropped On Destroy",
@@ -1091,6 +1731,22 @@
           "ja" : "Iron Vein"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "IronVein",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_IronVein__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u94C1\u77FF\u8109",
+              "en" : "Iron Vein",
+              "ja" : "Iron Vein"
+            }
+          },
+          "path"  : "DroppedOnDestroy"
+        }
+      ],
       "description" : {
         "zh" : "\u9500\u6BC1\u6389\u843D",
         "en" : "Dropped On Destroy",
@@ -1109,6 +1765,22 @@
           "ja" : "Silverstone Vein"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SilverstoneVein",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__SilverstoneVein__CardImage",
+            "name"     : {
+              "zh" : "Silverstone Vein",
+              "en" : "Silverstone Vein",
+              "ja" : "Silverstone Vein"
+            }
+          },
+          "path"  : "DroppedOnDestroy"
+        }
+      ],
       "description" : {
         "zh" : "\u9500\u6BC1\u6389\u843D",
         "en" : "Dropped On Destroy",
@@ -1127,6 +1799,22 @@
           "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u8108"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WitchstoneVein",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_WitchstoneVeins__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5DEB\u77F3\u77FF\u8109",
+              "en" : "Witchstone Vein",
+              "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u8108"
+            }
+          },
+          "path"  : "DroppedOnDestroy"
+        }
+      ],
       "description" : {
         "zh" : "\u9500\u6BC1\u6389\u843D",
         "en" : "Dropped On Destroy",
@@ -1145,6 +1833,22 @@
           "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u8108"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WitchstoneVeinInfinite",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_WitchstoneVeins__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5DEB\u77F3\u77FF\u8109",
+              "en" : "Witchstone Vein",
+              "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u9271\u8108"
+            }
+          },
+          "path"  : "DroppedOnDestroy"
+        }
+      ],
       "description" : {
         "zh" : "\u9500\u6BC1\u6389\u843D",
         "en" : "Dropped On Destroy",
@@ -1165,8 +1869,24 @@
           "ja" : "\u91CD\u3044\u77F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Rubble",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u788E\u77F3",
+              "en" : "Rubble",
+              "ja" : "Rubble"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ASort",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u7406",
         "en" : "Action: Sort",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASort"
       }
@@ -1176,15 +1896,31 @@
         "key" : "StoneSmall",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GuideEntry__GE_RockThrowing__OverrideIllustration",
+        "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
         "name"     : {
           "zh" : "\u77F3\u5934",
           "en" : "Stone",
           "ja" : "\u77F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Rubble",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u788E\u77F3",
+              "en" : "Rubble",
+              "ja" : "Rubble"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ASort",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u7406",
         "en" : "Action: Sort",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASort"
       }

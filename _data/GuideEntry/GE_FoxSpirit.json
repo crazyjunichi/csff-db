@@ -128,12 +128,12 @@
     "FileName" : "NPCAgent__Agent_Fox1__AgentImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Fox Spirit",
+    "zh" : "\u72D0\u7CBE\u9B44",
     "en" : "Fox Spirit",
     "ja" : "Fox Spirit"
   },
   "OverrideDescription"  : {
-    "zh" : "Spirit living inside a [fox carcass](fox-carcass). \n\nIts [blessing](blessings-and-enchants) and enchant give [tracking aid](tracking-aid), ambushing aid and [escape aid](escape-aid). \n\n[Summoning or calling](summonings-and-callings) the spirit to your side creates a [fox urge](fox-urge) which requires you to behave a bit like a fox to satisfy but gives access to a spell which when cast on a [wound](wounds-and-first-aid) helps it heal faster. \n\nEnchants, summonings and callings require [bird carcasses](butchering-and-using-a-carcass) as offerings to perform. ",
+    "zh" : "\u6816\u606F\u5728[\u72D0\u5C38\u4F53](fox-carcass)\u4E2D\u7684\u7CBE\u9B44\u3002 \n\n\u5176[\u8D50\u798F](blessings-and-enchants)\u4E0E\u9644\u9B54\u53EF\u8D4B\u4E88[\u8FFD\u8E2A\u8F85\u52A9](tracking-aid)\u3001\u4F0F\u51FB\u8F85\u52A9\u548C[\u9003\u751F\u8F85\u52A9](escape-aid)\u3002 \n\n\u5C06\u8BE5\u7CBE\u9B44[\u53EC\u5524\u6216\u547C\u5524](summonings-and-callings)\u5230\u8EAB\u8FB9\u4F1A\u4EA7\u751F[\u72D0\u4E4B\u51B2\u52A8](fox-urge)\uFF0C\u9700\u8981\u4F60\u8868\u73B0\u5F97\u6709\u70B9\u50CF\u72D0\u72F8\u624D\u80FD\u6EE1\u8DB3\uFF0C\u4F46\u53EF\u8BA9\u4F60\u638C\u63E1\u4E00\u4E2A\u6CD5\u672F\uFF0C\u65BD\u653E\u4E8E[\u4F24\u53E3](wounds-and-first-aid)\u4E0A\u53EF\u52A9\u5176\u66F4\u5FEB\u6108\u5408\u3002 \n\n\u9644\u9B54\u3001\u53EC\u5524\u548C\u547C\u5524\u9700\u8981\u4EE5[\u9E1F\u5C38\u4F53](butchering-and-using-a-carcass)\u4F5C\u4E3A\u796D\u54C1\u624D\u80FD\u8FDB\u884C\u3002",
     "en" : "Spirit living inside a [fox carcass](fox-carcass). \n\nIts [blessing](blessings-and-enchants) and enchant give [tracking aid](tracking-aid), ambushing aid and [escape aid](escape-aid). \n\n[Summoning or calling](summonings-and-callings) the spirit to your side creates a [fox urge](fox-urge) which requires you to behave a bit like a fox to satisfy but gives access to a spell which when cast on a [wound](wounds-and-first-aid) helps it heal faster. \n\nEnchants, summonings and callings require [bird carcasses](butchering-and-using-a-carcass) as offerings to perform. ",
     "ja" : "Spirit living inside a [fox carcass](fox-carcass). \n\nIts [blessing](blessings-and-enchants) and enchant give [tracking aid](tracking-aid), ambushing aid and [escape aid](escape-aid). \n\n[Summoning or calling](summonings-and-callings) the spirit to your side creates a [fox urge](fox-urge) which requires you to behave a bit like a fox to satisfy but gives access to a spell which when cast on a [wound](wounds-and-first-aid) helps it heal faster. \n\nEnchants, summonings and callings require [bird carcasses](butchering-and-using-a-carcass) as offerings to perform. "
   },
@@ -143,11 +143,13 @@
       "TargetEntry" : {
         "key" : "GE_FoxCarcass",
         "type" : "GuideEntry",
+        "icon" : "CardData__Carcass_Craftheart__CardImage",
         "name" : {
-          "zh" : "Fox Carcass",
+          "zh" : "\u72D0\u72F8\u5C38\u4F53",
           "en" : "Fox Carcass",
           "ja" : "Fox Carcass"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -155,11 +157,13 @@
       "TargetEntry" : {
         "key" : "GE_BlessingsAndEnchants",
         "type" : "GuideEntry",
+        "icon" : "CardData__Amulet__CardImage",
         "name" : {
-          "zh" : "Blessings and Enchants",
+          "zh" : "\u8D50\u798F\u4E0E\u9644\u9B54",
           "en" : "Blessings and Enchants",
           "ja" : "Blessings and Enchants"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -167,6 +171,7 @@
       "TargetEntry" : {
         "key" : "GE_TrackingAid",
         "type" : "GuideEntry",
+        "icon" : "CardData__BeastTracksCardInvisible__CardImage",
         "name" : {
           "zh" : "Tracking Aid",
           "en" : "Tracking Aid",
@@ -179,11 +184,13 @@
       "TargetEntry" : {
         "key" : "GE_EscapeAid",
         "type" : "GuideEntry",
+        "icon" : "GameStat__ChasingAid__DefaultStatusIcon",
         "name" : {
-          "zh" : "Escape Aid",
+          "zh" : "\u9003\u8131\u63F4\u52A9",
           "en" : "Escape Aid",
           "ja" : "Escape Aid"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -191,11 +198,13 @@
       "TargetEntry" : {
         "key" : "GE_SummoningsAndCallings",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_SpiritShrine_Fire_RitualPyre__CardImage",
         "name" : {
-          "zh" : "Summonings and Callings",
+          "zh" : "\u53EC\u5524\u4E0E\u547C\u5524",
           "en" : "Summonings and Callings",
           "ja" : "Summonings and Callings"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -203,11 +212,13 @@
       "TargetEntry" : {
         "key" : "GE_FoxUrge",
         "type" : "GuideEntry",
+        "icon" : "NPCAgent__Agent_Fox1__AgentImage",
         "name" : {
-          "zh" : "Fox Urge",
+          "zh" : "\u72D0\u72F8\u672C\u80FD",
           "en" : "Fox Urge",
           "ja" : "Fox Urge"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -215,11 +226,13 @@
       "TargetEntry" : {
         "key" : "GE_WoundsAndFirstAid",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
         "name" : {
-          "zh" : "Wounds and First Aid",
+          "zh" : "\u4F24\u53E3\u4E0E\u6025\u6551",
           "en" : "Wounds and First Aid",
           "ja" : "Wounds and First Aid"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -227,6 +240,7 @@
       "TargetEntry" : {
         "key" : "GE_ButcheringAndUsingACarcass",
         "type" : "GuideEntry",
+        "icon" : "CardData__Carcass_HareCarcass__CardImage",
         "name" : {
           "zh" : "Butchering and Using a Carcass",
           "en" : "Butchering and Using a Carcass",
@@ -237,8 +251,9 @@
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_FoxSpirit",
+  "icon"                 : "NPCAgent__Agent_Fox1__AgentImage",
   "name"                 : {
-    "zh" : "Fox Spirit",
+    "zh" : "\u72D0\u7CBE\u9B44",
     "en" : "Fox Spirit",
     "ja" : "Fox Spirit"
   }

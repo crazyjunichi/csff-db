@@ -107,7 +107,7 @@
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
     "CardStatName" : {
-      "zh" : "Insulation",
+      "zh" : "\u4FDD\u6E29",
       "en" : "Insulation",
       "ja" : "Insulation"
     },
@@ -355,7 +355,7 @@
                 "Usage"    : 0,
                 "Fuel"     : 0,
                 "Progress" : 0,
-                "Special1" : 0,
+                "Special1" : 1,
                 "Special2" : 1,
                 "Special3" : 0,
                 "Special4" : 0,
@@ -602,6 +602,22 @@
           "ja" : "\u5E03"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothMedium",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothMedium__CardImage",
+            "name"     : {
+              "zh" : "\u5E03",
+              "en" : "Cloth",
+              "ja" : "\u5E03"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -620,6 +636,22 @@
           "ja" : "Cloth"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothMediumTreadle",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothMedium__CardImage",
+            "name"     : {
+              "zh" : "\u5E03",
+              "en" : "Cloth",
+              "ja" : "Cloth"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -638,6 +670,22 @@
           "ja" : "\u6B62\u8840\u5E2F"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Tourniquet",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Tourniquet__CardImage",
+            "name"     : {
+              "zh" : "\u6B62\u8840\u5E26",
+              "en" : "Tourniquet",
+              "ja" : "\u6B62\u8840\u5E2F"
+            }
+          },
+          "path"  : "UsageDurability.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u8010\u4E45 \u964D\u4E3A\u96F6",
         "en" : "Usage Depleted",
@@ -656,6 +704,22 @@
           "ja" : "\u6B62\u8840\u5E2F"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Tourniquet",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Tourniquet__CardImage",
+            "name"     : {
+              "zh" : "\u6B62\u8840\u5E26",
+              "en" : "Tourniquet",
+              "ja" : "\u6B62\u8840\u5E2F"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u62C6\u89E3",
         "en" : "Action: Dismantle",
@@ -674,6 +738,22 @@
           "ja" : "\u5927\u304D\u3044\u5E03"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ClothLarge",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_ClothLarge__CardImage",
+            "name"     : {
+              "zh" : "\u5927\u5757\u7684\u5E03",
+              "en" : "Large Cloth",
+              "ja" : "\u5927\u304D\u3044\u5E03"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6495\u5F00\u5E03\u6599",
         "en" : "Action: Rip Cloth",
@@ -691,6 +771,21 @@
           "ja" : "Hoodie"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "HoodieRetromation",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "Hoodie",
+              "en" : "Hoodie",
+              "ja" : "Hoodie"
+            }
+          },
+          "path"  : "UsageDurability.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u8010\u4E45 \u964D\u4E3A\u96F6",
         "en" : "Usage Depleted",
@@ -708,6 +803,21 @@
           "ja" : "Hoodie"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "HoodieRetromation",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "Hoodie",
+              "en" : "Hoodie",
+              "ja" : "Hoodie"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1ARip off cloth",
         "en" : "Action: Rip off cloth",
@@ -725,6 +835,21 @@
           "ja" : "Makeshift Mask"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MaskMakeshift",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "Makeshift Mask",
+              "en" : "Makeshift Mask",
+              "ja" : "Makeshift Mask"
+            }
+          },
+          "path"  : "UsageDurability.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u8010\u4E45 \u964D\u4E3A\u96F6",
         "en" : "Usage Depleted",
@@ -742,6 +867,21 @@
           "ja" : "Water Filter"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WaterFilter",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "Water Filter",
+              "en" : "Water Filter",
+              "ja" : "Water Filter"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1ADemolish",
         "en" : "Action: Demolish",
@@ -762,6 +902,22 @@
           "ja" : "\u5E03\u306E\u982D\u5DFE"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothCoif",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothCoif__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u5934\u5DFE",
+              "en" : "Cloth Coif",
+              "ja" : "\u5E03\u306E\u982D\u5DFE"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -798,6 +954,22 @@
           "ja" : "\u5E03\u88FD\u30C9\u30EC\u30B9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothDress",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothDress__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u88D9",
+              "en" : "Cloth Dress",
+              "ja" : "\u5E03\u88FD\u30C9\u30EC\u30B9"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -834,6 +1006,22 @@
           "ja" : "\u30B7\u30E3\u30C4\uFF08\u5E03\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothShirt",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothShirt__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u886C\u886B",
+              "en" : "Cloth Shirt",
+              "ja" : "\u30B7\u30E3\u30C4\uFF08\u5E03\uFF09"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -870,6 +1058,22 @@
           "ja" : "\u5E03\u306E\u30BA\u30DC\u30F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothTrousers",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothTrousers__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u88E4",
+              "en" : "Cloth Trousers",
+              "ja" : "\u5E03\u306E\u30BA\u30DC\u30F3"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -906,6 +1110,22 @@
           "ja" : "\u5E03\u306E\u4E0B\u7740"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothUnderwear",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothUnderwear__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u5185\u88E4",
+              "en" : "Cloth Underwear",
+              "ja" : "\u5E03\u306E\u4E0B\u7740"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -941,6 +1161,21 @@
           "ja" : "Water Filter"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_WaterFilter",
+            "type" : "CardData",
+            "CardType" : 7,
+            "name"     : {
+              "zh" : "Water Filter",
+              "en" : "Water Filter",
+              "ja" : "Water Filter"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -959,6 +1194,22 @@
           "ja" : "\u30B7\u30E3\u30C4\uFF08\u5E03\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Test_CommissionBp",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothShirt__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u886C\u886B",
+              "en" : "Need ",
+              "ja" : "\u30B7\u30E3\u30C4\uFF08\u5E03\uFF09"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -979,6 +1230,22 @@
           "ja" : "\u5E03\u306E\u982D\u5DFE"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothCoif",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothCoif__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u5934\u5DFE",
+              "en" : "Cloth Coif",
+              "ja" : "\u5E03\u306E\u982D\u5DFE"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -997,6 +1264,22 @@
           "ja" : "\u5E03\u88FD\u30C9\u30EC\u30B9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothDress",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothDress__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u88D9",
+              "en" : "Cloth Dress",
+              "ja" : "\u5E03\u88FD\u30C9\u30EC\u30B9"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -1015,6 +1298,22 @@
           "ja" : "\u30B7\u30E3\u30C4\uFF08\u5E03\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothShirt",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothShirt__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u886C\u886B",
+              "en" : "Cloth Shirt",
+              "ja" : "\u30B7\u30E3\u30C4\uFF08\u5E03\uFF09"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -1033,6 +1332,22 @@
           "ja" : "\u5E03\u306E\u30BA\u30DC\u30F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothTrousers",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothTrousers__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u88E4",
+              "en" : "Cloth Trousers",
+              "ja" : "\u5E03\u306E\u30BA\u30DC\u30F3"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -1051,6 +1366,22 @@
           "ja" : "\u5E03\u306E\u4E0B\u7740"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothUnderwear",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothUnderwear__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u5185\u88E4",
+              "en" : "Cloth Underwear",
+              "ja" : "\u5E03\u306E\u4E0B\u7740"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -1069,6 +1400,22 @@
           "ja" : "\u5C0F\u3055\u3044\u5E03"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ClothMedium",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_ClothMedium__CardImage",
+            "name"     : {
+              "zh" : "\u5E03",
+              "en" : "Cloth",
+              "ja" : "\u5E03"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6495\u5F00\u5E03\u6599",
         "en" : "Action: Rip Cloth",
@@ -1100,6 +1447,22 @@
           }
         }
       ],
+      "ruleRefs"   : [
+        {
+          "owner" : {
+            "key" : "ClothMedium",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_ClothMedium__CardImage",
+            "name"     : {
+              "zh" : "\u5E03",
+              "en" : "Cloth",
+              "ja" : "\u5E03"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5236\u4F5C\u6B62\u8840\u5E26",
         "en" : "Action: Craft Tourniquet",
@@ -1117,6 +1480,21 @@
           "ja" : "Water Filter"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_WaterFilter",
+            "type" : "CardData",
+            "CardType" : 7,
+            "name"     : {
+              "zh" : "Water Filter",
+              "en" : "Water Filter",
+              "ja" : "Water Filter"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -1135,6 +1513,22 @@
           "ja" : "\u30B7\u30E3\u30C4\uFF08\u5E03\uFF09"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Test_CommissionBp",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothShirt__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u886C\u886B",
+              "en" : "Need ",
+              "ja" : "\u30B7\u30E3\u30C4\uFF08\u5E03\uFF09"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",

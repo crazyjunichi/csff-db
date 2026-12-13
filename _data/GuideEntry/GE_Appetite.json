@@ -19,12 +19,12 @@
     "FileName" : "GameStat__Appetite__DefaultStatusIcon"
   },
   "OverrideTitle"        : {
-    "zh" : "Appetite",
+    "zh" : "\u98DF\u6B32",
     "en" : "Appetite",
     "ja" : "Appetite"
   },
   "OverrideDescription"  : {
-    "zh" : "A measure of how quickly you become [hungry](stomach-fullness). \n\nHigh appetite makes it easier to eat more and gain [weight](weight) faster but it will [stress you out](stress) if there is no food available. \nLow appetite makes it harder to eat more and gain weight but it will be easier to remain full. \nAppetite is increased by eating regularly and keeping your stomach full or by consuming [appleweed](appleweed) while being hungry over long periods of time will reduce it. ",
+    "zh" : "\u8861\u91CF\u4F60\u53D8\u5F97[\u9965\u997F](stomach-fullness)\u7684\u901F\u5EA6\u3002\n\n\u9AD8\u98DF\u6B32\u8BA9\u4F60\u66F4\u5BB9\u6613\u5403\u5F97\u66F4\u591A\u3001[\u4F53\u91CD](weight)\u589E\u957F\u66F4\u5FEB\uFF0C\u4F46\u5728\u6CA1\u6709\u98DF\u7269\u65F6\u4F1A[\u8BA9\u4F60\u538B\u529B\u500D\u589E](stress)\u3002\n\u4F4E\u98DF\u6B32\u8BA9\u4F60\u66F4\u96BE\u5403\u5F97\u66F4\u591A\u3001\u66F4\u96BE\u589E\u91CD\uFF0C\u4F46\u66F4\u5BB9\u6613\u4FDD\u6301\u9971\u8179\u3002\n\u7ECF\u5E38\u89C4\u5F8B\u8FDB\u98DF\u5E76\u4FDD\u6301\u80C3\u90E8\u9971\u8DB3\u4F1A\u589E\u52A0\u98DF\u6B32\uFF1B\u800C\u5728\u957F\u671F\u9965\u997F\u65F6\u98DF\u7528[\u67F0\u8349](appleweed)\u5219\u4F1A\u964D\u4F4E\u98DF\u6B32\u3002",
     "en" : "A measure of how quickly you become [hungry](stomach-fullness). \n\nHigh appetite makes it easier to eat more and gain [weight](weight) faster but it will [stress you out](stress) if there is no food available. \nLow appetite makes it harder to eat more and gain weight but it will be easier to remain full. \nAppetite is increased by eating regularly and keeping your stomach full or by consuming [appleweed](appleweed) while being hungry over long periods of time will reduce it. ",
     "ja" : "A measure of how quickly you become [hungry](stomach-fullness). \n\nHigh appetite makes it easier to eat more and gain [weight](weight) faster but it will [stress you out](stress) if there is no food available. \nLow appetite makes it harder to eat more and gain weight but it will be easier to remain full. \nAppetite is increased by eating regularly and keeping your stomach full or by consuming [appleweed](appleweed) while being hungry over long periods of time will reduce it. "
   },
@@ -34,6 +34,7 @@
       "TargetEntry" : {
         "key" : "GE_StomachFullness",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Appetite__DefaultStatusIcon",
         "name" : {
           "zh" : "Stomach Fullness",
           "en" : "Stomach Fullness",
@@ -46,6 +47,7 @@
       "TargetEntry" : {
         "key" : "GE_Weight",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Weight__OverrideIllustration",
         "name" : {
           "zh" : "Weight",
           "en" : "Weight",
@@ -58,6 +60,7 @@
       "TargetEntry" : {
         "key" : "GE_Stress",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Arousal__DefaultStatusIcon",
         "name" : {
           "zh" : "Stress",
           "en" : "Stress",
@@ -70,18 +73,21 @@
       "TargetEntry" : {
         "key" : "GE_Appleweed",
         "type" : "GuideEntry",
+        "icon" : "CardData__AppleweedPlantedDormant__CardImage",
         "name" : {
-          "zh" : "Appleweed",
+          "zh" : "\u67F0\u8349",
           "en" : "Appleweed",
           "ja" : "Appleweed"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_Appetite",
+  "icon"                 : "GameStat__Appetite__DefaultStatusIcon",
   "name"                 : {
-    "zh" : "Appetite",
+    "zh" : "\u98DF\u6B32",
     "en" : "Appetite",
     "ja" : "Appetite"
   }

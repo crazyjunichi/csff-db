@@ -1061,7 +1061,7 @@
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1AWash",
+          "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6DA4",
           "en" : "Action: Wash",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWash"
         },
@@ -1318,7 +1318,12 @@
   "CardInteractions"            : [
     {
       "RequiredGivenDurabilities" : {
-        "RequiredLiquidQuantity" : 250.0
+        "RequiredProgressPercent" : {
+          "MaxValue" : 0.0,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        },
+        "RequiredLiquidQuantity"  : 250.0
       },
       "RequiredGivenLiquidContent" : {
         "RequiredQuantity" : {
@@ -1811,6 +1816,22 @@
           "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u718A\u306E\u6B7B\u9AB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_BearCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_BearCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u718A\u5C38",
+              "en" : "Skinned Bear Carcass",
+              "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u718A\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
@@ -1829,6 +1850,22 @@
           "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u30A4\u30CE\u30B7\u30B7\u306E\u6B7B\u9AB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_BoarCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_BoarCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u91CE\u732A\u5C38\u4F53",
+              "en" : "Skinned Boar Carcass",
+              "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u30A4\u30CE\u30B7\u30B7\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
@@ -1847,6 +1884,22 @@
           "ja" : "\u76AE\u5265\u304E\u6E08\u307F\u306E\u5B50\u725B\u306E\u679D\u8089"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_CowCalfCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_CowCalfCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u5C0F\u725B\u5C38\u4F53",
+              "en" : "Skinned Calf Carcass",
+              "ja" : "\u76AE\u5265\u304E\u6E08\u307F\u306E\u5B50\u725B\u306E\u679D\u8089"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
@@ -1865,6 +1918,22 @@
           "ja" : "\u76AE\u5265\u304E\u6E08\u307F\u306E\u725B\u306E\u679D\u8089"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_CowCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_CowCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u725B\u5C38\u4F53",
+              "en" : "Skinned Cow Carcass",
+              "ja" : "\u76AE\u5265\u304E\u6E08\u307F\u306E\u725B\u306E\u679D\u8089"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
@@ -1883,6 +1952,22 @@
           "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u96CC\u9E7F\u306E\u6B7B\u9AB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_DoeCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_DoeCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u6BCD\u9E7F\u5C38\u4F53",
+              "en" : "Skinned Doe Carcass",
+              "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u96CC\u9E7F\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
@@ -1901,8 +1986,24 @@
           "ja" : "Skinned Ewe Carcass"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_EweCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u6BCD\u7F8A\u5C38\u4F53",
+              "en" : "Skinned Ewe Carcass",
+              "ja" : "Skinned Ewe Carcass"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
       }
@@ -1919,6 +2020,22 @@
           "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u68EE\u7363\u306E\u6B7B\u9AB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_ForestBeastCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_BearCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u68EE\u6797\u731B\u517D\u5C38\u4F53",
+              "en" : "Skinned Forest Beast Carcass",
+              "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u68EE\u7363\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
@@ -1937,8 +2054,24 @@
           "ja" : "Skinned Goat Buck Carcass"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_GoatBuckCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u516C\u5C71\u7F8A\u5C38\u4F53",
+              "en" : "Skinned Goat Buck Carcass",
+              "ja" : "Skinned Goat Buck Carcass"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
       }
@@ -1955,8 +2088,24 @@
           "ja" : "Skinned Goat Doe Carcass"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_GoatDoeCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_GoatBuckCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u6BCD\u5C71\u7F8A\u5C38\u4F53",
+              "en" : "Skinned Goat Doe Carcass",
+              "ja" : "Skinned Goat Doe Carcass"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
       }
@@ -1973,6 +2122,22 @@
           "ja" : "Skinned Hollow Carcass"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_HollowCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_DoeCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u7A7A\u58F3\u5C38\u4F53",
+              "en" : "Skinned Hollow Carcass",
+              "ja" : "Skinned Hollow Carcass"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
@@ -1991,6 +2156,22 @@
           "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u6708\u89E6\u308C\u306E\u6B7B\u9AB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_MoontouchedCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_MoontouchedCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u6708\u517D\u5C38\u4F53",
+              "en" : "Skinned Moontouched Carcass",
+              "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u6708\u89E6\u308C\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
@@ -2009,6 +2190,22 @@
           "ja" : "\u76AE\u5265\u304E\u6E08\u307F\u306E\u592A\u53E4\u30AA\u30AA\u30AB\u30DF\u306E\u679D\u8089"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_PrimevalCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_MoontouchedCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u539F\u521D\u72FC\u5C38",
+              "en" : "Skinned Primeval Wolf Carcass",
+              "ja" : "\u76AE\u5265\u304E\u6E08\u307F\u306E\u592A\u53E4\u30AA\u30AA\u30AB\u30DF\u306E\u679D\u8089"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
@@ -2027,8 +2224,24 @@
           "ja" : "Skinned Ram Carcass"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_RamCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_EweCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u516C\u7F8A\u5C38\u4F53",
+              "en" : "Skinned Ram Carcass",
+              "ja" : "Skinned Ram Carcass"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
       }
@@ -2045,8 +2258,24 @@
           "ja" : "Skinned Reindeer Bull Carcass"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_ReindeerBullCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_ReindeerBullCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u516C\u9A6F\u9E7F\u5C38\u4F53",
+              "en" : "Skinned Reindeer Bull Carcass",
+              "ja" : "Skinned Reindeer Bull Carcass"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
       }
@@ -2063,8 +2292,24 @@
           "ja" : "Skinned Reindeer Calf Carcass"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_ReindeerCalfCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_ReindeerCalfCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u5C38\u4F53",
+              "en" : "Skinned Reindeer Calf Carcass",
+              "ja" : "Skinned Reindeer Calf Carcass"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
       }
@@ -2081,8 +2326,24 @@
           "ja" : "Skinned Reindeer Cow Carcass"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_ReindeerCowCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_ReindeerCowCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u6BCD\u9A6F\u9E7F\u5C38\u4F53",
+              "en" : "Skinned Reindeer Cow Carcass",
+              "ja" : "Skinned Reindeer Cow Carcass"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ADisembowel",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ADisembowel"
       }
@@ -2099,6 +2360,22 @@
           "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u7261\u9E7F\u306E\u6B7B\u9AB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_StagCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_StagCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u516C\u9E7F\u5C38\u4F53",
+              "en" : "Skinned Stag Carcass",
+              "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u7261\u9E7F\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
@@ -2117,6 +2394,22 @@
           "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u72FC\u306E\u6B7B\u9AB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_WolfCarcassSkinned",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_MoontouchedCarcassSkinned__CardImage",
+            "name"     : {
+              "zh" : "\u5265\u76AE\u7684\u72FC\u5C38",
+              "en" : "Skinned Wolf Carcass",
+              "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u72FC\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5F00\u819B\u7834\u809A",
         "en" : "Action: Disembowel",
@@ -2137,6 +2430,36 @@
           "ja" : "\u56F2\u3044"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MudHutConstructionLocationEnclosure",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Bp_Enclosure__CardImage",
+            "name"     : {
+              "zh" : "\u755C\u680F",
+              "en" : "Enclosure",
+              "ja" : "\u56F2\u3044"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "MudHutConstructionLocationEnclosure",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Bp_Enclosure__CardImage",
+            "name"     : {
+              "zh" : "\u755C\u680F",
+              "en" : "Enclosure",
+              "ja" : "\u56F2\u3044"
+            }
+          },
+          "path"  : "CardInteractions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6254\u8FDB\u53BB",
         "en" : "Action: Throw Inside",
@@ -2155,6 +2478,36 @@
           "ja" : "\u56F2\u3044"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MudHutConstructionStartingPointEnclosure",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Bp_Enclosure__CardImage",
+            "name"     : {
+              "zh" : "\u755C\u680F",
+              "en" : "Enclosure",
+              "ja" : "\u56F2\u3044"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "MudHutConstructionStartingPointEnclosure",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Bp_Enclosure__CardImage",
+            "name"     : {
+              "zh" : "\u755C\u680F",
+              "en" : "Enclosure",
+              "ja" : "\u56F2\u3044"
+            }
+          },
+          "path"  : "CardInteractions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6254\u8FDB\u53BB",
         "en" : "Action: Throw Inside",
@@ -2173,6 +2526,22 @@
           "ja" : "\u6CE5\u5C0F\u5C4B\u306E\u56F2\u3044"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MudHutEnclosure",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Bp_Enclosure__CardImage",
+            "name"     : {
+              "zh" : "\u6CE5\u5C4B\u755C\u680F",
+              "en" : "Mud Hut Enclosure",
+              "ja" : "\u6CE5\u5C0F\u5C4B\u306E\u56F2\u3044"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6254\u8FDB\u53BB",
         "en" : "Action: Throw Inside",
@@ -2191,6 +2560,22 @@
           "ja" : "\u5806\u80A5\u7BB1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "CompostBin",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_CompostBin__CardImage",
+            "name"     : {
+              "zh" : "\u5806\u80A5\u7BB1",
+              "en" : "Compost Bin",
+              "ja" : "\u5806\u80A5\u7BB1"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6254\u8FDB\u53BB",
         "en" : "Action: Throw Inside",
@@ -2209,6 +2594,22 @@
           "ja" : "\u96CC\u30A4\u30CE\u30B7\u30B7"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BoarFreeFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BoarFreeFemale__CardImage",
+            "name"     : {
+              "zh" : "\u6BCD\u732A",
+              "en" : "Sow",
+              "ja" : "\u96CC\u30A4\u30CE\u30B7\u30B7"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2227,6 +2628,22 @@
           "ja" : "\u30A4\u30CE\u30B7\u30B7"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BoarFreeMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BoarFreeFemale__CardImage",
+            "name"     : {
+              "zh" : "\u91CE\u732A",
+              "en" : "Boar",
+              "ja" : "\u30A4\u30CE\u30B7\u30B7"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2245,6 +2662,22 @@
           "ja" : "\u5B50\u8C5A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BoarFreePiglet",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BoarFreePiglet__CardImage",
+            "name"     : {
+              "zh" : "\u732A\u5D3D",
+              "en" : "Piglet",
+              "ja" : "\u5B50\u8C5A"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2263,6 +2696,22 @@
           "ja" : "\u7E1B\u3063\u305F\u96CC\u30A4\u30CE\u30B7\u30B7"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BoarTiedFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BoarTiedFemale__CardImage",
+            "name"     : {
+              "zh" : "\u7ED1\u8D77\u7684\u6BCD\u732A",
+              "en" : "Tied up Sow",
+              "ja" : "\u7E1B\u3063\u305F\u96CC\u30A4\u30CE\u30B7\u30B7"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2281,6 +2730,22 @@
           "ja" : "\u7E1B\u3063\u305F\u30A4\u30CE\u30B7\u30B7"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BoarTiedMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BoarTiedFemale__CardImage",
+            "name"     : {
+              "zh" : "\u7ED1\u8D77\u7684\u91CE\u732A",
+              "en" : "Tied up Boar",
+              "ja" : "\u7E1B\u3063\u305F\u30A4\u30CE\u30B7\u30B7"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2299,8 +2764,24 @@
           "ja" : "Tied up Goat Kid"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatTiedCalf",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+            "name"     : {
+              "zh" : "\u88AB\u62F4\u4F4F\u7684\u5C71\u7F8A\u5E7C\u5D3D",
+              "en" : "Tied up Goat Kid",
+              "ja" : "Tied up Goat Kid"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
       }
@@ -2312,13 +2793,29 @@
         "CardType" : 0,
         "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
         "name"     : {
-          "zh" : "Tied up Goat Doe",
+          "zh" : "\u62F4\u4F4F\u7684\u6BCD\u5C71\u7F8A",
           "en" : "Tied up Goat Doe",
           "ja" : "Tied up Goat Doe"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatTiedFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+            "name"     : {
+              "zh" : "\u62F4\u4F4F\u7684\u6BCD\u5C71\u7F8A",
+              "en" : "Tied up Goat Doe",
+              "ja" : "Tied up Goat Doe"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
       }
@@ -2330,13 +2827,29 @@
         "CardType" : 0,
         "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
         "name"     : {
-          "zh" : "Tied up Goat Buck",
+          "zh" : "\u62F4\u4F4F\u7684\u516C\u5C71\u7F8A",
           "en" : "Tied up Goat Buck",
           "ja" : "Tied up Goat Buck"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatTiedMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-CardImage",
+            "name"     : {
+              "zh" : "\u62F4\u4F4F\u7684\u516C\u5C71\u7F8A",
+              "en" : "Tied up Goat Buck",
+              "ja" : "Tied up Goat Buck"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
       }
@@ -2353,8 +2866,24 @@
           "ja" : "Tied up Reindeer Calf"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ReindeerTiedCalf",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_ReindeerCalfCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u88AB\u62F4\u4F4F\u7684\u9A6F\u9E7F\u5E7C\u5D3D",
+              "en" : "Tied up Reindeer Calf",
+              "ja" : "Tied up Reindeer Calf"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
       }
@@ -2371,8 +2900,24 @@
           "ja" : "Tied up Reindeer Cow"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ReindeerTiedFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_ReindeerCowCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u88AB\u62F4\u4F4F\u7684\u6BCD\u9A6F\u9E7F",
+              "en" : "Tied up Reindeer Cow",
+              "ja" : "Tied up Reindeer Cow"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
       }
@@ -2389,8 +2934,24 @@
           "ja" : "Tied up Reindeer Bull"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ReindeerTiedMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_ReindeerBullCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u88AB\u62F4\u4F4F\u7684\u516C\u9A6F\u9E7F",
+              "en" : "Tied up Reindeer Bull",
+              "ja" : "Tied up Reindeer Bull"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AFeed",
+        "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AFeed"
       }
@@ -2407,6 +2968,22 @@
           "ja" : "\u3072\u3088\u3053"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ChickenFreeChick",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__ChickenChickDead__CardImage",
+            "name"     : {
+              "zh" : "\u9E21\u4ED4",
+              "en" : "Chicken Chick",
+              "ja" : "\u3072\u3088\u3053"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2425,6 +3002,22 @@
           "ja" : "\u30CB\u30EF\u30C8\u30EA"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ChickenFreeFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__ChickenFreeFemale__CardImage",
+            "name"     : {
+              "zh" : "\u6BCD\u9E21",
+              "en" : "Chicken",
+              "ja" : "\u30CB\u30EF\u30C8\u30EA"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2443,6 +3036,22 @@
           "ja" : "\u96C4\u9D8F"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ChickenFreeMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__ChickenFreeMale__CardImage",
+            "name"     : {
+              "zh" : "\u516C\u9E21",
+              "en" : "Cock",
+              "ja" : "\u96C4\u9D8F"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2461,6 +3070,22 @@
           "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u3072\u306A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeFreeChick",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__PartridgeChickDead__CardImage",
+            "name"     : {
+              "zh" : "\u7070\u5C71\u9E51\u4ED4",
+              "en" : "Partridge Chick",
+              "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u3072\u306A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2479,6 +3104,22 @@
           "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeFreeFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GameStat__BirdAffinity__DefaultStatusIcon",
+            "name"     : {
+              "zh" : "\u7070\u5C71\u9E51",
+              "en" : "Partridge",
+              "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2497,6 +3138,22 @@
           "ja" : "\u96C4\u30E4\u30DE\u30A6\u30BA\u30E9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeFreeMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GameStat__BirdAffinity__DefaultStatusIcon",
+            "name"     : {
+              "zh" : "\u516C\u7070\u5C71\u9E51",
+              "en" : "Male Partridge",
+              "ja" : "\u96C4\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2515,6 +3172,22 @@
           "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeTiedFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_PartridgeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u7070\u5C71\u9E51",
+              "en" : "Partridge",
+              "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2533,6 +3206,22 @@
           "ja" : "\u96C4\u306E\u30E4\u30DE\u30A6\u30BA\u30E9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeTiedMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_PartridgeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u516C\u7070\u5C71\u9E51",
+              "en" : "Male Partridge",
+              "ja" : "\u96C4\u306E\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2551,6 +3240,22 @@
           "ja" : "\u725B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Pk_5_25_StartingCattle_PregnantCow",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BoarFreeFemale__CardImage",
+            "name"     : {
+              "zh" : "\u725B",
+              "en" : "Cow",
+              "ja" : "\u725B"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5582\u98DF",
         "en" : "Action: Feed",
@@ -2569,6 +3274,22 @@
           "ja" : "Hag Pond"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "HagPond",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u8001\u5DEB\u6C60\u5858",
+              "en" : "Hag Pond",
+              "ja" : "Hag Pond"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6DA4",
         "en" : "Action: Wash",
@@ -2587,6 +3308,22 @@
           "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "IceHolePond",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u51B0\u6D1E",
+              "en" : "Ice Hole",
+              "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17",
         "en" : "Action: Wash",
@@ -2605,6 +3342,22 @@
           "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "IceHoleRiver",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u51B0\u6D1E",
+              "en" : "Ice Hole",
+              "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
+            }
+          },
+          "path"  : "CardInteractions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17",
         "en" : "Action: Wash",
@@ -2623,6 +3376,22 @@
           "ja" : "\u6C60"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Pond",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_HummingWidowSpiritCalling__CardImage",
+            "name"     : {
+              "zh" : "\u6C60\u5858",
+              "en" : "Pond",
+              "ja" : "\u6C60"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17",
         "en" : "Action: Wash",
@@ -2641,6 +3410,22 @@
           "ja" : "\u5DDD"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "River",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6CB3\u6D41",
+              "en" : "River",
+              "ja" : "\u5DDD"
+            }
+          },
+          "path"  : "CardInteractions[11]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6DA4",
         "en" : "Action: Wash",
@@ -2659,6 +3444,22 @@
           "ja" : "River Marsh"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RiverBog",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "River Marsh",
+              "en" : "River Marsh",
+              "ja" : "River Marsh"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6DA4",
         "en" : "Action: Wash",
@@ -2677,6 +3478,22 @@
           "ja" : "River Lake"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RiverLake",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "River Lake",
+              "en" : "River Lake",
+              "ja" : "River Lake"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6DA4",
         "en" : "Action: Wash",
@@ -2695,6 +3512,22 @@
           "ja" : "River Marsh"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RiverMarsh",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "River Marsh",
+              "en" : "River Marsh",
+              "ja" : "River Marsh"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6DA4",
         "en" : "Action: Wash",
@@ -2713,6 +3546,22 @@
           "ja" : "River Marsh"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RiverMire",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "River Marsh",
+              "en" : "River Marsh",
+              "ja" : "River Marsh"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6DA4",
         "en" : "Action: Wash",
@@ -2731,6 +3580,22 @@
           "ja" : "River Marsh"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RiverSwamp",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "River Marsh",
+              "en" : "River Marsh",
+              "ja" : "River Marsh"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6DA4",
         "en" : "Action: Wash",
@@ -2749,6 +3614,22 @@
           "ja" : "Mosquito Pond"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpiritShrine_Bugs_MosquitoPond",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_HummingWidowEnchantment__CardImage",
+            "name"     : {
+              "zh" : "\u868A\u866B\u6C60\u5858",
+              "en" : "Mosquito Pond",
+              "ja" : "Mosquito Pond"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6DA4",
         "en" : "Action: Wash",
@@ -2767,6 +3648,22 @@
           "ja" : "\u8056\u306A\u308B\u6CC9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpiritShrine_Water_SacredSpring",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Cave_WaterSpring__CardImage",
+            "name"     : {
+              "zh" : "\u795E\u5723\u4E4B\u6CC9",
+              "en" : "Sacred Spring",
+              "ja" : "\u8056\u306A\u308B\u6CC9"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17",
         "en" : "Action: Wash",
@@ -2785,6 +3682,22 @@
           "ja" : "\u5C0F\u5DDD"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "StreamQEE",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6EAA\u6D41",
+              "en" : "Stream",
+              "ja" : "\u5C0F\u5DDD"
+            }
+          },
+          "path"  : "CardInteractions[6]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17",
         "en" : "Action: Wash",
@@ -2803,8 +3716,24 @@
           "ja" : "Warm Spring"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WarmSpring",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__WarmSpring__CardImage",
+            "name"     : {
+              "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+              "en" : "Warm Spring",
+              "ja" : "Warm Spring"
+            }
+          },
+          "path"  : "CardInteractions[7]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AWash",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6D17\u6DA4",
         "en" : "Action: Wash",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWash"
       }
@@ -2821,6 +3750,22 @@
           "ja" : "\u971C\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritFrost",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__Bp_SnowMan__CardImage",
+            "name"     : {
+              "zh" : "\u51B0\u971C\u7CBE\u9B44",
+              "en" : "Frost Spirit",
+              "ja" : "\u971C\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u964D\u4F4E\u53D8\u8D28",
         "en" : "Action: Lower Spoilage",
@@ -2838,6 +3783,21 @@
           "ja" : "Dog Friend"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "DogFriend",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "Dog Friend",
+              "en" : "Dog Friend",
+              "ja" : "Dog Friend"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -2855,6 +3815,21 @@
           "ja" : "Boar Feeder"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BoarFeeder",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "Boar Feeder",
+              "en" : "Boar Feeder",
+              "ja" : "Boar Feeder"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -2872,6 +3847,21 @@
           "ja" : "Boar Feeder"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BoarFeederEmpty",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "Boar Feeder",
+              "en" : "Boar Feeder",
+              "ja" : "Boar Feeder"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -2926,6 +3916,22 @@
           "ja" : "\u8150\u3063\u305F\u6B8B\u9AB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MeatIntestinesRawDirty",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_ParasiticGutInfection__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u8840\u6C61\u80A0\u5B50",
+              "en" : "Dirty Intestines",
+              "ja" : "Dirty Intestines"
+            }
+          },
+          "path"  : "SpoilageTime.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u53D8\u8D28 \u8FBE\u5230\u6700\u5927",
         "en" : "Spoilage Full",
@@ -2944,6 +3950,22 @@
           "ja" : "\u6D17\u3063\u305F\u8178"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MeatIntestinesRawDirty",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_ParasiticGutInfection__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u8840\u6C61\u80A0\u5B50",
+              "en" : "Dirty Intestines",
+              "ja" : "Dirty Intestines"
+            }
+          },
+          "path"  : "Progress.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u7EC6\u83CC \u964D\u4E3A\u96F6",
         "en" : "Bacteria Depleted",

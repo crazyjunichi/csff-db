@@ -6,7 +6,7 @@
     "ja" : "Craft-Heart Spirit"
   },
   "CardDescription" : {
-    "zh" : "A personified manifestation of the essence of craft-heart kind. \n\nCan help you escape from trouble, with trapping, as well as with tracking and ambushing prey.",
+    "zh" : "\u5320\u5FC3\u4E00\u65CF\u672C\u8D28\u7684\u62DF\u4EBA\u5316\u4F53\u73B0\u3002\n\n\u53EF\u4EE5\u5E2E\u52A9\u4F60\u6446\u8131\u56F0\u5883\u3001\u8BBE\u7F6E\u9677\u9631\uFF0C\u4EE5\u53CA\u8FFD\u8E2A\u548C\u4F0F\u51FB\u730E\u7269\u3002",
     "en" : "A personified manifestation of the essence of craft-heart kind. \n\nCan help you escape from trouble, with trapping, as well as with tracking and ambushing prey.",
     "ja" : "A personified manifestation of the essence of craft-heart kind. \n\nCan help you escape from trouble, with trapping, as well as with tracking and ambushing prey."
   },
@@ -57,7 +57,7 @@
   "CanBeTrashed"                : true,
   "SpoilageTime"                : {
     "CardStatName" : {
-      "zh" : "Attunement",
+      "zh" : "\u5171\u9E23",
       "en" : "Attunement",
       "ja" : "Attunement"
     },
@@ -75,7 +75,7 @@
     "OnZeroNotification"    : 0,
     "OnZero"                : {
       "ActionName" : {
-        "zh" : "Leave",
+        "zh" : "\u79BB\u53BB",
         "en" : "Leave",
         "ja" : "Leave"
       },
@@ -194,7 +194,7 @@
   },
   "FuelCapacity"                : {
     "CardStatName" : {
-      "zh" : "Duration",
+      "zh" : "\u8017\u65F6",
       "en" : "Duration",
       "ja" : "Duration"
     },
@@ -212,7 +212,7 @@
     "OnZeroNotification"    : 0,
     "OnZero"                : {
       "ActionName" : {
-        "zh" : "Death",
+        "zh" : "\u901D\u53BB",
         "en" : "Death",
         "ja" : "Death"
       },
@@ -274,7 +274,7 @@
     "OnZeroNotification"    : 0,
     "OnZero"                : {
       "ActionName" : {
-        "zh" : "Death",
+        "zh" : "\u901D\u53BB",
         "en" : "Death",
         "ja" : "Death"
       },
@@ -415,7 +415,7 @@
       "ExplorationDirection" : 0,
       "VisibilityWithInventory" : 0,
       "ActionName"              : {
-        "zh" : "Release",
+        "zh" : "\u91CA\u653E",
         "en" : "Release",
         "ja" : "Release"
       },
@@ -688,6 +688,22 @@
           "ja" : "Craft-Heart Spirit Calling"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_CraftHeartSpiritCalling_",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "NPCAgent__Agent_Fox1__AgentImage",
+            "name"     : {
+              "zh" : "\u547C\u5524\u5DE5\u5320\u4E4B\u5FC3\u7CBE\u9B44",
+              "en" : "Craft-Heart Spirit Calling",
+              "ja" : "Craft-Heart Spirit Calling"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -728,8 +744,24 @@
           "ja" : "\u30AD\u30C4\u30CD\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Craftheart",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "NPCAgent__Agent_CraftHeart__AgentImage",
+            "name"     : {
+              "zh" : "\u5DE5\u5320\u4E4B\u5FC3\u7CBE\u9B44",
+              "en" : "Craft-Heart Spirit",
+              "ja" : "Craft-Heart Spirit"
+            }
+          },
+          "path"  : "SpoilageTime.OnZero"
+        }
+      ],
       "description" : {
-        "zh" : "Attunement \u964D\u4E3A\u96F6",
+        "zh" : "\u5171\u9E23 \u964D\u4E3A\u96F6",
         "en" : "Attunement Depleted",
         "ja" : "Attunement \u30BC\u30ED"
       }
@@ -746,8 +778,24 @@
           "ja" : "Craft-Heart Spirit"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Craftheart",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "NPCAgent__Agent_CraftHeart__AgentImage",
+            "name"     : {
+              "zh" : "\u5DE5\u5320\u4E4B\u5FC3\u7CBE\u9B44",
+              "en" : "Craft-Heart Spirit",
+              "ja" : "Craft-Heart Spirit"
+            }
+          },
+          "path"  : "FuelCapacity.OnZero"
+        }
+      ],
       "description" : {
-        "zh" : "Duration \u964D\u4E3A\u96F6",
+        "zh" : "\u8017\u65F6 \u964D\u4E3A\u96F6",
         "en" : "Duration Depleted",
         "ja" : "Duration \u30BC\u30ED"
       }
@@ -764,6 +812,22 @@
           "ja" : "Craft-Heart Spirit"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Craftheart",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "NPCAgent__Agent_CraftHeart__AgentImage",
+            "name"     : {
+              "zh" : "\u5DE5\u5320\u4E4B\u5FC3\u7CBE\u9B44",
+              "en" : "Craft-Heart Spirit",
+              "ja" : "Craft-Heart Spirit"
+            }
+          },
+          "path"  : "Progress.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "NoMoreLiquid \u964D\u4E3A\u96F6",
         "en" : "NoMoreLiquid Depleted",

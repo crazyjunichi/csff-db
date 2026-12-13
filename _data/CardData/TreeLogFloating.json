@@ -615,6 +615,15 @@
       "MoveReceivingCard"             : {
         "UseCardinalDirection" : true,
         "MoveInDirection"      : 1,
+        "Pathfinding"          : {
+          "key" : "RiverDriftTravel",
+          "type" : "PathfindingWeights",
+          "name" : {
+            "zh" : "RiverDriftTravel",
+            "en" : "RiverDriftTravel",
+            "ja" : "RiverDriftTravel"
+          }
+        },
         "Card"                 : {
           "key" : "Env_River_ClearingOak_RiverClearing",
           "type" : "CardData",
@@ -1149,6 +1158,22 @@
           "ja" : "\u4E38\u592A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "TreeLog",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6811\u5E72",
+              "en" : "Tree Log",
+              "ja" : "\u4E38\u592A"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u62D6\u52A8",
         "en" : "Action: Drag",
@@ -1169,6 +1194,22 @@
           "ja" : "\u4E38\u592A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "TreeLogFloating",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6F02\u6D41\u7684\u539F\u6728",
+              "en" : "Floating Tree Log",
+              "ja" : "\u6D41\u308C\u3066\u3044\u308B\u4E38\u592A"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u62FF\u53D6",
         "en" : "Action: Pick Up",

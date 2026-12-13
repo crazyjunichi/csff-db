@@ -137,23 +137,12 @@
       "ExplorationDirection" : 0,
       "VisibilityWithInventory" : 0,
       "ActionName"              : {
-        "zh" : "Enter the Cave",
+        "zh" : "\u8FDB\u5165\u6D1E\u7A74",
         "en" : "Enter the Cave",
         "ja" : "Enter the Cave"
       },
       "DaytimeCost"             : 0,
       "UseMiniTicks"            : 2,
-      "ActionTags"              : [
-        {
-          "key" : "TravelAction",
-          "type" : "ActionTag",
-          "name" : {
-            "zh" : "\u65C5\u884C\u52A8\u4F5C",
-            "en" : "TravelAction",
-            "ja" : "TravelAction"
-          }
-        }
-      ],
       "ProducedCards"           : [
         {
           "CollectionName" : "Enter",
@@ -230,8 +219,24 @@
           "ja" : "Last Cave"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Path_LastCaveFromSnowyHighlands",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Caves_BlackCrack__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u5C3D\u5934\u6D1E\u7A74",
+              "en" : "Last Cave",
+              "ja" : "Last Cave"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AEnter the Cave",
+        "zh" : "\u52A8\u4F5C\uFF1A\u8FDB\u5165\u6D1E\u7A74",
         "en" : "Action: Enter the Cave",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AEnter the Cave"
       }

@@ -6,7 +6,7 @@
     "ja" : "Gold Dust"
   },
   "CardDescription" : {
-    "zh" : "Can be smelted in a furnace to obtain a Gold Nugget.",
+    "zh" : "\u53EF\u5728\u706B\u7089\u4E2D\u7194\u70BC\u4EE5\u83B7\u5F97\u91D1\u5757\u3002",
     "en" : "Can be smelted in a furnace to obtain a Gold Nugget.",
     "ja" : "Can be smelted in a furnace to obtain a Gold Nugget."
   },
@@ -233,7 +233,7 @@
   },
   "Progress"                    : {
     "CardStatName" : {
-      "zh" : "Smelted",
+      "zh" : "\u7194\u70BC",
       "en" : "Smelted",
       "ja" : "Smelted"
     },
@@ -252,7 +252,7 @@
     "OnFullNotification"    : 1,
     "OnFull"                : {
       "ActionDescription" : {
-        "zh" : "Gold Dust smelted!",
+        "zh" : "\u91D1\u7C89\u5DF2\u7194\u70BC\uFF01",
         "en" : "Gold Dust smelted!",
         "ja" : "Gold Dust smelted!"
       },
@@ -706,6 +706,22 @@
           "ja" : "Goldstone Panning"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_GoldstonePanning",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneSlagPanning__CardImage",
+            "name"     : {
+              "zh" : "\u6DD8\u91D1\u77F3",
+              "en" : "Goldstone Panning",
+              "ja" : "Goldstone Panning"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -726,8 +742,24 @@
           "ja" : "\u91D1\u5C5E\u7C92"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoldDust",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__GoldDust__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u7C89",
+              "en" : "Gold Dust",
+              "ja" : "Gold Dust"
+            }
+          },
+          "path"  : "Progress.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Smelted \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u7194\u70BC \u8FBE\u5230\u6700\u5927",
         "en" : "Smelted Full",
         "ja" : "Smelted \u30D5\u30EB"
       }

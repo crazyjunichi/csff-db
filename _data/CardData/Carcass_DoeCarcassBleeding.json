@@ -174,7 +174,7 @@
     "OnFullNotification"    : 1,
     "OnFull"                : {
       "ActionDescription" : {
-        "zh" : "\u6BCD\u9E7F\u53D8\u8D28\u4E86\uFF01",
+        "zh" : "\u6BCD\u9E7F\u8150\u574F\u4E86\uFF01",
         "en" : "Doe Spoiled!",
         "ja" : "\u96CC\u9E7F\u8089\u304C\u8150\u6557\u3057\u305F\uFF01"
       },
@@ -775,7 +775,7 @@
   },
   "SpecialDurability3"          : {
     "CardStatName" : {
-      "zh" : "\u653E\u8840",
+      "zh" : "\u8840",
       "en" : "Blood",
       "ja" : "\u8840"
     },
@@ -1635,6 +1635,22 @@
           "ja" : "\u96CC\u9E7F\u306E\u6B7B\u9AB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_DoeCarcass",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_DoeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u6BCD\u9E7F\u5C38\u4F53",
+              "en" : "Doe Carcass",
+              "ja" : "\u96CC\u9E7F\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u653E\u8840",
         "en" : "Action: Bleed",
@@ -1655,6 +1671,22 @@
           "ja" : "\u971C\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritFrost",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__Bp_SnowMan__CardImage",
+            "name"     : {
+              "zh" : "\u51B0\u971C\u7CBE\u9B44",
+              "en" : "Frost Spirit",
+              "ja" : "\u971C\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u964D\u4F4E\u53D8\u8D28",
         "en" : "Action: Lower Spoilage",
@@ -1675,6 +1707,22 @@
           "ja" : "\u8150\u3063\u305F\u6B8B\u9AB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_DoeCarcassBleeding",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_DoeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u653E\u5B8C\u8840\u7684\u6BCD\u9E7F\u5C38\u4F53",
+              "en" : "Bled Doe Carcass",
+              "ja" : "\u653E\u8840\u6E08\u307F\u306E\u96CC\u9E7F\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "SpoilageTime.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u53D8\u8D28 \u8FBE\u5230\u6700\u5927",
         "en" : "Spoilage Full",
@@ -1693,6 +1741,22 @@
           "ja" : "\u9AA8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_DoeCarcassBleeding",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_DoeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u653E\u5B8C\u8840\u7684\u6BCD\u9E7F\u5C38\u4F53",
+              "en" : "Bled Doe Carcass",
+              "ja" : "\u653E\u8840\u6E08\u307F\u306E\u96CC\u9E7F\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "SpoilageTime.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u53D8\u8D28 \u8FBE\u5230\u6700\u5927",
         "en" : "Spoilage Full",
@@ -1711,6 +1775,22 @@
           "ja" : "\u65B0\u3057\u3044\u76AE"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_DoeCarcassBleeding",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_DoeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u653E\u5B8C\u8840\u7684\u6BCD\u9E7F\u5C38\u4F53",
+              "en" : "Bled Doe Carcass",
+              "ja" : "\u653E\u8840\u6E08\u307F\u306E\u96CC\u9E7F\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "FuelCapacity.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u5DF2\u6D88\u8017 \u8FBE\u5230\u6700\u5927",
         "en" : "Consumed Full",
@@ -1729,6 +1809,22 @@
           "ja" : "\u9AA8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_DoeCarcassBleeding",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_DoeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u653E\u5B8C\u8840\u7684\u6BCD\u9E7F\u5C38\u4F53",
+              "en" : "Bled Doe Carcass",
+              "ja" : "\u653E\u8840\u6E08\u307F\u306E\u96CC\u9E7F\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "FuelCapacity.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u5DF2\u6D88\u8017 \u8FBE\u5230\u6700\u5927",
         "en" : "Consumed Full",
@@ -1747,6 +1843,22 @@
           "ja" : "\u65B0\u3057\u3044\u76AE"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_DoeCarcassBleeding",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_DoeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u653E\u5B8C\u8840\u7684\u6BCD\u9E7F\u5C38\u4F53",
+              "en" : "Bled Doe Carcass",
+              "ja" : "\u653E\u8840\u6E08\u307F\u306E\u96CC\u9E7F\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5265\u76AE",
         "en" : "Action: Skin",
@@ -1765,6 +1877,22 @@
           "ja" : "\u76AE\u3092\u5265\u304C\u308C\u305F\u96CC\u9E7F\u306E\u6B7B\u9AB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Carcass_DoeCarcassBleeding",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_DoeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u653E\u5B8C\u8840\u7684\u6BCD\u9E7F\u5C38\u4F53",
+              "en" : "Bled Doe Carcass",
+              "ja" : "\u653E\u8840\u6E08\u307F\u306E\u96CC\u9E7F\u306E\u6B7B\u9AB8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5265\u76AE",
         "en" : "Action: Skin",

@@ -6,7 +6,7 @@
     "ja" : "Lead Ammo"
   },
   "CardDescription" : {
-    "zh" : "Sling ammunition made of lead.",
+    "zh" : "\u7531\u94C5\u5236\u6210\u7684\u6295\u77F3\u7D22\u5F39\u836F\u3002",
     "en" : "Sling ammunition made of lead.",
     "ja" : "Sling ammunition made of lead."
   },
@@ -70,13 +70,13 @@
           "CardType" : 0,
           "icon"     : "CardData__Bp_Sling__CardImage",
           "name"     : {
-            "zh" : "Sling",
+            "zh" : "\u6295\u77F3\u7D22",
             "en" : "Sling",
             "ja" : "Sling"
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1ATrain",
+          "zh" : "\u52A8\u4F5C\uFF1A\u7EC3\u4E60",
           "en" : "Action: Train",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATrain"
         },
@@ -320,6 +320,22 @@
           "ja" : "Lead Bullets"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_LeadBullets",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Ammo_Lead__CardImage",
+            "name"     : {
+              "zh" : "\u94C5\u5F39",
+              "en" : "Lead Bullets",
+              "ja" : "Lead Bullets"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -335,13 +351,43 @@
         "CardType" : 0,
         "icon"     : "CardData__Bp_Sling__CardImage",
         "name"     : {
-          "zh" : "Sling",
+          "zh" : "\u6295\u77F3\u7D22",
           "en" : "Sling",
           "ja" : "Sling"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Sling",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Sling__CardImage",
+            "name"     : {
+              "zh" : "\u6295\u77F3\u7D22",
+              "en" : "Sling",
+              "ja" : "Sling"
+            }
+          },
+          "path"  : "DismantleActions[6]"
+        },
+        {
+          "owner" : {
+            "key" : "Sling",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Sling__CardImage",
+            "name"     : {
+              "zh" : "\u6295\u77F3\u7D22",
+              "en" : "Sling",
+              "ja" : "Sling"
+            }
+          },
+          "path"  : "DismantleActions[7]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ATrain",
+        "zh" : "\u52A8\u4F5C\uFF1A\u7EC3\u4E60",
         "en" : "Action: Train",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATrain"
       }

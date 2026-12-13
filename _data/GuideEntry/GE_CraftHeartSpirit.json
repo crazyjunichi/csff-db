@@ -62,12 +62,12 @@
     "FileName" : "NPCAgent__Agent_CraftHeart__AgentImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Craft-Heart Spirit",
+    "zh" : "\u5320\u5FC3\u7CBE\u9B44",
     "en" : "Craft-Heart Spirit",
     "ja" : "Craft-Heart Spirit"
   },
   "OverrideDescription"  : {
-    "zh" : "Tricky spirit running through the forest and messing with your [traps](trapping). Needs to be trapped to be interacted with. \n\nIts [blessing](blessings-and-enchants) and enchant give [tracking aid](tracking-aid), [stalker's favour](stalker-s-favour) and [escape aid](escape-aid). \n\nEnchants, [summonings and callings](summonings-and-callings) require [trickster fluff](trickster-fluff) as offerings to perform. \n\n<b>Craft-heart spirit</b>\n\nThrough a spirit focus, ask for [bestial resilience](bestial-resilience) when treating an open [wound](wounds-and-first-aid) or an injury that needs a [splint](splint). The work calls for a sufficiently [altered state of mind](altered-mindstate).",
+    "zh" : "\u5728\u68EE\u6797\u4E2D\u7A7F\u68AD\u3001\u6363\u4E71\u4F60[\u9677\u9631](trapping)\u7684\u8BE1\u8BC8\u7CBE\u9B44\u3002\u5FC5\u987B\u5C06\u5176\u56F0\u4F4F\u624D\u80FD\u4E0E\u4E4B\u4E92\u52A8\u3002 \n\n\u5176[\u8D50\u798F](blessings-and-enchants)\u4E0E\u9644\u9B54\u53EF\u8D4B\u4E88[\u8FFD\u8E2A\u8F85\u52A9](tracking-aid)\u3001[\u6F5C\u884C\u8005\u7737\u987E](stalker-s-favour)\u548C[\u9003\u751F\u8F85\u52A9](escape-aid)\u3002 \n\n\u8FDB\u884C\u9644\u9B54\u3001[\u53EC\u5524\u4E0E\u547C\u5524](summonings-and-callings)\u65F6\uFF0C\u9700\u8981\u4EE5[\u8BE1\u672F\u7ED2\u6BDB](trickster-fluff)\u4F5C\u4E3A\u796D\u54C1\u3002 \n\n<b>\u5320\u5FC3\u7CBE\u9B44</b>\n\n\u901A\u8FC7\u7075\u6027\u7126\u70B9\uFF0C\u5728\u6CBB\u7597\u5F00\u653E\u6027[\u4F24\u53E3](wounds-and-first-aid)\u6216\u9700\u8981[\u5939\u677F](splint)\u7684\u635F\u4F24\u65F6\uFF0C\u7948\u6C42[\u517D\u6027\u575A\u97E7](bestial-resilience)\u3002\u8FD9\u9879\u5DE5\u4F5C\u9700\u8981\u8DB3\u591F\u6DF1\u7684[\u7CBE\u795E\u5931\u5E38](altered-mindstate)\u3002",
     "en" : "Tricky spirit running through the forest and messing with your [traps](trapping). Needs to be trapped to be interacted with. \n\nIts [blessing](blessings-and-enchants) and enchant give [tracking aid](tracking-aid), [stalker's favour](stalker-s-favour) and [escape aid](escape-aid). \n\nEnchants, [summonings and callings](summonings-and-callings) require [trickster fluff](trickster-fluff) as offerings to perform. \n\n<b>Craft-heart spirit</b>\n\nThrough a spirit focus, ask for [bestial resilience](bestial-resilience) when treating an open [wound](wounds-and-first-aid) or an injury that needs a [splint](splint). The work calls for a sufficiently [altered state of mind](altered-mindstate).",
     "ja" : "Tricky spirit running through the forest and messing with your [traps](trapping). Needs to be trapped to be interacted with. \n\nIts [blessing](blessings-and-enchants) and enchant give [tracking aid](tracking-aid), [stalker's favour](stalker-s-favour) and [escape aid](escape-aid). \n\nEnchants, [summonings and callings](summonings-and-callings) require [trickster fluff](trickster-fluff) as offerings to perform. \n\n<b>Craft-heart spirit</b>\n\nThrough a spirit focus, ask for [bestial resilience](bestial-resilience) when treating an open [wound](wounds-and-first-aid) or an injury that needs a [splint](splint). The work calls for a sufficiently [altered state of mind](altered-mindstate)."
   },
@@ -77,6 +77,7 @@
       "TargetEntry" : {
         "key" : "GE_Trapping",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_DeadfallTrap__CardImage",
         "name" : {
           "zh" : "Trapping",
           "en" : "Trapping",
@@ -89,11 +90,13 @@
       "TargetEntry" : {
         "key" : "GE_BlessingsAndEnchants",
         "type" : "GuideEntry",
+        "icon" : "CardData__Amulet__CardImage",
         "name" : {
-          "zh" : "Blessings and Enchants",
+          "zh" : "\u8D50\u798F\u4E0E\u9644\u9B54",
           "en" : "Blessings and Enchants",
           "ja" : "Blessings and Enchants"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -101,6 +104,7 @@
       "TargetEntry" : {
         "key" : "GE_TrackingAid",
         "type" : "GuideEntry",
+        "icon" : "CardData__BeastTracksCardInvisible__CardImage",
         "name" : {
           "zh" : "Tracking Aid",
           "en" : "Tracking Aid",
@@ -113,6 +117,7 @@
       "TargetEntry" : {
         "key" : "GE_StalkersFavour",
         "type" : "GuideEntry",
+        "icon" : "GameStat__AmbushAid__DefaultStatusIcon",
         "name" : {
           "zh" : "Stalker's Favour",
           "en" : "Stalker's Favour",
@@ -125,11 +130,13 @@
       "TargetEntry" : {
         "key" : "GE_EscapeAid",
         "type" : "GuideEntry",
+        "icon" : "GameStat__ChasingAid__DefaultStatusIcon",
         "name" : {
-          "zh" : "Escape Aid",
+          "zh" : "\u9003\u8131\u63F4\u52A9",
           "en" : "Escape Aid",
           "ja" : "Escape Aid"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -137,11 +144,13 @@
       "TargetEntry" : {
         "key" : "GE_SummoningsAndCallings",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_SpiritShrine_Fire_RitualPyre__CardImage",
         "name" : {
-          "zh" : "Summonings and Callings",
+          "zh" : "\u53EC\u5524\u4E0E\u547C\u5524",
           "en" : "Summonings and Callings",
           "ja" : "Summonings and Callings"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -149,6 +158,7 @@
       "TargetEntry" : {
         "key" : "GE_TricksterFluff",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_TricksterFluff__OverrideIllustration",
         "name" : {
           "zh" : "Trickster Fluff",
           "en" : "Trickster Fluff",
@@ -161,11 +171,13 @@
       "TargetEntry" : {
         "key" : "GE_AlteredMindState",
         "type" : "GuideEntry",
+        "icon" : "GameStat__AlteredMindstate__DefaultStatusIcon",
         "name" : {
-          "zh" : "Altered Mind State",
+          "zh" : "\u7CBE\u795E\u5931\u5E38",
           "en" : "Altered Mind State",
           "ja" : "Altered Mind State"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -173,11 +185,13 @@
       "TargetEntry" : {
         "key" : "GE_Splint",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_ArmFractures__OverrideIllustration",
         "name" : {
-          "zh" : "Splint",
+          "zh" : "\u5939\u677F",
           "en" : "Splint",
           "ja" : "Splint"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -185,11 +199,13 @@
       "TargetEntry" : {
         "key" : "GE_WoundsAndFirstAid",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
         "name" : {
-          "zh" : "Wounds and First Aid",
+          "zh" : "\u4F24\u53E3\u4E0E\u6025\u6551",
           "en" : "Wounds and First Aid",
           "ja" : "Wounds and First Aid"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -197,18 +213,21 @@
       "TargetEntry" : {
         "key" : "GE_BestialResilience",
         "type" : "GuideEntry",
+        "icon" : "CardData__BoarFreeFemale__FuelCapacity-OverrideIcon",
         "name" : {
-          "zh" : "Bestial Resilience",
+          "zh" : "\u91CE\u517D\u822C\u575A\u97E7",
           "en" : "Bestial Resilience",
           "ja" : "Bestial Resilience"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_CraftHeartSpirit",
+  "icon"                 : "NPCAgent__Agent_CraftHeart__AgentImage",
   "name"                 : {
-    "zh" : "Craft-Heart Spirit",
+    "zh" : "\u5320\u5FC3\u7CBE\u9B44",
     "en" : "Craft-Heart Spirit",
     "ja" : "Craft-Heart Spirit"
   }

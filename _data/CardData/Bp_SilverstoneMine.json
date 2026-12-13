@@ -144,7 +144,7 @@
     }
   ],
   "UnlockConditionsDesc"          : {
-    "zh" : "Discover a Silverstone Vein",
+    "zh" : "\u53D1\u73B0\u94F6\u77F3\u77FF\u8109",
     "en" : "Discover a Silverstone Vein",
     "ja" : "Discover a Silverstone Vein"
   },
@@ -214,6 +214,19 @@
           "ja" : "Silverstone Mine Location"
         }
       }
+    },
+    {
+      "TriggerTag" : {
+        "key" : "tag_Mine",
+        "type" : "CardTag",
+        "count" : 21,
+        "name"  : {
+          "zh" : "Mine",
+          "en" : "Mine",
+          "ja" : "Mine"
+        }
+      },
+      "Inverted"   : true
     }
   ],
   "BlueprintStatConditions"       : [
@@ -1044,6 +1057,22 @@
           "ja" : "Rubble"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_SilverstoneMine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u94F6\u77F3\u77FF",
+              "en" : "Silverstone Mine",
+              "ja" : "Silverstone Mine"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",

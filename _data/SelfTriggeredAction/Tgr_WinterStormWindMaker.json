@@ -33,6 +33,47 @@
       },
       "DaytimeCost"             : 0,
       "UseMiniTicks"            : 0,
+      "RequiredStatValues"      : [
+        {
+          "Stat" : {
+            "key" : "BaseTemperature",
+            "type" : "GameStat",
+            "icon" : "CardData__AcornDoughRaw__FuelCapacity-OverrideIcon",
+            "min"  : -80.0,
+            "max"  : 80.0,
+            "name" : {
+              "zh" : "\u57FA\u7840\u6E29\u5EA6",
+              "en" : "Base Temperature",
+              "ja" : "Base Temperature"
+            }
+          },
+          "EnvSelection" : {
+            "Selection" : 1,
+            "AdjacentSelection" : 0,
+            "AdjacentDirections" : 0,
+            "AdjacentDirection"  : 0
+          },
+          "TriggerRange" : {
+            "x" : -10000.0,
+            "y" : -8.0
+          }
+        }
+      ],
+      "RequiredCardsOnBoard"    : [
+        {
+          "TriggerCard" : {
+            "key" : "Weather_5_TorrentialRainBlizzard",
+            "type" : "CardData",
+            "CardType" : 5,
+            "icon"     : "CardData__OLD_Weather_5_Blizzard__CardImage",
+            "name"     : {
+              "zh" : "\u503E\u76C6\u5927\u96E8",
+              "en" : "Torrential Rain",
+              "ja" : "Torrential Rain"
+            }
+          }
+        }
+      ],
       "RequiredTagsOnBoard"     : [
         {
           "TriggerTag" : {

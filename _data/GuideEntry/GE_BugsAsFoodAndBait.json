@@ -40,12 +40,12 @@
     "FileName" : "GameStat__BugAffinity__DefaultStatusIcon"
   },
   "OverrideTitle"        : {
-    "zh" : "Bugs as Food and Bait",
+    "zh" : "\u866B\u5B50\u4F5C\u4E3A\u98DF\u7269\u4E0E\u8BF1\u9975",
     "en" : "Bugs as Food and Bait",
     "ja" : "Bugs as Food and Bait"
   },
   "OverrideDescription"  : {
-    "zh" : "Bugs are found while clearing [wood](wood) and [twigs](twigs) and are useful as [hunting](hunting-and-trapping) or [fishing bait](fishing-bait). [Cooking or boiling](cooking-methods-and-cookware) them makes them [tastier](flavours-and-seasoning) and safer to eat. \r\n\r\nEdible. [Spoilable](food-preservation-and-storage). \r\n",
+    "zh" : "\u5728\u6E05\u7406[\u6728\u6750](wood)\u548C[\u6811\u679D](twigs)\u65F6\u53EF\u53D1\u73B0\u866B\u5B50\uFF0C\u5B83\u4EEC\u53EF\u7528\u4F5C[\u72E9\u730E](hunting-and-trapping)\u6216[\u9C7C\u9975](fishing-bait)\u3002[\u70F9\u716E\u6216\u716E\u6CB8](cooking-methods-and-cookware)\u5B83\u4EEC\u53EF\u4F7F\u5176[\u66F4\u7F8E\u5473](flavours-and-seasoning)\u4E14\u98DF\u7528\u66F4\u5B89\u5168\u3002 \n\n\u53EF\u98DF\u7528\u3002[\u6613\u8150\u574F](food-preservation-and-storage)\u3002 \n",
     "en" : "Bugs are found while clearing [wood](wood) and [twigs](twigs) and are useful as [hunting](hunting-and-trapping) or [fishing bait](fishing-bait). [Cooking or boiling](cooking-methods-and-cookware) them makes them [tastier](flavours-and-seasoning) and safer to eat. \r\n\r\nEdible. [Spoilable](food-preservation-and-storage). \r\n",
     "ja" : "Bugs are found while clearing [wood](wood) and [twigs](twigs) and are useful as [hunting](hunting-and-trapping) or [fishing bait](fishing-bait). [Cooking or boiling](cooking-methods-and-cookware) them makes them [tastier](flavours-and-seasoning) and safer to eat. \r\n\r\nEdible. [Spoilable](food-preservation-and-storage). \r\n"
   },
@@ -53,6 +53,7 @@
     {
       "key" : "GE_FishingAndFreshwaterFood",
       "type" : "GuideEntry",
+      "icon" : "CardData__Bp_PerchEnchantment__CardImage",
       "name" : {
         "zh" : "Fishing and Freshwater Food",
         "en" : "Fishing and Freshwater Food",
@@ -66,11 +67,13 @@
       "TargetEntry" : {
         "key" : "GE_Wood",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Wood__OverrideIllustration",
         "name" : {
-          "zh" : "Wood",
+          "zh" : "\u6728\u6750",
           "en" : "Wood",
           "ja" : "Wood"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -78,6 +81,7 @@
       "TargetEntry" : {
         "key" : "GE_Twigs",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Twigs__OverrideIllustration",
         "name" : {
           "zh" : "Twigs",
           "en" : "Twigs",
@@ -90,11 +94,13 @@
       "TargetEntry" : {
         "key" : "GE_HuntingAndTrapping",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_Spear_Flint__CardImage",
         "name" : {
-          "zh" : "Hunting and Trapping",
+          "zh" : "\u72E9\u730E\u4E0E\u8BF1\u6355",
           "en" : "Hunting and Trapping",
           "ja" : "Hunting and Trapping"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -102,11 +108,13 @@
       "TargetEntry" : {
         "key" : "GE_FishingBait",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_FishingBait__CardImage",
         "name" : {
-          "zh" : "Fishing Bait",
+          "zh" : "\u9C7C\u9975",
           "en" : "Fishing Bait",
           "ja" : "Fishing Bait"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -114,11 +122,13 @@
       "TargetEntry" : {
         "key" : "GE_CookingMethodsAndCookware",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_CookingPot__CardImage",
         "name" : {
-          "zh" : "Cooking Methods and Cookware",
+          "zh" : "\u70F9\u996A\u65B9\u5F0F\u4E0E\u53A8\u5177",
           "en" : "Cooking Methods and Cookware",
           "ja" : "Cooking Methods and Cookware"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -126,11 +136,13 @@
       "TargetEntry" : {
         "key" : "GE_FlavoursAndSeasoning",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Appetite__FeedbackInfo-Icon",
         "name" : {
-          "zh" : "Flavours and Seasoning",
+          "zh" : "\u98CE\u5473\u4E0E\u8C03\u5473",
           "en" : "Flavours and Seasoning",
           "ja" : "Flavours and Seasoning"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -138,18 +150,21 @@
       "TargetEntry" : {
         "key" : "GE_FoodPreservationAndStorage",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ClayStoragePot__CardImage",
         "name" : {
-          "zh" : "Food Preservation and Storage",
+          "zh" : "\u98DF\u7269\u4FDD\u5B58\u4E0E\u50A8\u5B58",
           "en" : "Food Preservation and Storage",
           "ja" : "Food Preservation and Storage"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_BugsAsFoodAndBait",
+  "icon"                 : "GameStat__BugAffinity__DefaultStatusIcon",
   "name"                 : {
-    "zh" : "Bugs as Food and Bait",
+    "zh" : "\u866B\u5B50\u4F5C\u4E3A\u98DF\u7269\u4E0E\u8BF1\u9975",
     "en" : "Bugs as Food and Bait",
     "ja" : "Bugs as Food and Bait"
   }

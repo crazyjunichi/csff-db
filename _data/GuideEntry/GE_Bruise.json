@@ -18,12 +18,12 @@
     "FileName" : "GuideEntry__GE_Bruise__OverrideIllustration"
   },
   "OverrideTitle"        : {
-    "zh" : "Bruise",
+    "zh" : "\u6DE4\u9752",
     "en" : "Bruise",
     "ja" : "Bruise"
   },
   "OverrideDescription"  : {
-    "zh" : "Surface wound which causes [pain](pain) but does not bleed. \n\nNeeds to be [washed](wounds-and-first-aid) to prevent [bacterial infection](hygiene-illness-and-parasites). ",
+    "zh" : "\u8868\u9762\u4F24\u53E3\uFF0C\u4F1A\u9020\u6210[\u75BC\u75DB](pain)\u4F46\u4E0D\u4F1A\u6D41\u8840\u3002 \n\n\u9700\u8981[\u6E05\u6D17](wounds-and-first-aid)\u4EE5\u9632\u6B62[\u7EC6\u83CC\u611F\u67D3](hygiene-illness-and-parasites)\u3002",
     "en" : "Surface wound which causes [pain](pain) but does not bleed. \n\nNeeds to be [washed](wounds-and-first-aid) to prevent [bacterial infection](hygiene-illness-and-parasites). ",
     "ja" : "Surface wound which causes [pain](pain) but does not bleed. \n\nNeeds to be [washed](wounds-and-first-aid) to prevent [bacterial infection](hygiene-illness-and-parasites). "
   },
@@ -33,6 +33,7 @@
       "TargetEntry" : {
         "key" : "GE_Pain",
         "type" : "GuideEntry",
+        "icon" : "CardData__ClothSmall__SpecialDurability3-OverrideIcon",
         "name" : {
           "zh" : "Pain",
           "en" : "Pain",
@@ -45,11 +46,13 @@
       "TargetEntry" : {
         "key" : "GE_WoundsAndFirstAid",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
         "name" : {
-          "zh" : "Wounds and First Aid",
+          "zh" : "\u4F24\u53E3\u4E0E\u6025\u6551",
           "en" : "Wounds and First Aid",
           "ja" : "Wounds and First Aid"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -57,6 +60,7 @@
       "TargetEntry" : {
         "key" : "GE_HygieneIllnessAndParasites",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Fever__DefaultStatusIcon",
         "name" : {
           "zh" : "Hygiene, Illness and Parasites",
           "en" : "Hygiene, Illness and Parasites",
@@ -67,8 +71,9 @@
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_Bruise",
+  "icon"                 : "GuideEntry__GE_Bruise__OverrideIllustration",
   "name"                 : {
-    "zh" : "Bruise",
+    "zh" : "\u6DE4\u9752",
     "en" : "Bruise",
     "ja" : "Bruise"
   }

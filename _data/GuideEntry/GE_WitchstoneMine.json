@@ -115,12 +115,12 @@
     "FileName" : "CardData__Bp_BlackstoneMine__CardImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Witchstone Mine",
+    "zh" : "\u5DEB\u77F3\u77FF\u4E95",
     "en" : "Witchstone Mine",
     "ja" : "Witchstone Mine"
   },
   "OverrideDescription"  : {
-    "zh" : "Underground shaft supported by [tree logs](tree-log) and [rope](rope). \nRequires a witchstone-rich location and a [mining tool](mining-tool) to be dug and leaves behind [rubble](rubble) that has to be cleared to build more shafts or mine the ore. \n\nContains mineable [witchstone veins](witchstone-veins) and can sometimes contain a goldstone vein. \nSpending time at [witchstone-rich locations](witchstone) causes [witchstone poisoning](witchstone-poisoning).\nDeep mines hold a limited amount of [oxygen](oxygen). Take breaks between work or build [ventilation shafts](ventilation-shaft) and [air ducts](ventilation-ducts) to help oxygen recover faster. \n",
+    "zh" : "\u7531[\u539F\u6728](tree-log)\u548C[\u7EF3\u5B50](rope)\u652F\u6491\u7684\u5730\u4E0B\u77FF\u4E95\u3002 \n\u9700\u8981\u5DEB\u77F3\u4E30\u5BCC\u7684\u5730\u70B9\u548C[\u91C7\u77FF\u5DE5\u5177](mining-tool)\u624D\u80FD\u6316\u6398\uFF0C\u6316\u6398\u540E\u4F1A\u7559\u4E0B[\u788E\u77F3](rubble)\uFF0C\u5FC5\u987B\u6E05\u7406\u624D\u80FD\u7EE7\u7EED\u5EFA\u9020\u77FF\u4E95\u6216\u5F00\u91C7\u77FF\u77F3\u3002 \n\n\u542B\u6709\u53EF\u5F00\u91C7\u7684[\u5DEB\u77F3\u77FF\u8109](witchstone-veins)\uFF0C\u6709\u65F6\u8FD8\u542B\u6709\u91D1\u77F3\u77FF\u8109\u3002 \n\u5728[\u5DEB\u77F3\u4E30\u5BCC\u7684\u5730\u70B9](witchstone)\u9017\u7559\u4F1A\u5BFC\u81F4[\u5DEB\u77F3\u4E2D\u6BD2](witchstone-poisoning)\u3002\n\u6DF1\u5C42\u77FF\u4E95\u4E2D\u7684[\u6C27\u6C14](oxygen)\u6709\u9650\u3002\u5DE5\u4F5C\u95F4\u9699\u4F11\u606F\uFF0C\u6216\u5EFA\u9020[\u901A\u98CE\u4E95](ventilation-shaft)\u548C[\u901A\u98CE\u7BA1\u9053](ventilation-ducts)\uFF0C\u4EE5\u5E2E\u52A9\u6C27\u6C14\u66F4\u5FEB\u6062\u590D\u3002 \n",
     "en" : "Underground shaft supported by [tree logs](tree-log) and [rope](rope). \nRequires a witchstone-rich location and a [mining tool](mining-tool) to be dug and leaves behind [rubble](rubble) that has to be cleared to build more shafts or mine the ore. \n\nContains mineable [witchstone veins](witchstone-veins) and can sometimes contain a goldstone vein. \nSpending time at [witchstone-rich locations](witchstone) causes [witchstone poisoning](witchstone-poisoning).\nDeep mines hold a limited amount of [oxygen](oxygen). Take breaks between work or build [ventilation shafts](ventilation-shaft) and [air ducts](ventilation-ducts) to help oxygen recover faster. \n",
     "ja" : "Underground shaft supported by [tree logs](tree-log) and [rope](rope). \nRequires a witchstone-rich location and a [mining tool](mining-tool) to be dug and leaves behind [rubble](rubble) that has to be cleared to build more shafts or mine the ore. \n\nContains mineable [witchstone veins](witchstone-veins) and can sometimes contain a goldstone vein. \nSpending time at [witchstone-rich locations](witchstone) causes [witchstone poisoning](witchstone-poisoning).\nDeep mines hold a limited amount of [oxygen](oxygen). Take breaks between work or build [ventilation shafts](ventilation-shaft) and [air ducts](ventilation-ducts) to help oxygen recover faster. \n"
   },
@@ -128,6 +128,7 @@
     {
       "key" : "GE_ExplorationNavigationAndTransport",
       "type" : "GuideEntry",
+      "icon" : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
       "name" : {
         "zh" : "Exploration, Navigation and Transport",
         "en" : "Exploration, Navigation and Transport",
@@ -141,6 +142,7 @@
       "TargetEntry" : {
         "key" : "GE_TreeLog",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
         "name" : {
           "zh" : "Tree Log",
           "en" : "Tree Log",
@@ -153,11 +155,13 @@
       "TargetEntry" : {
         "key" : "GE_Rope",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_Rope__CardImage",
         "name" : {
-          "zh" : "Rope",
+          "zh" : "\u7EF3\u5B50",
           "en" : "Rope",
           "ja" : "Rope"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -165,11 +169,13 @@
       "TargetEntry" : {
         "key" : "GE_MiningTool",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ToolOrWeapon_Pickaxe_Metal__CardImage",
         "name" : {
-          "zh" : "Mining Tool",
+          "zh" : "\u91C7\u77FF\u5DE5\u5177",
           "en" : "Mining Tool",
           "ja" : "Mining Tool"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -177,6 +183,7 @@
       "TargetEntry" : {
         "key" : "GE_Rubble",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
         "name" : {
           "zh" : "Rubble",
           "en" : "Rubble",
@@ -189,11 +196,13 @@
       "TargetEntry" : {
         "key" : "GE_WitchstoneVeins",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_WitchstoneVeins__OverrideIllustration",
         "name" : {
-          "zh" : "Witchstone Veins",
+          "zh" : "\u5DEB\u77F3\u77FF\u8109",
           "en" : "Witchstone Veins",
           "ja" : "Witchstone Veins"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -201,6 +210,7 @@
       "TargetEntry" : {
         "key" : "GE_Witchstone",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Witchstone__OverrideIllustration",
         "name" : {
           "zh" : "Witchstone",
           "en" : "Witchstone",
@@ -213,11 +223,13 @@
       "TargetEntry" : {
         "key" : "GE_WitchstonePoisoning",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Fear__DefaultStatusIcon",
         "name" : {
-          "zh" : "Witchstone Poisoning",
+          "zh" : "\u5DEB\u77F3\u4E2D\u6BD2",
           "en" : "Witchstone Poisoning",
           "ja" : "Witchstone Poisoning"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -225,6 +237,7 @@
       "TargetEntry" : {
         "key" : "GE_Oxygen",
         "type" : "GuideEntry",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-SpecialDurability2-OverrideIcon",
         "name" : {
           "zh" : "Oxygen",
           "en" : "Oxygen",
@@ -237,11 +250,13 @@
       "TargetEntry" : {
         "key" : "GE_VentilationShaft",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_VentilationShaft__OverrideIllustration",
         "name" : {
-          "zh" : "Ventilation Shaft",
+          "zh" : "\u901A\u98CE\u7AD6\u4E95",
           "en" : "Ventilation Shaft",
           "ja" : "Ventilation Shaft"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -249,18 +264,21 @@
       "TargetEntry" : {
         "key" : "GE_VentilationDucts",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_VentilationDucts__OverrideIllustration",
         "name" : {
-          "zh" : "Ventilation Ducts",
+          "zh" : "\u901A\u98CE\u7BA1\u9053",
           "en" : "Ventilation Ducts",
           "ja" : "Ventilation Ducts"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_WitchstoneMine",
+  "icon"                 : "CardData__Bp_BlackstoneMine__CardImage",
   "name"                 : {
-    "zh" : "Witchstone Mine",
+    "zh" : "\u5DEB\u77F3\u77FF\u4E95",
     "en" : "Witchstone Mine",
     "ja" : "Witchstone Mine"
   }

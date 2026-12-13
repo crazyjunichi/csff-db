@@ -136,17 +136,6 @@
       },
       "DaytimeCost"             : 0,
       "UseMiniTicks"            : 2,
-      "ActionTags"              : [
-        {
-          "key" : "TravelAction",
-          "type" : "ActionTag",
-          "name" : {
-            "zh" : "\u65C5\u884C\u52A8\u4F5C",
-            "en" : "TravelAction",
-            "ja" : "TravelAction"
-          }
-        }
-      ],
       "ProducedCards"           : [
         {
           "CollectionName" : "Enter",
@@ -223,6 +212,22 @@
           "ja" : "\u9759\u5BC2\u306E\u6D1E\u7A9F"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Path_CaveFromStillHollow",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Caves_BearCave__CardImage",
+            "name"     : {
+              "zh" : "\u9759\u8C27\u6D1E\u7A74",
+              "en" : "Still Cave",
+              "ja" : "\u9759\u5BC2\u306E\u6D1E\u7A9F"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u8FDB\u5165\u6D1E\u7A74",
         "en" : "Action: Enter the Cave",

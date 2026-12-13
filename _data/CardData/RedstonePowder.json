@@ -6,7 +6,7 @@
     "ja" : "Redstone Powder"
   },
   "CardDescription" : {
-    "zh" : "Can be smelted into iron bloom in a bloomery.",
+    "zh" : "\u53EF\u4EE5\u5728\u5757\u70BC\u7089\u4E2D\u7194\u70BC\u6210\u94C1\u5757\u3002",
     "en" : "Can be smelted into iron bloom in a bloomery.",
     "ja" : "Can be smelted into iron bloom in a bloomery."
   },
@@ -160,7 +160,7 @@
   },
   "Progress"                    : {
     "CardStatName" : {
-      "zh" : "Smelted",
+      "zh" : "\u7194\u70BC",
       "en" : "Smelted",
       "ja" : "Smelted"
     },
@@ -179,7 +179,7 @@
     "OnFullNotification"    : 1,
     "OnFull"                : {
       "ActionDescription" : {
-        "zh" : "Iron smelted!",
+        "zh" : "\u94C1\u5DF2\u7194\u70BC\uFF01",
         "en" : "Iron smelted!",
         "ja" : "Iron smelted!"
       },
@@ -472,7 +472,7 @@
         }
       ],
       "ActionName"              : {
-        "zh" : "Add QuernMillingBonus to Quality",
+        "zh" : "\u4E3A\u54C1\u8D28\u6DFB\u52A0\u77F3\u78E8\u7814\u78E8\u52A0\u6210",
         "en" : "Add QuernMillingBonus to Quality",
         "ja" : "Add QuernMillingBonus to Quality"
       },
@@ -661,6 +661,22 @@
           "ja" : "Process Iron Slag"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ProcessIronSlag",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__BogIronCrushed__CardImage",
+            "name"     : {
+              "zh" : "\u5904\u7406\u94C1\u6E23",
+              "en" : "Process Iron Slag",
+              "ja" : "Process Iron Slag"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -679,8 +695,24 @@
           "ja" : "Redstone"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Redstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_RedStone__CardImage",
+            "name"     : {
+              "zh" : "\u7EA2\u77F3",
+              "en" : "Redstone",
+              "ja" : "Redstone"
+            }
+          },
+          "path"  : "SpecialDurability3.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Mill \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u7814\u78E8 \u8FBE\u5230\u6700\u5927",
         "en" : "Mill Full",
         "ja" : "Mill \u30D5\u30EB"
       }
@@ -697,8 +729,38 @@
           "ja" : "Redstone"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Redstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_RedStone__CardImage",
+            "name"     : {
+              "zh" : "\u7EA2\u77F3",
+              "en" : "Redstone",
+              "ja" : "Redstone"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "Redstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_RedStone__CardImage",
+            "name"     : {
+              "zh" : "\u7EA2\u77F3",
+              "en" : "Redstone",
+              "ja" : "Redstone"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6572\u788E",
         "en" : "Action: Crush",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
       }
@@ -715,8 +777,24 @@
           "ja" : "Redstone Powder"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RedstonePowder",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__RedstonePowder__CardImage",
+            "name"     : {
+              "zh" : "\u7EA2\u77F3\u7C89",
+              "en" : "Redstone Powder",
+              "ja" : "Redstone Powder"
+            }
+          },
+          "path"  : "SpecialDurability3.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Mill \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u7814\u78E8 \u8FBE\u5230\u6700\u5927",
         "en" : "Mill Full",
         "ja" : "Mill \u30D5\u30EB"
       }
@@ -735,8 +813,24 @@
           "ja" : "Iron Slag"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RedstonePowder",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__RedstonePowder__CardImage",
+            "name"     : {
+              "zh" : "\u7EA2\u77F3\u7C89",
+              "en" : "Redstone Powder",
+              "ja" : "Redstone Powder"
+            }
+          },
+          "path"  : "Progress.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Smelted \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u7194\u70BC \u8FBE\u5230\u6700\u5927",
         "en" : "Smelted Full",
         "ja" : "Smelted \u30D5\u30EB"
       }
@@ -753,8 +847,24 @@
           "ja" : "Iron Bloom"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RedstonePowder",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__RedstonePowder__CardImage",
+            "name"     : {
+              "zh" : "\u7EA2\u77F3\u7C89",
+              "en" : "Redstone Powder",
+              "ja" : "Redstone Powder"
+            }
+          },
+          "path"  : "Progress.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Smelted \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u7194\u70BC \u8FBE\u5230\u6700\u5927",
         "en" : "Smelted Full",
         "ja" : "Smelted \u30D5\u30EB"
       }
@@ -771,8 +881,24 @@
           "ja" : "Redstone Powder"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RedstonePowder",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__RedstonePowder__CardImage",
+            "name"     : {
+              "zh" : "\u7EA2\u77F3\u7C89",
+              "en" : "Redstone Powder",
+              "ja" : "Redstone Powder"
+            }
+          },
+          "path"  : "SpecialDurability3.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Mill \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u7814\u78E8 \u8FBE\u5230\u6700\u5927",
         "en" : "Mill Full",
         "ja" : "Mill \u30D5\u30EB"
       }

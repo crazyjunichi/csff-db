@@ -198,26 +198,6 @@
       },
       "DaytimeCost"             : 0,
       "UseMiniTicks"            : 2,
-      "ActionTags"              : [
-        {
-          "key" : "LegAction",
-          "type" : "ActionTag",
-          "name" : {
-            "zh" : "\u817F\u90E8\u52A8\u4F5C",
-            "en" : "LegAction",
-            "ja" : "LegAction"
-          }
-        },
-        {
-          "key" : "TravelAction",
-          "type" : "ActionTag",
-          "name" : {
-            "zh" : "\u65C5\u884C\u52A8\u4F5C",
-            "en" : "TravelAction",
-            "ja" : "TravelAction"
-          }
-        }
-      ],
       "RequiredStatValues"      : [
         {
           "Stat" : {
@@ -414,7 +394,7 @@
       "LiquidRateModifier" : 0.0,
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Closed Door - Insulation",
+        "zh" : "\u5173\u95E8\u00B7\u4FDD\u6E29",
         "en" : "Closed Door - Insulation",
         "ja" : "Closed Door - Insulation"
       }
@@ -459,7 +439,7 @@
         }
       ],
       "_EffectNameI18n"        : {
-        "zh" : "DoorClosedPathfinding",
+        "zh" : "\u5173\u95E8\u5BFB\u8DEF",
         "en" : "DoorClosedPathfinding",
         "ja" : "DoorClosedPathfinding"
       }
@@ -501,7 +481,7 @@
         "LiquidRateModifier" : 0.0,
         "WeightCapacityModifier" : 0.0,
         "_EffectNameI18n"        : {
-          "zh" : "Open Door - Reduce Mold",
+          "zh" : "\u5F00\u95E8\u00B7\u964D\u4F4E\u9709\u83CC",
           "en" : "Open Door - Reduce Mold",
           "ja" : "Open Door - Reduce Mold"
         }
@@ -559,7 +539,7 @@
         "LiquidRateModifier"   : 0.0,
         "WeightCapacityModifier" : 0.0,
         "_EffectNameI18n"        : {
-          "zh" : "Open Door - Vent Smoke and Steam",
+          "zh" : "\u5F00\u95E8\u00B7\u6392\u51FA\u70DF\u718F\u4E0E\u84B8\u6C7D",
           "en" : "Open Door - Vent Smoke and Steam",
           "ja" : "Open Door - Vent Smoke and Steam"
         }
@@ -614,6 +594,22 @@
           "ja" : "\u53E4\u304D\u7AAA\u5730"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Path_OldHollowFromCave",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Env_CaveBleedingCave_OuterChamber__CardImage",
+            "name"     : {
+              "zh" : "\u51FA\u53E3\uFF08\u6253\u5F00\uFF09",
+              "en" : "Exit (Open)",
+              "ja" : "Exit (Open)"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u79BB\u5F00",
         "en" : "Action: Exit",

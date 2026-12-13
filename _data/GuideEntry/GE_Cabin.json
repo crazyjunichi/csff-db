@@ -71,12 +71,12 @@
     "FileName" : "CardData__Bp_Cabin__CardImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Cabin",
+    "zh" : "\u6728\u5C4B",
     "en" : "Cabin",
     "ja" : "Cabin"
   },
   "OverrideDescription"  : {
-    "zh" : "Livable home constructed from lots of heavy [stones](stone), [tree logs](tree-log), [chinking](chinking), [stalks](stalks) and [wooden planks](wooden-planks).\r\nRequires a [sharp shaping tool](sharp-shaping-tool), a [sharp cutting tool](sharp-cutting-tool), a [hammering tool](hammering-tool) and a [shaving tool](shaving-tool) to be made. \r\n\r\nWarmer and more spacious and comfortable than a [mud hut](mud-hut) and it accumulates less [cabin fever](cabin-fever) over time. It can be improved by adding [windows](windows). \n\r\nIt can be expanded by building additional cabin rooms, [attics](attic), [cellars](cellar) and [enclosures](enclosure). \r\n\r\n\r\n",
+    "zh" : "\u7531\u5927\u91CF\u6C89\u91CD\u7684[\u77F3\u5934](stone)\u3001[\u539F\u6728](tree-log)\u3001[\u586B\u7F1D\u6750\u6599](chinking)\u3001[\u79F8\u79C6](stalks)\u548C[\u6728\u677F](wooden-planks)\u5EFA\u9020\u7684\u53EF\u5C45\u4F4F\u623F\u5C4B\u3002\n\u5236\u4F5C\u9700\u8981[\u950B\u5229\u5851\u5F62\u5DE5\u5177](sharp-shaping-tool)\u3001[\u950B\u5229\u5207\u5272\u5DE5\u5177](sharp-cutting-tool)\u3001[\u9524\u51FB\u5DE5\u5177](hammering-tool)\u548C[\u522E\u524A\u5DE5\u5177](shaving-tool)\u3002 \n\n\u6BD4[\u6CE5\u5C4B](mud-hut)\u66F4\u6E29\u6696\u3001\u66F4\u5BBD\u655E\u8212\u9002\uFF0C\u4E14\u968F\u65F6\u95F4\u7D2F\u79EF\u7684[\u5E7D\u95ED\u6050\u60E7\u75C7](cabin-fever)\u66F4\u5C11\u3002\u53EF\u901A\u8FC7\u6DFB\u52A0[\u7A97\u6237](windows)\u8FDB\u884C\u6539\u826F\u3002 \n\n\u53EF\u901A\u8FC7\u589E\u5EFA\u5C0F\u5C4B\u623F\u95F4\u3001[\u9601\u697C](attic)\u3001[\u5730\u7A96](cellar)\u548C[\u755C\u680F](enclosure)\u8FDB\u884C\u6269\u5EFA\u3002 \n\n\n",
     "en" : "Livable home constructed from lots of heavy [stones](stone), [tree logs](tree-log), [chinking](chinking), [stalks](stalks) and [wooden planks](wooden-planks).\r\nRequires a [sharp shaping tool](sharp-shaping-tool), a [sharp cutting tool](sharp-cutting-tool), a [hammering tool](hammering-tool) and a [shaving tool](shaving-tool) to be made. \r\n\r\nWarmer and more spacious and comfortable than a [mud hut](mud-hut) and it accumulates less [cabin fever](cabin-fever) over time. It can be improved by adding [windows](windows). \n\r\nIt can be expanded by building additional cabin rooms, [attics](attic), [cellars](cellar) and [enclosures](enclosure). \r\n\r\n\r\n",
     "ja" : "Livable home constructed from lots of heavy [stones](stone), [tree logs](tree-log), [chinking](chinking), [stalks](stalks) and [wooden planks](wooden-planks).\r\nRequires a [sharp shaping tool](sharp-shaping-tool), a [sharp cutting tool](sharp-cutting-tool), a [hammering tool](hammering-tool) and a [shaving tool](shaving-tool) to be made. \r\n\r\nWarmer and more spacious and comfortable than a [mud hut](mud-hut) and it accumulates less [cabin fever](cabin-fever) over time. It can be improved by adding [windows](windows). \n\r\nIt can be expanded by building additional cabin rooms, [attics](attic), [cellars](cellar) and [enclosures](enclosure). \r\n\r\n\r\n"
   },
@@ -86,6 +86,7 @@
       "TargetEntry" : {
         "key" : "GE_Stone",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_BurntStone__OverrideIllustration",
         "name" : {
           "zh" : "Stone",
           "en" : "Stone",
@@ -98,6 +99,7 @@
       "TargetEntry" : {
         "key" : "GE_TreeLog",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
         "name" : {
           "zh" : "Tree Log",
           "en" : "Tree Log",
@@ -110,11 +112,13 @@
       "TargetEntry" : {
         "key" : "GE_Chinking",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Chinking__OverrideIllustration",
         "name" : {
-          "zh" : "Chinking",
+          "zh" : "\u586B\u7F1D\u6599",
           "en" : "Chinking",
           "ja" : "Chinking"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -122,11 +126,13 @@
       "TargetEntry" : {
         "key" : "GE_Stalks",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Chinking__OverrideIllustration",
         "name" : {
-          "zh" : "Stalks",
+          "zh" : "\u830E\u79C6",
           "en" : "Stalks",
           "ja" : "Stalks"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -134,11 +140,13 @@
       "TargetEntry" : {
         "key" : "GE_WoodenPlanks",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_Planks__CardImage",
         "name" : {
-          "zh" : "Wooden Planks",
+          "zh" : "\u6728\u677F",
           "en" : "Wooden Planks",
           "ja" : "Wooden Planks"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -146,11 +154,13 @@
       "TargetEntry" : {
         "key" : "GE_SharpShapingTool",
         "type" : "GuideEntry",
+        "icon" : "NPCAgent__Agent_WanderingOak__AgentStats-3-Icon",
         "name" : {
-          "zh" : "Sharp Shaping Tool",
+          "zh" : "\u950B\u5229\u7684\u5851\u5F62\u5DE5\u5177",
           "en" : "Sharp Shaping Tool",
           "ja" : "Sharp Shaping Tool"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -158,11 +168,13 @@
       "TargetEntry" : {
         "key" : "GE_SharpCuttingTool",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ToolOrWeapon_Knife_Metal__CardImage",
         "name" : {
-          "zh" : "Sharp Cutting Tool",
+          "zh" : "\u950B\u5229\u7684\u5207\u5272\u5DE5\u5177",
           "en" : "Sharp Cutting Tool",
           "ja" : "Sharp Cutting Tool"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -170,11 +182,13 @@
       "TargetEntry" : {
         "key" : "GE_HammeringTool",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ToolOrWeapon_Knife_Metal__CardImage",
         "name" : {
-          "zh" : "Hammering Tool",
+          "zh" : "\u9524\u51FB\u5DE5\u5177",
           "en" : "Hammering Tool",
           "ja" : "Hammering Tool"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -182,11 +196,13 @@
       "TargetEntry" : {
         "key" : "GE_ShavingTool",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ToolOrWeapon_Drawknife_Metal__CardImage",
         "name" : {
-          "zh" : "Shaving Tool",
+          "zh" : "\u5228\u524A\u5DE5\u5177",
           "en" : "Shaving Tool",
           "ja" : "Shaving Tool"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -194,11 +210,13 @@
       "TargetEntry" : {
         "key" : "GE_MudHut",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_MudHut__CardImage",
         "name" : {
-          "zh" : "Mud Hut",
+          "zh" : "\u6CE5\u5C4B",
           "en" : "Mud Hut",
           "ja" : "Mud Hut"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -206,11 +224,13 @@
       "TargetEntry" : {
         "key" : "GE_CabinFever",
         "type" : "GuideEntry",
+        "icon" : "GameStat__CabinFever__DefaultStatusIcon",
         "name" : {
-          "zh" : "Cabin Fever",
+          "zh" : "\u5E7D\u95ED\u6050\u60E7\u75C7",
           "en" : "Cabin Fever",
           "ja" : "Cabin Fever"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -218,11 +238,13 @@
       "TargetEntry" : {
         "key" : "GE_Windows",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_SanctuaryAndIndoorLife__OverrideIllustration",
         "name" : {
-          "zh" : "Windows",
+          "zh" : "\u7A97\u6237",
           "en" : "Windows",
           "ja" : "Windows"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -230,11 +252,13 @@
       "TargetEntry" : {
         "key" : "GE_Attic",
         "type" : "GuideEntry",
+        "icon" : "CardData__CabinConstructionLocationAttic__CardImage",
         "name" : {
-          "zh" : "Attic",
+          "zh" : "\u9601\u697C",
           "en" : "Attic",
           "ja" : "Attic"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -242,11 +266,13 @@
       "TargetEntry" : {
         "key" : "GE_Cellar",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_Cellar__CardImage",
         "name" : {
-          "zh" : "Cellar",
+          "zh" : "\u5730\u7A96",
           "en" : "Cellar",
           "ja" : "Cellar"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -254,18 +280,21 @@
       "TargetEntry" : {
         "key" : "GE_Enclosure",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_Enclosure__CardImage",
         "name" : {
-          "zh" : "Enclosure",
+          "zh" : "\u755C\u680F",
           "en" : "Enclosure",
           "ja" : "Enclosure"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_Cabin",
+  "icon"                 : "CardData__Bp_Cabin__CardImage",
   "name"                 : {
-    "zh" : "Cabin",
+    "zh" : "\u6728\u5C4B",
     "en" : "Cabin",
     "ja" : "Cabin"
   }

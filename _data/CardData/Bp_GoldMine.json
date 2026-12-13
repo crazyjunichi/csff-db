@@ -144,7 +144,7 @@
     }
   ],
   "UnlockConditionsDesc"          : {
-    "zh" : "Discover a Gold Vein",
+    "zh" : "\u53D1\u73B0\u91D1\u77FF\u77FF\u8109",
     "en" : "Discover a Gold Vein",
     "ja" : "Discover a Gold Vein"
   },
@@ -214,6 +214,19 @@
           "ja" : "Gold Mine Location"
         }
       }
+    },
+    {
+      "TriggerTag" : {
+        "key" : "tag_Mine",
+        "type" : "CardTag",
+        "count" : 21,
+        "name"  : {
+          "zh" : "Mine",
+          "en" : "Mine",
+          "ja" : "Mine"
+        }
+      },
+      "Inverted"   : true
     }
   ],
   "BlueprintStatConditions"       : [
@@ -1044,6 +1057,22 @@
           "ja" : "Rubble"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_GoldMine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u77FF",
+              "en" : "Gold Mine",
+              "ja" : "Gold Mine"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",

@@ -19,12 +19,12 @@
     "FileName" : "GameStat__BloodLoss__DefaultStatusIcon"
   },
   "OverrideTitle"        : {
-    "zh" : "Blood Loss",
+    "zh" : "\u5931\u8840",
     "en" : "Blood Loss",
     "ja" : "Blood Loss"
   },
   "OverrideDescription"  : {
-    "zh" : "Caused by [bleeding wounds](wounds-and-first-aid). \n\nReduces [blood pressure](blood-pressure) and [morale](morale) and increases [stress](stress). \nLosing to much blood will cause death. \nStop the initial bleeding with a [tourniquet](tourniquet) and later on with dressings to avoid the worst. ",
+    "zh" : "\u7531[\u6D41\u8840\u4F24\u53E3](wounds-and-first-aid)\u5F15\u8D77\u3002\n\n\u964D\u4F4E[\u8840\u538B](blood-pressure)\u548C[\u60C5\u7EEA](morale)\uFF0C\u5E76\u589E\u52A0[\u538B\u529B](stress)\u3002\n\u5931\u8840\u8FC7\u591A\u4F1A\u5BFC\u81F4\u6B7B\u4EA1\u3002\n\u5148\u7528[\u6B62\u8840\u5E26](tourniquet)\u6B62\u4F4F\u6700\u521D\u7684\u51FA\u8840\uFF0C\u968F\u540E\u7528\u6577\u6599\u5904\u7406\uFF0C\u4EE5\u907F\u514D\u6700\u574F\u7684\u60C5\u51B5\u3002",
     "en" : "Caused by [bleeding wounds](wounds-and-first-aid). \n\nReduces [blood pressure](blood-pressure) and [morale](morale) and increases [stress](stress). \nLosing to much blood will cause death. \nStop the initial bleeding with a [tourniquet](tourniquet) and later on with dressings to avoid the worst. ",
     "ja" : "Caused by [bleeding wounds](wounds-and-first-aid). \n\nReduces [blood pressure](blood-pressure) and [morale](morale) and increases [stress](stress). \nLosing to much blood will cause death. \nStop the initial bleeding with a [tourniquet](tourniquet) and later on with dressings to avoid the worst. "
   },
@@ -34,11 +34,13 @@
       "TargetEntry" : {
         "key" : "GE_WoundsAndFirstAid",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
         "name" : {
-          "zh" : "Wounds and First Aid",
+          "zh" : "\u4F24\u53E3\u4E0E\u6025\u6551",
           "en" : "Wounds and First Aid",
           "ja" : "Wounds and First Aid"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -46,11 +48,13 @@
       "TargetEntry" : {
         "key" : "GE_BloodPressure",
         "type" : "GuideEntry",
+        "icon" : "GameStat__BloodLoss__DefaultStatusIcon",
         "name" : {
-          "zh" : "Blood Pressure",
+          "zh" : "\u8840\u538B",
           "en" : "Blood Pressure",
           "ja" : "Blood Pressure"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -58,6 +62,7 @@
       "TargetEntry" : {
         "key" : "GE_Morale",
         "type" : "GuideEntry",
+        "icon" : "CardData__BoarFreeFemale__UsageDurability-OverrideIcon",
         "name" : {
           "zh" : "Morale",
           "en" : "Morale",
@@ -70,6 +75,7 @@
       "TargetEntry" : {
         "key" : "GE_Stress",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Arousal__DefaultStatusIcon",
         "name" : {
           "zh" : "Stress",
           "en" : "Stress",
@@ -82,6 +88,7 @@
       "TargetEntry" : {
         "key" : "GE_Tourniquet",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_CollapsedRoof__OverrideIllustration",
         "name" : {
           "zh" : "Tourniquet",
           "en" : "Tourniquet",
@@ -92,8 +99,9 @@
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_BloodLoss",
+  "icon"                 : "GameStat__BloodLoss__DefaultStatusIcon",
   "name"                 : {
-    "zh" : "Blood Loss",
+    "zh" : "\u5931\u8840",
     "en" : "Blood Loss",
     "ja" : "Blood Loss"
   }

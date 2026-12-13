@@ -40,12 +40,12 @@
     "FileName" : "CardData__AcornFlatbread__CardImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Flatbread",
+    "zh" : "\u9762\u997C",
     "en" : "Flatbread",
     "ja" : "Flatbread"
   },
   "OverrideDescription"  : {
-    "zh" : "Acorn flatbread, wheat flatbread and rye flatbread are made by [cooking](cooking-methods-and-cookware) [acorn dough](acorn-dough), [wheat dough](wheat-dough) or [rye dough](rye-dough). Best cooked in the [oven](oven). Can be eaten on its own or used as a [plate](wooden-plate) to hold other foods to make a [mixed meal](eating-a-balanced-diet). \n\nEdible. [Spoilable](food-preservation-and-storage). ",
+    "zh" : "\u6A61\u5B50\u9762\u997C\u3001\u5C0F\u9EA6\u9762\u997C\u548C\u9ED1\u9EA6\u9762\u997C\u5206\u522B\u901A\u8FC7[\u70F9\u716E](cooking-methods-and-cookware)[\u6A61\u5B50\u9762\u56E2](acorn-dough)\u3001[\u5C0F\u9EA6\u9762\u56E2](wheat-dough)\u6216[\u9ED1\u9EA6\u9762\u56E2](rye-dough)\u5236\u6210\u3002\u6700\u597D\u5728[\u70E4\u7089](oven)\u4E2D\u70F9\u5236\u3002\u53EF\u5355\u72EC\u98DF\u7528\uFF0C\u4E5F\u53EF\u5F53\u4F5C[\u76D8\u5B50](wooden-plate)\u76DB\u653E\u5176\u4ED6\u98DF\u7269\u4EE5\u505A\u6210[\u6DF7\u5408\u9910](eating-a-balanced-diet)\u3002\n\n\u53EF\u98DF\u7528\u3002[\u6613\u8150\u574F](food-preservation-and-storage)\u3002",
     "en" : "Acorn flatbread, wheat flatbread and rye flatbread are made by [cooking](cooking-methods-and-cookware) [acorn dough](acorn-dough), [wheat dough](wheat-dough) or [rye dough](rye-dough). Best cooked in the [oven](oven). Can be eaten on its own or used as a [plate](wooden-plate) to hold other foods to make a [mixed meal](eating-a-balanced-diet). \n\nEdible. [Spoilable](food-preservation-and-storage). ",
     "ja" : "Acorn flatbread, wheat flatbread and rye flatbread are made by [cooking](cooking-methods-and-cookware) [acorn dough](acorn-dough), [wheat dough](wheat-dough) or [rye dough](rye-dough). Best cooked in the [oven](oven). Can be eaten on its own or used as a [plate](wooden-plate) to hold other foods to make a [mixed meal](eating-a-balanced-diet). \n\nEdible. [Spoilable](food-preservation-and-storage). "
   },
@@ -55,11 +55,13 @@
       "TargetEntry" : {
         "key" : "GE_CookingMethodsAndCookware",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_CookingPot__CardImage",
         "name" : {
-          "zh" : "Cooking Methods and Cookware",
+          "zh" : "\u70F9\u996A\u65B9\u5F0F\u4E0E\u53A8\u5177",
           "en" : "Cooking Methods and Cookware",
           "ja" : "Cooking Methods and Cookware"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -67,6 +69,7 @@
       "TargetEntry" : {
         "key" : "GE_AcornDough",
         "type" : "GuideEntry",
+        "icon" : "CardData__AcornDoughRaw__CardImage",
         "name" : {
           "zh" : "Acorn Dough",
           "en" : "Acorn Dough",
@@ -79,6 +82,7 @@
       "TargetEntry" : {
         "key" : "GE_WheatDough",
         "type" : "GuideEntry",
+        "icon" : "CardData__AcornDoughRaw__CardImage",
         "name" : {
           "zh" : "Wheat Dough",
           "en" : "Wheat Dough",
@@ -91,6 +95,7 @@
       "TargetEntry" : {
         "key" : "GE_RyeDough",
         "type" : "GuideEntry",
+        "icon" : "CardData__AcornDoughRaw__CardImage",
         "name" : {
           "zh" : "Rye Dough",
           "en" : "Rye Dough",
@@ -103,11 +108,13 @@
       "TargetEntry" : {
         "key" : "GE_Oven",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Kiln__OverrideIllustration",
         "name" : {
-          "zh" : "Oven",
+          "zh" : "\u70E4\u7BB1",
           "en" : "Oven",
           "ja" : "Oven"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -115,11 +122,13 @@
       "TargetEntry" : {
         "key" : "GE_WoodenPlate",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_WoodenPlate__CardImage",
         "name" : {
-          "zh" : "Wooden Plate",
+          "zh" : "\u6728\u76D8",
           "en" : "Wooden Plate",
           "ja" : "Wooden Plate"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -127,11 +136,13 @@
       "TargetEntry" : {
         "key" : "GE_EatingABalancedDiet",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Appetite__DefaultStatusIcon",
         "name" : {
-          "zh" : "Eating a Balanced Diet",
+          "zh" : "\u5747\u8861\u996E\u98DF",
           "en" : "Eating a Balanced Diet",
           "ja" : "Eating a Balanced Diet"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -139,18 +150,21 @@
       "TargetEntry" : {
         "key" : "GE_FoodPreservationAndStorage",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ClayStoragePot__CardImage",
         "name" : {
-          "zh" : "Food Preservation and Storage",
+          "zh" : "\u98DF\u7269\u4FDD\u5B58\u4E0E\u50A8\u5B58",
           "en" : "Food Preservation and Storage",
           "ja" : "Food Preservation and Storage"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_Flatbread",
+  "icon"                 : "CardData__AcornFlatbread__CardImage",
   "name"                 : {
-    "zh" : "Flatbread",
+    "zh" : "\u9762\u997C",
     "en" : "Flatbread",
     "ja" : "Flatbread"
   }

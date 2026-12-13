@@ -674,7 +674,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AIrrigate",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u704C\u6E89",
           "en" : "Passive Effect\uFF1AIrrigate",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIrrigate"
         },
@@ -945,7 +945,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADamage crops",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u4F24\u5BB3\u4F5C\u7269",
           "en" : "Passive Effect\uFF1ADamage crops",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADamage crops"
         },
@@ -967,7 +967,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AFrost Curse",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u51B0\u971C\u8BC5\u5492",
           "en" : "Passive Effect\uFF1AFrost Curse",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AFrost Curse"
         },
@@ -1261,7 +1261,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADamage crops",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u4F24\u5BB3\u4F5C\u7269",
           "en" : "Passive Effect\uFF1ADamage crops",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADamage crops"
         },
@@ -1991,7 +1991,7 @@
       "LiquidRateModifier"           : 0.0,
       "WeightCapacityModifier"       : 0.0,
       "_EffectNameI18n"              : {
-        "zh" : "Frost Curse",
+        "zh" : "\u51B0\u971C\u8BC5\u5492",
         "en" : "Frost Curse",
         "ja" : "Frost Curse"
       }
@@ -3304,6 +3304,22 @@
           "ja" : "\u8015\u3057\u305F\u7551"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_FlaxField",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_FlaxField__CardImage",
+            "name"     : {
+              "zh" : "\u4E9A\u9EBB",
+              "en" : "Flax",
+              "ja" : "\u4E9C\u9EBB"
+            }
+          },
+          "path"  : "BlueprintContainerCardChanges"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -3324,6 +3340,22 @@
           "ja" : "\u5730\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritEarth",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
+            "name"     : {
+              "zh" : "\u5927\u5730\u7CBE\u9B44",
+              "en" : "Earth Spirit",
+              "ja" : "\u5730\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5927\u5730\u8D50\u798F",
         "en" : "Action: Field Blessing",
@@ -3342,7 +3374,7 @@
         }
       },
       "description" : {
-        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AIrrigate",
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u704C\u6E89",
         "en" : "Passive Effect: Irrigate",
         "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AIrrigate"
       }
@@ -3361,6 +3393,22 @@
           "ja" : "\u6210\u719F\u3057\u305F\u4E9C\u9EBB\u7551"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FlaxFieldGrowing",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_FlaxField__CardImage",
+            "name"     : {
+              "zh" : "\u751F\u957F\u4E2D\u7684\u4E9A\u9EBB\u7530",
+              "en" : "Growing Flax Field",
+              "ja" : "\u751F\u80B2\u4E2D\u306E\u4E9C\u9EBB\u7551"
+            }
+          },
+          "path"  : "SpecialDurability1.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u6210\u957F\u5EA6 \u8FBE\u5230\u6700\u5927",
         "en" : "Growth Full",
@@ -3379,6 +3427,22 @@
           "ja" : "\u4F11\u9591\u5730"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FlaxFieldGrowing",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_FlaxField__CardImage",
+            "name"     : {
+              "zh" : "\u751F\u957F\u4E2D\u7684\u4E9A\u9EBB\u7530",
+              "en" : "Growing Flax Field",
+              "ja" : "\u751F\u80B2\u4E2D\u306E\u4E9C\u9EBB\u7551"
+            }
+          },
+          "path"  : "SpecialDurability2.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u5065\u5EB7\u5EA6 \u964D\u4E3A\u96F6",
         "en" : "Health Depleted",
@@ -3397,6 +3461,22 @@
           "ja" : "\u4F11\u9591\u5730"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FlaxFieldGrowing",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_FlaxField__CardImage",
+            "name"     : {
+              "zh" : "\u751F\u957F\u4E2D\u7684\u4E9A\u9EBB\u7530",
+              "en" : "Growing Flax Field",
+              "ja" : "\u751F\u80B2\u4E2D\u306E\u4E9C\u9EBB\u7551"
+            }
+          },
+          "path"  : "SpecialDurability3.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u9971\u6EE1\u5EA6 \u964D\u4E3A\u96F6",
         "en" : "Yield Depleted",
@@ -3415,6 +3495,22 @@
           "ja" : "\u8015\u3057\u305F\u7551"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FlaxFieldGrowing",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_FlaxField__CardImage",
+            "name"     : {
+              "zh" : "\u751F\u957F\u4E2D\u7684\u4E9A\u9EBB\u7530",
+              "en" : "Growing Flax Field",
+              "ja" : "\u751F\u80B2\u4E2D\u306E\u4E9C\u9EBB\u7551"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6467\u6BC1",
         "en" : "Action: Destroy",

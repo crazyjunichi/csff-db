@@ -32,12 +32,12 @@
     "FileName" : "GameStat__Fear__DefaultStatusIcon"
   },
   "OverrideTitle"        : {
-    "zh" : "Fear",
+    "zh" : "\u6050\u60E7",
     "en" : "Fear",
     "ja" : "Fear"
   },
   "OverrideDescription"  : {
-    "zh" : "Psychological state that gradually goes down over time. \n\nFear satisfies the [fear urge](fear-urge), increases [fear affinity](fear-affinity), [altered mind state](altered-mind-state), [stress](stress) and [paranoia](paranoia). \nHigh fear increases the chance to [flee from combat](combat-and-avoiding-danger) and causes [trouble dreams](nightmares-and-altered-consciousness) when [sleeping](sleep-and-sleeping-conditions). ",
+    "zh" : "\u4F1A\u968F\u65F6\u95F4\u9010\u6E10\u6D88\u9000\u7684\u5FC3\u7406\u72B6\u6001\u3002\n\n\u6050\u60E7\u53EF\u6EE1\u8DB3[\u6050\u60E7\u51B2\u52A8](fear-urge)\uFF0C\u63D0\u5347[\u6050\u60E7\u4EB2\u548C](fear-affinity)\u3001[\u7CBE\u795E\u5931\u5E38](altered-mind-state)\u3001[\u538B\u529B](stress)\u548C[\u504F\u6267](paranoia)\u3002\n\u9AD8\u5EA6\u6050\u60E7\u4F1A\u63D0\u9AD8[\u9003\u79BB\u6218\u6597](combat-and-avoiding-danger)\u7684\u51E0\u7387\uFF0C\u5E76\u5728[\u7761\u7720](sleep-and-sleeping-conditions)\u65F6\u5F15\u53D1[\u5669\u68A6](nightmares-and-altered-consciousness)\u3002",
     "en" : "Psychological state that gradually goes down over time. \n\nFear satisfies the [fear urge](fear-urge), increases [fear affinity](fear-affinity), [altered mind state](altered-mind-state), [stress](stress) and [paranoia](paranoia). \nHigh fear increases the chance to [flee from combat](combat-and-avoiding-danger) and causes [trouble dreams](nightmares-and-altered-consciousness) when [sleeping](sleep-and-sleeping-conditions). ",
     "ja" : "Psychological state that gradually goes down over time. \n\nFear satisfies the [fear urge](fear-urge), increases [fear affinity](fear-affinity), [altered mind state](altered-mind-state), [stress](stress) and [paranoia](paranoia). \nHigh fear increases the chance to [flee from combat](combat-and-avoiding-danger) and causes [trouble dreams](nightmares-and-altered-consciousness) when [sleeping](sleep-and-sleeping-conditions). "
   },
@@ -45,6 +45,7 @@
     {
       "key" : "GE_NightmareFuel",
       "type" : "GuideEntry",
+      "icon" : "GameStat__AmbushAid__DefaultStatusIcon",
       "name" : {
         "zh" : "Nightmare Fuel",
         "en" : "Nightmare Fuel",
@@ -58,11 +59,13 @@
       "TargetEntry" : {
         "key" : "GE_FearUrge",
         "type" : "GuideEntry",
+        "icon" : "CardData__Event_FearSpiritAngry__CardImage",
         "name" : {
-          "zh" : "Fear Urge",
+          "zh" : "\u6050\u60E7\u672C\u80FD",
           "en" : "Fear Urge",
           "ja" : "Fear Urge"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -70,11 +73,13 @@
       "TargetEntry" : {
         "key" : "GE_FearAffinity",
         "type" : "GuideEntry",
+        "icon" : "GameStat__FearAffinity__DefaultStatusIcon",
         "name" : {
-          "zh" : "Fear Affinity",
+          "zh" : "\u6050\u60E7\u4EB2\u548C\u5EA6",
           "en" : "Fear Affinity",
           "ja" : "Fear Affinity"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -82,11 +87,13 @@
       "TargetEntry" : {
         "key" : "GE_AlteredMindState",
         "type" : "GuideEntry",
+        "icon" : "GameStat__AlteredMindstate__DefaultStatusIcon",
         "name" : {
-          "zh" : "Altered Mind State",
+          "zh" : "\u7CBE\u795E\u5931\u5E38",
           "en" : "Altered Mind State",
           "ja" : "Altered Mind State"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -94,6 +101,7 @@
       "TargetEntry" : {
         "key" : "GE_Stress",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Arousal__DefaultStatusIcon",
         "name" : {
           "zh" : "Stress",
           "en" : "Stress",
@@ -106,6 +114,7 @@
       "TargetEntry" : {
         "key" : "GE_Paranoia",
         "type" : "GuideEntry",
+        "icon" : "CardData__Event_FearSpiritAngry__CardImage",
         "name" : {
           "zh" : "Paranoia",
           "en" : "Paranoia",
@@ -118,6 +127,7 @@
       "TargetEntry" : {
         "key" : "GE_CombatAndAvoidingDanger",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_CombatAndAvoidingDanger__OverrideIllustration",
         "name" : {
           "zh" : "Combat and Avoiding Danger",
           "en" : "Combat and Avoiding Danger",
@@ -130,11 +140,13 @@
       "TargetEntry" : {
         "key" : "GE_NightmaresAndAlteredConsciousness",
         "type" : "GuideEntry",
+        "icon" : "CardData__Carcass_BadgerCarcass__Progress-OverrideIcon",
         "name" : {
-          "zh" : "Nightmares and Altered Consciousness",
+          "zh" : "\u5669\u68A6\u4E0E\u610F\u8BC6\u6539\u53D8",
           "en" : "Nightmares and Altered Consciousness",
           "ja" : "Nightmares and Altered Consciousness"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -142,18 +154,21 @@
       "TargetEntry" : {
         "key" : "GE_SleepAndSleepingConditions",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Eyesight__Statuses-0-Icon",
         "name" : {
-          "zh" : "Sleep and Sleeping Conditions",
+          "zh" : "\u7761\u7720\u4E0E\u7761\u7720\u6761\u4EF6",
           "en" : "Sleep and Sleeping Conditions",
           "ja" : "Sleep and Sleeping Conditions"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_Fear",
+  "icon"                 : "GameStat__Fear__DefaultStatusIcon",
   "name"                 : {
-    "zh" : "Fear",
+    "zh" : "\u6050\u60E7",
     "en" : "Fear",
     "ja" : "Fear"
   }

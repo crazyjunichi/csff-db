@@ -6,7 +6,7 @@
     "ja" : "Curdled Sheep Milk"
   },
   "CardDescription" : {
-    "zh" : "Can be pressed into cheese.",
+    "zh" : "\u53EF\u538B\u5236\u6210\u5976\u916A\u3002",
     "en" : "Can be pressed into cheese.",
     "ja" : "Can be pressed into cheese."
   },
@@ -73,7 +73,7 @@
   "CanBeTrashed"                : true,
   "SpoilageTime"                : {
     "CardStatName" : {
-      "zh" : "Spoilage",
+      "zh" : "\u53D8\u8D28",
       "en" : "Spoilage",
       "ja" : "Spoilage"
     },
@@ -115,7 +115,7 @@
     "OnFullNotification"    : 1,
     "OnFull"                : {
       "ActionDescription" : {
-        "zh" : "Milk Spoiled!",
+        "zh" : "\u725B\u5976\u53D8\u8D28\u4E86\uFF01",
         "en" : "Milk Spoiled!",
         "ja" : "Milk Spoiled!"
       },
@@ -265,7 +265,7 @@
   },
   "UsageDurability"             : {
     "CardStatName" : {
-      "zh" : "Fat",
+      "zh" : "\u8102\u80AA",
       "en" : "Fat",
       "ja" : "Fat"
     },
@@ -421,7 +421,7 @@
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
     "CardStatName" : {
-      "zh" : "Curd Content",
+      "zh" : "\u51DD\u4E73\u542B\u91CF",
       "en" : "Curd Content",
       "ja" : "Curd Content"
     },
@@ -481,7 +481,7 @@
           }
         },
         "description" : {
-          "zh" : "\u8F6C\u5316\uFF1AAbsorb",
+          "zh" : "\u8F6C\u5316\uFF1A\u5438\u6536",
           "en" : "Action: Absorb",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AAbsorb"
         },
@@ -503,7 +503,7 @@
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1ACollect Curds",
+          "zh" : "\u52A8\u4F5C\uFF1A\u6536\u96C6\u51DD\u4E73",
           "en" : "Action: Collect Curds",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACollect Curds"
         },
@@ -549,7 +549,7 @@
           }
         },
         "description" : {
-          "zh" : "\u8F6C\u5316\uFF1AAbsorb",
+          "zh" : "\u8F6C\u5316\uFF1A\u5438\u6536",
           "en" : "Action: Absorb",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AAbsorb"
         },
@@ -598,7 +598,7 @@
       "ExplorationDirection" : 0,
       "VisibilityWithInventory" : 0,
       "ActionName"              : {
-        "zh" : "Drink",
+        "zh" : "\u996E\u7528",
         "en" : "Drink",
         "ja" : "Drink"
       },
@@ -976,7 +976,7 @@
       "DontCloseInspectionWindow" : true,
       "VisibilityWithInventory"   : 0,
       "ActionName"                : {
-        "zh" : "Collect Curds",
+        "zh" : "\u6536\u96C6\u51DD\u4E73",
         "en" : "Collect Curds",
         "ja" : "Collect Curds"
       },
@@ -1006,7 +1006,7 @@
           "FloatValue" : 1.0
         },
         "FailMessage"             : {
-          "zh" : "Not enough Curd Content",
+          "zh" : "\u51DD\u4E73\u542B\u91CF\u4E0D\u8DB3",
           "en" : "Not enough Curd Content",
           "ja" : "Not enough Curd Content"
         }
@@ -1130,7 +1130,7 @@
   "CookingRecipes"                : [
     {
       "ActionName" : {
-        "zh" : "Absorb",
+        "zh" : "\u5438\u6536",
         "en" : "Absorb",
         "ja" : "Absorb"
       },
@@ -1225,8 +1225,24 @@
           "ja" : "Sheep Milk"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_MilkSheep",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__GoatEnclosureLactating__FuelCapacity-OverrideIcon",
+            "name"     : {
+              "zh" : "\u7EF5\u7F8A\u5976",
+              "en" : "Sheep Milk",
+              "ja" : "Sheep Milk"
+            }
+          },
+          "path"  : "SpoilageTime.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Spoilage \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u53D8\u8D28 \u8FBE\u5230\u6700\u5927",
         "en" : "Spoilage Full",
         "ja" : "Spoilage \u30D5\u30EB"
       }
@@ -1245,6 +1261,22 @@
           "ja" : "\u971C\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritFrost",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__Bp_SnowMan__CardImage",
+            "name"     : {
+              "zh" : "\u51B0\u971C\u7CBE\u9B44",
+              "en" : "Frost Spirit",
+              "ja" : "\u971C\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u964D\u4F4E\u53D8\u8D28",
         "en" : "Action: Lower Spoilage",
@@ -1265,8 +1297,24 @@
           "ja" : "\u5371\u967A\u306A\u6C34"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_MilkSheepCurdled",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__GoatEnclosureLactating__FuelCapacity-OverrideIcon",
+            "name"     : {
+              "zh" : "\u51DD\u5757\u7EF5\u7F8A\u5976",
+              "en" : "Curdled Sheep Milk",
+              "ja" : "Curdled Sheep Milk"
+            }
+          },
+          "path"  : "SpoilageTime.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Spoilage \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u53D8\u8D28 \u8FBE\u5230\u6700\u5927",
         "en" : "Spoilage Full",
         "ja" : "Spoilage \u30D5\u30EB"
       }
@@ -1283,8 +1331,24 @@
           "ja" : "\u4E73\u6E05"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_MilkSheepCurdled",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__GoatEnclosureLactating__FuelCapacity-OverrideIcon",
+            "name"     : {
+              "zh" : "\u51DD\u5757\u7EF5\u7F8A\u5976",
+              "en" : "Curdled Sheep Milk",
+              "ja" : "Curdled Sheep Milk"
+            }
+          },
+          "path"  : "SpecialDurability1.OnZero"
+        }
+      ],
       "description" : {
-        "zh" : "Curd Content \u964D\u4E3A\u96F6",
+        "zh" : "\u51DD\u4E73\u542B\u91CF \u964D\u4E3A\u96F6",
         "en" : "Curd Content Depleted",
         "ja" : "Curd Content \u30BC\u30ED"
       }
@@ -1301,8 +1365,24 @@
           "ja" : "\u30C1\u30FC\u30BA\u51DD\u4E73"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_MilkSheepCurdled",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__GoatEnclosureLactating__FuelCapacity-OverrideIcon",
+            "name"     : {
+              "zh" : "\u51DD\u5757\u7EF5\u7F8A\u5976",
+              "en" : "Curdled Sheep Milk",
+              "ja" : "Curdled Sheep Milk"
+            }
+          },
+          "path"  : "DismantleActions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ACollect Curds",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6536\u96C6\u51DD\u4E73",
         "en" : "Action: Collect Curds",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACollect Curds"
       }

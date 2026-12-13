@@ -466,7 +466,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADamage crops",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u4F24\u5BB3\u4F5C\u7269",
           "en" : "Passive Effect\uFF1ADamage crops",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADamage crops"
         },
@@ -752,7 +752,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ACare",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u7167\u6599",
           "en" : "Passive Effect\uFF1ACare",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ACare"
         },
@@ -774,7 +774,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADamage Plants",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u4F24\u5BB3\u690D\u7269",
           "en" : "Passive Effect\uFF1ADamage Plants",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADamage Plants"
         },
@@ -888,7 +888,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ADamage crops",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u4F24\u5BB3\u4F5C\u7269",
           "en" : "Passive Effect\uFF1ADamage crops",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ADamage crops"
         },
@@ -998,7 +998,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AFungicide",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u6740\u83CC\u5242",
           "en" : "Passive Effect\uFF1AFungicide",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AFungicide"
         },
@@ -1020,7 +1020,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ACare",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u7167\u6599",
           "en" : "Passive Effect\uFF1ACare",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ACare"
         },
@@ -1134,7 +1134,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1Ainsecticide",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u6740\u866B\u5242",
           "en" : "Passive Effect\uFF1Ainsecticide",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1Ainsecticide"
         },
@@ -1156,7 +1156,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ACare",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u7167\u6599",
           "en" : "Passive Effect\uFF1ACare",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ACare"
         },
@@ -1700,6 +1700,22 @@
           "ja" : "\u4F11\u7720\u3057\u3066\u308B\u7CBE\u970A\u30AD\u30CE\u30B3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpiritMushroomsPlantedDormant",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_SpiritMushrooms__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u4F11\u7720\u4E2D\u7684\u7075\u9B42\u83C7",
+              "en" : "Dormant Spirit Mushrooms",
+              "ja" : "\u4F11\u7720\u3057\u3066\u308B\u7CBE\u970A\u30AD\u30CE\u30B3"
+            }
+          },
+          "path"  : "SpecialDurability2.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u5065\u5EB7\u5EA6 \u8FBE\u5230\u6700\u5927",
         "en" : "Health Full",
@@ -1718,6 +1734,22 @@
           "ja" : "\u7CBE\u970A\u30AD\u30CE\u30B3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpiritMushroomsFresh",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_MatureSpiritMushrooms__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u7075\u9B42\u83C7",
+              "en" : "Spirit Mushrooms",
+              "ja" : "\u7CBE\u970A\u30AD\u30CE\u30B3"
+            }
+          },
+          "path"  : "Progress.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u6210\u957F\u5EA6 \u8FBE\u5230\u6700\u5927",
         "en" : "Growth Full",
@@ -1738,6 +1770,22 @@
           "ja" : "\u5730\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritEarth",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
+            "name"     : {
+              "zh" : "\u5927\u5730\u7CBE\u9B44",
+              "en" : "Earth Spirit",
+              "ja" : "\u5730\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6CBB\u7597\u690D\u7269",
         "en" : "Action: Heal Plant",
@@ -1758,6 +1806,22 @@
           "ja" : "\u7CBE\u970A\u30AD\u30CE\u30B3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpiritMushroomsPlantedGrowing",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_SpiritMushrooms__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u751F\u957F\u4E2D\u7684\u7075\u9B42\u83C7",
+              "en" : "Growing Spirit Mushrooms",
+              "ja" : "\u6210\u9577\u4E2D\u306E\u7CBE\u970A\u30AD\u30CE\u30B3"
+            }
+          },
+          "path"  : "Progress.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u6210\u957F\u5EA6 \u8FBE\u5230\u6700\u5927",
         "en" : "Growth Full",
@@ -1776,6 +1840,22 @@
           "ja" : "\u4F11\u7720\u3057\u3066\u308B\u7CBE\u970A\u30AD\u30CE\u30B3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpiritMushroomsPlantedGrowing",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_SpiritMushrooms__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u751F\u957F\u4E2D\u7684\u7075\u9B42\u83C7",
+              "en" : "Growing Spirit Mushrooms",
+              "ja" : "\u6210\u9577\u4E2D\u306E\u7CBE\u970A\u30AD\u30CE\u30B3"
+            }
+          },
+          "path"  : "SpecialDurability2.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u5065\u5EB7\u5EA6 \u964D\u4E3A\u96F6",
         "en" : "Health Depleted",

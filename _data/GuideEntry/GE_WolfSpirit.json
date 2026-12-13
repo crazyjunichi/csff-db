@@ -117,12 +117,12 @@
     "FileName" : "NPCAgent__Agent_Wolf__AgentImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Wolf Spirit",
+    "zh" : "\u72FC\u7CBE\u9B44",
     "en" : "Wolf Spirit",
     "ja" : "Wolf Spirit"
   },
   "OverrideDescription"  : {
-    "zh" : "Spirit living inside a [wolf carcass](wolf-carcass).\n\nIts [blessing](blessings-and-enchants) and enchant gives [tracking aid](tracking-aid), [chasing aid](chasing-aid) and makes you stronger in combat. \n\n[Summoning or calling](summonings-and-callings) the spirit to your side creates an [urge](wolf-urge) that requires you to behave a bit like a wolf to satisfy but it gives access to a spell which can be cast on a [wound](wounds-and-first-aid) to make it heal faster. \n\nEnchants, summonings and callings require [bones](bones), large prey or spirit herbs as an offering to perform. ",
+    "zh" : "\u6816\u606F\u5728[\u72FC\u5C38](wolf-carcass)\u4E2D\u7684\u7CBE\u9B44\u3002\n\n\u5176[\u8D50\u798F](blessings-and-enchants)\u4E0E\u9644\u9B54\u63D0\u4F9B[\u8FFD\u8E2A\u8F85\u52A9](tracking-aid)\u3001[\u8FFD\u730E\u8F85\u52A9](chasing-aid)\uFF0C\u5E76\u4F7F\u4F60\u5728\u6218\u6597\u4E2D\u66F4\u5F3A\u58EE\u3002 \n\n\u5C06\u7CBE\u9B44[\u53EC\u5524\u6216\u547C\u5524](summonings-and-callings)\u5230\u8EAB\u8FB9\u4F1A\u4EA7\u751F\u4E00\u79CD[\u51B2\u52A8](wolf-urge)\uFF0C\u9700\u8981\u4F60\u8868\u73B0\u5F97\u6709\u70B9\u50CF\u72FC\u624D\u80FD\u6EE1\u8DB3\uFF0C\u4F46\u53EF\u83B7\u5F97\u4E00\u4E2A\u53EF\u65BD\u4E8E[\u4F24\u53E3](wounds-and-first-aid)\u4EE5\u52A0\u901F\u6108\u5408\u7684\u6CD5\u672F\u3002 \n\n\u8FDB\u884C\u9644\u9B54\u3001\u53EC\u5524\u548C\u547C\u5524\u9700\u8981\u4EE5[\u9AA8\u5934](bones)\u3001\u5927\u578B\u730E\u7269\u6216\u7075\u6027\u8349\u836F\u4F5C\u4E3A\u796D\u54C1\u3002",
     "en" : "Spirit living inside a [wolf carcass](wolf-carcass).\n\nIts [blessing](blessings-and-enchants) and enchant gives [tracking aid](tracking-aid), [chasing aid](chasing-aid) and makes you stronger in combat. \n\n[Summoning or calling](summonings-and-callings) the spirit to your side creates an [urge](wolf-urge) that requires you to behave a bit like a wolf to satisfy but it gives access to a spell which can be cast on a [wound](wounds-and-first-aid) to make it heal faster. \n\nEnchants, summonings and callings require [bones](bones), large prey or spirit herbs as an offering to perform. ",
     "ja" : "Spirit living inside a [wolf carcass](wolf-carcass).\n\nIts [blessing](blessings-and-enchants) and enchant gives [tracking aid](tracking-aid), [chasing aid](chasing-aid) and makes you stronger in combat. \n\n[Summoning or calling](summonings-and-callings) the spirit to your side creates an [urge](wolf-urge) that requires you to behave a bit like a wolf to satisfy but it gives access to a spell which can be cast on a [wound](wounds-and-first-aid) to make it heal faster. \n\nEnchants, summonings and callings require [bones](bones), large prey or spirit herbs as an offering to perform. "
   },
@@ -132,11 +132,13 @@
       "TargetEntry" : {
         "key" : "GE_WolfCarcass",
         "type" : "GuideEntry",
+        "icon" : "GameStat__BeastAffinity__DefaultStatusIcon",
         "name" : {
-          "zh" : "Wolf Carcass",
+          "zh" : "\u72FC\u5C38\u4F53",
           "en" : "Wolf Carcass",
           "ja" : "Wolf Carcass"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -144,11 +146,13 @@
       "TargetEntry" : {
         "key" : "GE_BlessingsAndEnchants",
         "type" : "GuideEntry",
+        "icon" : "CardData__Amulet__CardImage",
         "name" : {
-          "zh" : "Blessings and Enchants",
+          "zh" : "\u8D50\u798F\u4E0E\u9644\u9B54",
           "en" : "Blessings and Enchants",
           "ja" : "Blessings and Enchants"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -156,6 +160,7 @@
       "TargetEntry" : {
         "key" : "GE_TrackingAid",
         "type" : "GuideEntry",
+        "icon" : "CardData__BeastTracksCardInvisible__CardImage",
         "name" : {
           "zh" : "Tracking Aid",
           "en" : "Tracking Aid",
@@ -168,11 +173,13 @@
       "TargetEntry" : {
         "key" : "GE_ChasingAid",
         "type" : "GuideEntry",
+        "icon" : "GameStat__ChasingAid__DefaultStatusIcon",
         "name" : {
-          "zh" : "Chasing Aid",
+          "zh" : "\u8FFD\u9010\u63F4\u52A9",
           "en" : "Chasing Aid",
           "ja" : "Chasing Aid"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -180,11 +187,13 @@
       "TargetEntry" : {
         "key" : "GE_SummoningsAndCallings",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_SpiritShrine_Fire_RitualPyre__CardImage",
         "name" : {
-          "zh" : "Summonings and Callings",
+          "zh" : "\u53EC\u5524\u4E0E\u547C\u5524",
           "en" : "Summonings and Callings",
           "ja" : "Summonings and Callings"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -192,11 +201,13 @@
       "TargetEntry" : {
         "key" : "GE_WolfUrge",
         "type" : "GuideEntry",
+        "icon" : "NPCAgent__Agent_Wolf__AgentImage",
         "name" : {
-          "zh" : "Wolf Urge",
+          "zh" : "\u72FC\u4E4B\u672C\u80FD",
           "en" : "Wolf Urge",
           "ja" : "Wolf Urge"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -204,11 +215,13 @@
       "TargetEntry" : {
         "key" : "GE_WoundsAndFirstAid",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
         "name" : {
-          "zh" : "Wounds and First Aid",
+          "zh" : "\u4F24\u53E3\u4E0E\u6025\u6551",
           "en" : "Wounds and First Aid",
           "ja" : "Wounds and First Aid"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -216,18 +229,21 @@
       "TargetEntry" : {
         "key" : "GE_Bones",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bones__CardImage",
         "name" : {
-          "zh" : "Bones",
+          "zh" : "\u9AA8\u5934",
           "en" : "Bones",
           "ja" : "Bones"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_WolfSpirit",
+  "icon"                 : "NPCAgent__Agent_Wolf__AgentImage",
   "name"                 : {
-    "zh" : "Wolf Spirit",
+    "zh" : "\u72FC\u7CBE\u9B44",
     "en" : "Wolf Spirit",
     "ja" : "Wolf Spirit"
   }

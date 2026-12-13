@@ -91,7 +91,7 @@
         }
       },
       "Name"       : {
-        "zh" : "Fleshed Reindeer Calf Skin",
+        "zh" : "\u522E\u51C0\u7684\u9A6F\u9E7F\u5E7C\u5D3D\u76AE",
         "en" : "Fleshed Reindeer Calf Skin",
         "ja" : "Fleshed Reindeer Calf Skin"
       },
@@ -109,7 +109,7 @@
         }
       },
       "Name"       : {
-        "zh" : "Fleshed Ram Skin",
+        "zh" : "\u522E\u51C0\u7684\u516C\u7F8A\u76AE",
         "en" : "Fleshed Ram Skin",
         "ja" : "Fleshed Ram Skin"
       },
@@ -127,7 +127,7 @@
         }
       },
       "Name"       : {
-        "zh" : "Fleshed Goat Buck Skin",
+        "zh" : "\u522E\u51C0\u7684\u516C\u5C71\u7F8A\u76AE",
         "en" : "Fleshed Goat Buck Skin",
         "ja" : "Fleshed Goat Buck Skin"
       },
@@ -145,7 +145,7 @@
         }
       },
       "Name"       : {
-        "zh" : "Fleshed Ewe Skin",
+        "zh" : "\u522E\u51C0\u7684\u6BCD\u7F8A\u76AE",
         "en" : "Fleshed Ewe Skin",
         "ja" : "Fleshed Ewe Skin"
       },
@@ -163,7 +163,7 @@
         }
       },
       "Name"       : {
-        "zh" : "Fleshed Goat Doe Skin",
+        "zh" : "\u522E\u51C0\u7684\u6BCD\u5C71\u7F8A\u76AE",
         "en" : "Fleshed Goat Doe Skin",
         "ja" : "Fleshed Goat Doe Skin"
       },
@@ -1256,6 +1256,22 @@
           "ja" : "\u65B0\u3057\u3044\u6BDB\u76AE"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FurFresh",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__FurFresh__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u9C9C\u6BDB\u76AE",
+              "en" : "Fresh Fur",
+              "ja" : "\u65B0\u3057\u3044\u6BDB\u76AE"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u522E\u6BDB\u76AE",
         "en" : "Action: Flesh Fur",
@@ -1274,6 +1290,36 @@
           "ja" : "\u5265\u3044\u3060\u6BDB\u76AE"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "OLD_FurFleshed",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BearCoat__SpecialDurability1-OverrideIcon",
+            "name"     : {
+              "zh" : "\u522E\u51C0\u7684\u6BDB\u76AE",
+              "en" : "Fleshed Fur",
+              "ja" : "\u5265\u3044\u3060\u6BDB\u76AE"
+            }
+          },
+          "path"  : "OnStatsChangeActions[7]"
+        },
+        {
+          "owner" : {
+            "key" : "OLD_FurFleshed",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BearCoat__SpecialDurability1-OverrideIcon",
+            "name"     : {
+              "zh" : "\u522E\u51C0\u7684\u6BDB\u76AE",
+              "en" : "Fleshed Fur",
+              "ja" : "\u5265\u3044\u3060\u6BDB\u76AE"
+            }
+          },
+          "path"  : "OnStatsChangeActions[8]"
+        }
+      ],
       "description" : {
         "zh" : "\u72B6\u6001\u89E6\u53D1",
         "en" : "Stats Change",
@@ -1292,6 +1338,22 @@
           "ja" : "\u5265\u3044\u3060\u6BDB\u76AE"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "OLD_SkinFleshed",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u522E\u51C0\u7684\u76AE",
+              "en" : "Fleshed Skin",
+              "ja" : "\u5265\u3044\u3060\u6BDB\u76AE"
+            }
+          },
+          "path"  : "OnStatsChangeActions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u72B6\u6001\u89E6\u53D1",
         "en" : "Stats Change",
@@ -1310,6 +1372,22 @@
           "ja" : "\u65B0\u3057\u3044\u76AE"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SkinFresh",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_FreshSkin__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u65B0\u9C9C\u517D\u76AE",
+              "en" : "Fresh Skin",
+              "ja" : "\u65B0\u3057\u3044\u76AE"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u522E\u76AE",
         "en" : "Action: Flesh Skin",
@@ -1330,6 +1408,22 @@
           "ja" : "\u4E2D\u578B\u306E\u9769"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SkinFleshedMedium",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_FleshedSkinScraps__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u4E2D\u5757\u522E\u51C0\u7684\u76AE",
+              "en" : "Medium Fleshed Skin",
+              "ja" : "\u4E2D\u578B\u306E\u8089\u524A\u304E\u6E08\u307F\u76AE"
+            }
+          },
+          "path"  : "Progress.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u8FDB\u5EA6 \u8FBE\u5230\u6700\u5927",
         "en" : "Progress Full",

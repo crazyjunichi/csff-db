@@ -195,7 +195,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AGrows Flowers in Spring",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u6625\u5B63\u5F00\u82B1",
           "en" : "Passive Effect\uFF1AGrows Flowers in Spring",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AGrows Flowers in Spring"
         },
@@ -217,7 +217,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AFlowers go away in Summer",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u590F\u5B63\u82B1\u6735\u51CB\u8C22",
           "en" : "Passive Effect\uFF1AFlowers go away in Summer",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AFlowers go away in Summer"
         },
@@ -345,7 +345,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ASpring Growth",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u6625\u5B63\u751F\u957F",
           "en" : "Passive Effect\uFF1ASpring Growth",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ASpring Growth"
         },
@@ -367,7 +367,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AAutumn Wither",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u79CB\u5B63\u67AF\u840E",
           "en" : "Passive Effect\uFF1AAutumn Wither",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AAutumn Wither"
         },
@@ -411,7 +411,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1ARemove from river pass and rapids",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u4ECE\u6CB3\u6D41\u9698\u53E3\u4E0E\u6025\u6D41\u79FB\u9664",
           "en" : "Passive Effect\uFF1ARemove from river pass and rapids",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1ARemove from river pass and rapids"
         },
@@ -1818,7 +1818,7 @@
       },
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Grows Flowers in Spring",
+        "zh" : "\u6625\u5B63\u5F00\u82B1",
         "en" : "Grows Flowers in Spring",
         "ja" : "Grows Flowers in Spring"
       }
@@ -1883,7 +1883,7 @@
       },
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Flowers go away in Summer",
+        "zh" : "\u590F\u5B63\u82B1\u6735\u51CB\u8C22",
         "en" : "Flowers go away in Summer",
         "ja" : "Flowers go away in Summer"
       }
@@ -1923,7 +1923,7 @@
       "LiquidRateModifier"   : 0.0,
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Spring Growth",
+        "zh" : "\u6625\u5B63\u751F\u957F",
         "en" : "Spring Growth",
         "ja" : "Spring Growth"
       }
@@ -1963,7 +1963,7 @@
       "LiquidRateModifier"   : 0.0,
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Autumn Wither",
+        "zh" : "\u79CB\u5B63\u67AF\u840E",
         "en" : "Autumn Wither",
         "ja" : "Autumn Wither"
       }
@@ -2036,7 +2036,7 @@
       "LiquidRateModifier"   : 0.0,
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Remove from river pass and rapids",
+        "zh" : "\u4ECE\u6CB3\u6D41\u9698\u53E3\u4E0E\u6025\u6D41\u79FB\u9664",
         "en" : "Remove from river pass and rapids",
         "ja" : "Remove from river pass and rapids"
       }
@@ -2100,6 +2100,22 @@
           "ja" : "\u5317\u306E\u6E56\u7554"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "River_ClearingPine_NorthernLakeBank",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Event_HuntsmanStart__CardImage",
+            "name"     : {
+              "zh" : "\u5317\u90E8\u6E56\u5CB8",
+              "en" : "Northern Lake Bank",
+              "ja" : "\u5317\u306E\u6E56\u7554"
+            }
+          },
+          "path"  : "OnStatsChangeActions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u72B6\u6001\u89E6\u53D1",
         "en" : "Stats Change",
@@ -2118,6 +2134,22 @@
           "ja" : "\u6E56\u5CF6"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "River_GrovePine_LakeIsland",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CharacterPerk__Pk_5_13_LakeStart__PerkIcon",
+            "name"     : {
+              "zh" : "\u6E56\u5FC3\u5C9B",
+              "en" : "Lake Island",
+              "ja" : "\u6E56\u5CF6"
+            }
+          },
+          "path"  : "OnStatsChangeActions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u72B6\u6001\u89E6\u53D1",
         "en" : "Stats Change",
@@ -2136,6 +2168,22 @@
           "ja" : "\u5357\u306E\u6E56\u5CB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "River_GrovePine_SouthernLakeBank",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Event_HuntsmanStart__CardImage",
+            "name"     : {
+              "zh" : "\u5357\u90E8\u6E56\u5CB8",
+              "en" : "Southern Lake Bank",
+              "ja" : "\u5357\u306E\u6E56\u5CB8"
+            }
+          },
+          "path"  : "OnStatsChangeActions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u72B6\u6001\u89E6\u53D1",
         "en" : "Stats Change",
@@ -2156,6 +2204,22 @@
           "ja" : "\u5317\u306E\u6E56\u7554"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "River_ClearingPine_NorthernLakeBank",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Event_HuntsmanStart__CardImage",
+            "name"     : {
+              "zh" : "\u5317\u90E8\u6E56\u5CB8",
+              "en" : "Northern Lake Bank",
+              "ja" : "\u5317\u306E\u6E56\u7554"
+            }
+          },
+          "path"  : "OnStatsChangeActions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u72B6\u6001\u89E6\u53D1",
         "en" : "Stats Change",
@@ -2174,6 +2238,22 @@
           "ja" : "\u6E56\u5CF6"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "River_GrovePine_LakeIsland",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CharacterPerk__Pk_5_13_LakeStart__PerkIcon",
+            "name"     : {
+              "zh" : "\u6E56\u5FC3\u5C9B",
+              "en" : "Lake Island",
+              "ja" : "\u6E56\u5CF6"
+            }
+          },
+          "path"  : "OnStatsChangeActions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u72B6\u6001\u89E6\u53D1",
         "en" : "Stats Change",
@@ -2192,6 +2272,22 @@
           "ja" : "\u5357\u306E\u6E56\u5CB8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "River_GrovePine_SouthernLakeBank",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Event_HuntsmanStart__CardImage",
+            "name"     : {
+              "zh" : "\u5357\u90E8\u6E56\u5CB8",
+              "en" : "Southern Lake Bank",
+              "ja" : "\u5357\u306E\u6E56\u5CB8"
+            }
+          },
+          "path"  : "OnStatsChangeActions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u72B6\u6001\u89E6\u53D1",
         "en" : "Stats Change",
@@ -2212,6 +2308,64 @@
           "ja" : "\u65B0\u9BAE\u306A\u30B9\u30A4\u30D0"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WoodSorrelPatch",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u91CE\u751F\u9162\u6D46\u8349",
+              "en" : "Wood Sorrel Patch",
+              "ja" : "\u30B9\u30A4\u30D0\u306E\u7FA4\u751F\u5730"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "WoodSorrelPatch",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u91CE\u751F\u9162\u6D46\u8349",
+              "en" : "Wood Sorrel Patch",
+              "ja" : "\u30B9\u30A4\u30D0\u306E\u7FA4\u751F\u5730"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "WoodSorrelPatch",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u91CE\u751F\u9162\u6D46\u8349",
+              "en" : "Wood Sorrel Patch",
+              "ja" : "\u30B9\u30A4\u30D0\u306E\u7FA4\u751F\u5730"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        },
+        {
+          "owner" : {
+            "key" : "WoodSorrelPatch",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_WoodSorrel__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u91CE\u751F\u9162\u6D46\u8349",
+              "en" : "Wood Sorrel Patch",
+              "ja" : "\u30B9\u30A4\u30D0\u306E\u7FA4\u751F\u5730"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6536\u83B7",
         "en" : "Action: Harvest",

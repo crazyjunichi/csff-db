@@ -15,7 +15,7 @@
       "type" : "CardTag",
       "count" : 1,
       "name"  : {
-        "zh" : "Ice Cave. Used for Agent Duties. Has to be on an Enviroment Card. ",
+        "zh" : "\u51B0\u5C01\u6D1E\u7A74",
         "en" : "Ice Cave. Used for Agent Duties. Has to be on an Enviroment Card. ",
         "ja" : "Ice Cave. Used for Agent Duties. Has to be on an Enviroment Card. "
       }
@@ -25,7 +25,7 @@
       "type" : "CardTag",
       "count" : 42,
       "name"  : {
-        "zh" : "Altitude2",
+        "zh" : "\u6D77\u62D42",
         "en" : "Altitude2",
         "ja" : "Altitude2"
       }
@@ -152,7 +152,8 @@
   "DeconstructDaytimeCost"        : 0,
   "DeconstructMiniTicks"          : 0,
   "RoadDirection"                 : 0,
-  "DefaultEnvCardDrops"           : [
+  "AlwaysDropUniqueDefaultEnvDrops" : true,
+  "DefaultEnvCardDrops"             : [
     {
       "DroppedCard" : {
         "key" : "SpiritShrine_Frost_FrostShrineIceCave",
@@ -283,13 +284,13 @@
       }
     }
   ],
-  "MainHandUse"                   : 0,
-  "OffHandUse"                    : 0,
-  "BothHandsUse"                  : 0,
-  "RequiredDistance"              : 0,
-  "RequiredWrestlingState"        : 0,
-  "RequiredAmbush"                : 0,
-  "RequiredSelfVulnerableState"   : 0,
+  "MainHandUse"                     : 0,
+  "OffHandUse"                      : 0,
+  "BothHandsUse"                    : 0,
+  "RequiredDistance"                : 0,
+  "RequiredWrestlingState"          : 0,
+  "RequiredAmbush"                  : 0,
+  "RequiredSelfVulnerableState"     : 0,
   "RequiredOpponentVulnerableState" : 0,
   "ActionRange"                     : 0,
   "AmmoUsageCost"                   : 0.0,
@@ -318,8 +319,24 @@
           "ja" : "Ice Cave"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Path_IceCaveFromIcewall",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Path_IceCaveFromIcewall__CardImage",
+            "name"     : {
+              "zh" : "\u51B0\u5C01\u6D1E\u7A74",
+              "en" : "Ice Cave",
+              "ja" : "Ice Cave"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AEnter the Cave",
+        "zh" : "\u52A8\u4F5C\uFF1A\u8FDB\u5165\u6D1E\u7A74",
         "en" : "Action: Enter the Cave",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AEnter the Cave"
       }

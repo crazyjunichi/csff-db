@@ -6,7 +6,7 @@
     "ja" : "Honey"
   },
   "CardDescription" : {
-    "zh" : "Sweet, nutritious food. Can be used as seasoning, fermented into mead with water, or applied to wounds as a disinfectant.",
+    "zh" : "\u9999\u751C\u800C\u6709\u8425\u517B\u7684\u98DF\u7269\u3002\u53EF\u7528\u4F5C\u8C03\u5473\u6599\uFF0C\u52A0\u6C34\u53D1\u9175\u6210\u8702\u871C\u9152\uFF0C\u6216\u6577\u4E8E\u4F24\u53E3\u6D88\u6BD2\u3002",
     "en" : "Sweet, nutritious food. Can be used as seasoning, fermented into mead with water, or applied to wounds as a disinfectant.",
     "ja" : "Sweet, nutritious food. Can be used as seasoning, fermented into mead with water, or applied to wounds as a disinfectant."
   },
@@ -754,8 +754,8 @@
           "TargetMode" : 0,
           "AdjacentDirections" : 0,
           "ValueModifier"      : {
-            "x" : 168.0,
-            "y" : 168.0
+            "x" : 84.0,
+            "y" : 84.0
           }
         },
         {
@@ -1049,6 +1049,21 @@
           "ja" : "Honey"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_Honey",
+            "type" : "CardData",
+            "CardType" : 7,
+            "name"     : {
+              "zh" : "\u8702\u871C",
+              "en" : "Honey",
+              "ja" : "Honey"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1067,8 +1082,24 @@
           "ja" : "Honeycomb"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BeeHoneycomb",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BeeHoneycomb__CardImage",
+            "name"     : {
+              "zh" : "\u8702\u5DE2",
+              "en" : "Honeycomb",
+              "ja" : "Honeycomb"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AExtract Honey",
+        "zh" : "\u52A8\u4F5C\uFF1A\u63D0\u53D6\u8702\u871C",
         "en" : "Action: Extract Honey",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExtract Honey"
       }
@@ -1085,8 +1116,24 @@
           "ja" : "Honey Water"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_HoneyWater",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u8702\u871C\u6C34",
+              "en" : "Honey Water",
+              "ja" : "Honey Water"
+            }
+          },
+          "path"  : "Progress.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Honey \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u8702\u871C \u8FBE\u5230\u6700\u5927",
         "en" : "Honey Full",
         "ja" : "Honey \u30D5\u30EB"
       }
@@ -1105,6 +1152,22 @@
           "ja" : "Honey Water"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_Honey",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u8702\u871C",
+              "en" : "Honey",
+              "ja" : "Honey"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6DF7\u5408",
         "en" : "Action: Mix",

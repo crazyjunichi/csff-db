@@ -19,12 +19,12 @@
     "FileName" : "GameStat__BloodLoss__DefaultStatusIcon"
   },
   "OverrideTitle"        : {
-    "zh" : "Blood Pressure",
+    "zh" : "\u8840\u538B",
     "en" : "Blood Pressure",
     "ja" : "Blood Pressure"
   },
   "OverrideDescription"  : {
-    "zh" : "A measure of the healthy amount of blood in the body. \n\nGets reduced by [bleeding](blood-loss). Stop the bleeding and [take care of wounds](wounds-and-first-aid) before the loss becomes life-threatening. \nIf there is no bleeding, it slowly recovers over time. \nComplete loss of blood pressure leads to instant death. ",
+    "zh" : "\u8861\u91CF\u4F53\u5185\u5065\u5EB7\u8840\u6DB2\u91CF\u7684\u6307\u6807\u3002\n\n\u4F1A\u56E0[\u51FA\u8840](blood-loss)\u800C\u964D\u4F4E\u3002\u5728\u5931\u8840\u5371\u53CA\u751F\u547D\u524D\uFF0C\u6B62\u4F4F\u51FA\u8840\u5E76[\u5904\u7406\u4F24\u53E3](wounds-and-first-aid)\u3002\n\u82E5\u65E0\u51FA\u8840\uFF0C\u5B83\u4F1A\u968F\u65F6\u95F4\u7F13\u6162\u6062\u590D\u3002\n\u8840\u538B\u5B8C\u5168\u4E27\u5931\u4F1A\u5BFC\u81F4\u7ACB\u5373\u6B7B\u4EA1\u3002",
     "en" : "A measure of the healthy amount of blood in the body. \n\nGets reduced by [bleeding](blood-loss). Stop the bleeding and [take care of wounds](wounds-and-first-aid) before the loss becomes life-threatening. \nIf there is no bleeding, it slowly recovers over time. \nComplete loss of blood pressure leads to instant death. ",
     "ja" : "A measure of the healthy amount of blood in the body. \n\nGets reduced by [bleeding](blood-loss). Stop the bleeding and [take care of wounds](wounds-and-first-aid) before the loss becomes life-threatening. \nIf there is no bleeding, it slowly recovers over time. \nComplete loss of blood pressure leads to instant death. "
   },
@@ -34,11 +34,13 @@
       "TargetEntry" : {
         "key" : "GE_BloodLoss",
         "type" : "GuideEntry",
+        "icon" : "GameStat__BloodLoss__DefaultStatusIcon",
         "name" : {
-          "zh" : "Blood Loss",
+          "zh" : "\u5931\u8840",
           "en" : "Blood Loss",
           "ja" : "Blood Loss"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -46,18 +48,21 @@
       "TargetEntry" : {
         "key" : "GE_WoundsAndFirstAid",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_WoundsAndFirstAid__OverrideIllustration",
         "name" : {
-          "zh" : "Wounds and First Aid",
+          "zh" : "\u4F24\u53E3\u4E0E\u6025\u6551",
           "en" : "Wounds and First Aid",
           "ja" : "Wounds and First Aid"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_BloodPressure",
+  "icon"                 : "GameStat__BloodLoss__DefaultStatusIcon",
   "name"                 : {
-    "zh" : "Blood Pressure",
+    "zh" : "\u8840\u538B",
     "en" : "Blood Pressure",
     "ja" : "Blood Pressure"
   }

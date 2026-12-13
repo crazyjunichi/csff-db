@@ -257,7 +257,7 @@
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
     "CardStatName" : {
-      "zh" : "Insulation",
+      "zh" : "\u4FDD\u6E29",
       "en" : "Insulation",
       "ja" : "Insulation"
     },
@@ -1170,6 +1170,22 @@
           "ja" : "Process Flax Fiber"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ProcessFlaxFiber",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ProcessFlaxFiber__CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u5DE5\u4E9A\u9EBB\u7EA4\u7EF4",
+              "en" : "Process Flax Fiber",
+              "ja" : "Process Flax Fiber"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1188,6 +1204,22 @@
           "ja" : "Process Nettle Fiber"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ProcessNettleFiber",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ProcessFlaxFiber__CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u5DE5\u8368\u9EBB\u7EA4\u7EF4",
+              "en" : "Process Nettle Fiber",
+              "ja" : "Process Nettle Fiber"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1206,6 +1238,22 @@
           "ja" : " \u4E7E\u71E5\u3057\u305F\u4E9C\u9EBB\u306E\u830E"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FlaxStemsDry",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__FlaxStems__CardImage",
+            "name"     : {
+              "zh" : "\u5E72\u4E9A\u9EBB\u830E",
+              "en" : "Dry Flax Stems",
+              "ja" : " \u4E7E\u71E5\u3057\u305F\u4E9C\u9EBB\u306E\u830E"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u63D0\u53D6\u7EA4\u7EF4",
         "en" : "Action: Extract Fibers",
@@ -1224,6 +1272,36 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "NettleStemsDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5E72\u8368\u9EBB\u830E",
+              "en" : "Dried Nettle Stems",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "NettleStemsDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5E72\u8368\u9EBB\u830E",
+              "en" : "Dried Nettle Stems",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
+            }
+          },
+          "path"  : "DismantleActions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u63D0\u53D6\u7EA4\u7EF4",
         "en" : "Action: Extract Fibers",
@@ -1242,6 +1320,36 @@
           "ja" : "\u65B0\u9BAE\u306A\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "NettleStemsFresh",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u65B0\u9C9C\u8368\u9EBB\u830E",
+              "en" : "Fresh Nettle Stems",
+              "ja" : "\u65B0\u9BAE\u306A\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "NettleStemsFresh",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u65B0\u9C9C\u8368\u9EBB\u830E",
+              "en" : "Fresh Nettle Stems",
+              "ja" : "\u65B0\u9BAE\u306A\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
+            }
+          },
+          "path"  : "DismantleActions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u63D0\u53D6\u7EA4\u7EF4",
         "en" : "Action: Extract Fibers",
@@ -1260,6 +1368,22 @@
           "ja" : "\u4F11\u7720\u3057\u3066\u308B\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "NettleStemsPlantedDormant",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u4F11\u7720\u4E2D\u7684\u8368\u9EBB\u830E",
+              "en" : "Dormant Nettle Stems ",
+              "ja" : "\u4F11\u7720\u3057\u3066\u308B\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u63D0\u53D6\u7EA4\u7EF4",
         "en" : "Action: Extract Fibers",
@@ -1278,6 +1402,22 @@
           "ja" : "\u690D\u3048\u305F\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "NettleStemsPlantedGrowing",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_NettlePatch__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u751F\u957F\u4E2D\u7684\u8368\u9EBB\u830E",
+              "en" : "Planted Nettle Stems ",
+              "ja" : "\u690D\u3048\u305F\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u63D0\u53D6\u7EA4\u7EF4",
         "en" : "Action: Extract Fibers",
@@ -1296,6 +1436,22 @@
           "ja" : "\u6A39\u76AE\u30B5\u30F3\u30C0\u30EB"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BarkSandals",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BarkSandals__CardImage",
+            "name"     : {
+              "zh" : "\u6811\u76AE\u51C9\u978B",
+              "en" : "Bark Sandals",
+              "ja" : "\u6A39\u76AE\u30B5\u30F3\u30C0\u30EB"
+            }
+          },
+          "path"  : "UsageDurability.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u8010\u4E45 \u964D\u4E3A\u96F6",
         "en" : "Usage Depleted",
@@ -1314,8 +1470,24 @@
           "ja" : "Clean Wool"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WoolClean",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Fibers__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u5E72\u51C0\u7F8A\u6BDB",
+              "en" : "Clean Wool",
+              "ja" : "Clean Wool"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AComb",
+        "zh" : "\u52A8\u4F5C\uFF1A\u68B3\u7406",
         "en" : "Action: Comb",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AComb"
       }
@@ -1334,6 +1506,22 @@
           "ja" : "\u7D10"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_Twine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_LeatherCordage__CardImage",
+            "name"     : {
+              "zh" : "\u7EC6\u7EBF",
+              "en" : "Twine",
+              "ja" : "\u7D10"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1352,6 +1540,22 @@
           "ja" : "Twine"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_TwineSpinningWheel",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_LeatherCordage__CardImage",
+            "name"     : {
+              "zh" : "\u7EC6\u7EBF",
+              "en" : "Twine",
+              "ja" : "Twine"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1370,6 +1574,22 @@
           "ja" : "\u6BDB\u7CF8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_Yarn",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "ContentPage____PageIllustration",
+            "name"     : {
+              "zh" : "\u7EBF\u56E2",
+              "en" : "Yarn",
+              "ja" : "\u6BDB\u7CF8"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1388,6 +1608,22 @@
           "ja" : "Yarn"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_YarnSpinningWheel",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "ContentPage____PageIllustration",
+            "name"     : {
+              "zh" : "\u7EBF\u56E2",
+              "en" : "Yarn",
+              "ja" : "Yarn"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1406,6 +1642,22 @@
           "ja" : "\u56F2\u3044"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MudHutConstructionLocationEnclosure",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Bp_Enclosure__CardImage",
+            "name"     : {
+              "zh" : "\u755C\u680F",
+              "en" : "Enclosure",
+              "ja" : "\u56F2\u3044"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6254\u8FDB\u53BB",
         "en" : "Action: Throw Inside",
@@ -1424,6 +1676,22 @@
           "ja" : "\u56F2\u3044"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MudHutConstructionStartingPointEnclosure",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Bp_Enclosure__CardImage",
+            "name"     : {
+              "zh" : "\u755C\u680F",
+              "en" : "Enclosure",
+              "ja" : "\u56F2\u3044"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6254\u8FDB\u53BB",
         "en" : "Action: Throw Inside",
@@ -1442,6 +1710,22 @@
           "ja" : "\u6CE5\u5C0F\u5C4B\u306E\u56F2\u3044"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MudHutEnclosure",
+            "type" : "CardData",
+            "CardType" : 8,
+            "icon"     : "CardData__Bp_Enclosure__CardImage",
+            "name"     : {
+              "zh" : "\u6CE5\u5C4B\u755C\u680F",
+              "en" : "Mud Hut Enclosure",
+              "ja" : "\u6CE5\u5C0F\u5C4B\u306E\u56F2\u3044"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6254\u8FDB\u53BB",
         "en" : "Action: Throw Inside",
@@ -1460,6 +1744,36 @@
           "ja" : "\u5857\u308A\u58C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_PlasteredWalls",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "GuideEntry__GE_PlasteredWalls__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u62B9\u7070\u5899",
+              "en" : "Plastered Walls",
+              "ja" : "\u5857\u308A\u58C1"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[1]"
+        },
+        {
+          "owner" : {
+            "key" : "Imp_PlasteredWalls",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "GuideEntry__GE_PlasteredWalls__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u62B9\u7070\u5899",
+              "en" : "Plastered Walls",
+              "ja" : "\u5857\u308A\u58C1"
+            }
+          },
+          "path"  : "BlueprintStages[1].RequiredElements[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1478,6 +1792,22 @@
           "ja" : "\u5806\u80A5\u7BB1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "CompostBin",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_CompostBin__CardImage",
+            "name"     : {
+              "zh" : "\u5806\u80A5\u7BB1",
+              "en" : "Compost Bin",
+              "ja" : "\u5806\u80A5\u7BB1"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6254\u8FDB\u53BB",
         "en" : "Action: Throw Inside",
@@ -1496,6 +1826,22 @@
           "ja" : "\u6B8B\u308A\u706B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Embers",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Embers__CardImage",
+            "name"     : {
+              "zh" : "\u706B\u70AD",
+              "en" : "Embers",
+              "ja" : "\u6B8B\u308A\u706B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1514,6 +1860,22 @@
           "ja" : "\u9244\u88FD\u30B9\u30C8\u30E9\u30A4\u30AB\u30FC"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "IronStrikerWithFlint",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__IronStrikerWithFlint__CardImage",
+            "name"     : {
+              "zh" : "\u706B\u9570",
+              "en" : "Iron Striker",
+              "ja" : "\u9244\u88FD\u30B9\u30C8\u30E9\u30A4\u30AB\u30FC"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1532,6 +1894,22 @@
           "ja" : "Iron Striker"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ToolOrWeapon_FireStrikerWithFlint_Metal",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__IronStrikerWithFlint__CardImage",
+            "name"     : {
+              "zh" : "\u706B\u9570",
+              "en" : "Iron Striker",
+              "ja" : "Iron Striker"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1550,6 +1928,22 @@
           "ja" : "\u7E4A\u7DAD"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Fibers",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_ProcessFlaxFiber__CardImage",
+            "name"     : {
+              "zh" : "\u7EA4\u7EF4",
+              "en" : "Fibers",
+              "ja" : "\u7E4A\u7DAD"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5236\u4F5C\u7EC6\u7EBF",
         "en" : "Action: Make Twine",
@@ -1568,6 +1962,22 @@
           "ja" : "Bloomery"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bloomery",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bloomery__CardImage",
+            "name"     : {
+              "zh" : "\u5757\u70BC\u7089",
+              "en" : "Bloomery",
+              "ja" : "Bloomery"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1586,6 +1996,22 @@
           "ja" : "\u30AD\u30E3\u30F3\u30D7\u30D5\u30A1\u30A4\u30E4\u30FC"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Campfire",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Campfire__CardImage",
+            "name"     : {
+              "zh" : "\u8425\u706B",
+              "en" : "Campfire",
+              "ja" : "\u30AD\u30E3\u30F3\u30D7\u30D5\u30A1\u30A4\u30E4\u30FC"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1604,6 +2030,22 @@
           "ja" : "Fire Pit"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FirePit",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Firepit___CardImage",
+            "name"     : {
+              "zh" : "\u706B\u5751",
+              "en" : "Fire Pit",
+              "ja" : "Fire Pit"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1622,6 +2064,22 @@
           "ja" : "\u6696\u7089"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Fireplace",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Fireplace__CardImage",
+            "name"     : {
+              "zh" : "\u58C1\u7089",
+              "en" : "Fireplace",
+              "ja" : "\u6696\u7089"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1640,6 +2098,22 @@
           "ja" : "Forge"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Forge",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Forge__CardImage",
+            "name"     : {
+              "zh" : "\u953B\u9020\u53F0",
+              "en" : "Forge",
+              "ja" : "Forge"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1658,6 +2132,22 @@
           "ja" : "\u6EB6\u9271\u7089"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Furnace",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Furnace__CardImage",
+            "name"     : {
+              "zh" : "\u7194\u7089",
+              "en" : "Furnace",
+              "ja" : "\u6EB6\u9271\u7089"
+            }
+          },
+          "path"  : "CardInteractions[6]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1675,6 +2165,21 @@
           "ja" : "\u7089\u8FBA"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Hearth",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "\u706B\u7089",
+              "en" : "Hearth",
+              "ja" : "\u7089\u8FBA"
+            }
+          },
+          "path"  : "CardInteractions[7]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1693,6 +2198,22 @@
           "ja" : "\u7AAF"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Kiln",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Kiln__CardImage",
+            "name"     : {
+              "zh" : "\u7A91\u7089",
+              "en" : "Kiln",
+              "ja" : "\u7AAF"
+            }
+          },
+          "path"  : "CardInteractions[5]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1711,6 +2232,22 @@
           "ja" : "\u30AA\u30FC\u30D6\u30F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Oven",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Kiln__CardImage",
+            "name"     : {
+              "zh" : "\u70E4\u7BB1",
+              "en" : "Oven",
+              "ja" : "\u30AA\u30FC\u30D6\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[6]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1729,6 +2266,22 @@
           "ja" : "\u30B5\u30A6\u30CA\u30B9\u30C8\u30FC\u30D6"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SaunaStove",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__SaunaStove__CardImage",
+            "name"     : {
+              "zh" : "\u6851\u62FF\u7089",
+              "en" : "Sauna Stove",
+              "ja" : "\u30B5\u30A6\u30CA\u30B9\u30C8\u30FC\u30D6"
+            }
+          },
+          "path"  : "CardInteractions[8]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1747,6 +2300,22 @@
           "ja" : "\u5100\u5F0F\u7528\u306E\u706B\u846C\u306E\u85AA"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpiritShrine_Fire_RitualPyre",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_SpiritShrine_Fire_RitualPyre__CardImage",
+            "name"     : {
+              "zh" : "\u4EEA\u5F0F\u67F4\u5806",
+              "en" : "Ritual Pyre",
+              "ja" : "\u5100\u5F0F\u7528\u306E\u706B\u846C\u306E\u85AA"
+            }
+          },
+          "path"  : "CardInteractions[5]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -1765,6 +2334,22 @@
           "ja" : "\u708E\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritFire",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__AcornFlatbread__SpecialDurability1-OverrideIcon",
+            "name"     : {
+              "zh" : "\u706B\u7CBE\u9B44",
+              "en" : "Fire Spirit",
+              "ja" : "\u708E\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u65E0\u706B\u800C\u71C3",
         "en" : "Action: Firestarting",
@@ -1782,6 +2367,21 @@
           "ja" : "Goat"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatEnclosureFemale",
+            "type" : "CardData",
+            "CardType" : 1,
+            "name"     : {
+              "zh" : "Goat",
+              "en" : "Goat",
+              "ja" : "Goat"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -1799,6 +2399,21 @@
           "ja" : "Juvenile Goat"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatEnclosureKid",
+            "type" : "CardData",
+            "CardType" : 1,
+            "name"     : {
+              "zh" : "Juvenile Goat",
+              "en" : "Juvenile Goat",
+              "ja" : "Juvenile Goat"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -1816,6 +2431,21 @@
           "ja" : "Lactating Goat"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatEnclosureLactating",
+            "type" : "CardData",
+            "CardType" : 1,
+            "name"     : {
+              "zh" : "Lactating Goat",
+              "en" : "Lactating Goat",
+              "ja" : "Lactating Goat"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -1833,6 +2463,21 @@
           "ja" : "Male Goat"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatEnclosureMale",
+            "type" : "CardData",
+            "CardType" : 1,
+            "name"     : {
+              "zh" : "Male Goat",
+              "en" : "Male Goat",
+              "ja" : "Male Goat"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -1850,6 +2495,21 @@
           "ja" : "Goat"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatTiedFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "\u88AB\u62F4\u4F4F\u7684\u6BCD\u5C71\u7F8A",
+              "en" : "Goat",
+              "ja" : "Goat"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -1867,6 +2527,21 @@
           "ja" : "Lactating Goat"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatTiedFemaleLactating",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "Lactating Goat",
+              "en" : "Lactating Goat",
+              "ja" : "Lactating Goat"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -1884,6 +2559,21 @@
           "ja" : "Juvenile Goat"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatTiedKid",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "Juvenile Goat",
+              "en" : "Juvenile Goat",
+              "ja" : "Juvenile Goat"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -1901,6 +2591,21 @@
           "ja" : "Male Goat"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatTiedMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "\u88AB\u62F4\u4F4F\u7684\u516C\u5C71\u7F8A",
+              "en" : "Male Goat",
+              "ja" : "Male Goat"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -1918,6 +2623,21 @@
           "ja" : "Bee Smoker"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BeeSmokerOff",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "Bee Smoker",
+              "en" : "Bee Smoker",
+              "ja" : "Bee Smoker"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFuel",
         "en" : "Action: Fuel",
@@ -1935,6 +2655,21 @@
           "ja" : "Alembic"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "AlembicOn",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "Alembic",
+              "en" : "Alembic",
+              "ja" : "Alembic"
+            }
+          },
+          "path"  : "CardInteractions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1ALight Tinder",
         "en" : "Action: Light Tinder",
@@ -1953,6 +2688,22 @@
           "ja" : "Goat Feeder"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatFeeder",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_GoatFeeder__CardImage",
+            "name"     : {
+              "zh" : "Goat Feeder",
+              "en" : "Goat Feeder",
+              "ja" : "Goat Feeder"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -1971,6 +2722,22 @@
           "ja" : "Goat Feeder"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GoatFeederEmpty",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__GoatFeederEmpty__CardImage",
+            "name"     : {
+              "zh" : "Goat Feeder",
+              "en" : "Goat Feeder",
+              "ja" : "Goat Feeder"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -1991,6 +2758,22 @@
           "ja" : "\u7D10"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_Twine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_LeatherCordage__CardImage",
+            "name"     : {
+              "zh" : "\u7EC6\u7EBF",
+              "en" : "Twine",
+              "ja" : "\u7D10"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -2009,6 +2792,22 @@
           "ja" : "Twine"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_TwineSpinningWheel",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_LeatherCordage__CardImage",
+            "name"     : {
+              "zh" : "\u7EC6\u7EBF",
+              "en" : "Twine",
+              "ja" : "Twine"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -2027,6 +2826,22 @@
           "ja" : "\u6BDB\u7CF8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_Yarn",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "ContentPage____PageIllustration",
+            "name"     : {
+              "zh" : "\u7EBF\u56E2",
+              "en" : "Yarn",
+              "ja" : "\u6BDB\u7CF8"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -2045,6 +2860,22 @@
           "ja" : "Yarn"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_YarnSpinningWheel",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "ContentPage____PageIllustration",
+            "name"     : {
+              "zh" : "\u7EBF\u56E2",
+              "en" : "Yarn",
+              "ja" : "Yarn"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -2063,6 +2894,36 @@
           "ja" : "\u5857\u308A\u58C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Imp_PlasteredWalls",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "GuideEntry__GE_PlasteredWalls__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u62B9\u7070\u5899",
+              "en" : "Plastered Walls",
+              "ja" : "\u5857\u308A\u58C1"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[1]"
+        },
+        {
+          "owner" : {
+            "key" : "Imp_PlasteredWalls",
+            "type" : "CardData",
+            "CardType" : 10,
+            "icon"     : "GuideEntry__GE_PlasteredWalls__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u62B9\u7070\u5899",
+              "en" : "Plastered Walls",
+              "ja" : "\u5857\u308A\u58C1"
+            }
+          },
+          "path"  : "BlueprintStages[1].RequiredElements[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -2235,6 +3096,216 @@
           }
         }
       ],
+      "ruleRefs"   : [
+        {
+          "owner" : {
+            "key" : "Embers",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Embers__CardImage",
+            "name"     : {
+              "zh" : "\u706B\u70AD",
+              "en" : "Embers",
+              "ja" : "\u6B8B\u308A\u706B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "IronStrikerWithFlint",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__IronStrikerWithFlint__CardImage",
+            "name"     : {
+              "zh" : "\u706B\u9570",
+              "en" : "Iron Striker",
+              "ja" : "\u9244\u88FD\u30B9\u30C8\u30E9\u30A4\u30AB\u30FC"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "Fibers",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_ProcessFlaxFiber__CardImage",
+            "name"     : {
+              "zh" : "\u7EA4\u7EF4",
+              "en" : "Fibers",
+              "ja" : "\u7E4A\u7DAD"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        },
+        {
+          "owner" : {
+            "key" : "Bloomery",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bloomery__CardImage",
+            "name"     : {
+              "zh" : "\u5757\u70BC\u7089",
+              "en" : "Bloomery",
+              "ja" : "Bloomery"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        },
+        {
+          "owner" : {
+            "key" : "Campfire",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Campfire__CardImage",
+            "name"     : {
+              "zh" : "\u8425\u706B",
+              "en" : "Campfire",
+              "ja" : "\u30AD\u30E3\u30F3\u30D7\u30D5\u30A1\u30A4\u30E4\u30FC"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        },
+        {
+          "owner" : {
+            "key" : "FirePit",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Firepit___CardImage",
+            "name"     : {
+              "zh" : "\u706B\u5751",
+              "en" : "Fire Pit",
+              "ja" : "Fire Pit"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        },
+        {
+          "owner" : {
+            "key" : "Fireplace",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Fireplace__CardImage",
+            "name"     : {
+              "zh" : "\u58C1\u7089",
+              "en" : "Fireplace",
+              "ja" : "\u6696\u7089"
+            }
+          },
+          "path"  : "CardInteractions[9]"
+        },
+        {
+          "owner" : {
+            "key" : "Forge",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Forge__CardImage",
+            "name"     : {
+              "zh" : "\u953B\u9020\u53F0",
+              "en" : "Forge",
+              "ja" : "Forge"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        },
+        {
+          "owner" : {
+            "key" : "Furnace",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Furnace__CardImage",
+            "name"     : {
+              "zh" : "\u7194\u7089",
+              "en" : "Furnace",
+              "ja" : "\u6EB6\u9271\u7089"
+            }
+          },
+          "path"  : "CardInteractions[6]"
+        },
+        {
+          "owner" : {
+            "key" : "Hearth",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "\u706B\u7089",
+              "en" : "Hearth",
+              "ja" : "\u7089\u8FBA"
+            }
+          },
+          "path"  : "CardInteractions[7]"
+        },
+        {
+          "owner" : {
+            "key" : "Kiln",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Kiln__CardImage",
+            "name"     : {
+              "zh" : "\u7A91\u7089",
+              "en" : "Kiln",
+              "ja" : "\u7AAF"
+            }
+          },
+          "path"  : "CardInteractions[5]"
+        },
+        {
+          "owner" : {
+            "key" : "Oven",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_Kiln__CardImage",
+            "name"     : {
+              "zh" : "\u70E4\u7BB1",
+              "en" : "Oven",
+              "ja" : "\u30AA\u30FC\u30D6\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[6]"
+        },
+        {
+          "owner" : {
+            "key" : "SaunaStove",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__SaunaStove__CardImage",
+            "name"     : {
+              "zh" : "\u6851\u62FF\u7089",
+              "en" : "Sauna Stove",
+              "ja" : "\u30B5\u30A6\u30CA\u30B9\u30C8\u30FC\u30D6"
+            }
+          },
+          "path"  : "CardInteractions[8]"
+        },
+        {
+          "owner" : {
+            "key" : "SpiritShrine_Fire_RitualPyre",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_SpiritShrine_Fire_RitualPyre__CardImage",
+            "name"     : {
+              "zh" : "\u4EEA\u5F0F\u67F4\u5806",
+              "en" : "Ritual Pyre",
+              "ja" : "\u5100\u5F0F\u7528\u306E\u706B\u846C\u306E\u85AA"
+            }
+          },
+          "path"  : "CardInteractions[5]"
+        },
+        {
+          "owner" : {
+            "key" : "AlembicOn",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "Alembic",
+              "en" : "Alembic",
+              "ja" : "Alembic"
+            }
+          },
+          "path"  : "CardInteractions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u70B9\u71C3\u706B\u7ED2",
         "en" : "Action: Light Tinder",
@@ -2253,6 +3324,22 @@
           "ja" : "\u706B\u304C\u3064\u3044\u3066\u308B\u706B\u3064\u304D"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Fibers",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_ProcessFlaxFiber__CardImage",
+            "name"     : {
+              "zh" : "\u7EA4\u7EF4",
+              "en" : "Fibers",
+              "ja" : "\u7E4A\u7DAD"
+            }
+          },
+          "path"  : "FuelCapacity.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u71C3\u6599 \u8FBE\u5230\u6700\u5927",
         "en" : "Fuel Full",
@@ -2282,6 +3369,22 @@
             "en" : "Hand Drill",
             "ja" : "\u706B\u304A\u3053\u3057\u5668"
           }
+        }
+      ],
+      "ruleRefs"   : [
+        {
+          "owner" : {
+            "key" : "Fibers",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_ProcessFlaxFiber__CardImage",
+            "name"     : {
+              "zh" : "\u7EA4\u7EF4",
+              "en" : "Fibers",
+              "ja" : "\u7E4A\u7DAD"
+            }
+          },
+          "path"  : "CardInteractions[0]"
         }
       ],
       "description" : {
@@ -2315,6 +3418,22 @@
           }
         }
       ],
+      "ruleRefs"   : [
+        {
+          "owner" : {
+            "key" : "Fibers",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_ProcessFlaxFiber__CardImage",
+            "name"     : {
+              "zh" : "\u7EA4\u7EF4",
+              "en" : "Fibers",
+              "ja" : "\u7E4A\u7DAD"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5236\u4F5C\u7EC6\u7EBF",
         "en" : "Action: Make Twine",
@@ -2344,6 +3463,22 @@
             "en" : "Fire Spirit",
             "ja" : "\u708E\u306E\u7CBE\u970A"
           }
+        }
+      ],
+      "ruleRefs"   : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritFire",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__AcornFlatbread__SpecialDurability1-OverrideIcon",
+            "name"     : {
+              "zh" : "\u706B\u7CBE\u9B44",
+              "en" : "Fire Spirit",
+              "ja" : "\u708E\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[2]"
         }
       ],
       "description" : {

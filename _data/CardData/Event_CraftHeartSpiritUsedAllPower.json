@@ -6,7 +6,7 @@
     "ja" : "Craft-Heart Spirit"
   },
   "CardDescription" : {
-    "zh" : "The Spirit used all its power and is now leaving you. ",
+    "zh" : "\u7CBE\u9B44\u7528\u5C3D\u4E86\u5B83\u7684\u529B\u91CF\uFF0C\u79BB\u5F00\u4F60\u4E86\u3002",
     "en" : "The Spirit used all its power and is now leaving you. ",
     "ja" : "The Spirit used all its power and is now leaving you. "
   },
@@ -195,8 +195,24 @@
           "ja" : "Craft-Heart Spirit"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Craftheart",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "NPCAgent__Agent_CraftHeart__AgentImage",
+            "name"     : {
+              "zh" : "\u5DE5\u5320\u4E4B\u5FC3\u7CBE\u9B44",
+              "en" : "Craft-Heart Spirit",
+              "ja" : "Craft-Heart Spirit"
+            }
+          },
+          "path"  : "FuelCapacity.OnZero"
+        }
+      ],
       "description" : {
-        "zh" : "Duration \u964D\u4E3A\u96F6",
+        "zh" : "\u8017\u65F6 \u964D\u4E3A\u96F6",
         "en" : "Duration Depleted",
         "ja" : "Duration \u30BC\u30ED"
       }
@@ -213,6 +229,22 @@
           "ja" : "Craft-Heart Spirit"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Craftheart",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "NPCAgent__Agent_CraftHeart__AgentImage",
+            "name"     : {
+              "zh" : "\u5DE5\u5320\u4E4B\u5FC3\u7CBE\u9B44",
+              "en" : "Craft-Heart Spirit",
+              "ja" : "Craft-Heart Spirit"
+            }
+          },
+          "path"  : "Progress.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "NoMoreLiquid \u964D\u4E3A\u96F6",
         "en" : "NoMoreLiquid Depleted",

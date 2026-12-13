@@ -115,12 +115,12 @@
     "FileName" : "CardData__Bp_BlackstoneMine__CardImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Flint Mine",
+    "zh" : "\u71E7\u77F3\u77FF\u4E95",
     "en" : "Flint Mine",
     "ja" : "Flint Mine"
   },
   "OverrideDescription"  : {
-    "zh" : "Underground shaft supported by [tree logs](tree-log) and [rope](rope). \nRequires a flint-rich location and a [mining tool](mining-tool) to be dug and leaves behind [rubble](rubble) that has to be cleared to build more shafts or mine the ore. \n\nContains mineable [flint veins](flint-vein). \nDeep mines hold a limited amount of [oxygen](oxygen). Take breaks between work or build [ventilation shafts](ventilation-shaft) and [air ducts](ventilation-ducts) to help oxygen recover faster. \n",
+    "zh" : "\u7531[\u539F\u6728](tree-log)\u548C[\u7EF3\u5B50](rope)\u652F\u6491\u7684\u5730\u4E0B\u77FF\u4E95\u3002\n\u9700\u8981\u71E7\u77F3\u8D44\u6E90\u4E30\u5BCC\u7684\u5730\u70B9\uFF0C\u5E76\u7528[\u91C7\u77FF\u5DE5\u5177](mining-tool)\u6316\u6398\uFF0C\u4F1A\u7559\u4E0B[\u788E\u77F3](rubble)\uFF0C\u987B\u6E05\u7406\u540E\u624D\u80FD\u4FEE\u5EFA\u66F4\u591A\u77FF\u4E95\u6216\u5F00\u91C7\u77FF\u77F3\u3002\n\n\u5185\u542B\u53EF\u5F00\u91C7\u7684[\u71E7\u77F3\u77FF\u8109](flint-vein)\u3002\n\u6DF1\u5C42\u77FF\u4E95\u7684[\u6C27\u6C14](oxygen)\u6709\u9650\u3002\u5DE5\u4F5C\u4E2D\u9014\u4F11\u606F\uFF0C\u6216\u4FEE\u5EFA[\u901A\u98CE\u4E95](ventilation-shaft)\u548C[\u901A\u98CE\u7BA1\u9053](ventilation-ducts)\u4EE5\u52A0\u5FEB\u6C27\u6C14\u6062\u590D\u3002\n",
     "en" : "Underground shaft supported by [tree logs](tree-log) and [rope](rope). \nRequires a flint-rich location and a [mining tool](mining-tool) to be dug and leaves behind [rubble](rubble) that has to be cleared to build more shafts or mine the ore. \n\nContains mineable [flint veins](flint-vein). \nDeep mines hold a limited amount of [oxygen](oxygen). Take breaks between work or build [ventilation shafts](ventilation-shaft) and [air ducts](ventilation-ducts) to help oxygen recover faster. \n",
     "ja" : "Underground shaft supported by [tree logs](tree-log) and [rope](rope). \nRequires a flint-rich location and a [mining tool](mining-tool) to be dug and leaves behind [rubble](rubble) that has to be cleared to build more shafts or mine the ore. \n\nContains mineable [flint veins](flint-vein). \nDeep mines hold a limited amount of [oxygen](oxygen). Take breaks between work or build [ventilation shafts](ventilation-shaft) and [air ducts](ventilation-ducts) to help oxygen recover faster. \n"
   },
@@ -128,6 +128,7 @@
     {
       "key" : "GE_ExplorationNavigationAndTransport",
       "type" : "GuideEntry",
+      "icon" : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
       "name" : {
         "zh" : "Exploration, Navigation and Transport",
         "en" : "Exploration, Navigation and Transport",
@@ -141,6 +142,7 @@
       "TargetEntry" : {
         "key" : "GE_TreeLog",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
         "name" : {
           "zh" : "Tree Log",
           "en" : "Tree Log",
@@ -153,11 +155,13 @@
       "TargetEntry" : {
         "key" : "GE_Rope",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_Rope__CardImage",
         "name" : {
-          "zh" : "Rope",
+          "zh" : "\u7EF3\u5B50",
           "en" : "Rope",
           "ja" : "Rope"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -165,11 +169,13 @@
       "TargetEntry" : {
         "key" : "GE_MiningTool",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ToolOrWeapon_Pickaxe_Metal__CardImage",
         "name" : {
-          "zh" : "Mining Tool",
+          "zh" : "\u91C7\u77FF\u5DE5\u5177",
           "en" : "Mining Tool",
           "ja" : "Mining Tool"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -177,6 +183,7 @@
       "TargetEntry" : {
         "key" : "GE_Rubble",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_HeavyStoneAndQuicklime__OverrideIllustration",
         "name" : {
           "zh" : "Rubble",
           "en" : "Rubble",
@@ -189,11 +196,13 @@
       "TargetEntry" : {
         "key" : "GE_FlintVein",
         "type" : "GuideEntry",
+        "icon" : "CardData__FlintVein__CardImage",
         "name" : {
-          "zh" : "Flint Vein",
+          "zh" : "\u71E7\u77F3\u77FF\u8109",
           "en" : "Flint Vein",
           "ja" : "Flint Vein"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -201,6 +210,7 @@
       "TargetEntry" : {
         "key" : "GE_Oxygen",
         "type" : "GuideEntry",
+        "icon" : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-SpecialDurability2-OverrideIcon",
         "name" : {
           "zh" : "Oxygen",
           "en" : "Oxygen",
@@ -213,11 +223,13 @@
       "TargetEntry" : {
         "key" : "GE_VentilationShaft",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_VentilationShaft__OverrideIllustration",
         "name" : {
-          "zh" : "Ventilation Shaft",
+          "zh" : "\u901A\u98CE\u7AD6\u4E95",
           "en" : "Ventilation Shaft",
           "ja" : "Ventilation Shaft"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -225,18 +237,21 @@
       "TargetEntry" : {
         "key" : "GE_VentilationDucts",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_VentilationDucts__OverrideIllustration",
         "name" : {
-          "zh" : "Ventilation Ducts",
+          "zh" : "\u901A\u98CE\u7BA1\u9053",
           "en" : "Ventilation Ducts",
           "ja" : "Ventilation Ducts"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_FlintMine",
+  "icon"                 : "CardData__Bp_BlackstoneMine__CardImage",
   "name"                 : {
-    "zh" : "Flint Mine",
+    "zh" : "\u71E7\u77F3\u77FF\u4E95",
     "en" : "Flint Mine",
     "ja" : "Flint Mine"
   }

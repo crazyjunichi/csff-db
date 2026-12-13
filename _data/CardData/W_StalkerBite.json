@@ -6,7 +6,7 @@
     "ja" : "Stalker Bite"
   },
   "CardDescription" : {
-    "zh" : "Causes pain and paranoia. \n\nKeep it clean and dress it to avoid infection.",
+    "zh" : "\u4F1A\u5F15\u8D77\u75BC\u75DB\u548C\u504F\u6267\u3002\n\n\u4FDD\u6301\u6E05\u6D01\u5E76\u5305\u624E\uFF0C\u4EE5\u514D\u611F\u67D3\u3002",
     "en" : "Causes pain and paranoia. \n\nKeep it clean and dress it to avoid infection.",
     "ja" : "Causes pain and paranoia. \n\nKeep it clean and dress it to avoid infection."
   },
@@ -104,7 +104,7 @@
         "ja" : "Bite Wound"
       },
       "ActionDescription" : {
-        "zh" : "Wound healed!",
+        "zh" : "\u6495\u88C2\u4F24\u5DF2\u6CBB\u6108\uFF01",
         "en" : "Wound healed!",
         "ja" : "Wound healed!"
       },
@@ -309,7 +309,7 @@
   },
   "FuelCapacity"                : {
     "CardStatName" : {
-      "zh" : "Pain",
+      "zh" : "\u75BC\u75DB",
       "en" : "Pain",
       "ja" : "Pain"
     },
@@ -465,7 +465,7 @@
   },
   "Progress"                    : {
     "CardStatName" : {
-      "zh" : "Bleeding",
+      "zh" : "\u6B63\u5728\u6D41\u8840",
       "en" : "Bleeding",
       "ja" : "Bleeding"
     },
@@ -536,7 +536,7 @@
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
     "CardStatName" : {
-      "zh" : "Healing Factor",
+      "zh" : "\u6CBB\u6108\u7CFB\u6570",
       "en" : "Healing Factor",
       "ja" : "Healing Factor"
     },
@@ -745,7 +745,7 @@
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1ABestial Resilience",
+          "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
           "en" : "Action: Bestial Resilience",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABestial Resilience"
         },
@@ -936,7 +936,7 @@
   },
   "SpecialDurability2"          : {
     "CardStatName" : {
-      "zh" : "Disinfectant Factor",
+      "zh" : "\u6D88\u6BD2\u7CFB\u6570",
       "en" : "Disinfectant Factor",
       "ja" : "Disinfectant Factor"
     },
@@ -1167,7 +1167,7 @@
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1ABestial Resilience",
+          "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
           "en" : "Action: Bestial Resilience",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABestial Resilience"
         },
@@ -1358,7 +1358,7 @@
   },
   "SpecialDurability3"          : {
     "CardStatName" : {
-      "zh" : "Analgesic Factor",
+      "zh" : "\u9547\u75DB\u7CFB\u6570",
       "en" : "Analgesic Factor",
       "ja" : "Analgesic Factor"
     },
@@ -1604,7 +1604,7 @@
   },
   "SpecialDurability4"          : {
     "CardStatName" : {
-      "zh" : "Coagulant Factor",
+      "zh" : "\u51DD\u8840\u7CFB\u6570",
       "en" : "Coagulant Factor",
       "ja" : "Coagulant Factor"
     },
@@ -2512,7 +2512,7 @@
       "LiquidRateModifier"           : 0.0,
       "WeightCapacityModifier"       : 0.0,
       "_EffectNameI18n"              : {
-        "zh" : "Skin Integrity, Appetite, Weight, Paranoia",
+        "zh" : "\u76AE\u80A4\u5B8C\u6574\u3001\u98DF\u6B32\u3001\u4F53\u91CD\u3001\u504F\u6267",
         "en" : "Skin Integrity, Appetite, Weight, Paranoia",
         "ja" : "Skin Integrity, Appetite, Weight, Paranoia"
       }
@@ -3123,7 +3123,7 @@
   },
   "SpillsInventoryOnDestroy"      : true,
   "InventorySlotsText"            : {
-    "zh" : "PLACE DRESSING HERE",
+    "zh" : "\u5728\u6B64\u653E\u7F6E\u6577\u6599 / \u7EF7\u5E26",
     "en" : "PLACE DRESSING HERE",
     "ja" : "PLACE DRESSING HERE"
   },
@@ -3135,7 +3135,7 @@
         "ja" : "Dressing"
       },
       "CustomCookingText" : {
-        "zh" : "Protecting Wound",
+        "zh" : "\u6B63\u5728\u4FDD\u62A4\u4F24\u53E3",
         "en" : "Protecting Wound",
         "ja" : "Protecting Wound"
       },
@@ -3212,6 +3212,22 @@
           "ja" : "\u56DE\u5FA9\u30DA\u30FC\u30B9\u30C8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "HealingOintment",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_HealingOintment__CardImage",
+            "name"     : {
+              "zh" : "\u6CBB\u7597\u836F\u818F",
+              "en" : "Healing Ointment",
+              "ja" : "\u56DE\u5FA9\u30DA\u30FC\u30B9\u30C8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7ED9\u4F24\u53E3\u4E0A\u836F",
         "en" : "Action: Apply to Wound",
@@ -3230,6 +3246,22 @@
           "ja" : "\u56DE\u5FA9\u30D0\u30FC\u30E0"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "HealingSalve",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_HealingSalve__CardImage",
+            "name"     : {
+              "zh" : "\u6CBB\u6108\u818F",
+              "en" : "Healing Salve",
+              "ja" : "\u56DE\u5FA9\u30D0\u30FC\u30E0"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7ED9\u4F24\u53E3\u4E0A\u836F",
         "en" : "Action: Apply to Wound",
@@ -3248,6 +3280,22 @@
           "ja" : "\u677E\u8102\u30D0\u30FC\u30E0"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PineSalve",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_HealingSalve__CardImage",
+            "name"     : {
+              "zh" : "\u677E\u8102\u818F",
+              "en" : "Pine Salve",
+              "ja" : "\u677E\u8102\u30D0\u30FC\u30E0"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7ED9\u4F24\u53E3\u4E0A\u836F",
         "en" : "Action: Apply to Wound",
@@ -3266,6 +3314,22 @@
           "ja" : "\u77F3\u9E78"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Soap",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__AcornDoughRaw__CardImage",
+            "name"     : {
+              "zh" : "\u80A5\u7682",
+              "en" : "Soap",
+              "ja" : "\u77F3\u9E78"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6D88\u6BD2",
         "en" : "Action: Disinfect",
@@ -3284,6 +3348,22 @@
           "ja" : "\u93AE\u75DB\u5264"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SoothingOintment",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_SoothingOintment__CardImage",
+            "name"     : {
+              "zh" : "\u6B62\u75DB\u818F",
+              "en" : "Soothing Ointment",
+              "ja" : "\u93AE\u75DB\u5264"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7ED9\u4F24\u53E3\u4E0A\u836F",
         "en" : "Action: Apply to Wound",
@@ -3302,6 +3382,22 @@
           "ja" : "\u93AE\u75DB\u30D0\u30FC\u30E0"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SoothingSalve",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_BugRepellentSalve__CardImage",
+            "name"     : {
+              "zh" : "\u8212\u7F13\u818F",
+              "en" : "Soothing Salve",
+              "ja" : "\u93AE\u75DB\u30D0\u30FC\u30E0"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7ED9\u4F24\u53E3\u4E0A\u836F",
         "en" : "Action: Apply to Wound",
@@ -3320,6 +3416,22 @@
           "ja" : "Honey"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_Honey",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u8702\u871C",
+              "en" : "Honey",
+              "ja" : "Honey"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7ED9\u4F24\u53E3\u4E0A\u836F",
         "en" : "Action: Apply to Wound",
@@ -3338,6 +3450,22 @@
           "ja" : "\u30A2\u30CA\u30B0\u30DE\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritBadger",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_Badger1__AgentImage",
+            "name"     : {
+              "zh" : "\u737E\u7CBE\u9B44",
+              "en" : "Badger Spirit",
+              "ja" : "\u30A2\u30CA\u30B0\u30DE\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
         "en" : "Action: Bestial Resilience",
@@ -3356,6 +3484,22 @@
           "ja" : "\u718A\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritBear",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_Bear__AgentImage",
+            "name"     : {
+              "zh" : "\u718A\u7CBE\u9B44",
+              "en" : "Bear Spirit",
+              "ja" : "\u718A\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
         "en" : "Action: Bestial Resilience",
@@ -3374,6 +3518,22 @@
           "ja" : "Beaver Spirit"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritBeaver",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_Beaver__AgentImage",
+            "name"     : {
+              "zh" : "\u6CB3\u72F8\u7CBE\u9B44",
+              "en" : "Beaver Spirit",
+              "ja" : "Beaver Spirit"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
         "en" : "Action: Bestial Resilience",
@@ -3392,6 +3552,22 @@
           "ja" : "\u30A4\u30CE\u30B7\u30B7\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritBoar",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_Boar1__AgentImage",
+            "name"     : {
+              "zh" : "\u91CE\u732A\u7CBE\u9B44",
+              "en" : "Boar Spirit",
+              "ja" : "\u30A4\u30CE\u30B7\u30B7\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
         "en" : "Action: Bestial Resilience",
@@ -3410,8 +3586,24 @@
           "ja" : "Craft-Heart Spirit"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritCraftHeart",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_CraftHeart__AgentImage",
+            "name"     : {
+              "zh" : "\u5DE5\u5320\u4E4B\u5FC3\u7CBE\u9B44",
+              "en" : "Craft-Heart Spirit",
+              "ja" : "Craft-Heart Spirit"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ABestial Resilience",
+        "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
         "en" : "Action: Bestial Resilience",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ABestial Resilience"
       }
@@ -3428,6 +3620,22 @@
           "ja" : "\u9E7F\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritDeer",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_Stag__AgentImage",
+            "name"     : {
+              "zh" : "\u9E7F\u7CBE\u9B44",
+              "en" : "Deer Spirit",
+              "ja" : "\u9E7F\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
         "en" : "Action: Bestial Resilience",
@@ -3446,6 +3654,22 @@
           "ja" : "\u708E\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritFire",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__AcornFlatbread__SpecialDurability1-OverrideIcon",
+            "name"     : {
+              "zh" : "\u706B\u7CBE\u9B44",
+              "en" : "Fire Spirit",
+              "ja" : "\u708E\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E29\u6696\u6CBB\u6108",
         "en" : "Action: Healing Warmth",
@@ -3464,6 +3688,22 @@
           "ja" : "\u30AD\u30C4\u30CD\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritFox",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_Fox1__AgentImage",
+            "name"     : {
+              "zh" : "\u72D0\u7CBE\u9B44",
+              "en" : "Fox Spirit",
+              "ja" : "\u30AD\u30C4\u30CD\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
         "en" : "Action: Bestial Resilience",
@@ -3482,6 +3722,22 @@
           "ja" : "Humming Widow"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritHummingWidow",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "GameStat__BloodLoss__DefaultStatusIcon",
+            "name"     : {
+              "zh" : "\u55E1\u9E23\u5BE1\u5987",
+              "en" : "Humming Widow",
+              "ja" : "Humming Widow"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6B62\u8840",
         "en" : "Action: Stop Bloodloss",
@@ -3500,6 +3756,22 @@
           "ja" : "\u6708\u89E6\u308C\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritMoontouched",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_Moontouched__AgentImage",
+            "name"     : {
+              "zh" : "\u6708\u517D\u7CBE\u9B44",
+              "en" : "Moontouched Spirit",
+              "ja" : "\u6708\u89E6\u308C\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
         "en" : "Action: Bestial Resilience",
@@ -3518,6 +3790,22 @@
           "ja" : "\u592A\u53E4\u30AA\u30AA\u30AB\u30DF\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritPrimevalWolf",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__Carcass_PrimevalCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u539F\u521D\u4E4B\u72FC\u7CBE\u9B44",
+              "en" : "Primeval Wolf Spirit",
+              "ja" : "\u592A\u53E4\u30AA\u30AA\u30AB\u30DF\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
         "en" : "Action: Bestial Resilience",
@@ -3536,6 +3824,22 @@
           "ja" : "\u6C34\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritWater",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "CardData__Bp_WaterBlessing__CardImage",
+            "name"     : {
+              "zh" : "\u6C34\u7CBE\u9B44",
+              "en" : "Water Spirit",
+              "ja" : "\u6C34\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6D93\u6D41\u629A\u6170",
         "en" : "Action: Soothing Flow",
@@ -3554,6 +3858,22 @@
           "ja" : "\u72FC\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpiritWolf",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_Wolf__AgentImage",
+            "name"     : {
+              "zh" : "\u72FC\u7CBE\u9B44",
+              "en" : "Wolf Spirit",
+              "ja" : "\u72FC\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u91CE\u517D\u822C\u575A\u97E7",
         "en" : "Action: Bestial Resilience",

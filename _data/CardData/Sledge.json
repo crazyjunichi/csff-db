@@ -633,7 +633,7 @@
       },
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Sledge Equiped Moderate Snow",
+        "zh" : "\u88C5\u5907\u96EA\u6A47\u00B7\u4E2D\u96EA",
         "en" : "Sledge Equiped Moderate Snow",
         "ja" : "Sledge Equiped Moderate Snow"
       }
@@ -718,7 +718,7 @@
       },
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Sledge Equiped Deep Snow",
+        "zh" : "\u88C5\u5907\u96EA\u6A47\u00B7\u6DF1\u96EA",
         "en" : "Sledge Equiped Deep Snow",
         "ja" : "Sledge Equiped Deep Snow"
       }
@@ -808,7 +808,7 @@
       },
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Movement Penalty if no snow",
+        "zh" : "\u65E0\u96EA\u65F6\u79FB\u52A8\u60E9\u7F5A",
         "en" : "Movement Penalty if no snow",
         "ja" : "Movement Penalty if no snow"
       }
@@ -894,7 +894,7 @@
       },
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Can't haul so much",
+        "zh" : "\u65E0\u6CD5\u642C\u8FD0\u8FC7\u591A",
         "en" : "Can't haul so much",
         "ja" : "Can't haul so much"
       }
@@ -1090,6 +1090,22 @@
           "ja" : "\u30BD\u30EA"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_Sledge",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_Sledge__CardImage",
+            "name"     : {
+              "zh" : "\u96EA\u6A47",
+              "en" : "Sledge",
+              "ja" : "\u30BD\u30EA"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1110,6 +1126,22 @@
           "ja" : "\u7D10"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Sledge",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Sledge__CardImage",
+            "name"     : {
+              "zh" : "\u96EA\u6A47",
+              "en" : "Sledge",
+              "ja" : "\u30BD\u30EA"
+            }
+          },
+          "path"  : "SpoilageTime.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u53D8\u8D28 \u964D\u4E3A\u96F6",
         "en" : "Spoilage Depleted",

@@ -766,7 +766,7 @@
       "Stat" : {
         "key" : "Skill_RockThrowing",
         "type" : "GameStat",
-        "icon" : "GuideEntry__GE_RockThrowing__OverrideIllustration",
+        "icon" : "GuideEntry__GE_BurntStone__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 150.0,
         "name" : {
@@ -808,6 +808,22 @@
           "ja" : "\u6C34\u306E\u7CBE\u970A\u53EC\u559A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_WaterSpiritCalling",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_WaterBlessing__CardImage",
+            "name"     : {
+              "zh" : "\u547C\u5524\u6C34\u7CBE\u9B44",
+              "en" : "Water Spirit Calling",
+              "ja" : "\u6C34\u306E\u7CBE\u970A\u53EC\u559A"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -826,6 +842,22 @@
           "ja" : "\u53EC\u559A\u306E\u5100\u5F0F"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Event_WaterSpiritSummoningGranted",
+            "type" : "CardData",
+            "CardType" : 3,
+            "icon"     : "CardData__Bp_WaterBlessing__CardImage",
+            "name"     : {
+              "zh" : "\u53EC\u5524\u4EEA\u5F0F",
+              "en" : "Summoning Ritual",
+              "ja" : "\u53EC\u559A\u306E\u5100\u5F0F"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7EE7\u7EED",
         "en" : "Action: Continue",
@@ -884,6 +916,22 @@
           "ja" : "\u6C34\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Water",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_WaterBlessing__CardImage",
+            "name"     : {
+              "zh" : "\u6C34\u7CBE\u9B44",
+              "en" : "Water Spirit",
+              "ja" : "\u6C34\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "SpoilageTime.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u5171\u9E23 \u964D\u4E3A\u96F6",
         "en" : "Attunement Depleted",
@@ -902,6 +950,22 @@
           "ja" : "\u4E0B\u7D1A\u306E\u6C34\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Water",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_WaterBlessing__CardImage",
+            "name"     : {
+              "zh" : "\u6C34\u7CBE\u9B44",
+              "en" : "Water Spirit",
+              "ja" : "\u6C34\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "FuelCapacity.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u8017\u65F6 \u964D\u4E3A\u96F6",
         "en" : "Duration Depleted",
@@ -920,6 +984,22 @@
           "ja" : "\u4E0B\u7D1A\u306E\u6C34\u306E\u7CBE\u970A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Water",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_WaterBlessing__CardImage",
+            "name"     : {
+              "zh" : "\u6C34\u7CBE\u9B44",
+              "en" : "Water Spirit",
+              "ja" : "\u6C34\u306E\u7CBE\u970A"
+            }
+          },
+          "path"  : "Progress.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "NoMoreLiquid \u964D\u4E3A\u96F6",
         "en" : "NoMoreLiquid Depleted",

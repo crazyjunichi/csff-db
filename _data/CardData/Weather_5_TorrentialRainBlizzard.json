@@ -28,7 +28,7 @@
         }
       ],
       "Name"           : {
-        "zh" : "Blizzard",
+        "zh" : "\u66B4\u98CE\u96EA",
         "en" : "Blizzard",
         "ja" : "Blizzard"
       }
@@ -636,6 +636,24 @@
       }
     }
   ],
+  "_useFor"                         : [
+    {
+      "source" : {
+        "key" : "Tgr_WinterStormWindMaker",
+        "type" : "SelfTriggeredAction",
+        "name" : {
+          "zh" : "Tgr_WinterStormWindMaker",
+          "en" : "Tgr_WinterStormWindMaker",
+          "ja" : "Tgr_WinterStormWindMaker"
+        }
+      },
+      "description" : {
+        "zh" : "Tgr_WinterStormWindMaker",
+        "en" : "Tgr_WinterStormWindMaker",
+        "ja" : "Tgr_WinterStormWindMaker"
+      }
+    }
+  ],
   "_transformTo"                    : [
     {
       "source" : {
@@ -649,6 +667,22 @@
           "ja" : "Heavy Rain"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Weather_5_TorrentialRainBlizzard",
+            "type" : "CardData",
+            "CardType" : 5,
+            "icon"     : "CardData__OLD_Weather_5_Blizzard__CardImage",
+            "name"     : {
+              "zh" : "\u503E\u76C6\u5927\u96E8",
+              "en" : "Torrential Rain",
+              "ja" : "Torrential Rain"
+            }
+          },
+          "path"  : "UsageDurability.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u8010\u4E45 \u964D\u4E3A\u96F6",
         "en" : "Usage Depleted",

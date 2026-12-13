@@ -382,7 +382,7 @@
             "type" : "CardTag",
             "count" : 39,
             "name"  : {
-              "zh" : "\u9524",
+              "zh" : "\u9524\u51FB\u5DE5\u5177",
               "en" : "Hammering Tool",
               "ja" : "\u30CF\u30F3\u30DE\u30FC"
             }
@@ -444,26 +444,6 @@
       ],
       "HideIfConditionsNotMet" : true,
       "StatModifications"      : [
-        {
-          "Stat" : {
-            "key" : "Skill_Herbalism",
-            "type" : "GameStat",
-            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
-            "min"  : 0.0,
-            "max"  : 150.0,
-            "name" : {
-              "zh" : "\u836F\u8349\u5B66",
-              "en" : "Herbalism",
-              "ja" : "\u85AC\u8349\u5B66"
-            }
-          },
-          "TargetMode" : 0,
-          "AdjacentDirections" : 0,
-          "ValueModifier"      : {
-            "x" : 1.0,
-            "y" : 1.0
-          }
-        },
         {
           "Stat" : {
             "key" : "HandDamage",
@@ -696,26 +676,6 @@
       "StatModifications"      : [
         {
           "Stat" : {
-            "key" : "Skill_Herbalism",
-            "type" : "GameStat",
-            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
-            "min"  : 0.0,
-            "max"  : 150.0,
-            "name" : {
-              "zh" : "\u836F\u8349\u5B66",
-              "en" : "Herbalism",
-              "ja" : "\u85AC\u8349\u5B66"
-            }
-          },
-          "TargetMode" : 0,
-          "AdjacentDirections" : 0,
-          "ValueModifier"      : {
-            "x" : 1.0,
-            "y" : 1.0
-          }
-        },
-        {
-          "Stat" : {
             "key" : "HandDamage",
             "type" : "GameStat",
             "icon" : "GameStat__CallousesHands__DefaultStatusIcon",
@@ -880,7 +840,7 @@
             "type" : "CardTag",
             "count" : 39,
             "name"  : {
-              "zh" : "\u9524",
+              "zh" : "\u9524\u51FB\u5DE5\u5177",
               "en" : "Hammering Tool",
               "ja" : "\u30CF\u30F3\u30DE\u30FC"
             }
@@ -927,26 +887,6 @@
         }
       ],
       "StatModifications"  : [
-        {
-          "Stat" : {
-            "key" : "Skill_Herbalism",
-            "type" : "GameStat",
-            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
-            "min"  : 0.0,
-            "max"  : 150.0,
-            "name" : {
-              "zh" : "\u836F\u8349\u5B66",
-              "en" : "Herbalism",
-              "ja" : "\u85AC\u8349\u5B66"
-            }
-          },
-          "TargetMode" : 0,
-          "AdjacentDirections" : 0,
-          "ValueModifier"      : {
-            "x" : 1.0,
-            "y" : 1.0
-          }
-        },
         {
           "Stat" : {
             "key" : "HandDamage",
@@ -1162,26 +1102,6 @@
         }
       ],
       "StatModifications"  : [
-        {
-          "Stat" : {
-            "key" : "Skill_Herbalism",
-            "type" : "GameStat",
-            "icon" : "CardData__BarrenBirch_GoatRavine__SpecialDurability2-OverrideIcon",
-            "min"  : 0.0,
-            "max"  : 150.0,
-            "name" : {
-              "zh" : "\u836F\u8349\u5B66",
-              "en" : "Herbalism",
-              "ja" : "\u85AC\u8349\u5B66"
-            }
-          },
-          "TargetMode" : 0,
-          "AdjacentDirections" : 0,
-          "ValueModifier"      : {
-            "x" : 1.0,
-            "y" : 1.0
-          }
-        },
         {
           "Stat" : {
             "key" : "HandDamage",
@@ -1390,6 +1310,22 @@
           "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Witchstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_Witchstone__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5DEB\u77F3",
+              "en" : "Witchstone",
+              "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
+            }
+          },
+          "path"  : "SpecialDurability2.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u54C1\u8D28 \u964D\u4E3A\u96F6",
         "en" : "Quality Depleted",
@@ -1410,6 +1346,64 @@
           "ja" : "\u6B7B\u3093\u3060\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3\u7C89\u672B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WitchstoneDead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DeadWitchstone__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u8870\u8D25\u5DEB\u77F3",
+              "en" : "Dead Witchstone",
+              "ja" : "\u6B7B\u3093\u3060\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "WitchstoneDead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DeadWitchstone__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u8870\u8D25\u5DEB\u77F3",
+              "en" : "Dead Witchstone",
+              "ja" : "\u6B7B\u3093\u3060\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        },
+        {
+          "owner" : {
+            "key" : "WitchstoneDead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DeadWitchstone__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u8870\u8D25\u5DEB\u77F3",
+              "en" : "Dead Witchstone",
+              "ja" : "\u6B7B\u3093\u3060\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        },
+        {
+          "owner" : {
+            "key" : "WitchstoneDead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DeadWitchstone__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u8870\u8D25\u5DEB\u77F3",
+              "en" : "Dead Witchstone",
+              "ja" : "\u6B7B\u3093\u3060\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",

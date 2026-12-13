@@ -583,7 +583,7 @@
         },
         "RequiredLiquidQuantity"  : 0.0,
         "FailMessage"             : {
-          "zh" : "\u8FD8\u4E0D\u997F",
+          "zh" : "\u8FD8\u4E0D\u997F\u3002",
           "en" : "Not hungry yet.",
           "ja" : "\u304A\u8179\u304C\u7A7A\u3044\u3066\u306A\u3044"
         }
@@ -1290,6 +1290,21 @@
           "ja" : "Dog Friend"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "DogFriend",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "Dog Friend",
+              "en" : "Dog Friend",
+              "ja" : "Dog Friend"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AFeed",
         "en" : "Action: Feed",
@@ -1310,6 +1325,22 @@
           "ja" : "\u6B7B\u3093\u3060\u30E4\u30DE\u30A6\u30BA\u30E9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeTiedMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_PartridgeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u516C\u7070\u5C71\u9E51",
+              "en" : "Male Partridge",
+              "ja" : "\u96C4\u306E\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "SpoilageTime.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u9965\u997F \u964D\u4E3A\u96F6",
         "en" : "Hunger Depleted",
@@ -1328,6 +1359,22 @@
           "ja" : "\u96C4\u30E4\u30DE\u30A6\u30BA\u30E9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeTiedMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_PartridgeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u516C\u7070\u5C71\u9E51",
+              "en" : "Male Partridge",
+              "ja" : "\u96C4\u306E\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u653E\u517B",
         "en" : "Action: Free",
@@ -1346,6 +1393,36 @@
           "ja" : "\u6B7B\u3093\u3060\u30E4\u30DE\u30A6\u30BA\u30E9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeTiedMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_PartridgeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u516C\u7070\u5C71\u9E51",
+              "en" : "Male Partridge",
+              "ja" : "\u96C4\u306E\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "DismantleActions[1]"
+        },
+        {
+          "owner" : {
+            "key" : "PartridgeTiedMale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_PartridgeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u516C\u7070\u5C71\u9E51",
+              "en" : "Male Partridge",
+              "ja" : "\u96C4\u306E\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5C60\u5BB0",
         "en" : "Action: Kill",

@@ -29,12 +29,12 @@
     "FileName" : "CardData__Bp_Levee__CardImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Levee",
+    "zh" : "\u5824\u575D",
     "en" : "Levee",
     "ja" : "Levee"
   },
   "OverrideDescription"  : {
-    "zh" : "Elevated dirt barrier built next to the [river](river).\r\nRequires a [strong digging tool](strong-digging-tool) to be built. \r\n\r\nProtects the area it is built in from flooding. \r\nSlowly collapses over time and needs to be maintained to keep working. \r\n",
+    "zh" : "\u5EFA\u5728[\u6CB3\u6D41](river)\u65C1\u7684\u9AD8\u51FA\u571F\u65B9\u5C4F\u969C\u3002\n\u9700\u8981[\u5F3A\u529B\u6316\u6398\u5DE5\u5177](strong-digging-tool)\u624D\u80FD\u5EFA\u9020\u3002 \n\n\u4FDD\u62A4\u5176\u6240\u5728\u533A\u57DF\u514D\u906D\u6D2A\u6C34\u4FB5\u88AD\u3002 \n\u4F1A\u968F\u7740\u65F6\u95F4\u7F13\u6162\u574D\u584C\uFF0C\u9700\u8981\u7EF4\u62A4\u624D\u80FD\u6301\u7EED\u53D1\u6325\u4F5C\u7528\u3002 \n",
     "en" : "Elevated dirt barrier built next to the [river](river).\r\nRequires a [strong digging tool](strong-digging-tool) to be built. \r\n\r\nProtects the area it is built in from flooding. \r\nSlowly collapses over time and needs to be maintained to keep working. \r\n",
     "ja" : "Elevated dirt barrier built next to the [river](river).\r\nRequires a [strong digging tool](strong-digging-tool) to be built. \r\n\r\nProtects the area it is built in from flooding. \r\nSlowly collapses over time and needs to be maintained to keep working. \r\n"
   },
@@ -42,6 +42,7 @@
     {
       "key" : "GE_WaterSupplyAndHydration",
       "type" : "GuideEntry",
+      "icon" : "GameStat__CalmingFlow__DefaultStatusIcon",
       "name" : {
         "zh" : "Water Supply and Hydration",
         "en" : "Water Supply and Hydration",
@@ -55,11 +56,13 @@
       "TargetEntry" : {
         "key" : "GE_River",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_River__OverrideIllustration",
         "name" : {
-          "zh" : "River",
+          "zh" : "\u6CB3\u6D41",
           "en" : "River",
           "ja" : "River"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -67,18 +70,21 @@
       "TargetEntry" : {
         "key" : "GE_StrongDiggingTool",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ToolOrWeapon_Shovel_Metal__CardImage",
         "name" : {
-          "zh" : "Strong Digging Tool",
+          "zh" : "\u9AD8\u6548\u7684\u6316\u6398\u5DE5\u5177",
           "en" : "Strong Digging Tool",
           "ja" : "Strong Digging Tool"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_Levee",
+  "icon"                 : "CardData__Bp_Levee__CardImage",
   "name"                 : {
-    "zh" : "Levee",
+    "zh" : "\u5824\u575D",
     "en" : "Levee",
     "ja" : "Levee"
   }

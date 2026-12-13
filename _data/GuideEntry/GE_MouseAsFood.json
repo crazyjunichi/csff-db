@@ -40,12 +40,12 @@
     "FileName" : "CardData__Bp_MouseEnchantment__CardImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Mouse as Food",
+    "zh" : "\u7528\u4F5C\u98DF\u7269\u7684\u8001\u9F20",
     "en" : "Mouse as Food",
     "ja" : "Mouse as Food"
   },
   "OverrideDescription"  : {
-    "zh" : "Captured by a [deadfall trap](deadfall-trap). Can be eaten directly or [cooked](cooking-methods-and-cookware) to make it safer for consumption. Raw mouse contains a spirit which can be released to increase [insight](insight). Higher levels of insight unlock [gear enchants](enchanting-objects-and-using-blessings) which increase [escape aid](escape-aid). \n\nEdible. [Spoilable](food-preservation-and-storage). ",
+    "zh" : "\u7531[\u843D\u77F3\u9677\u9631](deadfall-trap)\u6355\u83B7\u3002\u53EF\u76F4\u63A5\u98DF\u7528\uFF0C\u6216[\u70F9\u716E](cooking-methods-and-cookware)\u4EE5\u4F7F\u5176\u98DF\u7528\u66F4\u5B89\u5168\u3002\u751F\u8001\u9F20\u4F53\u5185\u542B\u6709\u7CBE\u9B42\uFF0C\u53EF\u5C06\u5176\u91CA\u653E\u4EE5\u63D0\u5347[\u7075\u89C6](insight)\u3002\u66F4\u9AD8\u7684\u7075\u89C6\u7B49\u7EA7\u53EF\u89E3\u9501[\u88C5\u5907\u9644\u9B54](enchanting-objects-and-using-blessings)\uFF0C\u4ECE\u800C\u63D0\u5347[\u9003\u751F\u8F85\u52A9](escape-aid)\u3002 \n\n\u53EF\u98DF\u7528\u3002[\u6613\u8150\u574F](food-preservation-and-storage)\u3002",
     "en" : "Captured by a [deadfall trap](deadfall-trap). Can be eaten directly or [cooked](cooking-methods-and-cookware) to make it safer for consumption. Raw mouse contains a spirit which can be released to increase [insight](insight). Higher levels of insight unlock [gear enchants](enchanting-objects-and-using-blessings) which increase [escape aid](escape-aid). \n\nEdible. [Spoilable](food-preservation-and-storage). ",
     "ja" : "Captured by a [deadfall trap](deadfall-trap). Can be eaten directly or [cooked](cooking-methods-and-cookware) to make it safer for consumption. Raw mouse contains a spirit which can be released to increase [insight](insight). Higher levels of insight unlock [gear enchants](enchanting-objects-and-using-blessings) which increase [escape aid](escape-aid). \n\nEdible. [Spoilable](food-preservation-and-storage). "
   },
@@ -53,6 +53,7 @@
     {
       "key" : "GE_ButcheringAndUsingACarcass",
       "type" : "GuideEntry",
+      "icon" : "CardData__Carcass_HareCarcass__CardImage",
       "name" : {
         "zh" : "Butchering and Using a Carcass",
         "en" : "Butchering and Using a Carcass",
@@ -66,11 +67,13 @@
       "TargetEntry" : {
         "key" : "GE_DeadfallTrap",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_DeadfallTrap__CardImage",
         "name" : {
-          "zh" : "Deadfall Trap",
+          "zh" : "\u843D\u77F3\u9677\u9631",
           "en" : "Deadfall Trap",
           "ja" : "Deadfall Trap"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -78,11 +81,13 @@
       "TargetEntry" : {
         "key" : "GE_CookingMethodsAndCookware",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_CookingPot__CardImage",
         "name" : {
-          "zh" : "Cooking Methods and Cookware",
+          "zh" : "\u70F9\u996A\u65B9\u5F0F\u4E0E\u53A8\u5177",
           "en" : "Cooking Methods and Cookware",
           "ja" : "Cooking Methods and Cookware"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -90,11 +95,13 @@
       "TargetEntry" : {
         "key" : "GE_Insight",
         "type" : "GuideEntry",
+        "icon" : "CardData__Carcass_BadgerCarcass__Progress-OverrideIcon",
         "name" : {
-          "zh" : "Insight",
+          "zh" : "\u7075\u89C6",
           "en" : "Insight",
           "ja" : "Insight"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -102,11 +109,13 @@
       "TargetEntry" : {
         "key" : "GE_BlessingsAndEnchants",
         "type" : "GuideEntry",
+        "icon" : "CardData__Amulet__CardImage",
         "name" : {
-          "zh" : "Blessings and Enchants",
+          "zh" : "\u8D50\u798F\u4E0E\u9644\u9B54",
           "en" : "Blessings and Enchants",
           "ja" : "Blessings and Enchants"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -114,11 +123,13 @@
       "TargetEntry" : {
         "key" : "GE_EscapeAid",
         "type" : "GuideEntry",
+        "icon" : "GameStat__ChasingAid__DefaultStatusIcon",
         "name" : {
-          "zh" : "Escape Aid",
+          "zh" : "\u9003\u8131\u63F4\u52A9",
           "en" : "Escape Aid",
           "ja" : "Escape Aid"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -126,18 +137,21 @@
       "TargetEntry" : {
         "key" : "GE_FoodPreservationAndStorage",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ClayStoragePot__CardImage",
         "name" : {
-          "zh" : "Food Preservation and Storage",
+          "zh" : "\u98DF\u7269\u4FDD\u5B58\u4E0E\u50A8\u5B58",
           "en" : "Food Preservation and Storage",
           "ja" : "Food Preservation and Storage"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_MouseAsFood",
+  "icon"                 : "CardData__Bp_MouseEnchantment__CardImage",
   "name"                 : {
-    "zh" : "Mouse as Food",
+    "zh" : "\u7528\u4F5C\u98DF\u7269\u7684\u8001\u9F20",
     "en" : "Mouse as Food",
     "ja" : "Mouse as Food"
   }

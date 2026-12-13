@@ -19,12 +19,12 @@
     "FileName" : "GameStat__BugAffinity__DefaultStatusIcon"
   },
   "OverrideTitle"        : {
-    "zh" : "Bug Population",
+    "zh" : "\u868A\u866B\u6570\u91CF",
     "en" : "Bug Population",
     "ja" : "Bug Population"
   },
   "OverrideDescription"  : {
-    "zh" : "A measure of how many bugs there are in the area. \n\nHigher bug populations increase the number of bugs, [mosquitoes](mosquitoes), and [bites](bug-bites) caused by them. ",
+    "zh" : "\u8861\u91CF\u533A\u57DF\u5185\u866B\u5B50\u6570\u91CF\u7684\u6307\u6807\u3002 \n\n\u866B\u7FA4\u6570\u91CF\u8D8A\u9AD8\uFF0C\u866B\u5B50\u3001[\u868A\u5B50](mosquitoes)\u4EE5\u53CA\u5B83\u4EEC\u9020\u6210\u7684[\u53EE\u54AC](bug-bites)\u5C31\u8D8A\u591A\u3002",
     "en" : "A measure of how many bugs there are in the area. \n\nHigher bug populations increase the number of bugs, [mosquitoes](mosquitoes), and [bites](bug-bites) caused by them. ",
     "ja" : "A measure of how many bugs there are in the area. \n\nHigher bug populations increase the number of bugs, [mosquitoes](mosquitoes), and [bites](bug-bites) caused by them. "
   },
@@ -32,6 +32,7 @@
     {
       "key" : "GE_HygieneIllnessAndParasites",
       "type" : "GuideEntry",
+      "icon" : "GameStat__Fever__DefaultStatusIcon",
       "name" : {
         "zh" : "Hygiene, Illness and Parasites",
         "en" : "Hygiene, Illness and Parasites",
@@ -45,6 +46,7 @@
       "TargetEntry" : {
         "key" : "GE_Mosquitoes",
         "type" : "GuideEntry",
+        "icon" : "GameStat__BugAffinity__DefaultStatusIcon",
         "name" : {
           "zh" : "Mosquitoes",
           "en" : "Mosquitoes",
@@ -57,18 +59,21 @@
       "TargetEntry" : {
         "key" : "GE_BugBites",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_BugBites__OverrideIllustration",
         "name" : {
-          "zh" : "Bug Bites",
+          "zh" : "\u868A\u866B\u53EE\u54AC",
           "en" : "Bug Bites",
           "ja" : "Bug Bites"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_BugPopulation",
+  "icon"                 : "GameStat__BugAffinity__DefaultStatusIcon",
   "name"                 : {
-    "zh" : "Bug Population",
+    "zh" : "\u868A\u866B\u6570\u91CF",
     "en" : "Bug Population",
     "ja" : "Bug Population"
   }

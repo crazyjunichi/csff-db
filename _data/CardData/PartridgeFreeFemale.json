@@ -7523,6 +7523,7 @@
     "NumberPrecision"       : 0,
     "OnZeroNotification"    : 0,
     "HasActionOnFull"       : true,
+    "RepeatActionOnFull"    : true,
     "OnFullNotification"    : 0,
     "OnFull"                : {
       "ActionName" : {
@@ -7532,7 +7533,15 @@
       },
       "DaytimeCost" : 0,
       "UseMiniTicks" : 0,
-      "ReceivingCardChanges" : {
+      "RequiredReceivingDurabilities" : {
+        "RequiredLiquidQuantity" : 0.0,
+        "RequiredSpecial2Percent" : {
+          "MaxValue" : 0.0,
+          "FloatValue" : 0.0,
+          "Active"     : true
+        }
+      },
+      "ReceivingCardChanges"          : {
         "ModType" : 1,
         "TransformToLiquidQuantity" : 0.0,
         "LiquidEffectScaling"       : 0,
@@ -7541,9 +7550,9 @@
           "y" : 1.0
         }
       },
-      "FadeToBlack"          : 0,
-      "RoomDirection"        : 0,
-      "ExitDirection"        : 0
+      "FadeToBlack"                   : 0,
+      "RoomDirection"                 : 0,
+      "ExitDirection"                 : 0
     },
     "FloatValue"            : 0.0,
     "Active"                : true,
@@ -7562,7 +7571,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AGrow Egg in Spring only if Happy",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u4EC5\u5728\u5E78\u798F\u65F6\u6625\u5B63\u4EA7\u86CB",
           "en" : "Passive Effect\uFF1AGrow Egg in Spring only if Happy",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AGrow Egg in Spring only if Happy"
         },
@@ -7855,7 +7864,7 @@
         },
         "RequiredLiquidQuantity"  : 0.0,
         "FailMessage"             : {
-          "zh" : "\u8FD8\u4E0D\u997F",
+          "zh" : "\u8FD8\u4E0D\u997F\u3002",
           "en" : "Not hungry yet.",
           "ja" : "\u304A\u8179\u304C\u7A7A\u3044\u3066\u306A\u3044"
         }
@@ -9032,7 +9041,7 @@
       "LiquidRateModifier"        : 0.0,
       "WeightCapacityModifier"    : 0.0,
       "_EffectNameI18n"           : {
-        "zh" : "Grow Egg in Spring only if Happy",
+        "zh" : "\u4EC5\u5728\u5E78\u798F\u65F6\u6625\u5B63\u4EA7\u86CB",
         "en" : "Grow Egg in Spring only if Happy",
         "ja" : "Grow Egg in Spring only if Happy"
       }
@@ -9221,6 +9230,22 @@
           "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u3072\u306A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeFreeChick",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__PartridgeChickDead__CardImage",
+            "name"     : {
+              "zh" : "\u7070\u5C71\u9E51\u4ED4",
+              "en" : "Partridge Chick",
+              "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9\u306E\u3072\u306A"
+            }
+          },
+          "path"  : "SpecialDurability1.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u6210\u957F\u5EA6 \u8FBE\u5230\u6700\u5927",
         "en" : "Growth Full",
@@ -9239,6 +9264,22 @@
           "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeTiedFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Carcass_PartridgeCarcass__CardImage",
+            "name"     : {
+              "zh" : "\u7070\u5C71\u9E51",
+              "en" : "Partridge",
+              "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u653E\u517B",
         "en" : "Action: Free",
@@ -9476,7 +9517,7 @@
         }
       },
       "description" : {
-        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AHatch patch fix for stuck eggs",
+        "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u5B75\u5316\u8865\u4E01\uFF08\u4FEE\u590D\u5361\u4F4F\u7684\u86CB\uFF09",
         "en" : "Passive Effect: Hatch patch fix for stuck eggs",
         "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AHatch patch fix for stuck eggs"
       }
@@ -9549,6 +9590,22 @@
           "ja" : "\u6B7B\u3093\u3060\u30E4\u30DE\u30A6\u30BA\u30E9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeFreeFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GameStat__BirdAffinity__DefaultStatusIcon",
+            "name"     : {
+              "zh" : "\u7070\u5C71\u9E51",
+              "en" : "Partridge",
+              "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "SpoilageTime.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u9971\u98DF\u5EA6 \u964D\u4E3A\u96F6",
         "en" : "Satiation Depleted",
@@ -9567,6 +9624,22 @@
           "ja" : "\u6B7B\u3093\u3060\u30E4\u30DE\u30A6\u30BA\u30E9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeFreeFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GameStat__BirdAffinity__DefaultStatusIcon",
+            "name"     : {
+              "zh" : "\u7070\u5C71\u9E51",
+              "en" : "Partridge",
+              "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "SpecialDurability3.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u5065\u5EB7\u5EA6 \u964D\u4E3A\u96F6",
         "en" : "Health Depleted",
@@ -9585,6 +9658,36 @@
           "ja" : "\u6B7B\u3093\u3060\u30E4\u30DE\u30A6\u30BA\u30E9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PartridgeFreeFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GameStat__BirdAffinity__DefaultStatusIcon",
+            "name"     : {
+              "zh" : "\u7070\u5C71\u9E51",
+              "en" : "Partridge",
+              "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "DismantleActions[1]"
+        },
+        {
+          "owner" : {
+            "key" : "PartridgeFreeFemale",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GameStat__BirdAffinity__DefaultStatusIcon",
+            "name"     : {
+              "zh" : "\u7070\u5C71\u9E51",
+              "en" : "Partridge",
+              "ja" : "\u30E4\u30DE\u30A6\u30BA\u30E9"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5C60\u5BB0",
         "en" : "Action: Kill",

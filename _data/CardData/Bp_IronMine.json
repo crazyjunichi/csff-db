@@ -150,7 +150,7 @@
     }
   ],
   "UnlockConditionsDesc"          : {
-    "zh" : "More Smithing Needed",
+    "zh" : "\u9700\u8981\u66F4\u9AD8\u7684\u91D1\u5DE5\u6280\u80FD",
     "en" : "More Smithing Needed",
     "ja" : "More Smithing Needed"
   },
@@ -358,11 +358,24 @@
         "type" : "CardTag",
         "count" : 2,
         "name"  : {
-          "zh" : "Iron Mine Location",
+          "zh" : "\u94C1\u77FF\u4F4D\u7F6E",
           "en" : "Iron Mine Location",
           "ja" : "Iron Mine Location"
         }
       }
+    },
+    {
+      "TriggerTag" : {
+        "key" : "tag_Mine",
+        "type" : "CardTag",
+        "count" : 21,
+        "name"  : {
+          "zh" : "Mine",
+          "en" : "Mine",
+          "ja" : "Mine"
+        }
+      },
+      "Inverted"   : true
     }
   ],
   "BlueprintStatConditions"       : [
@@ -1204,6 +1217,22 @@
           "ja" : "Iron Mine"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_IronMine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u94C1\u77FF",
+              "en" : "Iron Mine",
+              "ja" : "Iron Mine"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1222,6 +1251,22 @@
           "ja" : "Rubble"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_IronMine",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_BlackstoneMine__CardImage",
+            "name"     : {
+              "zh" : "\u94C1\u77FF",
+              "en" : "Iron Mine",
+              "ja" : "Iron Mine"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",

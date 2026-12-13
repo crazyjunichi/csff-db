@@ -29,12 +29,12 @@
     "FileName" : "CardData__Bp_WolfCoat__CardImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Wolf Coat",
+    "zh" : "\u72FC\u76AE\u5927\u8863",
     "en" : "Wolf Coat",
     "ja" : "Wolf Coat"
   },
   "OverrideDescription"  : {
-    "zh" : "Special coat containing a [wolf spirit](wolf-spirit) inside it. Sewn together from a wolf pelt and some [twine](twine-and-leather-cordage). \r\nRequires a [sewing needle](sewing-needle) and a wolf spirit to be made. \r\n\r\nIncreases [perceived temperature](perceived-temperature) and [wellbeing](wellbeing) when worn and offers protection in combat. \r\nIt also grants some wolf spirit bonuses but only while on high [altered mind state](altered-mind-state). \n",
+    "zh" : "\u5185\u542B[\u72FC\u7CBE\u9B44](wolf-spirit)\u7684\u7279\u6B8A\u5916\u5957\u3002\u7531\u72FC\u76AE\u548C\u4E00\u4E9B[\u7EC6\u7EBF](twine-and-leather-cordage)\u7F1D\u5236\u800C\u6210\u3002 \n\u9700\u8981[\u7F1D\u8863\u9488](sewing-needle)\u548C\u72FC\u7CBE\u9B44\u624D\u80FD\u5236\u4F5C\u3002 \n\n\u7A7F\u7740\u65F6\u53EF\u63D0\u9AD8[\u4F53\u611F\u6E29\u5EA6](perceived-temperature)\u548C[\u5E78\u798F\u5EA6](wellbeing)\uFF0C\u5E76\u5728\u6218\u6597\u4E2D\u63D0\u4F9B\u9632\u62A4\u3002 \n\u5B83\u8FD8\u4F1A\u63D0\u4F9B\u4E00\u4E9B\u72FC\u7CBE\u9B44\u52A0\u6210\uFF0C\u4F46\u4EC5\u5728\u8F83\u9AD8\u7684[\u7CBE\u795E\u5931\u5E38](altered-mind-state)\u72B6\u6001\u4E0B\u751F\u6548\u3002 \n",
     "en" : "Special coat containing a [wolf spirit](wolf-spirit) inside it. Sewn together from a wolf pelt and some [twine](twine-and-leather-cordage). \r\nRequires a [sewing needle](sewing-needle) and a wolf spirit to be made. \r\n\r\nIncreases [perceived temperature](perceived-temperature) and [wellbeing](wellbeing) when worn and offers protection in combat. \r\nIt also grants some wolf spirit bonuses but only while on high [altered mind state](altered-mind-state). \n",
     "ja" : "Special coat containing a [wolf spirit](wolf-spirit) inside it. Sewn together from a wolf pelt and some [twine](twine-and-leather-cordage). \r\nRequires a [sewing needle](sewing-needle) and a wolf spirit to be made. \r\n\r\nIncreases [perceived temperature](perceived-temperature) and [wellbeing](wellbeing) when worn and offers protection in combat. \r\nIt also grants some wolf spirit bonuses but only while on high [altered mind state](altered-mind-state). \n"
   },
@@ -44,11 +44,13 @@
       "TargetEntry" : {
         "key" : "GE_WolfSpirit",
         "type" : "GuideEntry",
+        "icon" : "NPCAgent__Agent_Wolf__AgentImage",
         "name" : {
-          "zh" : "Wolf Spirit",
+          "zh" : "\u72FC\u7CBE\u9B44",
           "en" : "Wolf Spirit",
           "ja" : "Wolf Spirit"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -56,11 +58,13 @@
       "TargetEntry" : {
         "key" : "GE_TwineAndLeatherCordage",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_LeatherCordage__CardImage",
         "name" : {
-          "zh" : "Twine and Leather Cordage",
+          "zh" : "\u7EC6\u7EBF\u4E0E\u76AE\u9769\u7EF3\u7D22",
           "en" : "Twine and Leather Cordage",
           "ja" : "Twine and Leather Cordage"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -68,11 +72,13 @@
       "TargetEntry" : {
         "key" : "GE_SewingNeedle",
         "type" : "GuideEntry",
+        "icon" : "CardData__BoneNeedle__CardImage",
         "name" : {
-          "zh" : "Sewing Needle",
+          "zh" : "\u7F1D\u7EAB\u9488",
           "en" : "Sewing Needle",
           "ja" : "Sewing Needle"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -80,6 +86,7 @@
       "TargetEntry" : {
         "key" : "GE_PerceivedTemperature",
         "type" : "GuideEntry",
+        "icon" : "CardData__AcornDoughRaw__FuelCapacity-OverrideIcon",
         "name" : {
           "zh" : "Perceived Temperature",
           "en" : "Perceived Temperature",
@@ -92,6 +99,7 @@
       "TargetEntry" : {
         "key" : "GE_Wellbeing",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
         "name" : {
           "zh" : "Wellbeing",
           "en" : "Wellbeing",
@@ -104,18 +112,21 @@
       "TargetEntry" : {
         "key" : "GE_AlteredMindState",
         "type" : "GuideEntry",
+        "icon" : "GameStat__AlteredMindstate__DefaultStatusIcon",
         "name" : {
-          "zh" : "Altered Mind State",
+          "zh" : "\u7CBE\u795E\u5931\u5E38",
           "en" : "Altered Mind State",
           "ja" : "Altered Mind State"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_WolfCoat",
+  "icon"                 : "CardData__Bp_WolfCoat__CardImage",
   "name"                 : {
-    "zh" : "Wolf Coat",
+    "zh" : "\u72FC\u76AE\u5927\u8863",
     "en" : "Wolf Coat",
     "ja" : "Wolf Coat"
   }

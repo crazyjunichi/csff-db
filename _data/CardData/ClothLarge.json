@@ -689,7 +689,7 @@
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
     "CardStatName" : {
-      "zh" : "Insulation",
+      "zh" : "\u4FDD\u6E29",
       "en" : "Insulation",
       "ja" : "Insulation"
     },
@@ -855,7 +855,7 @@
                 "Usage"    : 0,
                 "Fuel"     : 0,
                 "Progress" : 0,
-                "Special1" : 0,
+                "Special1" : 1,
                 "Special2" : 1,
                 "Special3" : 0,
                 "Special4" : 0,
@@ -1353,7 +1353,7 @@
       "LiquidRateModifier"           : 0.0,
       "WeightCapacityModifier"       : 0.0,
       "_EffectNameI18n"              : {
-        "zh" : "Wellbeing when equiped",
+        "zh" : "\u88C5\u5907\u65F6\u5E78\u798F",
         "en" : "Wellbeing when equiped",
         "ja" : "Wellbeing when equiped"
       }
@@ -1404,7 +1404,7 @@
       "LiquidRateModifier"           : 0.0,
       "WeightCapacityModifier"       : 0.0,
       "_EffectNameI18n"              : {
-        "zh" : "Temperature when equiped",
+        "zh" : "\u88C5\u5907\u65F6\u6E29\u5EA6",
         "en" : "Temperature when equiped",
         "ja" : "Temperature when equiped"
       }
@@ -1459,6 +1459,22 @@
           "ja" : "\u5927\u304D\u306A\u5E03"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothLarge",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothLarge__CardImage",
+            "name"     : {
+              "zh" : "\u5927\u5757\u7684\u5E03",
+              "en" : "Large cloth",
+              "ja" : "\u5927\u304D\u306A\u5E03"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1477,6 +1493,22 @@
           "ja" : "Large cloth"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothLargeTreadle",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothLarge__CardImage",
+            "name"     : {
+              "zh" : "\u5927\u5757\u7684\u5E03",
+              "en" : "Large cloth",
+              "ja" : "Large cloth"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1494,6 +1526,21 @@
           "ja" : "\u304B\u306A\u308A\u5927\u304D\u3044\u5E03"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ClothVeryLarge",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "\u8D85\u5927\u5757\u5E03",
+              "en" : "Very Large Cloth",
+              "ja" : "\u304B\u306A\u308A\u5927\u304D\u3044\u5E03"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6495\u5F00\u5E03\u6599",
         "en" : "Action: Rip Cloth",
@@ -1511,6 +1558,21 @@
           "ja" : "Makeshift Mask"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MaskMakeshift",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "Makeshift Mask",
+              "en" : "Makeshift Mask",
+              "ja" : "Makeshift Mask"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1ARecover Cloth",
         "en" : "Action: Recover Cloth",
@@ -1567,6 +1629,22 @@
           "ja" : "Cloth Sack"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothSack",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothSack__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u888B",
+              "en" : "Cloth Sack",
+              "ja" : "Cloth Sack"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1656,6 +1734,21 @@
           "ja" : "Clay Pot Cooler"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClayPotCooler",
+            "type" : "CardData",
+            "CardType" : 7,
+            "name"     : {
+              "zh" : "Clay Pot Cooler",
+              "en" : "Clay Pot Cooler",
+              "ja" : "Clay Pot Cooler"
+            }
+          },
+          "path"  : "BlueprintStages[1].RequiredElements[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -1676,6 +1769,22 @@
           "ja" : "Cloth Sack"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothSack",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothSack__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u888B",
+              "en" : "Cloth Sack",
+              "ja" : "Cloth Sack"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",
@@ -1694,6 +1803,22 @@
           "ja" : "\u5E03"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ClothLarge",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_ClothLarge__CardImage",
+            "name"     : {
+              "zh" : "\u5927\u5757\u7684\u5E03",
+              "en" : "Large Cloth",
+              "ja" : "\u5927\u304D\u3044\u5E03"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6495\u5F00\u5E03\u6599",
         "en" : "Action: Rip Cloth",
@@ -1711,6 +1836,21 @@
           "ja" : "Clay Pot Cooler"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClayPotCooler",
+            "type" : "CardData",
+            "CardType" : 7,
+            "name"     : {
+              "zh" : "Clay Pot Cooler",
+              "en" : "Clay Pot Cooler",
+              "ja" : "Clay Pot Cooler"
+            }
+          },
+          "path"  : "BlueprintStages[1].RequiredElements[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",

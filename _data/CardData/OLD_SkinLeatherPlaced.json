@@ -1,7 +1,7 @@
 
 {
   "CardName" : {
-    "zh" : "Leather",
+    "zh" : "\u76AE\u9769",
     "en" : "Leather",
     "ja" : "Leather"
   },
@@ -14,7 +14,7 @@
         }
       },
       "Name"       : {
-        "zh" : "Boar Leather",
+        "zh" : "\u91CE\u732A\u76AE\u9769",
         "en" : "Boar Leather",
         "ja" : "Boar Leather"
       },
@@ -32,7 +32,7 @@
         }
       },
       "Name"       : {
-        "zh" : "Doe Leather",
+        "zh" : "\u6BCD\u9E7F\u76AE\u9769",
         "en" : "Doe Leather",
         "ja" : "Doe Leather"
       },
@@ -50,7 +50,7 @@
         }
       },
       "Name"       : {
-        "zh" : "Stag Leather",
+        "zh" : "\u516C\u9E7F\u76AE\u9769",
         "en" : "Stag Leather",
         "ja" : "Stag Leather"
       },
@@ -92,7 +92,7 @@
   "ToggleablePiling"            : true,
   "SpoilageTime"                : {
     "CardStatName" : {
-      "zh" : "Tannins",
+      "zh" : "\u97A3\u8D28",
       "en" : "Tannins",
       "ja" : "Tannins"
     },
@@ -189,7 +189,7 @@
     "OnZeroNotification"    : 1,
     "OnZero"                : {
       "ActionDescription" : {
-        "zh" : "Leather no longer Fresh",
+        "zh" : "\u76AE\u9769\u4E0D\u518D\u65B0\u9C9C",
         "en" : "Leather no longer Fresh",
         "ja" : "Leather no longer Fresh"
       },
@@ -282,7 +282,7 @@
           "CardType" : 2,
           "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
           "name"     : {
-            "zh" : "Leather",
+            "zh" : "\u76AE\u9769",
             "en" : "Leather",
             "ja" : "Leather"
           }
@@ -301,7 +301,7 @@
   },
   "SpecialDurability3"          : {
     "CardStatName" : {
-      "zh" : "Softness",
+      "zh" : "\u67D4\u8F6F\u5EA6",
       "en" : "Softness",
       "ja" : "Softness"
     },
@@ -320,7 +320,7 @@
   },
   "SpecialDurability4"          : {
     "CardStatName" : {
-      "zh" : "Skin Type",
+      "zh" : "\u76AE\u7C7B\u578B",
       "en" : "Skin Type",
       "ja" : "Skin Type"
     },
@@ -695,7 +695,7 @@
       "ExplorationDirection" : 0,
       "VisibilityWithInventory" : 0,
       "ActionName"              : {
-        "zh" : "Pick Up",
+        "zh" : "\u62FF\u8D77",
         "en" : "Pick Up",
         "ja" : "Pick Up"
       },
@@ -847,7 +847,7 @@
   "key"                             : "OLD_SkinLeatherPlaced",
   "icon"                            : "GuideEntry__GE_Leather__OverrideIllustration",
   "name"                            : {
-    "zh" : "Leather",
+    "zh" : "\u76AE\u9769",
     "en" : "Leather",
     "ja" : "Leather"
   },
@@ -864,6 +864,22 @@
           "ja" : "\u9769"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "OLD_SkinLeather",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u76AE\u9769",
+              "en" : "Leather",
+              "ja" : "\u9769"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u653E\u7F6E",
         "en" : "Action: Place",
@@ -884,8 +900,24 @@
           "ja" : "\u9769"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "OLD_SkinLeatherPlaced",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u76AE\u9769",
+              "en" : "Leather",
+              "ja" : "Leather"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1APick Up",
+        "zh" : "\u52A8\u4F5C\uFF1A\u62FF\u8D77",
         "en" : "Action: Pick Up",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1APick Up"
       }
@@ -902,6 +934,50 @@
           "ja" : "\u9769"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "OLD_SkinLeatherPlaced",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u76AE\u9769",
+              "en" : "Leather",
+              "ja" : "Leather"
+            }
+          },
+          "path"  : "OnStatsChangeActions[2]"
+        },
+        {
+          "owner" : {
+            "key" : "OLD_SkinLeatherPlaced",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u76AE\u9769",
+              "en" : "Leather",
+              "ja" : "Leather"
+            }
+          },
+          "path"  : "OnStatsChangeActions[3]"
+        },
+        {
+          "owner" : {
+            "key" : "OLD_SkinLeatherPlaced",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_Leather__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u76AE\u9769",
+              "en" : "Leather",
+              "ja" : "Leather"
+            }
+          },
+          "path"  : "OnStatsChangeActions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u72B6\u6001\u89E6\u53D1",
         "en" : "Stats Change",

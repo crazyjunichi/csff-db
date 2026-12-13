@@ -1183,7 +1183,7 @@
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1AWash the Dressing",
+          "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
           "en" : "Action: Wash the Dressing",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWash the Dressing"
         },
@@ -1583,7 +1583,7 @@
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1AWash the Dressing",
+          "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
           "en" : "Action: Wash the Dressing",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWash the Dressing"
         },
@@ -1607,7 +1607,7 @@
           }
         },
         "description" : {
-          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1AFilthy when on Wound",
+          "zh" : "\u88AB\u52A8\u6548\u679C\uFF1A\u5728\u4F24\u53E3\u4E0A\u65F6\u9020\u6210\u6C61\u79FD",
           "en" : "Passive Effect\uFF1AFilthy when on Wound",
           "ja" : "\u30D1\u30C3\u30B7\u30D6\u52B9\u679C\uFF1AFilthy when on Wound"
         },
@@ -1621,7 +1621,7 @@
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
     "CardStatName" : {
-      "zh" : "Insulation",
+      "zh" : "\u4FDD\u6E29",
       "en" : "Insulation",
       "ja" : "Insulation"
     },
@@ -2048,7 +2048,7 @@
       "LiquidRateModifier"        : 0.0,
       "WeightCapacityModifier"    : 0.0,
       "_EffectNameI18n"           : {
-        "zh" : "Filthy when on Wound",
+        "zh" : "\u5728\u4F24\u53E3\u4E0A\u65F6\u9020\u6210\u6C61\u79FD",
         "en" : "Filthy when on Wound",
         "ja" : "Filthy when on Wound"
       }
@@ -2100,7 +2100,7 @@
         "LiquidRateModifier"        : 0.0,
         "WeightCapacityModifier"    : 0.0,
         "_EffectNameI18n"           : {
-          "zh" : "Wet, Anelgesiac +1, Cicatrisant -0.5",
+          "zh" : "\u6F6E\u6E7F\uFF1A\u9547\u75DB +1\uFF0C\u6108\u5408 -0.5\uFF08\u539F\u6587\u62FC\u5199\uFF09",
           "en" : "Wet, Anelgesiac +1, Cicatrisant -0.5",
           "ja" : "Wet, Anelgesiac +1, Cicatrisant -0.5"
         }
@@ -2194,7 +2194,7 @@
         "LiquidRateModifier"        : 0.0,
         "WeightCapacityModifier"    : 0.0,
         "_EffectNameI18n"           : {
-          "zh" : "Clean Dressing Bacteria Acumulation",
+          "zh" : "\u6E05\u6D01\u6577\u6599\u00B7\u7EC6\u83CC\u79EF\u7D2F",
           "en" : "Clean Dressing Bacteria Acumulation",
           "ja" : "Clean Dressing Bacteria Acumulation"
         }
@@ -2298,6 +2298,22 @@
           "ja" : "\u5C0F\u3055\u3044\u5E03"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothSmall",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothSmall__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u7247",
+              "en" : "Small Cloth",
+              "ja" : "\u5C0F\u3055\u3044\u5E03"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -2316,6 +2332,22 @@
           "ja" : "Small Cloth"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClothSmallTreadle",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClothSmall__CardImage",
+            "name"     : {
+              "zh" : "\u5E03\u7247",
+              "en" : "Small Cloth",
+              "ja" : "Small Cloth"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -2334,6 +2366,22 @@
           "ja" : "\u5E03"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ClothMedium",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_ClothMedium__CardImage",
+            "name"     : {
+              "zh" : "\u5E03",
+              "en" : "Cloth",
+              "ja" : "\u5E03"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6495\u5F00\u5E03\u6599",
         "en" : "Action: Rip Cloth",
@@ -2351,6 +2399,21 @@
           "ja" : "\u304B\u306A\u308A\u5927\u304D\u3044\u5E03"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ClothVeryLarge",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "\u8D85\u5927\u5757\u5E03",
+              "en" : "Very Large Cloth",
+              "ja" : "\u304B\u306A\u308A\u5927\u304D\u3044\u5E03"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6495\u5F00\u5E03\u6599",
         "en" : "Action: Rip Cloth",
@@ -2371,6 +2434,22 @@
           "ja" : "\u767A\u9175\u7BB1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClayFermentationBin",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClayFermentationBin__CardImage",
+            "name"     : {
+              "zh" : "\u53D1\u9175\u6876",
+              "en" : "Fermentation Bin",
+              "ja" : "\u767A\u9175\u7BB1"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -2479,6 +2558,22 @@
           "ja" : "Polish Gem"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_PolishGem",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_FlintBlessing__CardImage",
+            "name"     : {
+              "zh" : "\u629B\u5149\u5B9D\u77F3",
+              "en" : "Polish Gem",
+              "ja" : "Polish Gem"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -2497,6 +2592,22 @@
           "ja" : "\u6625"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cave_WaterSpring",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Cave_WaterSpring__CardImage",
+            "name"     : {
+              "zh" : "\u6CC9\u6C34",
+              "en" : "Spring",
+              "ja" : "\u6625"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2515,6 +2626,22 @@
           "ja" : "Hag Pond"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "HagPond",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u8001\u5DEB\u6C60\u5858",
+              "en" : "Hag Pond",
+              "ja" : "Hag Pond"
+            }
+          },
+          "path"  : "CardInteractions[10]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2533,6 +2660,22 @@
           "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "IceHolePond",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u51B0\u6D1E",
+              "en" : "Ice Hole",
+              "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2551,6 +2694,22 @@
           "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "IceHoleRiver",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u51B0\u6D1E",
+              "en" : "Ice Hole",
+              "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
+            }
+          },
+          "path"  : "CardInteractions[7]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2569,6 +2728,22 @@
           "ja" : "\u6C60"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Pond",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_HummingWidowSpiritCalling__CardImage",
+            "name"     : {
+              "zh" : "\u6C60\u5858",
+              "en" : "Pond",
+              "ja" : "\u6C60"
+            }
+          },
+          "path"  : "CardInteractions[10]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2587,6 +2762,22 @@
           "ja" : "\u5DDD"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "River",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6CB3\u6D41",
+              "en" : "River",
+              "ja" : "\u5DDD"
+            }
+          },
+          "path"  : "CardInteractions[12]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2605,6 +2796,22 @@
           "ja" : "River Marsh"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RiverBog",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "River Marsh",
+              "en" : "River Marsh",
+              "ja" : "River Marsh"
+            }
+          },
+          "path"  : "CardInteractions[10]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2623,6 +2830,22 @@
           "ja" : "River Lake"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RiverLake",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "River Lake",
+              "en" : "River Lake",
+              "ja" : "River Lake"
+            }
+          },
+          "path"  : "CardInteractions[10]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2641,6 +2864,22 @@
           "ja" : "River Marsh"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RiverMarsh",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "River Marsh",
+              "en" : "River Marsh",
+              "ja" : "River Marsh"
+            }
+          },
+          "path"  : "CardInteractions[10]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2659,6 +2898,22 @@
           "ja" : "River Marsh"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RiverMire",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "River Marsh",
+              "en" : "River Marsh",
+              "ja" : "River Marsh"
+            }
+          },
+          "path"  : "CardInteractions[10]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2677,6 +2932,22 @@
           "ja" : "River Marsh"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RiverSwamp",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "River Marsh",
+              "en" : "River Marsh",
+              "ja" : "River Marsh"
+            }
+          },
+          "path"  : "CardInteractions[10]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2695,6 +2966,22 @@
           "ja" : "Mosquito Pond"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpiritShrine_Bugs_MosquitoPond",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_HummingWidowEnchantment__CardImage",
+            "name"     : {
+              "zh" : "\u868A\u866B\u6C60\u5858",
+              "en" : "Mosquito Pond",
+              "ja" : "Mosquito Pond"
+            }
+          },
+          "path"  : "CardInteractions[10]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2713,6 +3000,22 @@
           "ja" : "\u8056\u306A\u308B\u6CC9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpiritShrine_Water_SacredSpring",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Cave_WaterSpring__CardImage",
+            "name"     : {
+              "zh" : "\u795E\u5723\u4E4B\u6CC9",
+              "en" : "Sacred Spring",
+              "ja" : "\u8056\u306A\u308B\u6CC9"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2731,6 +3034,22 @@
           "ja" : "\u5C0F\u5DDD"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "StreamQEE",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_River__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6EAA\u6D41",
+              "en" : "Stream",
+              "ja" : "\u5C0F\u5DDD"
+            }
+          },
+          "path"  : "CardInteractions[7]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
@@ -2749,8 +3068,24 @@
           "ja" : "Warm Spring"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WarmSpring",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__WarmSpring__CardImage",
+            "name"     : {
+              "zh" : "\u6696\u6CC9\u5E7D\u8C37",
+              "en" : "Warm Spring",
+              "ja" : "Warm Spring"
+            }
+          },
+          "path"  : "CardInteractions[8]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AWash the Dressing",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6E05\u6D17\u6577\u6599",
         "en" : "Action: Wash the Dressing",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AWash the Dressing"
       }
@@ -2769,6 +3104,22 @@
           "ja" : "\u767A\u9175\u7BB1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClayFermentationBin",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_ClayFermentationBin__CardImage",
+            "name"     : {
+              "zh" : "\u53D1\u9175\u6876",
+              "en" : "Fermentation Bin",
+              "ja" : "\u767A\u9175\u7BB1"
+            }
+          },
+          "path"  : "BlueprintStages[0].RequiredElements[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE",
         "en" : "Blueprint",

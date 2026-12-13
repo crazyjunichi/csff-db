@@ -1,17 +1,17 @@
 
 {
   "CardName" : {
-    "zh" : "\u9E2D\u7CBE\u9B44",
+    "zh" : "\u9E2D\u5B50\u7CBE\u9B44",
     "en" : "Duck Spirit",
     "ja" : "Duck Spirit"
   },
   "CardDescription" : {
-    "zh" : "A personified manifestation of the essence of duck kind. \n\nCan help you with swimming, spearfishing and staying dry. ",
+    "zh" : "\u9E2D\u7C7B\u7CBE\u9B44\u7684\u62DF\u4EBA\u5316\u4F53\u73B0\u3002\n\n\u53EF\u52A9\u4F60\u6E38\u6CF3\u3001\u53C9\u9C7C\u5E76\u4FDD\u6301\u8EAB\u4F53\u5E72\u723D\u3002",
     "en" : "A personified manifestation of the essence of duck kind. \n\nCan help you with swimming, spearfishing and staying dry. ",
     "ja" : "A personified manifestation of the essence of duck kind. \n\nCan help you with swimming, spearfishing and staying dry. "
   },
   "LiquidSuffixName" : {
-    "zh" : "(Duck)",
+    "zh" : "\u9E2D\u5B50",
     "en" : "(Duck)",
     "ja" : "(Duck)"
   },
@@ -243,7 +243,7 @@
       "LiquidRateModifier" : 0.0,
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Spearfishing Aid : tag_SpiritEnchantable",
+        "zh" : "\u53C9\u9C7C\u63F4\u52A9\uFF08\u53EF\u5BB9\u7EB3\u7CBE\u9B44\uFF09",
         "en" : "Spearfishing Aid : tag_SpiritEnchantable",
         "ja" : "Spearfishing Aid : tag_SpiritEnchantable"
       }
@@ -293,7 +293,7 @@
       "LiquidRateModifier" : 0.0,
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Waterproofing Aid : tag_SpiritEnchantable",
+        "zh" : "\u9632\u6C34\u63F4\u52A9\uFF08\u53EF\u5BB9\u7EB3\u7CBE\u9B44\uFF09",
         "en" : "Waterproofing Aid : tag_SpiritEnchantable",
         "ja" : "Waterproofing Aid : tag_SpiritEnchantable"
       }
@@ -581,7 +581,7 @@
       "LiquidRateModifier" : 0.05,
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Gold enchantment retention : tag_SpiritEnchantable",
+        "zh" : "\u91D1\u9644\u9B54\u4FDD\u6301\uFF08\u53EF\u5BB9\u7EB3\u7CBE\u9B44\uFF09",
         "en" : "Gold enchantment retention : tag_SpiritEnchantable",
         "ja" : "Gold enchantment retention : tag_SpiritEnchantable"
       }
@@ -946,7 +946,7 @@
       "LiquidRateModifier" : 0.05,
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Gold enchantment retention : tag_SpiritWeapon",
+        "zh" : "\u91D1\u9644\u9B54\u4FDD\u6301\uFF08\u7CBE\u9B44\u9644\u9B54\u6B66\u5668\uFF09",
         "en" : "Gold enchantment retention : tag_SpiritWeapon",
         "ja" : "Gold enchantment retention : tag_SpiritWeapon"
       }
@@ -992,7 +992,7 @@
   "key"                             : "LQ_SpiritDuck",
   "icon"                            : "NPCAgent__Agent_Duck1__AgentImage",
   "name"                            : {
-    "zh" : "\u9E2D\u7CBE\u9B44",
+    "zh" : "\u9E2D\u5B50\u7CBE\u9B44",
     "en" : "Duck Spirit",
     "ja" : "Duck Spirit"
   },
@@ -1009,6 +1009,22 @@
           "ja" : "Duck Enchantment"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_DuckEnchantment",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "NPCAgent__Agent_Duck1__AgentImage",
+            "name"     : {
+              "zh" : "\u9E2D\u5B50\u9644\u9B54",
+              "en" : "Duck Enchantment",
+              "ja" : "Duck Enchantment"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",

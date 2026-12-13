@@ -6,7 +6,7 @@
     "ja" : "Unfired Clay Bullet"
   },
   "CardDescription" : {
-    "zh" : "A shaped clay bullet. Fire it before using it in a sling.",
+    "zh" : "\u6210\u5F62\u7684\u9ECF\u571F\u5F39\u4E38\u3002\u7528\u4E8E\u6295\u77F3\u7D22\u524D\u9700\u5148\u70E7\u5236\u3002",
     "en" : "A shaped clay bullet. Fire it before using it in a sling.",
     "ja" : "A shaped clay bullet. Fire it before using it in a sling."
   },
@@ -266,7 +266,7 @@
   "LiquidEvaporationRate"       : 0.0,
   "SpecialDurability1"          : {
     "CardStatName" : {
-      "zh" : "Fired",
+      "zh" : "\u70E7\u5236\u8FDB\u5EA6",
       "en" : "Fired",
       "ja" : "Fired"
     },
@@ -298,7 +298,7 @@
     "OnFullNotification"    : 1,
     "OnFull"                : {
       "ActionDescription" : {
-        "zh" : "Clay Bullet fired.",
+        "zh" : "\u9ECF\u571F\u5F39\u4E38\u5DF2\u70E7\u5236\u3002",
         "en" : "Clay Bullet fired.",
         "ja" : "Clay Bullet fired."
       },
@@ -582,6 +582,22 @@
           "ja" : "Clay Bullets"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_ClayBullets",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Ammo_Clay__CardImage",
+            "name"     : {
+              "zh" : "\u9676\u5F39",
+              "en" : "Clay Bullets",
+              "ja" : "Clay Bullets"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -675,8 +691,24 @@
           "ja" : "Clay Ammo"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ClayBulletsUnfired",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Ammo_Clay__CardImage",
+            "name"     : {
+              "zh" : "\u672A\u70E7\u5236\u7684\u9676\u5F39",
+              "en" : "Unfired Clay Bullet",
+              "ja" : "Unfired Clay Bullet"
+            }
+          },
+          "path"  : "SpecialDurability1.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Fired \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u70E7\u5236\u8FDB\u5EA6 \u8FBE\u5230\u6700\u5927",
         "en" : "Fired Full",
         "ja" : "Fired \u30D5\u30EB"
       }

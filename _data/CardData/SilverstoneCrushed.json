@@ -6,7 +6,7 @@
     "ja" : "Crushed Silverstone"
   },
   "CardDescription" : {
-    "zh" : "Smelt in a furnace to obtain a lead nugget and silverstone slag.",
+    "zh" : "\u5728\u706B\u7089\u4E2D\u7194\u70BC\u53EF\u83B7\u5F97\u94C5\u5757\u548C\u94F6\u77F3\u77FF\u6E23\u3002",
     "en" : "Smelt in a furnace to obtain a lead nugget and silverstone slag.",
     "ja" : "Smelt in a furnace to obtain a lead nugget and silverstone slag."
   },
@@ -223,7 +223,7 @@
   },
   "Progress"                    : {
     "CardStatName" : {
-      "zh" : "Smelted",
+      "zh" : "\u7194\u70BC",
       "en" : "Smelted",
       "ja" : "Smelted"
     },
@@ -242,7 +242,7 @@
     "OnFullNotification"    : 1,
     "OnFull"                : {
       "ActionDescription" : {
-        "zh" : "Silverstone smelted!",
+        "zh" : "\u94F6\u77F3\u7194\u70BC\u5B8C\u6210\uFF01",
         "en" : "Silverstone smelted!",
         "ja" : "Silverstone smelted!"
       },
@@ -625,7 +625,7 @@
         }
       ],
       "ActionName"              : {
-        "zh" : "Add QuernMillingBonus to Quality",
+        "zh" : "\u4E3A\u54C1\u8D28\u6DFB\u52A0\u77F3\u78E8\u7814\u78E8\u52A0\u6210",
         "en" : "Add QuernMillingBonus to Quality",
         "ja" : "Add QuernMillingBonus to Quality"
       },
@@ -814,8 +814,24 @@
           "ja" : "Silverstone"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Silverstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Silverstone__CardImage",
+            "name"     : {
+              "zh" : "Silverstone",
+              "en" : "Silverstone",
+              "ja" : "Silverstone"
+            }
+          },
+          "path"  : "SpecialDurability3.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Mill \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u7814\u78E8 \u8FBE\u5230\u6700\u5927",
         "en" : "Mill Full",
         "ja" : "Mill \u30D5\u30EB"
       }
@@ -832,8 +848,38 @@
           "ja" : "Silverstone"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Silverstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Silverstone__CardImage",
+            "name"     : {
+              "zh" : "Silverstone",
+              "en" : "Silverstone",
+              "ja" : "Silverstone"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "Silverstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Silverstone__CardImage",
+            "name"     : {
+              "zh" : "Silverstone",
+              "en" : "Silverstone",
+              "ja" : "Silverstone"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "zh" : "\u52A8\u4F5C\uFF1A\u78BE\u788E",
         "en" : "Action: Crush",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
       }
@@ -852,8 +898,24 @@
           "ja" : "Silverstone Slag"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SilverstoneCrushed",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__SilverstoneCrushed__CardImage",
+            "name"     : {
+              "zh" : "\u788E\u94F6\u77F3",
+              "en" : "Crushed Silverstone",
+              "ja" : "Crushed Silverstone"
+            }
+          },
+          "path"  : "Progress.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Smelted \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u7194\u70BC \u8FBE\u5230\u6700\u5927",
         "en" : "Smelted Full",
         "ja" : "Smelted \u30D5\u30EB"
       }
@@ -870,8 +932,24 @@
           "ja" : "\u91D1\u5C5E\u7C92"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SilverstoneCrushed",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__SilverstoneCrushed__CardImage",
+            "name"     : {
+              "zh" : "\u788E\u94F6\u77F3",
+              "en" : "Crushed Silverstone",
+              "ja" : "Crushed Silverstone"
+            }
+          },
+          "path"  : "Progress.OnFull"
+        }
+      ],
       "description" : {
-        "zh" : "Smelted \u8FBE\u5230\u6700\u5927",
+        "zh" : "\u7194\u70BC \u8FBE\u5230\u6700\u5927",
         "en" : "Smelted Full",
         "ja" : "Smelted \u30D5\u30EB"
       }

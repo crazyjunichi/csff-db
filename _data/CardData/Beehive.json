@@ -6,7 +6,7 @@
     "ja" : "Beehive"
   },
   "CardDescription" : {
-    "zh" : "Should probably smoke it before attempting anything.",
+    "zh" : "\u52A8\u624B\u4E4B\u524D\u6700\u597D\u5148\u718F\u4E00\u718F\u3002",
     "en" : "Should probably smoke it before attempting anything.",
     "ja" : "Should probably smoke it before attempting anything."
   },
@@ -25,7 +25,7 @@
   "DoesNotPile"                 : true,
   "SpoilageTime"                : {
     "CardStatName" : {
-      "zh" : "\u86F0\u4F0F",
+      "zh" : "\u4F11\u7720",
       "en" : "Torpor",
       "ja" : "Torpor"
     },
@@ -58,7 +58,7 @@
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1ASmoke",
+          "zh" : "\u52A8\u4F5C\uFF1A\u70DF\u96FE",
           "en" : "Action: Smoke",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmoke"
         },
@@ -179,7 +179,7 @@
         ]
       },
       "ActionName"      : {
-        "zh" : "Smoke",
+        "zh" : "\u70DF\u96FE",
         "en" : "Smoke",
         "ja" : "Smoke"
       },
@@ -204,12 +204,12 @@
       "ExplorationDirection" : 0,
       "VisibilityWithInventory" : 0,
       "ActionName"              : {
-        "zh" : "Harvest",
+        "zh" : "\u6536\u83B7",
         "en" : "Harvest",
         "ja" : "Harvest"
       },
       "ActionDescription"       : {
-        "zh" : "This could be dangerous!",
+        "zh" : "\u8FD9\u592A\u5371\u9669\u4E86\uFF01",
         "en" : "This could be dangerous!",
         "ja" : "This could be dangerous!"
       },
@@ -315,7 +315,7 @@
             "min"  : 0.0,
             "max"  : 192.0,
             "name" : {
-              "zh" : "\u8702\u86F0",
+              "zh" : "\u8702\u8707",
               "en" : "Bee Stings",
               "ja" : "Bee Stings"
             }
@@ -341,12 +341,12 @@
       "ExplorationDirection" : 0,
       "VisibilityWithInventory" : 0,
       "ActionName"              : {
-        "zh" : "Harvest",
+        "zh" : "\u6536\u83B7",
         "en" : "Harvest",
         "ja" : "Harvest"
       },
       "ActionDescription"       : {
-        "zh" : "It should be safer now.",
+        "zh" : "\u73B0\u5728\u5B89\u5168\u591A\u4E86\u3002",
         "en" : "It should be safer now.",
         "ja" : "It should be safer now."
       },
@@ -469,7 +469,7 @@
             "min"  : 0.0,
             "max"  : 192.0,
             "name" : {
-              "zh" : "\u8702\u86F0",
+              "zh" : "\u8702\u8707",
               "en" : "Bee Stings",
               "ja" : "Bee Stings"
             }
@@ -560,8 +560,38 @@
           "ja" : "Honeycomb"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Beehive",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "NPCAgent__Agent_Bee1__AgentImage",
+            "name"     : {
+              "zh" : "\u8702\u5DE2",
+              "en" : "Beehive",
+              "ja" : "Beehive"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "Beehive",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "NPCAgent__Agent_Bee1__AgentImage",
+            "name"     : {
+              "zh" : "\u8702\u5DE2",
+              "en" : "Beehive",
+              "ja" : "Beehive"
+            }
+          },
+          "path"  : "DismantleActions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6536\u83B7",
         "en" : "Action: Harvest",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
       }
@@ -578,8 +608,24 @@
           "ja" : "A Bee Swarm!"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Beehive",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "NPCAgent__Agent_Bee1__AgentImage",
+            "name"     : {
+              "zh" : "\u8702\u5DE2",
+              "en" : "Beehive",
+              "ja" : "Beehive"
+            }
+          },
+          "path"  : "DismantleActions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6536\u83B7",
         "en" : "Action: Harvest",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
       }
@@ -596,8 +642,24 @@
           "ja" : "Queen Bee"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Beehive",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "NPCAgent__Agent_Bee1__AgentImage",
+            "name"     : {
+              "zh" : "\u8702\u5DE2",
+              "en" : "Beehive",
+              "ja" : "Beehive"
+            }
+          },
+          "path"  : "DismantleActions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6536\u83B7",
         "en" : "Action: Harvest",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
       }
@@ -614,8 +676,24 @@
           "ja" : "Bees"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Beehive",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "NPCAgent__Agent_Bee1__AgentImage",
+            "name"     : {
+              "zh" : "\u8702\u5DE2",
+              "en" : "Beehive",
+              "ja" : "Beehive"
+            }
+          },
+          "path"  : "DismantleActions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AHarvest",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6536\u83B7",
         "en" : "Action: Harvest",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AHarvest"
       }

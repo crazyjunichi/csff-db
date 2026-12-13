@@ -40,12 +40,12 @@
     "FileName" : "CardData__Bp_FleshingBeam__CardImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Fleshing Beam",
+    "zh" : "\u522E\u76AE\u6881",
     "en" : "Fleshing Beam",
     "ja" : "Fleshing Beam"
   },
   "OverrideDescription"  : {
-    "zh" : "Supporting structure made out of a [tree log](tree-log) and a [long stick](long-stick). \r\nRequires a [sharp shaping tool](sharp-shaping-tool), a [shaving tool](shaving-tool), a [drilling tool](drilling-tool) and a [hammering tool](hammering-tool) to be made. \r\n\r\nImproves the speed of scraping [fresh skins](fresh-skin) and hides. \r\nNeeds to be set up in the location to work. \r\n",
+    "zh" : "\u7531[\u539F\u6728](tree-log)\u548C[\u957F\u6728\u68CD](long-stick)\u5236\u6210\u7684\u652F\u6491\u67B6\u3002\n\u5236\u4F5C\u9700\u8981[\u950B\u5229\u5851\u5F62\u5DE5\u5177](sharp-shaping-tool)\u3001[\u522E\u524A\u5DE5\u5177](shaving-tool)\u3001[\u94BB\u5B54\u5DE5\u5177](drilling-tool)\u548C[\u9524\u51FB\u5DE5\u5177](hammering-tool)\u3002\n\n\u63D0\u5347\u522E\u524A[\u65B0\u9C9C\u517D\u76AE](fresh-skin)\u548C\u76AE\u5F20\u7684\u901F\u5EA6\u3002\n\u9700\u5728\u6240\u5728\u4F4D\u7F6E\u67B6\u8BBE\u540E\u624D\u80FD\u4F7F\u7528\u3002\n",
     "en" : "Supporting structure made out of a [tree log](tree-log) and a [long stick](long-stick). \r\nRequires a [sharp shaping tool](sharp-shaping-tool), a [shaving tool](shaving-tool), a [drilling tool](drilling-tool) and a [hammering tool](hammering-tool) to be made. \r\n\r\nImproves the speed of scraping [fresh skins](fresh-skin) and hides. \r\nNeeds to be set up in the location to work. \r\n",
     "ja" : "Supporting structure made out of a [tree log](tree-log) and a [long stick](long-stick). \r\nRequires a [sharp shaping tool](sharp-shaping-tool), a [shaving tool](shaving-tool), a [drilling tool](drilling-tool) and a [hammering tool](hammering-tool) to be made. \r\n\r\nImproves the speed of scraping [fresh skins](fresh-skin) and hides. \r\nNeeds to be set up in the location to work. \r\n"
   },
@@ -55,6 +55,7 @@
       "TargetEntry" : {
         "key" : "GE_TreeLog",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_FloatingTreeLog__OverrideIllustration",
         "name" : {
           "zh" : "Tree Log",
           "en" : "Tree Log",
@@ -67,6 +68,7 @@
       "TargetEntry" : {
         "key" : "GE_LongStick",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_LongStick__OverrideIllustration",
         "name" : {
           "zh" : "Long Stick",
           "en" : "Long Stick",
@@ -79,11 +81,13 @@
       "TargetEntry" : {
         "key" : "GE_SharpShapingTool",
         "type" : "GuideEntry",
+        "icon" : "NPCAgent__Agent_WanderingOak__AgentStats-3-Icon",
         "name" : {
-          "zh" : "Sharp Shaping Tool",
+          "zh" : "\u950B\u5229\u7684\u5851\u5F62\u5DE5\u5177",
           "en" : "Sharp Shaping Tool",
           "ja" : "Sharp Shaping Tool"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -91,11 +95,13 @@
       "TargetEntry" : {
         "key" : "GE_ShavingTool",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ToolOrWeapon_Drawknife_Metal__CardImage",
         "name" : {
-          "zh" : "Shaving Tool",
+          "zh" : "\u5228\u524A\u5DE5\u5177",
           "en" : "Shaving Tool",
           "ja" : "Shaving Tool"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -103,11 +109,13 @@
       "TargetEntry" : {
         "key" : "GE_DrillingTool",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ToolOrWeapon_SpoonAuger_Metal__CardImage",
         "name" : {
-          "zh" : "Drilling Tool",
+          "zh" : "\u94BB\u5B54\u5DE5\u5177",
           "en" : "Drilling Tool",
           "ja" : "Drilling Tool"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -115,11 +123,13 @@
       "TargetEntry" : {
         "key" : "GE_HammeringTool",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ToolOrWeapon_Knife_Metal__CardImage",
         "name" : {
-          "zh" : "Hammering Tool",
+          "zh" : "\u9524\u51FB\u5DE5\u5177",
           "en" : "Hammering Tool",
           "ja" : "Hammering Tool"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -127,18 +137,21 @@
       "TargetEntry" : {
         "key" : "GE_FreshSkin",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_FreshSkin__OverrideIllustration",
         "name" : {
-          "zh" : "Fresh Skin",
+          "zh" : "\u65B0\u9C9C\u517D\u76AE",
           "en" : "Fresh Skin",
           "ja" : "Fresh Skin"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_FleshingBeam",
+  "icon"                 : "CardData__Bp_FleshingBeam__CardImage",
   "name"                 : {
-    "zh" : "Fleshing Beam",
+    "zh" : "\u522E\u76AE\u6881",
     "en" : "Fleshing Beam",
     "ja" : "Fleshing Beam"
   }

@@ -34,7 +34,7 @@
       "type" : "CardTag",
       "count" : 39,
       "name"  : {
-        "zh" : "\u9524",
+        "zh" : "\u9524\u51FB\u5DE5\u5177",
         "en" : "Hammering Tool",
         "ja" : "\u30CF\u30F3\u30DE\u30FC"
       }
@@ -408,13 +408,13 @@
           "CardType" : 0,
           "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
           "name"     : {
-            "zh" : "Metal Pliers Blank",
+            "zh" : "\u91D1\u5C5E\u94B3\u5B50\u576F",
             "en" : "Metal Pliers Blank",
             "ja" : "Metal Pliers Blank"
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1ASmith",
+          "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
           "en" : "Action: Smith",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
         },
@@ -430,7 +430,7 @@
           "CardType" : 0,
           "icon"     : "CardData__Blank_MetalFireStriker__AlternateNames-0-Art-CardImage",
           "name"     : {
-            "zh" : "\u91D1\u5C5E\u78E8\u82AF\u94C1\u576F",
+            "zh" : "\u91D1\u5C5E\u8F74\u5FC3\u94C1",
             "en" : "Metal Rynd",
             "ja" : "Metal Rynd"
           }
@@ -1420,7 +1420,7 @@
           "CardType" : 0,
           "icon"     : "CardData__Blank_MetalFireStriker__AlternateNames-0-Art-CardImage",
           "name"     : {
-            "zh" : "\u91D1\u5C5E\u78E8\u82AF\u94C1\u5F62\u6A21",
+            "zh" : "\u91D1\u5C5E\u8F74\u5FC3\u94C1\u5F62\u6A21",
             "en" : "Metal Rynd Shape",
             "ja" : "Metal Rynd Shape"
           }
@@ -1580,7 +1580,7 @@
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1ASmith",
+          "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
           "en" : "Action: Smith",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
         },
@@ -1596,13 +1596,13 @@
           "CardType" : 0,
           "icon"     : "CardData__Bp_Sling__CardImage",
           "name"     : {
-            "zh" : "Sling",
+            "zh" : "\u6295\u77F3\u7D22",
             "en" : "Sling",
             "ja" : "Sling"
           }
         },
         "description" : {
-          "zh" : "\u52A8\u4F5C\uFF1ATrain",
+          "zh" : "\u52A8\u4F5C\uFF1A\u7EC3\u4E60",
           "en" : "Action: Train",
           "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATrain"
         },
@@ -1616,7 +1616,7 @@
           "key" : "StoneBurnt",
           "type" : "CardData",
           "CardType" : 0,
-          "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
+          "icon"     : "CardData__StoneBurnt__CardImage",
           "name"     : {
             "zh" : "\u7145\u70E7\u540E\u7684\u77F3\u5934",
             "en" : "Burnt Stone",
@@ -2026,7 +2026,7 @@
           "Stat" : {
             "key" : "Skill_RockThrowing",
             "type" : "GameStat",
-            "icon" : "GuideEntry__GE_RockThrowing__OverrideIllustration",
+            "icon" : "GuideEntry__GE_BurntStone__OverrideIllustration",
             "min"  : 0.0,
             "max"  : 150.0,
             "name" : {
@@ -2121,7 +2121,7 @@
       "LiquidRateModifier" : 0.0,
       "WeightCapacityModifier" : 0.0,
       "_EffectNameI18n"        : {
-        "zh" : "Loneliness -0.5, Mental structure -0.5",
+        "zh" : "\u5B64\u72EC -0.5\uFF0C\u7CBE\u795E\u7ED3\u6784 -0.5",
         "en" : "Loneliness -0.5, Mental structure -0.5",
         "ja" : "Loneliness -0.5, Mental structure -0.5"
       }
@@ -2197,7 +2197,7 @@
       "Stat" : {
         "key" : "Skill_RockThrowing",
         "type" : "GameStat",
-        "icon" : "GuideEntry__GE_RockThrowing__OverrideIllustration",
+        "icon" : "GuideEntry__GE_BurntStone__OverrideIllustration",
         "min"  : 0.0,
         "max"  : 150.0,
         "name" : {
@@ -2239,6 +2239,22 @@
           "ja" : "\u77F3\u306E\u53CB\u306E\u5100\u5F0F"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_StoneFriendRitual",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "CardData__Bp_StoneFriendRitual__CardImage",
+            "name"     : {
+              "zh" : "\u77F3\u5934\u670B\u53CB\u4EEA\u5F0F",
+              "en" : "Stone Friend Ritual",
+              "ja" : "\u77F3\u306E\u53CB\u306E\u5100\u5F0F"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -2259,6 +2275,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "NettleStemsDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5E72\u8368\u9EBB\u830E",
+              "en" : "Dried Nettle Stems",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2277,6 +2309,22 @@
           "ja" : "\u65B0\u9BAE\u306A\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "NettleStemsFresh",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DriedNettleStems__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u65B0\u9C9C\u8368\u9EBB\u830E",
+              "en" : "Fresh Nettle Stems",
+              "ja" : "\u65B0\u9BAE\u306A\u30A4\u30E9\u30AF\u30B5\u306E\u830E"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2295,6 +2343,22 @@
           "ja" : "\u30E9\u30A4\u9EA6"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RyeGrainsRaw",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__FlaxSeeds__CardImage",
+            "name"     : {
+              "zh" : "\u9ED1\u9EA6\u7C92",
+              "en" : "Rye Grains",
+              "ja" : "\u30E9\u30A4\u9EA6"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2313,6 +2377,22 @@
           "ja" : "\u9EA6\u82BD\u30E9\u30A4\u9EA6"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "RyeMaltedRye",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__FlaxSeeds__CardImage",
+            "name"     : {
+              "zh" : "\u9ED1\u9EA6\u9EA6\u82BD",
+              "en" : "Malted Rye",
+              "ja" : "\u9EA6\u82BD\u30E9\u30A4\u9EA6"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2331,6 +2411,22 @@
           "ja" : "\u5C0F\u9EA6\u7C92"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WheatGrainsRaw",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5C0F\u9EA6\u7C92",
+              "en" : "Wheat Grains",
+              "ja" : "\u5C0F\u9EA6\u7C92"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2349,6 +2445,22 @@
           "ja" : "\u5C0F\u9EA6\u9EA6\u82BD"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WheatMaltedWheat",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_MaltedWheat__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5C0F\u9EA6\u9EA6\u82BD",
+              "en" : "Malted Wheat",
+              "ja" : "\u5C0F\u9EA6\u9EA6\u82BD"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2367,6 +2479,22 @@
           "ja" : "\u8339\u3067\u305F\u30A4\u30E9\u30AF\u30B5"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "NettleLeavesBlanchedBoiled",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6C34\u712F\u8368\u9EBB",
+              "en" : "Blanched Nettles",
+              "ja" : "\u8339\u3067\u305F\u30A4\u30E9\u30AF\u30B5"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2385,6 +2513,22 @@
           "ja" : "\u8339\u3067\u305F\u30BF\u30FC\u30F3\u30EB\u30FC\u30C8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "TurnrootBoiled",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_MashedTurnroot__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u716E\u7FFB\u6839",
+              "en" : "Boiled Turnroot",
+              "ja" : "\u8339\u3067\u305F\u30BF\u30FC\u30F3\u30EB\u30FC\u30C8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6363\u788E",
         "en" : "Action: Mash",
@@ -2403,8 +2547,24 @@
           "ja" : "Dried Lichen"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LichenDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_Lichen__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5E72\u5730\u8863",
+              "en" : "Dried Lichen",
+              "ja" : "Dried Lichen"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
       }
@@ -2421,6 +2581,22 @@
           "ja" : "\u30A4\u30E9\u30AF\u30B5\u306E\u8449"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "NettleLeavesRaw",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_BlanchedNettles__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u8368\u9EBB\u53F6",
+              "en" : "Nettle Leaves",
+              "ja" : "\u30A4\u30E9\u30AF\u30B5\u306E\u8449"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2439,6 +2615,22 @@
           "ja" : "\u98DF\u7528\u9ED2\u30C9\u30F3\u30B0\u30EA"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "AcornsBlackEdibleRaw",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__AcornsBlackEdibleRaw__CardImage",
+            "name"     : {
+              "zh" : "\u53EF\u98DF\u7528\u7684\u9ED1\u6A61\u5B50",
+              "en" : "Edible Black Acorns",
+              "ja" : "\u98DF\u7528\u9ED2\u30C9\u30F3\u30B0\u30EA"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2457,6 +2649,22 @@
           "ja" : "\u98DF\u7528\u3069\u3093\u3050\u308A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "AcornsEdibleRaw",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__AcornsBlackEdibleRaw__CardImage",
+            "name"     : {
+              "zh" : "\u53EF\u98DF\u7528\u7684\u6A61\u5B50",
+              "en" : "Edible Acorns",
+              "ja" : "\u98DF\u7528\u3069\u3093\u3050\u308A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2475,6 +2683,22 @@
           "ja" : "\u30D3\u30EB\u30D9\u30EA\u30FC"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BillberriesFresh",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BillberriesDried__CardImage",
+            "name"     : {
+              "zh" : "\u8D8A\u6A58",
+              "en" : "Billberries",
+              "ja" : "\u30D3\u30EB\u30D9\u30EA\u30FC"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6363\u788E",
         "en" : "Action: Mash",
@@ -2493,6 +2717,22 @@
           "ja" : "\u30B8\u30E5\u30CB\u30D1\u30FC\u30D9\u30EA\u30FC"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "JuniperberriesFresh",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_JuniperBerries__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u675C\u677E\u5B50",
+              "en" : "Juniper Berries",
+              "ja" : "\u30B8\u30E5\u30CB\u30D1\u30FC\u30D9\u30EA\u30FC"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6363\u788E",
         "en" : "Action: Mash",
@@ -2511,6 +2751,22 @@
           "ja" : "\u8133"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MeatBrainRaw",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BearCoat__SpecialDurability3-OverrideIcon",
+            "name"     : {
+              "zh" : "\u8111\u82B1",
+              "en" : "Brain",
+              "ja" : "\u8133"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2529,6 +2785,22 @@
           "ja" : "\u30B9\u30D7\u30EA\u30F3\u30B0\u30D9\u30EA\u30FC"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpringberriesFresh",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_Springberries__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6625\u8393",
+              "en" : "Springberries",
+              "ja" : "\u30B9\u30D7\u30EA\u30F3\u30B0\u30D9\u30EA\u30FC"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6363\u788E",
         "en" : "Action: Mash",
@@ -2547,6 +2819,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u30A2\u30C3\u30D7\u30EB\u30A6\u30A3\u30FC\u30C9"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "AppleweedDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GameStat__AppleWeedEffect__DefaultStatusIcon",
+            "name"     : {
+              "zh" : "\u5E72\u67F0\u8349",
+              "en" : "Dry Appleweed",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30A2\u30C3\u30D7\u30EB\u30A6\u30A3\u30FC\u30C9"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2565,6 +2853,22 @@
           "ja" : "Dry Bog Myrtle Leaves"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BogMyrtleLeavesDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BogMyrtleLeavesDried__CardImage",
+            "name"     : {
+              "zh" : "\u5E72\u6CBC\u6CFD\u9999\u6728\u53F6",
+              "en" : "Dry Bog Myrtle Leaves",
+              "ja" : "Dry Bog Myrtle Leaves"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2583,6 +2887,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u7CBE\u970A\u8349"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FairyweedDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BogMyrtleLeavesFresh__SpecialDurability3-OverrideIcon",
+            "name"     : {
+              "zh" : "\u5E72\u4ED9\u7075\u8349",
+              "en" : "Dry Fairyweed",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u7CBE\u970A\u8349"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2601,6 +2921,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u30D5\u30A1\u30A4\u30E4\u30FC\u30EB\u30FC\u30C8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FirerootDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__CattailRootBoiled__CardImage",
+            "name"     : {
+              "zh" : "\u5E72\u706B\u6839",
+              "en" : "Dried Fireroot",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30D5\u30A1\u30A4\u30E4\u30FC\u30EB\u30FC\u30C8"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2619,6 +2955,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u30D9\u30CB\u30C6\u30F3\u30B0\u30BF\u30B1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FlyAgaricDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GameStat__AgaricEffect__DefaultStatusIcon",
+            "name"     : {
+              "zh" : "\u5E72\u6BD2\u8747\u4F1E",
+              "en" : "Dry Fly Agaric",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30D9\u30CB\u30C6\u30F3\u30B0\u30BF\u30B1"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2637,6 +2989,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u30D5\u30ED\u30B9\u30C8\u30EA\u30FC\u30D5"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FrostleafDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "StatListTab__Chemical__Icon",
+            "name"     : {
+              "zh" : "\u5E72\u971C\u53F6",
+              "en" : "Dry Frostleaf",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30D5\u30ED\u30B9\u30C8\u30EA\u30FC\u30D5"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2655,6 +3023,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u30D2\u30FC\u30B9\u306E\u82B1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "HeatherFlowersDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DryHeatherFlowers__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5E72\u71E5\u7684\u5E1A\u77F3\u5357\u82B1",
+              "en" : "Dry Heather Flowers",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30D2\u30FC\u30B9\u306E\u82B1"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2673,6 +3057,22 @@
           "ja" : "\u7119\u714E\u30B8\u30E5\u30CB\u30D1\u30FC\u30D9\u30EA\u30FC"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "JuniperberriesRoasted",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_JuniperBerries__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u70E4\u675C\u677E\u5B50",
+              "en" : "Roasted Juniper Berries",
+              "ja" : "\u7119\u714E\u30B8\u30E5\u30CB\u30D1\u30FC\u30D9\u30EA\u30FC"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6363\u788E",
         "en" : "Action: Mash",
@@ -2691,6 +3091,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u7CBE\u970A\u30AD\u30CE\u30B3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpiritMushroomsDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_MatureSpiritMushrooms__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5E72\u7075\u9B42\u83C7",
+              "en" : "Dry Spirit Mushrooms",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u7CBE\u970A\u30AD\u30CE\u30B3"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2709,6 +3125,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u30EF\u30A4\u30EB\u30C9\u30AC\u30FC\u30EA\u30C3\u30AF"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WildGarlicDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_PreparedWildGarlic__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5E72\u91CE\u849C",
+              "en" : "Dried Wild Garlic",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30EF\u30A4\u30EB\u30C9\u30AC\u30FC\u30EA\u30C3\u30AF"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2727,6 +3159,22 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u30E4\u30CA\u30AE\u306E\u6A39\u76AE"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WillowBarkDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__AlderBark__CardImage",
+            "name"     : {
+              "zh" : "\u5E72\u71E5\u7684\u67F3\u6811\u76AE",
+              "en" : "Dry Willow Bark",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30E4\u30CA\u30AE\u306E\u6A39\u76AE"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2745,6 +3193,36 @@
           "ja" : "\u4E7E\u71E5\u3057\u305F\u30C8\u30EA\u30AB\u30D6\u30C8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WolfsbaneDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DryWolfsbane__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5E72\u4E4C\u5934",
+              "en" : "Dry Wolfsbane",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30C8\u30EA\u30AB\u30D6\u30C8"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        },
+        {
+          "owner" : {
+            "key" : "WolfsbaneDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DryWolfsbane__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5E72\u4E4C\u5934",
+              "en" : "Dry Wolfsbane",
+              "ja" : "\u4E7E\u71E5\u3057\u305F\u30C8\u30EA\u30AB\u30D6\u30C8"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -2763,8 +3241,24 @@
           "ja" : "Blackstone"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blackstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blackstone__CardImage",
+            "name"     : {
+              "zh" : "\u9ED1\u77F3",
+              "en" : "Blackstone",
+              "ja" : "Blackstone"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
       }
@@ -2781,8 +3275,24 @@
           "ja" : "Blackstone Slag"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BlackstoneSlag",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BlackstoneSlag__CardImage",
+            "name"     : {
+              "zh" : "\u9ED1\u77F3\u77FF\u6E23",
+              "en" : "Blackstone Slag",
+              "ja" : "Blackstone Slag"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
       }
@@ -2799,6 +3309,22 @@
           "ja" : "\u52A0\u71B1\u3057\u305F\u5E45\u5E83\u77E2\uFF1A\u672A\u6210\u5F62\u54C1 "
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalArrowBroadhead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u5BBD\u5934\u7BAD\u5934\u576F",
+              "en" : "Heated Broadhead Blank",
+              "ja" : "\u52A0\u71B1\u3057\u305F\u5E45\u5E83\u77E2\uFF1A\u672A\u6210\u5F62\u54C1 "
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -2817,6 +3343,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u77E2\u3058\u308A\u306E\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalArrowHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u7BAD\u5934\u576F",
+              "en" : "Heated Metal Arrow Head Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u77E2\u3058\u308A\u306E\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -2835,6 +3377,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u65A7\u5203\u306E\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalAxeHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalAxeHead__AlternateNames-6-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u65A7\u5203\u5934\u576F",
+              "en" : "Heated Metal Axe Head Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u65A7\u5203\u306E\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -2853,6 +3411,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u89E3\u4F53\u30CA\u30A4\u30D5\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalButcheringKnifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalButcheringKnifeBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u5C60\u5BB0\u5200\u5203\u7247\u576F",
+              "en" : "Heated Butchering Knife Blade Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u89E3\u4F53\u30CA\u30A4\u30D5\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -2871,6 +3445,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u88FD\u306E\u307F\u5203\u7D20\u6750"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalChiselBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalButcheringKnifeBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u51FF\u5203\u576F",
+              "en" : "Heated Metal Chisel Blade Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u88FD\u306E\u307F\u5203\u7D20\u6750"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -2889,6 +3479,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u88FD\u30C9\u30ED\u30FC\u30CA\u30A4\u30D5\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalDrawknifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalDrawknifeBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u62C9\u5200\u5203\u7247\u576F",
+              "en" : "Heated Metal Drawknife Blade Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u88FD\u30C9\u30ED\u30FC\u30CA\u30A4\u30D5\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -2907,6 +3513,22 @@
           "ja" : "Metal Fire Striker"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalFireStriker",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalFireStriker__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u706B\u9570",
+              "en" : "Metal Fire Striker",
+              "ja" : "Metal Fire Striker"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -2925,6 +3547,22 @@
           "ja" : "Metal Hammer Blank"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalHammerHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalButcheringKnifeBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u9524\u576F",
+              "en" : "Metal Hammer Blank",
+              "ja" : "Metal Hammer Blank"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -2943,6 +3581,22 @@
           "ja" : "Metal Handsaw Blank"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalHandsawBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalHandsawBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u624B\u952F\u576F",
+              "en" : "Metal Handsaw Blank",
+              "ja" : "Metal Handsaw Blank"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -2961,6 +3615,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u30AF\u30EF\u306E\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalHoeHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalHoeHead__AlternateNames-6-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u9504\u5934\u576F",
+              "en" : "Heated Hoe Head Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u30AF\u30EF\u306E\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -2979,6 +3649,22 @@
           "ja" : "\u52A0\u71B1\u3057\u305F\u72E9\u731F\u69CD\uFF1A\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalHuntingSpearHeadBlank",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalHuntingSpearHeadBlank__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u72E9\u730E\u957F\u77DB\u5934\u576F",
+              "en" : "Heated Hunting Spear Blank",
+              "ja" : "\u52A0\u71B1\u3057\u305F\u72E9\u731F\u69CD\uFF1A\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -2997,6 +3683,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u30CA\u30A4\u30D5\u5203\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalKnifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalKnifeBlade__AlternateNames-6-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u5200\u5203\u7247\u576F",
+              "en" : "Heated Metal Knife Blade Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u30CA\u30A4\u30D5\u5203\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3015,6 +3717,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u8089\u9264\uFF1A\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalMeatHook",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalMeatHook__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u8089\u94A9\u576F",
+              "en" : "Heated Meat Hook Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u8089\u9264\uFF1A\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3033,6 +3751,22 @@
           "ja" : "Metal Pickaxe Blank"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalPickAxeHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalPickAxeHead__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u9550\u5934\u576F",
+              "en" : "Metal Pickaxe Blank",
+              "ja" : "Metal Pickaxe Blank"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3046,13 +3780,29 @@
         "CardType" : 0,
         "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
         "name"     : {
-          "zh" : "Metal Pliers Blank",
+          "zh" : "\u91D1\u5C5E\u94B3\u5B50\u576F",
           "en" : "Metal Pliers Blank",
           "ja" : "Metal Pliers Blank"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalPliers",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u94B3\u5B50\u576F",
+              "en" : "Metal Pliers Blank",
+              "ja" : "Metal Pliers Blank"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ASmith",
+        "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
       }
@@ -3064,11 +3814,27 @@
         "CardType" : 0,
         "icon"     : "CardData__Blank_MetalFireStriker__AlternateNames-0-Art-CardImage",
         "name"     : {
-          "zh" : "\u91D1\u5C5E\u78E8\u82AF\u94C1\u576F",
+          "zh" : "\u91D1\u5C5E\u8F74\u5FC3\u94C1",
           "en" : "Metal Rynd",
           "ja" : "Metal Rynd"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalRynd",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalFireStriker__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u8F74\u5FC3\u94C1",
+              "en" : "Metal Rynd",
+              "ja" : "Metal Rynd"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3087,6 +3853,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u5927\u938C\u306E\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalScytheBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalScytheBlade__AlternateNames-6-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u5927\u9570\u5200\u5203\u7247\u576F",
+              "en" : "Heated Scythe Blade Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u5927\u938C\u306E\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3105,6 +3887,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u30B7\u30E3\u30D9\u30EB\u982D\uFF1A\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalShovelHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalShovelHead__AlternateNames-6-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u94F2\u5B50\u5934\u576F",
+              "en" : "Heated Shovel Head Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u30B7\u30E3\u30D9\u30EB\u982D\uFF1A\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3123,6 +3921,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u88FD\u938C\u306E\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalSickleBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalSickleBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u9570\u5200\u5203\u7247\u576F",
+              "en" : "Heated Metal Sickle Blade Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u88FD\u938C\u306E\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3141,6 +3955,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u76AE\u5265\u304E\u30CA\u30A4\u30D5\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalSkinningKnifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalSkinningKnifeBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u5265\u76AE\u5200\u5203\u7247\u576F",
+              "en" : "Heated Skinning Knife Blade Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u76AE\u5265\u304E\u30CA\u30A4\u30D5\u5203\uFF1A\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3159,6 +3989,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u69CD\u5148\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalSpearHeadBlank",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalKnifeBlade__AlternateNames-6-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u77DB\u5934\u576F",
+              "en" : "Heated Metal Spear Head Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u69CD\u5148\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3177,6 +4023,22 @@
           "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u88FD\u30B9\u30D7\u30FC\u30F3\u30D3\u30C3\u30C8\uFF1A\u672A\u6210\u5F62\u54C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Blank_MetalSpoonBit",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalSpoonBit__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u52FA\u578B\u94BB\u5934\u576F",
+              "en" : "Heated Metal Spoon Bit Blank",
+              "ja" : "\u52A0\u71B1\u3055\u308C\u305F\u91D1\u5C5E\u88FD\u30B9\u30D7\u30FC\u30F3\u30D3\u30C3\u30C8\uFF1A\u672A\u6210\u5F62\u54C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3195,6 +4057,22 @@
           "ja" : "Dried Bog Iron"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BogIronDried",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BogIronDried__CardImage",
+            "name"     : {
+              "zh" : "\u5E72\u6CBC\u94C1",
+              "en" : "Dried Bog Iron",
+              "ja" : "Dried Bog Iron"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u78BE\u788E",
         "en" : "Action: Crush",
@@ -3213,6 +4091,22 @@
           "ja" : "Fresh Bog Iron"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BogIronFresh",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BogIronDried__CardImage",
+            "name"     : {
+              "zh" : "\u65B0\u9C9C\u6CBC\u94C1",
+              "en" : "Fresh Bog Iron",
+              "ja" : "Fresh Bog Iron"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u78BE\u788E",
         "en" : "Action: Crush",
@@ -3231,6 +4125,22 @@
           "ja" : "Roasted Bog Iron"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BogIronRoasted",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BogIronDried__CardImage",
+            "name"     : {
+              "zh" : "\u70D8\u70E4\u6CBC\u94C1",
+              "en" : "Roasted Bog Iron",
+              "ja" : "Roasted Bog Iron"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u78BE\u788E",
         "en" : "Action: Crush",
@@ -3249,6 +4159,22 @@
           "ja" : "\u9AA8\u7247"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BonePieces",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BonePieces__CardImage",
+            "name"     : {
+              "zh" : "\u9AA8\u5934\u788E\u7247",
+              "en" : "Bone Pieces",
+              "ja" : "\u9AA8\u7247"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3267,6 +4193,22 @@
           "ja" : "\u9AA8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bones",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bones__CardImage",
+            "name"     : {
+              "zh" : "\u9AA8\u5934",
+              "en" : "Bones",
+              "ja" : "\u9AA8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3285,6 +4227,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u5E45\u5E83\u77E2\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalArrowBroadhead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u5BBD\u5934\u7BAD\u5934\u6A21\u5177",
+              "en" : "Metal Broadhead Arrows Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u5E45\u5E83\u77E2\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3303,6 +4261,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u77E2\u3058\u308A\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalArrowHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u7BAD\u5934\u6A21\u5177",
+              "en" : "Metal Arrow Heads Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u77E2\u3058\u308A\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3321,6 +4295,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u65A7\u982D\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalAxeHeadCast",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u65A7\u5203\u5934\u6A21\u5177",
+              "en" : "Metal Axe Head Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u65A7\u982D\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3339,6 +4329,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u89E3\u4F53\u30CA\u30A4\u30D5\u5203\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalButcheringKnifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u5C60\u5BB0\u5200\u5203\u7247\u6A21\u5177",
+              "en" : "Metal Butchering Knife Blade Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u89E3\u4F53\u30CA\u30A4\u30D5\u5203\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3357,6 +4363,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u306E\u307F\u5203\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalChiselBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u51FF\u5203\u6A21\u5177",
+              "en" : "Metal Chisel Blade Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u306E\u307F\u5203\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3375,6 +4397,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u30C9\u30ED\u30FC\u30CA\u30A4\u30D5\u5203\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalDrawknifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u62C9\u5200\u5203\u7247\u6A21\u5177",
+              "en" : "Metal Drawknife Blade Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u30C9\u30ED\u30FC\u30CA\u30A4\u30D5\u5203\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3393,6 +4431,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u30AF\u30EF\u306E\u5203\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalHoeHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u9504\u5934\u6A21\u5177",
+              "en" : "Metal Hoe Head Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u30AF\u30EF\u306E\u5203\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3411,6 +4465,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u72E9\u731F\u69CD\u5148\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalHuntingSpearHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u72E9\u730E\u957F\u77DB\u5934\u6A21\u5177",
+              "en" : "Metal Hunting Spearhead Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u72E9\u731F\u69CD\u5148\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3429,6 +4499,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u30CA\u30A4\u30D5\u5203\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalKnifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u5200\u5203\u7247\u6A21\u5177",
+              "en" : "Metal Knife Blade Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u30CA\u30A4\u30D5\u5203\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3447,6 +4533,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u8089\u540A\u308A\u30D5\u30C3\u30AF\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalMeatHook",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u8089\u94A9\u6A21\u5177",
+              "en" : "Metal Meat Hook Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u8089\u540A\u308A\u30D5\u30C3\u30AF\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3465,6 +4567,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u5927\u938C\u306E\u5203\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalScytheBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u5927\u9570\u5200\u5203\u7247\u6A21\u5177",
+              "en" : "Metal Scythe Blade Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u5927\u938C\u306E\u5203\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3483,6 +4601,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u30B7\u30E3\u30D9\u30EB\u982D\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalShovelHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u94F2\u5B50\u5934\u6A21\u5177",
+              "en" : "Metal Shovel Head Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u30B7\u30E3\u30D9\u30EB\u982D\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3501,6 +4635,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u938C\u306E\u5203\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalSickleBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u9570\u5200\u5203\u7247\u6A21\u5177",
+              "en" : "Metal Sickle Blade Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u938C\u306E\u5203\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3519,6 +4669,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u76AE\u5265\u304E\u30CA\u30A4\u30D5\u5203\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalSkinningKnifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u5265\u76AE\u5200\u5203\u7247\u6A21\u5177",
+              "en" : "Metal Skinning Knife Blade Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u76AE\u5265\u304E\u30CA\u30A4\u30D5\u5203\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3537,6 +4703,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u69CD\u5148\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalSpearHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u77DB\u5934\u6A21\u5177",
+              "en" : "Metal Spear Head Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u69CD\u5148\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3555,6 +4737,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u30B9\u30D7\u30FC\u30F3\u30D3\u30C3\u30C8\u306E\u92F3\u578B"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Cast_MetalSpoonBit",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Cast_BlankArrowBroadhead__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u52FA\u578B\u94BB\u5934\u6A21\u5177",
+              "en" : "Metal Spoon Bit Mold",
+              "ja" : "\u91D1\u5C5E\u88FD\u30B9\u30D7\u30FC\u30F3\u30D3\u30C3\u30C8\u306E\u92F3\u578B"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6253\u788E",
         "en" : "Action: Break",
@@ -3573,6 +4771,22 @@
           "ja" : "\u6728\u70AD"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Charcoal",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Campfire__Progress-OverrideIcon",
+            "name"     : {
+              "zh" : "\u6728\u70AD",
+              "en" : "Charcoal",
+              "ja" : "\u6728\u70AD"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u78BE\u788E",
         "en" : "Action: Crush",
@@ -3591,6 +4805,22 @@
           "ja" : "\u7C98\u571F"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Clay",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Clay__CardImage",
+            "name"     : {
+              "zh" : "\u7C98\u571F",
+              "en" : "Clay",
+              "ja" : "\u7C98\u571F"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u78BE\u788E",
         "en" : "Action: Crush",
@@ -3609,6 +4839,22 @@
           "ja" : "\u571F\u306E\u5C71"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "DirtPile",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__DirtPile__CardImage",
+            "name"     : {
+              "zh" : "\u5E72\u571F\u5806",
+              "en" : "Dirt Pile",
+              "ja" : "\u571F\u306E\u5C71"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u78BE\u788E\u5E72\u571F",
         "en" : "Action: Crush dirt",
@@ -3627,6 +4873,22 @@
           "ja" : "\u7FBD\u6BDB"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Feathers",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Feathers__CardImage",
+            "name"     : {
+              "zh" : "\u7FBD\u6BDB",
+              "en" : "Feathers",
+              "ja" : "\u7FBD\u6BDB"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -3645,8 +4907,24 @@
           "ja" : "\u706B\u6253\u77F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Flint",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_FlintBlessing__CardImage",
+            "name"     : {
+              "zh" : "\u71E7\u77F3",
+              "en" : "Flint",
+              "ja" : "\u706B\u6253\u77F3"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6572\u788E",
         "en" : "Action: Crush",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
       }
@@ -3663,8 +4941,24 @@
           "ja" : "Goldstone"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Goldstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Goldstone__CardImage",
+            "name"     : {
+              "zh" : "Goldstone",
+              "en" : "Goldstone",
+              "ja" : "Goldstone"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "zh" : "\u52A8\u4F5C\uFF1A\u78BE\u788E",
         "en" : "Action: Crush",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
       }
@@ -3681,6 +4975,22 @@
           "ja" : "\u30B0\u30EA\u30FC\u30F3\u30B9\u30C8\u30FC\u30F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Greenstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_GreenStone__CardImage",
+            "name"     : {
+              "zh" : "\u7EFF\u77F3",
+              "en" : "Greenstone",
+              "ja" : "\u30B0\u30EA\u30FC\u30F3\u30B9\u30C8\u30FC\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -3699,6 +5009,22 @@
           "ja" : "\u30B0\u30EA\u30FC\u30F3\u30B9\u30C8\u30FC\u30F3\u9271\u6ED3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "GreenstoneSlag",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u7EFF\u7089\u77F3",
+              "en" : "Greenstone Slag",
+              "ja" : "\u30B0\u30EA\u30FC\u30F3\u30B9\u30C8\u30FC\u30F3\u9271\u6ED3"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -3717,6 +5043,22 @@
           "ja" : "Iron Bloom"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "IronBloom",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_IronBloom__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5757\u70BC\u94C1",
+              "en" : "Iron Bloom",
+              "ja" : "Iron Bloom"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3735,8 +5077,24 @@
           "ja" : "Iron Slag"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "IronSlag",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_GreenstoneSlag__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u94C1\u6E23",
+              "en" : "Iron Slag",
+              "ja" : "Iron Slag"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
       }
@@ -3753,6 +5111,22 @@
           "ja" : "Heated Metal Bar"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MetalBarFinished",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u952D",
+              "en" : "Heated Metal Bar",
+              "ja" : "Heated Metal Bar"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3771,6 +5145,22 @@
           "ja" : "Unfinished Metal Bar"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MetalBarUnfinished",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_MetalBars__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u952D",
+              "en" : "Unfinished Metal Bar",
+              "ja" : "Unfinished Metal Bar"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3789,6 +5179,22 @@
           "ja" : "\u91D1\u5C5E\u7C92"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MetalNugget",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_CommissionCopperNuggets__CardImage",
+            "name"     : {
+              "zh" : "\u52A0\u70ED\u7684\u91D1\u5C5E\u5757",
+              "en" : "Metal Nugget",
+              "ja" : "\u91D1\u5C5E\u7C92"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3807,6 +5213,22 @@
           "ja" : "\u91D1\u5C5E\u306E\u30EF\u30A4\u30E4\u30FC"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MetalWireFinished",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Wire_Metal__CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u7EBF",
+              "en" : "Metal Wire",
+              "ja" : "\u91D1\u5C5E\u306E\u30EF\u30A4\u30E4\u30FC"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3825,6 +5247,22 @@
           "ja" : "\u672A\u5B8C\u6210\u306E\u91D1\u5C5E\u306E\u30EF\u30A4\u30E4\u30FC"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MetalWireUnfinished",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Wire_Metal__CardImage",
+            "name"     : {
+              "zh" : "\u534A\u6210\u54C1\u91D1\u5C5E\u7EBF",
+              "en" : "Unfinished Metal Wire",
+              "ja" : "\u672A\u5B8C\u6210\u306E\u91D1\u5C5E\u306E\u30EF\u30A4\u30E4\u30FC"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3843,6 +5281,22 @@
           "ja" : "\u6CE5\u30EC\u30F3\u30AC"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MudBrick",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_MudBricks__CardImage",
+            "name"     : {
+              "zh" : "\u6CE5\u7816",
+              "en" : "Mud Brick",
+              "ja" : "\u6CE5\u30EC\u30F3\u30AC"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7834\u574F",
         "en" : "Action: Break",
@@ -3861,6 +5315,22 @@
           "ja" : "\u6CE5\u306E\u5C71"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MudPile",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_MudPile__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u6CE5\u5806",
+              "en" : "Mud Pile",
+              "ja" : "\u6CE5\u306E\u5C71"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u5236\u4F5C\u7C98\u571F",
         "en" : "Action: Make Clay",
@@ -3879,8 +5349,24 @@
           "ja" : "Redstone"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Redstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_RedStone__CardImage",
+            "name"     : {
+              "zh" : "\u7EA2\u77F3",
+              "en" : "Redstone",
+              "ja" : "Redstone"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "zh" : "\u52A8\u4F5C\uFF1A\u6572\u788E",
         "en" : "Action: Crush",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
       }
@@ -3897,6 +5383,22 @@
           "ja" : "\u5E45\u5E83"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalArrowBroadHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalArrowHead__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u5BBD\u5934\u7BAD\u5934",
+              "en" : "Broadhead",
+              "ja" : "\u5E45\u5E83"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3915,6 +5417,22 @@
           "ja" : "\u91D1\u5C5E\u306E\u77E2\u3058\u308A"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalArrowHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalArrowHead__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u7BAD\u5934",
+              "en" : "Metal Arrow Head",
+              "ja" : "\u91D1\u5C5E\u306E\u77E2\u3058\u308A"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3933,6 +5451,22 @@
           "ja" : "\u91D1\u5C5E\u306E\u65A7\u982D"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalAxeHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalAxeHead__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u65A7\u5203\u5934",
+              "en" : "Metal Axe Head",
+              "ja" : "\u91D1\u5C5E\u306E\u65A7\u982D"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3951,6 +5485,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u89E3\u4F53\u30CA\u30A4\u30D5\u5203"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalButcheringKnifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalButcheringKnifeBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u5C60\u5BB0\u5200\u5203\u7247",
+              "en" : "Metal Butchering Knife Blade",
+              "ja" : "\u91D1\u5C5E\u88FD\u89E3\u4F53\u30CA\u30A4\u30D5\u5203"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3969,6 +5519,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u306E\u307F\u5203"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalChiselBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalChiselBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u51FF\u5203",
+              "en" : "Metal Chisel Blade",
+              "ja" : "\u91D1\u5C5E\u88FD\u306E\u307F\u5203"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -3987,6 +5553,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u30C9\u30ED\u30FC\u30CA\u30A4\u30D5\u5203"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalDrawknifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalDrawknifeBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u62C9\u5200\u5203\u7247",
+              "en" : "Metal Drawknife Blade",
+              "ja" : "\u91D1\u5C5E\u88FD\u30C9\u30ED\u30FC\u30CA\u30A4\u30D5\u5203"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4005,6 +5587,22 @@
           "ja" : "Metal Fire Striker Shape"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalFireStriker",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalFireStriker__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u706B\u9570\u5F62\u6A21",
+              "en" : "Metal Fire Striker Shape",
+              "ja" : "Metal Fire Striker Shape"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4023,6 +5621,22 @@
           "ja" : "Metal Hammer Head"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalHammerHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalHammerHead__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u9524\u5934",
+              "en" : "Metal Hammer Head",
+              "ja" : "Metal Hammer Head"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4041,6 +5655,22 @@
           "ja" : "Metal Handsaw Blade"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalHandsawBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalHandsawBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u624B\u952F\u5200\u7247",
+              "en" : "Metal Handsaw Blade",
+              "ja" : "Metal Handsaw Blade"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4059,6 +5689,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u30AF\u30EF\u306E\u5203"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalHoeHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalHoeHead__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u9504\u5934",
+              "en" : "Metal Hoe Head",
+              "ja" : "\u91D1\u5C5E\u88FD\u30AF\u30EF\u306E\u5203"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4077,6 +5723,22 @@
           "ja" : "\u72E9\u731F\u69CD\u306E\u7A42\u5148"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalHuntingSpearHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalHuntingSpearHeadBlank__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u72E9\u730E\u957F\u77DB\u5934",
+              "en" : "Hunting Spearhead",
+              "ja" : "\u72E9\u731F\u69CD\u306E\u7A42\u5148"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4095,6 +5757,22 @@
           "ja" : "\u91D1\u5C5E\u30CA\u30A4\u30D5\u5203"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalKnifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Arrow_Flint__SpoilageTime-OverrideIcon",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u5200\u5203\u7247",
+              "en" : "Metal Knife Blade",
+              "ja" : "\u91D1\u5C5E\u30CA\u30A4\u30D5\u5203"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4113,6 +5791,22 @@
           "ja" : "Metal Pickaxe Head"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalPickaxeHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalPickAxeHead__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u9550\u5934",
+              "en" : "Metal Pickaxe Head",
+              "ja" : "Metal Pickaxe Head"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4126,11 +5820,27 @@
         "CardType" : 0,
         "icon"     : "CardData__Blank_MetalFireStriker__AlternateNames-0-Art-CardImage",
         "name"     : {
-          "zh" : "\u91D1\u5C5E\u78E8\u82AF\u94C1\u5F62\u6A21",
+          "zh" : "\u91D1\u5C5E\u8F74\u5FC3\u94C1\u5F62\u6A21",
           "en" : "Metal Rynd Shape",
           "ja" : "Metal Rynd Shape"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalRynd",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalFireStriker__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u8F74\u5FC3\u94C1\u5F62\u6A21",
+              "en" : "Metal Rynd Shape",
+              "ja" : "Metal Rynd Shape"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4149,6 +5859,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u5927\u938C\u306E\u5203"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalScytheBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalScytheBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u5927\u9570\u5200\u5934",
+              "en" : "Metal Scythe Blade",
+              "ja" : "\u91D1\u5C5E\u88FD\u5927\u938C\u306E\u5203"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4167,6 +5893,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u30B7\u30E3\u30D9\u30EB\u982D"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalShovelHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalShovelHead__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u94F2\u5B50\u5934",
+              "en" : "Metal Shovel Head",
+              "ja" : "\u91D1\u5C5E\u88FD\u30B7\u30E3\u30D9\u30EB\u982D"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4185,6 +5927,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u938C\u306E\u5203"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalSickleBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalSickleBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u9570\u5200\u5934",
+              "en" : "Metal Sickle Blade",
+              "ja" : "\u91D1\u5C5E\u88FD\u938C\u306E\u5203"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4203,6 +5961,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u76AE\u5265\u304E\u30CA\u30A4\u30D5\u5203"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalSkinningKnifeBlade",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalSkinningKnifeBlade__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u5265\u76AE\u5200\u5203\u7247",
+              "en" : "Metal Skinning Knife Blade",
+              "ja" : "\u91D1\u5C5E\u88FD\u76AE\u5265\u304E\u30CA\u30A4\u30D5\u5203"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4221,6 +5995,22 @@
           "ja" : "\u91D1\u5C5E\u306E\u69CD\u5148"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalSpearHead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Arrow_Flint__SpoilageTime-OverrideIcon",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u77DB\u5934",
+              "en" : "Metal Spear Head",
+              "ja" : "\u91D1\u5C5E\u306E\u69CD\u5148"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4239,6 +6029,22 @@
           "ja" : "\u91D1\u5C5E\u88FD\u30B9\u30D7\u30FC\u30F3\u30D3\u30C3\u30C8"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Shape_MetalSpoonBit",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalSpoonBit__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u91D1\u5C5E\u52FA\u578B\u94BB\u5934",
+              "en" : "Metal Spoon Bit",
+              "ja" : "\u91D1\u5C5E\u88FD\u30B9\u30D7\u30FC\u30F3\u30D3\u30C3\u30C8"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
@@ -4257,8 +6063,24 @@
           "ja" : "Silverstone"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Silverstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Silverstone__CardImage",
+            "name"     : {
+              "zh" : "Silverstone",
+              "en" : "Silverstone",
+              "ja" : "Silverstone"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ACrush",
+        "zh" : "\u52A8\u4F5C\uFF1A\u78BE\u788E",
         "en" : "Action: Crush",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ACrush"
       }
@@ -4275,8 +6097,24 @@
           "ja" : "Silverstone Slag"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SilverstoneSlag",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__SilverstoneSlag__CardImage",
+            "name"     : {
+              "zh" : "\u94F6\u77F3\u77FF\u6E23",
+              "en" : "Silverstone Slag",
+              "ja" : "Silverstone Slag"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AGrind",
+        "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AGrind"
       }
@@ -4293,6 +6131,22 @@
           "ja" : "\u8171\u7E4A\u7DAD"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Sinew",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_PoundedSinew__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u808C\u8171",
+              "en" : "Sinew",
+              "ja" : "\u8171\u7E4A\u7DAD"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6376\u6253",
         "en" : "Action: Pound",
@@ -4311,6 +6165,36 @@
           "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Witchstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_Witchstone__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5DEB\u77F3",
+              "en" : "Witchstone",
+              "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "Witchstone",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_Witchstone__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u5DEB\u77F3",
+              "en" : "Witchstone",
+              "ja" : "\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -4329,6 +6213,36 @@
           "ja" : "\u6B7B\u3093\u3060\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WitchstoneDead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DeadWitchstone__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u8870\u8D25\u5DEB\u77F3",
+              "en" : "Dead Witchstone",
+              "ja" : "\u6B7B\u3093\u3060\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        },
+        {
+          "owner" : {
+            "key" : "WitchstoneDead",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "GuideEntry__GE_DeadWitchstone__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u8870\u8D25\u5DEB\u77F3",
+              "en" : "Dead Witchstone",
+              "ja" : "\u6B7B\u3093\u3060\u30A6\u30A3\u30C3\u30C1\u30B9\u30C8\u30FC\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -4347,6 +6261,22 @@
           "ja" : "\u30E9\u30A4\u9EA6"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Pk_5_4_FarmingGear_RyeGrainsRaw",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__FlaxSeeds__CardImage",
+            "name"     : {
+              "zh" : "\u9ED1\u9EA6\u7C92",
+              "en" : "Rye Grains",
+              "ja" : "\u30E9\u30A4\u9EA6"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -4365,8 +6295,24 @@
           "ja" : "Pliers"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "ToolOrWeapon_Pliers_Metal",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Blank_MetalPliers__AlternateNames-0-Art-CardImage",
+            "name"     : {
+              "zh" : "\u94B3\u5B50",
+              "en" : "Pliers",
+              "ja" : "Pliers"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ASmith",
+        "zh" : "\u52A8\u4F5C\uFF1A\u953B\u9020",
         "en" : "Action: Smith",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ASmith"
       }
@@ -4378,13 +6324,43 @@
         "CardType" : 0,
         "icon"     : "CardData__Bp_Sling__CardImage",
         "name"     : {
-          "zh" : "Sling",
+          "zh" : "\u6295\u77F3\u7D22",
           "en" : "Sling",
           "ja" : "Sling"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Sling",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Sling__CardImage",
+            "name"     : {
+              "zh" : "\u6295\u77F3\u7D22",
+              "en" : "Sling",
+              "ja" : "Sling"
+            }
+          },
+          "path"  : "DismantleActions[2]"
+        },
+        {
+          "owner" : {
+            "key" : "Sling",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Bp_Sling__CardImage",
+            "name"     : {
+              "zh" : "\u6295\u77F3\u7D22",
+              "en" : "Sling",
+              "ja" : "Sling"
+            }
+          },
+          "path"  : "DismantleActions[3]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ATrain",
+        "zh" : "\u52A8\u4F5C\uFF1A\u7EC3\u4E60",
         "en" : "Action: Train",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ATrain"
       }
@@ -4394,13 +6370,29 @@
         "key" : "StoneBurnt",
         "type" : "CardData",
         "CardType" : 0,
-        "icon"     : "GuideEntry__GE_BurntStone__OverrideIllustration",
+        "icon"     : "CardData__StoneBurnt__CardImage",
         "name"     : {
           "zh" : "\u7145\u70E7\u540E\u7684\u77F3\u5934",
           "en" : "Burnt Stone",
           "ja" : "\u7126\u3052\u305F\u77F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "StoneBurnt",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__StoneBurnt__CardImage",
+            "name"     : {
+              "zh" : "\u7145\u70E7\u540E\u7684\u77F3\u5934",
+              "en" : "Burnt Stone",
+              "ja" : "\u7126\u3052\u305F\u77F3"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -4419,6 +6411,22 @@
           "ja" : "\u7126\u3052\u305F\u91CD\u3044\u77F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "StoneHeavyBurnt",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__StoneHeavyBurnt__CardImage",
+            "name"     : {
+              "zh" : "\u7145\u70E7\u540E\u7684\u5927\u77F3\u5757",
+              "en" : "Burnt Heavy Stone",
+              "ja" : "\u7126\u3052\u305F\u91CD\u3044\u77F3"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u7814\u78E8",
         "en" : "Action: Grind",
@@ -4437,6 +6445,22 @@
           "ja" : "\u51CD\u3063\u305F\u30D3\u30EB\u30D9\u30EA\u30FC\u30EF\u30A4\u30F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_BillberryWineFrozen",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u51B0\u51BB\u8D8A\u6A58\u9152",
+              "en" : "Frozen Billberry Wine",
+              "ja" : "\u51CD\u3063\u305F\u30D3\u30EB\u30D9\u30EA\u30FC\u30EF\u30A4\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u79FB\u9664\u7ED3\u51B0\u5C42",
         "en" : "Action: Remove ice layer",
@@ -4455,6 +6479,22 @@
           "ja" : "\u51CD\u3063\u305F\u30AB\u30D0\u9152"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_BirchWineFrozen",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u51BB\u7ED3\u7684\u767D\u6866\u9152",
+              "en" : "Frozen Birch Wine",
+              "ja" : "\u51CD\u3063\u305F\u30AB\u30D0\u9152"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u79FB\u9664\u7ED3\u51B0\u5C42",
         "en" : "Action: Remove ice layer",
@@ -4473,8 +6513,24 @@
           "ja" : "Frozen Mead"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_HoneyMeadFrozen",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u51B0\u51BB\u8702\u871C\u9152",
+              "en" : "Frozen Mead",
+              "ja" : "Frozen Mead"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1ARemove ice layer",
+        "zh" : "\u52A8\u4F5C\uFF1A\u79FB\u9664\u7ED3\u51B0\u5C42",
         "en" : "Action: Remove ice layer",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1ARemove ice layer"
       }
@@ -4491,6 +6547,22 @@
           "ja" : "\u51CD\u3063\u305F\u30E9\u30A4\u9EA6\u30A8\u30FC\u30EB"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_RyeAleFrozen",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u51B0\u51BB\u9ED1\u9EA6\u827E\u5C14\u5564\u9152",
+              "en" : "Frozen Rye Ale",
+              "ja" : "\u51CD\u3063\u305F\u30E9\u30A4\u9EA6\u30A8\u30FC\u30EB"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u79FB\u9664\u7ED3\u51B0\u5C42",
         "en" : "Action: Remove ice layer",
@@ -4509,6 +6581,22 @@
           "ja" : "\u51CD\u3063\u305F\u30B9\u30D7\u30EA\u30F3\u30B0\u30D9\u30EA\u30FC\u30EF\u30A4\u30F3"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_SpringberryWineFrozen",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u51B0\u51BB\u6625\u8393\u9152",
+              "en" : "Frozen Springberry Wine",
+              "ja" : "\u51CD\u3063\u305F\u30B9\u30D7\u30EA\u30F3\u30B0\u30D9\u30EA\u30FC\u30EF\u30A4\u30F3"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u79FB\u9664\u7ED3\u51B0\u5C42",
         "en" : "Action: Remove ice layer",
@@ -4527,6 +6615,22 @@
           "ja" : "\u51CD\u3063\u305F\u5C0F\u9EA6\u30A8\u30FC\u30EB"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_WheatAleFrozen",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u51B0\u51BB\u5C0F\u9EA6\u827E\u5C14\u5564\u9152",
+              "en" : "Frozen Wheat Ale",
+              "ja" : "\u51CD\u3063\u305F\u5C0F\u9EA6\u30A8\u30FC\u30EB"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u79FB\u9664\u7ED3\u51B0\u5C42",
         "en" : "Action: Remove ice layer",
@@ -4545,6 +6649,36 @@
           "ja" : "\u51CD\u3063\u305F\u5DDD"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "FrozenRiver",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__FrozenRiver__CardImage",
+            "name"     : {
+              "zh" : "\u4E0A\u51BB\u7684\u6CB3\u6D41",
+              "en" : "Frozen River",
+              "ja" : "\u51CD\u3063\u305F\u5DDD"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        },
+        {
+          "owner" : {
+            "key" : "FrozenRiver",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__FrozenRiver__CardImage",
+            "name"     : {
+              "zh" : "\u4E0A\u51BB\u7684\u6CB3\u6D41",
+              "en" : "Frozen River",
+              "ja" : "\u51CD\u3063\u305F\u5DDD"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u51FF\u4E2A\u51B0\u6D1E",
         "en" : "Action: Create Ice Hole",
@@ -4563,6 +6697,36 @@
           "ja" : "Frozen Hag Pond"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "HagPondFrozen",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
+              "en" : "Frozen Hag Pond",
+              "ja" : "Frozen Hag Pond"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        },
+        {
+          "owner" : {
+            "key" : "HagPondFrozen",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_FrozenHagPond__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u7ED3\u51B0\u7684\u8001\u5DEB\u6C60\u5858",
+              "en" : "Frozen Hag Pond",
+              "ja" : "Frozen Hag Pond"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u51FF\u4E2A\u51B0\u6D1E",
         "en" : "Action: Create Ice Hole",
@@ -4581,6 +6745,22 @@
           "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "IceHolePond",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u51B0\u6D1E",
+              "en" : "Ice Hole",
+              "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
+            }
+          },
+          "path"  : "CardInteractions[4]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6269\u5C55",
         "en" : "Action: Extend",
@@ -4599,6 +6779,22 @@
           "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "IceHoleRiver",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_IceHoles__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u51B0\u6D1E",
+              "en" : "Ice Hole",
+              "ja" : "\u30A2\u30A4\u30B9\u30DB\u30FC\u30EB"
+            }
+          },
+          "path"  : "CardInteractions[5]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u62D3\u5C55",
         "en" : "Action: Extend",
@@ -4617,6 +6813,36 @@
           "ja" : "\u51CD\u3063\u305F\u6C60"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "PondFrozen",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
+              "en" : "Frozen Pond",
+              "ja" : "\u51CD\u3063\u305F\u6C60"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        },
+        {
+          "owner" : {
+            "key" : "PondFrozen",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "GuideEntry__GE_FrozenPond__OverrideIllustration",
+            "name"     : {
+              "zh" : "\u7ED3\u51B0\u7684\u6C60\u5858",
+              "en" : "Frozen Pond",
+              "ja" : "\u51CD\u3063\u305F\u6C60"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u51FF\u4E2A\u51B0\u6D1E",
         "en" : "Action: Create Ice Hole",
@@ -4635,6 +6861,36 @@
           "ja" : "Frozen Mosquito Pond"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "SpiritShrine_Bugs_MosquitoPondFrozen",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_HummingWidowEnchantment__CardImage",
+            "name"     : {
+              "zh" : "\u7ED3\u51B0\u7684\u868A\u866B\u6C60\u5858",
+              "en" : "Frozen Mosquito Pond",
+              "ja" : "Frozen Mosquito Pond"
+            }
+          },
+          "path"  : "CardInteractions[2]"
+        },
+        {
+          "owner" : {
+            "key" : "SpiritShrine_Bugs_MosquitoPondFrozen",
+            "type" : "CardData",
+            "CardType" : 2,
+            "icon"     : "CardData__Bp_HummingWidowEnchantment__CardImage",
+            "name"     : {
+              "zh" : "\u7ED3\u51B0\u7684\u868A\u866B\u6C60\u5858",
+              "en" : "Frozen Mosquito Pond",
+              "ja" : "Frozen Mosquito Pond"
+            }
+          },
+          "path"  : "CardInteractions[3]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u51FF\u4E2A\u51B0\u6D1E",
         "en" : "Action: Create Ice Hole",
@@ -4652,6 +6908,21 @@
           "ja" : "\u602A\u3057\u3044\u58C1"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "StrangeLookingWall",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "\u602A\u5F02\u7684\u5899",
+              "en" : "Strange Looking Wall",
+              "ja" : "\u602A\u3057\u3044\u58C1"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1A\u6572\u788E",
         "en" : "Action: Crush",
@@ -4669,6 +6940,21 @@
           "ja" : "Geode"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Geode",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "Geode",
+              "en" : "Geode",
+              "ja" : "Geode"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1ACrack",
         "en" : "Action: Crack",
@@ -4687,6 +6973,22 @@
           "ja" : "Burnt Mortar"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "MortarBurnt",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__GlueDry__CardImage",
+            "name"     : {
+              "zh" : "Burnt Mortar",
+              "en" : "Burnt Mortar",
+              "ja" : "Burnt Mortar"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AGround",
         "en" : "Action: Ground",
@@ -4704,6 +7006,21 @@
           "ja" : "Niter Crystals"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "NiterCrystals",
+            "type" : "CardData",
+            "CardType" : 0,
+            "name"     : {
+              "zh" : "Niter Crystals",
+              "en" : "Niter Crystals",
+              "ja" : "Niter Crystals"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AGround",
         "en" : "Action: Ground",
@@ -4721,6 +7038,21 @@
           "ja" : "Brimstone Vent"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "VentBrimstone",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "Brimstone Vent",
+              "en" : "Brimstone Vent",
+              "ja" : "Brimstone Vent"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1AHarvest Brimstone",
         "en" : "Action: Harvest Brimstone",
@@ -4738,6 +7070,21 @@
           "ja" : "Water Filter"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WaterFilter",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "Water Filter",
+              "en" : "Water Filter",
+              "ja" : "Water Filter"
+            }
+          },
+          "path"  : "CardInteractions[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1ADemolish",
         "en" : "Action: Demolish",
@@ -4755,6 +7102,21 @@
           "ja" : "Watering Trough"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "WateringTrough",
+            "type" : "CardData",
+            "CardType" : 2,
+            "name"     : {
+              "zh" : "Watering Trough",
+              "en" : "Watering Trough",
+              "ja" : "Watering Trough"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u52A8\u4F5C\uFF1ADemolish",
         "en" : "Action: Demolish",

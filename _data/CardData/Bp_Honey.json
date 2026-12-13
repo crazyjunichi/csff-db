@@ -6,7 +6,7 @@
     "ja" : "Honey"
   },
   "CardDescription" : {
-    "zh" : "Tasty and durable.",
+    "zh" : "\u7F8E\u5473\u4E14\u8010\u4E45\u3002",
     "en" : "Tasty and durable.",
     "ja" : "Tasty and durable."
   },
@@ -146,7 +146,7 @@
     }
   ],
   "UnlockConditionsDesc"          : {
-    "zh" : "Honeycomb Needed",
+    "zh" : "\u9700\u8981\u8702\u5DE2",
     "en" : "Honeycomb Needed",
     "ja" : "Honeycomb Needed"
   },
@@ -444,8 +444,24 @@
           "ja" : "Honeycomb"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "BeeHoneycomb",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__BeeHoneycomb__CardImage",
+            "name"     : {
+              "zh" : "\u8702\u5DE2",
+              "en" : "Honeycomb",
+              "ja" : "Honeycomb"
+            }
+          },
+          "path"  : "CardInteractions[0]"
+        }
+      ],
       "description" : {
-        "zh" : "\u52A8\u4F5C\uFF1AExtract Honey",
+        "zh" : "\u52A8\u4F5C\uFF1A\u63D0\u53D6\u8702\u871C",
         "en" : "Action: Extract Honey",
         "ja" : "\u30A2\u30AF\u30B7\u30E7\u30F3\uFF1AExtract Honey"
       }
@@ -464,6 +480,21 @@
           "ja" : "Honey"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_Honey",
+            "type" : "CardData",
+            "CardType" : 7,
+            "name"     : {
+              "zh" : "\u8702\u871C",
+              "en" : "Honey",
+              "ja" : "Honey"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -482,6 +513,21 @@
           "ja" : "Wax"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_Honey",
+            "type" : "CardData",
+            "CardType" : 7,
+            "name"     : {
+              "zh" : "\u8702\u871C",
+              "en" : "Honey",
+              "ja" : "Honey"
+            }
+          },
+          "path"  : "BlueprintResult[1]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",

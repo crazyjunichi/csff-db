@@ -18,12 +18,12 @@
     "FileName" : "CardData__DamBeaverHalfBuilt__CardImage"
   },
   "OverrideTitle"        : {
-    "zh" : "Unstable Beaver Dam",
+    "zh" : "\u4E0D\u7A33\u5B9A\u7684\u6CB3\u72F8\u575D",
     "en" : "Unstable Beaver Dam",
     "ja" : "Unstable Beaver Dam"
   },
   "OverrideDescription"  : {
-    "zh" : "[Beaver dam](beaver-dam) which is losing stability and will collapse over time. \nSource of [wood](wood), [sticks](twigs), and [mud](mud-pile). \n\nCan be deconstructed to speed up the collapse process and obtain some resources. \nIncreases the [flooding](water-level) of the area it is located in, making it [harder to travel](exploration-navigation-and-transport). \n\n[Beaver](beavers), if alive, will try to repair it to make it stable again. \n",
+    "zh" : "[\u6CB3\u72F8\u575D](beaver-dam)\uFF0C\u6B63\u9010\u6E10\u5931\u53BB\u7A33\u5B9A\u6027\u5E76\u5C06\u968F\u65F6\u95F4\u574D\u584C\u3002 \n[\u6728\u6750](wood)\u3001[\u6811\u679D](twigs)\u548C[\u6CE5\u5DF4](mud-pile)\u7684\u6765\u6E90\u3002 \n\n\u53EF\u62C6\u9664\u4EE5\u52A0\u901F\u574D\u584C\u8FC7\u7A0B\u5E76\u83B7\u5F97\u4E00\u4E9B\u8D44\u6E90\u3002 \n\u4F1A\u63D0\u9AD8\u5176\u6240\u5728\u533A\u57DF\u7684[\u79EF\u6C34](water-level)\uFF0C\u4F7F[\u901A\u884C\u66F4\u52A0\u56F0\u96BE](exploration-navigation-and-transport)\u3002 \n\n[\u6CB3\u72F8](beavers)\u82E5\u8FD8\u6D3B\u7740\uFF0C\u4F1A\u5C1D\u8BD5\u4FEE\u8865\u5B83\uFF0C\u4F7F\u5176\u91CD\u65B0\u7A33\u5B9A\u3002 \n",
     "en" : "[Beaver dam](beaver-dam) which is losing stability and will collapse over time. \nSource of [wood](wood), [sticks](twigs), and [mud](mud-pile). \n\nCan be deconstructed to speed up the collapse process and obtain some resources. \nIncreases the [flooding](water-level) of the area it is located in, making it [harder to travel](exploration-navigation-and-transport). \n\n[Beaver](beavers), if alive, will try to repair it to make it stable again. \n",
     "ja" : "[Beaver dam](beaver-dam) which is losing stability and will collapse over time. \nSource of [wood](wood), [sticks](twigs), and [mud](mud-pile). \n\nCan be deconstructed to speed up the collapse process and obtain some resources. \nIncreases the [flooding](water-level) of the area it is located in, making it [harder to travel](exploration-navigation-and-transport). \n\n[Beaver](beavers), if alive, will try to repair it to make it stable again. \n"
   },
@@ -33,11 +33,13 @@
       "TargetEntry" : {
         "key" : "GE_BeaverDam",
         "type" : "GuideEntry",
+        "icon" : "CardData__DamBeaverHalfBuilt__CardImage",
         "name" : {
-          "zh" : "Beaver Dam",
+          "zh" : "\u6CB3\u72F8\u575D",
           "en" : "Beaver Dam",
           "ja" : "Beaver Dam"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -45,11 +47,13 @@
       "TargetEntry" : {
         "key" : "GE_Wood",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Wood__OverrideIllustration",
         "name" : {
-          "zh" : "Wood",
+          "zh" : "\u6728\u6750",
           "en" : "Wood",
           "ja" : "Wood"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -57,6 +61,7 @@
       "TargetEntry" : {
         "key" : "GE_Twigs",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_Twigs__OverrideIllustration",
         "name" : {
           "zh" : "Twigs",
           "en" : "Twigs",
@@ -69,6 +74,7 @@
       "TargetEntry" : {
         "key" : "GE_MudPile",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_MudPile__OverrideIllustration",
         "name" : {
           "zh" : "Mud Pile",
           "en" : "Mud Pile",
@@ -81,6 +87,7 @@
       "TargetEntry" : {
         "key" : "GE_WaterLevel",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_River__OverrideIllustration",
         "name" : {
           "zh" : "Water Level",
           "en" : "Water Level",
@@ -93,6 +100,7 @@
       "TargetEntry" : {
         "key" : "GE_ExplorationNavigationAndTransport",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_ExplorationNavigationAndTransport__OverrideIllustration",
         "name" : {
           "zh" : "Exploration, Navigation and Transport",
           "en" : "Exploration, Navigation and Transport",
@@ -105,18 +113,21 @@
       "TargetEntry" : {
         "key" : "GE_Beavers",
         "type" : "GuideEntry",
+        "icon" : "NPCAgent__Agent_Beaver__AgentImage",
         "name" : {
-          "zh" : "Beavers",
+          "zh" : "\u6CB3\u72F8",
           "en" : "Beavers",
           "ja" : "Beavers"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_UnstableBeaverDam",
+  "icon"                 : "CardData__DamBeaverHalfBuilt__CardImage",
   "name"                 : {
-    "zh" : "Unstable Beaver Dam",
+    "zh" : "\u4E0D\u7A33\u5B9A\u7684\u6CB3\u72F8\u575D",
     "en" : "Unstable Beaver Dam",
     "ja" : "Unstable Beaver Dam"
   }

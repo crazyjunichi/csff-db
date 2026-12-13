@@ -6,7 +6,7 @@
     "ja" : "Mead"
   },
   "CardDescription" : {
-    "zh" : "An alcoholic drink made from honey. ",
+    "zh" : "\u7531\u8702\u871C\u917F\u6210\u7684\u9152\u7CBE\u996E\u54C1\u3002",
     "en" : "An alcoholic drink made from honey. ",
     "ja" : "An alcoholic drink made from honey. "
   },
@@ -19,7 +19,7 @@
         }
       },
       "Name"       : {
-        "zh" : "Strong Mead",
+        "zh" : "\u70C8\u6027\u8702\u871C\u9152",
         "en" : "Strong Mead",
         "ja" : "Strong Mead"
       }
@@ -119,7 +119,7 @@
     "OnFullNotification"    : 1,
     "OnFull"                : {
       "ActionDescription" : {
-        "zh" : "Springberry Wine Spoiled!",
+        "zh" : "\u6625\u8393\u9152\u53D8\u8D28\u4E86\uFF01",
         "en" : "Springberry Wine Spoiled!",
         "ja" : "Springberry Wine Spoiled!"
       },
@@ -629,7 +629,7 @@
     "OnFullNotification"    : 1,
     "OnFull"                : {
       "ActionDescription" : {
-        "zh" : "Mead Froze",
+        "zh" : "\u8702\u871C\u9152\u51BB\u7ED3\u4E86",
         "en" : "Mead Froze",
         "ja" : "Mead Froze"
       },
@@ -2063,6 +2063,22 @@
           "ja" : "Frozen Mead"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_HoneyMeadFrozen",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u51B0\u51BB\u8702\u871C\u9152",
+              "en" : "Frozen Mead",
+              "ja" : "Frozen Mead"
+            }
+          },
+          "path"  : "Progress.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "\u7ED3\u51B0 \u964D\u4E3A\u96F6",
         "en" : "Ice Depleted",
@@ -2081,6 +2097,22 @@
           "ja" : "Honey Water"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_HoneyWater",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u8702\u871C\u6C34",
+              "en" : "Honey Water",
+              "ja" : "Honey Water"
+            }
+          },
+          "path"  : "SpecialDurability3.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u8702\u871C\u9152 \u8FBE\u5230\u6700\u5927",
         "en" : "Mead Full",
@@ -2101,6 +2133,22 @@
           "ja" : "\u5371\u967A\u306A\u6C34"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_HoneyMead",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u8702\u871C\u9152",
+              "en" : "Mead",
+              "ja" : "Mead"
+            }
+          },
+          "path"  : "SpoilageTime.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u7EC6\u83CC \u8FBE\u5230\u6700\u5927",
         "en" : "Bacteria Full",
@@ -2119,6 +2167,22 @@
           "ja" : "Frozen Mead"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "LQ_HoneyMead",
+            "type" : "CardData",
+            "CardType" : 9,
+            "icon"     : "NPCAgent__Agent_GoatHerd__AgentActions-9-DroppedCards-3-DroppedCards-0-DroppedCard-UsageDurability-OverrideIcon",
+            "name"     : {
+              "zh" : "\u8702\u871C\u9152",
+              "en" : "Mead",
+              "ja" : "Mead"
+            }
+          },
+          "path"  : "Progress.OnFull"
+        }
+      ],
       "description" : {
         "zh" : "\u7ED3\u51B0 \u8FBE\u5230\u6700\u5927",
         "en" : "Ice Full",

@@ -19,12 +19,12 @@
     "FileName" : "GameStat__Discomfort__DefaultStatusIcon"
   },
   "OverrideTitle"        : {
-    "zh" : "Discomfort",
+    "zh" : "\u4E0D\u9002",
     "en" : "Discomfort",
     "ja" : "Discomfort"
   },
   "OverrideDescription"  : {
-    "zh" : "Sum of all the uncomfortable effects present in a location. \n\nCaused by [rot](food-preservation-and-storage), [carcasses](butchering-and-using-a-carcass), [filth](filth) and anything that looks or smells bad. \nReduces [mental structure](mental-structure), Increases [stress](stress), causes [nausea](nausea) and reduces the [sanctuary](sanctuary) of the location. \n\nRemove nearby carcasses or [rotten remains](rotten-remains) and clean the place with a [broom](broom) to remove the sources of discomfort.",
+    "zh" : "\u67D0\u4E2A\u5730\u70B9\u4E2D\u6240\u6709\u4EE4\u4EBA\u4E0D\u9002\u7684\u6548\u679C\u4E4B\u548C\u3002 \n\n\u7531[\u8150\u70C2\u7269](food-preservation-and-storage)\u3001[\u5C38\u4F53](butchering-and-using-a-carcass)\u3001[\u6C61\u57A2](filth)\u4EE5\u53CA\u4EFB\u4F55\u770B\u8D77\u6765\u6216\u95FB\u8D77\u6765\u7CDF\u7CD5\u7684\u4E1C\u897F\u5F15\u8D77\u3002 \n\u4F1A\u964D\u4F4E[\u4E16\u754C\u89C2](mental-structure)\u3001\u589E\u52A0[\u538B\u529B](stress)\u3001\u9020\u6210[\u6076\u5FC3](nausea)\uFF0C\u5E76\u964D\u4F4E\u8BE5\u5730\u70B9\u7684[\u5E87\u62A4](sanctuary)\u3002 \n\n\u79FB\u9664\u9644\u8FD1\u7684\u5C38\u4F53\u6216[\u8150\u70C2\u6B8B\u9AB8](rotten-remains)\uFF0C\u5E76\u7528[\u626B\u5E1A](broom)\u6E05\u6D01\u8BE5\u5904\uFF0C\u4EE5\u6D88\u9664\u4E0D\u9002\u7684\u6765\u6E90\u3002",
     "en" : "Sum of all the uncomfortable effects present in a location. \n\nCaused by [rot](food-preservation-and-storage), [carcasses](butchering-and-using-a-carcass), [filth](filth) and anything that looks or smells bad. \nReduces [mental structure](mental-structure), Increases [stress](stress), causes [nausea](nausea) and reduces the [sanctuary](sanctuary) of the location. \n\nRemove nearby carcasses or [rotten remains](rotten-remains) and clean the place with a [broom](broom) to remove the sources of discomfort.",
     "ja" : "Sum of all the uncomfortable effects present in a location. \n\nCaused by [rot](food-preservation-and-storage), [carcasses](butchering-and-using-a-carcass), [filth](filth) and anything that looks or smells bad. \nReduces [mental structure](mental-structure), Increases [stress](stress), causes [nausea](nausea) and reduces the [sanctuary](sanctuary) of the location. \n\nRemove nearby carcasses or [rotten remains](rotten-remains) and clean the place with a [broom](broom) to remove the sources of discomfort."
   },
@@ -32,11 +32,13 @@
     {
       "key" : "GE_WellbeingAndMorale",
       "type" : "GuideEntry",
+      "icon" : "GuideEntry__GE_Wellbeing__OverrideIllustration",
       "name" : {
-        "zh" : "Wellbeing and Morale",
+        "zh" : "\u5E78\u798F\u5EA6\u4E0E\u60C5\u7EEA",
         "en" : "Wellbeing and Morale",
         "ja" : "Wellbeing and Morale"
-      }
+      },
+      "reviewed" : true
     }
   ],
   "InlineLinks"          : [
@@ -45,11 +47,13 @@
       "TargetEntry" : {
         "key" : "GE_FoodPreservationAndStorage",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_ClayStoragePot__CardImage",
         "name" : {
-          "zh" : "Food Preservation and Storage",
+          "zh" : "\u98DF\u7269\u4FDD\u5B58\u4E0E\u50A8\u5B58",
           "en" : "Food Preservation and Storage",
           "ja" : "Food Preservation and Storage"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -57,6 +61,7 @@
       "TargetEntry" : {
         "key" : "GE_ButcheringAndUsingACarcass",
         "type" : "GuideEntry",
+        "icon" : "CardData__Carcass_HareCarcass__CardImage",
         "name" : {
           "zh" : "Butchering and Using a Carcass",
           "en" : "Butchering and Using a Carcass",
@@ -69,11 +74,13 @@
       "TargetEntry" : {
         "key" : "GE_Filth",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Bruising__DefaultStatusIcon",
         "name" : {
-          "zh" : "Filth",
+          "zh" : "\u6C61\u57A2",
           "en" : "Filth",
           "ja" : "Filth"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -81,6 +88,7 @@
       "TargetEntry" : {
         "key" : "GE_MentalStructure",
         "type" : "GuideEntry",
+        "icon" : "CardData__Ammo_Clay__UsageDurability-OverrideIcon",
         "name" : {
           "zh" : "Mental Structure",
           "en" : "Mental Structure",
@@ -93,6 +101,7 @@
       "TargetEntry" : {
         "key" : "GE_Stress",
         "type" : "GuideEntry",
+        "icon" : "GameStat__Arousal__DefaultStatusIcon",
         "name" : {
           "zh" : "Stress",
           "en" : "Stress",
@@ -105,6 +114,7 @@
       "TargetEntry" : {
         "key" : "GE_Nausea",
         "type" : "GuideEntry",
+        "icon" : "GameStat__FearAffinity__DefaultStatusIcon",
         "name" : {
           "zh" : "Nausea",
           "en" : "Nausea",
@@ -117,11 +127,13 @@
       "TargetEntry" : {
         "key" : "GE_Sanctuary",
         "type" : "GuideEntry",
+        "icon" : "GameStat__DarkSense__DefaultStatusIcon",
         "name" : {
-          "zh" : "Sanctuary",
+          "zh" : "\u5E87\u62A4\u5EA6",
           "en" : "Sanctuary",
           "ja" : "Sanctuary"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -129,11 +141,13 @@
       "TargetEntry" : {
         "key" : "GE_RottenRemains",
         "type" : "GuideEntry",
+        "icon" : "GuideEntry__GE_RavagedCrop__OverrideIllustration",
         "name" : {
-          "zh" : "Rotten Remains",
+          "zh" : "\u8150\u70C2\u7269",
           "en" : "Rotten Remains",
           "ja" : "Rotten Remains"
-        }
+        },
+        "reviewed" : true
       }
     },
     {
@@ -141,18 +155,21 @@
       "TargetEntry" : {
         "key" : "GE_Broom",
         "type" : "GuideEntry",
+        "icon" : "CardData__Bp_Broom__CardImage",
         "name" : {
-          "zh" : "Broom",
+          "zh" : "\u626B\u5E1A",
           "en" : "Broom",
           "ja" : "Broom"
-        }
+        },
+        "reviewed" : true
       }
     }
   ],
   "type"                 : "GuideEntry",
   "key"                  : "GE_Discomfort",
+  "icon"                 : "GameStat__Discomfort__DefaultStatusIcon",
   "name"                 : {
-    "zh" : "Discomfort",
+    "zh" : "\u4E0D\u9002",
     "en" : "Discomfort",
     "ja" : "Discomfort"
   }

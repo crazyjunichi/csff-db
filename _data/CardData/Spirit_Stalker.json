@@ -6,7 +6,7 @@
     "ja" : "Stalker Spirit"
   },
   "CardDescription" : {
-    "zh" : "A personified manifestation of the essence of stalker. \n\nCan help you with allertness, tracking and chasing prey but also increases paranoia. ",
+    "zh" : "\u6F5C\u884C\u8005\u672C\u8D28\u7684\u62DF\u4EBA\u5316\u4F53\u73B0\u3002 \n\n\u53EF\u4EE5\u5E2E\u52A9\u4F60\u63D0\u5347\u8B66\u89C9\u3001\u8FFD\u8E2A\u548C\u8FFD\u9010\u730E\u7269\uFF0C\u4F46\u4E5F\u4F1A\u589E\u52A0\u504F\u6267\u3002",
     "en" : "A personified manifestation of the essence of stalker. \n\nCan help you with allertness, tracking and chasing prey but also increases paranoia. ",
     "ja" : "A personified manifestation of the essence of stalker. \n\nCan help you with allertness, tracking and chasing prey but also increases paranoia. "
   },
@@ -56,7 +56,7 @@
   "CanBeTrashed"                : true,
   "SpoilageTime"                : {
     "CardStatName" : {
-      "zh" : "Attunement",
+      "zh" : "\u5171\u9E23",
       "en" : "Attunement",
       "ja" : "Attunement"
     },
@@ -74,7 +74,7 @@
     "OnZeroNotification"    : 0,
     "OnZero"                : {
       "ActionName" : {
-        "zh" : "Leave",
+        "zh" : "\u79BB\u53BB",
         "en" : "Leave",
         "ja" : "Leave"
       },
@@ -193,7 +193,7 @@
   },
   "FuelCapacity"                : {
     "CardStatName" : {
-      "zh" : "Duration",
+      "zh" : "\u8017\u65F6",
       "en" : "Duration",
       "ja" : "Duration"
     },
@@ -211,7 +211,7 @@
     "OnZeroNotification"    : 0,
     "OnZero"                : {
       "ActionName" : {
-        "zh" : "Death",
+        "zh" : "\u901D\u53BB",
         "en" : "Death",
         "ja" : "Death"
       },
@@ -273,7 +273,7 @@
     "OnZeroNotification"    : 0,
     "OnZero"                : {
       "ActionName" : {
-        "zh" : "Death",
+        "zh" : "\u901D\u53BB",
         "en" : "Death",
         "ja" : "Death"
       },
@@ -414,7 +414,7 @@
       "ExplorationDirection" : 0,
       "VisibilityWithInventory" : 0,
       "ActionName"              : {
-        "zh" : "Release",
+        "zh" : "\u91CA\u653E",
         "en" : "Release",
         "ja" : "Release"
       },
@@ -695,6 +695,22 @@
           "ja" : "Stalker Spirit Calling"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Bp_StalkerSpiritCalling",
+            "type" : "CardData",
+            "CardType" : 7,
+            "icon"     : "NPCAgent__Agent_Stalker__AgentImage",
+            "name"     : {
+              "zh" : "\u547C\u5524\u6F5C\u884C\u8005\u7CBE\u9B44",
+              "en" : "Stalker Spirit Calling",
+              "ja" : "Stalker Spirit Calling"
+            }
+          },
+          "path"  : "BlueprintResult[0]"
+        }
+      ],
       "description" : {
         "zh" : "\u84DD\u56FE\u5236\u4F5C",
         "en" : "Blueprint",
@@ -735,8 +751,24 @@
           "ja" : "Stalker Spirit"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Stalker",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Spirit_Stalker__CardImage",
+            "name"     : {
+              "zh" : "\u6F5C\u884C\u8005\u7CBE\u9B44",
+              "en" : "Stalker Spirit",
+              "ja" : "Stalker Spirit"
+            }
+          },
+          "path"  : "SpoilageTime.OnZero"
+        }
+      ],
       "description" : {
-        "zh" : "Attunement \u964D\u4E3A\u96F6",
+        "zh" : "\u5171\u9E23 \u964D\u4E3A\u96F6",
         "en" : "Attunement Depleted",
         "ja" : "Attunement \u30BC\u30ED"
       }
@@ -753,8 +785,24 @@
           "ja" : "Stalker Spirit"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Stalker",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Spirit_Stalker__CardImage",
+            "name"     : {
+              "zh" : "\u6F5C\u884C\u8005\u7CBE\u9B44",
+              "en" : "Stalker Spirit",
+              "ja" : "Stalker Spirit"
+            }
+          },
+          "path"  : "FuelCapacity.OnZero"
+        }
+      ],
       "description" : {
-        "zh" : "Duration \u964D\u4E3A\u96F6",
+        "zh" : "\u8017\u65F6 \u964D\u4E3A\u96F6",
         "en" : "Duration Depleted",
         "ja" : "Duration \u30BC\u30ED"
       }
@@ -771,6 +819,22 @@
           "ja" : "Stalker Spirit"
         }
       },
+      "ruleRefs" : [
+        {
+          "owner" : {
+            "key" : "Spirit_Stalker",
+            "type" : "CardData",
+            "CardType" : 0,
+            "icon"     : "CardData__Spirit_Stalker__CardImage",
+            "name"     : {
+              "zh" : "\u6F5C\u884C\u8005\u7CBE\u9B44",
+              "en" : "Stalker Spirit",
+              "ja" : "Stalker Spirit"
+            }
+          },
+          "path"  : "Progress.OnZero"
+        }
+      ],
       "description" : {
         "zh" : "NoMoreLiquid \u964D\u4E3A\u96F6",
         "en" : "NoMoreLiquid Depleted",
